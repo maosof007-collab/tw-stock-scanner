@@ -12,6 +12,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+if hasattr(sys.stdout, "reconfigure"):      # 排程把輸出導到 cp950 的 log,燈號 emoji 印不出來會整支當掉、後面的推播就不會跑
+    sys.stdout.reconfigure(errors="replace")
 
 
 def main():
@@ -24,7 +26,10 @@ def main():
         try:
             d = yf.Ticker(sym).history(period="3mo").reset_index()
             cols = ["Date", "Close"] + (["Volume"] if fn == "NVDA" else [])
-            d = d[cols]
+            d = d[cols].dropna(subset=["Close"])
+            if len(d) < 20:          # 抓回空表就不存:2026-11-27 早上四個檔被洗成只剩表頭
+                print(f"  {fn} 只抓到 {len(d)} 筆,沿用舊檔")
+                continue
             d["Date"] = pd.to_datetime(d["Date"]).dt.strftime("%Y-%m-%d")
             d.to_csv(US / f"{fn}.csv", index=False)
             print(f"  {fn} → {d['Date'].iloc[-1]}")

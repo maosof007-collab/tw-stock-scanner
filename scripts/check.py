@@ -107,6 +107,10 @@ def check_bat_git_add():
             m = re.search(r"\bgit\s+add\b(.*)", line, re.I)
             if m and re.search(r"[*?]", m.group(1).split(">")[0]):
                 errors.append(f"[bat] {p.name}:{i} git add 用了萬用字元 — 改用目錄層級 git add -A <dir>")
+            # 沒 commit 的程式改動會讓 pull --rebase 直接停,後面的 push 天天被拒(2026-10-27 四天、2026-11-17 一週)
+            if (not line.lstrip().lower().startswith("rem") and re.search(r"\bgit\s+pull\b.*--rebase", line, re.I)
+                    and "--autostash" not in line):
+                errors.append(f"[bat] {p.name}:{i} git pull --rebase 沒加 --autostash — 有未 commit 的改動時排程的 push 會整個卡住")
 
 
 def check_gate_order():
@@ -165,6 +169,20 @@ def check_tree_codes():
                         errors.append(f"[產業樹] {p.name}:{code} 寫成「{name}」,股票清單是「{names[code]}」")
                     if len(m) < 4 or m[3] not in ("✓", "?"):
                         errors.append(f"[產業樹] {p.name}:{code} {name} 沒標 ✓ 或 ?(查證狀態必填)")
+        mp = t.get("map")
+        if mp:      # 神經圖(tree_map.py):每條客戶連結都要指到樹上的成員與存在的陣營,並標等級與查證狀態
+            mem = {str(m[0]) for key in ("trunk", "branches") for seg in t.get(key, []) for m in seg.get("members", [])}
+            camps = {c.get("id") for c in mp.get("camps", [])}
+            placed = {str(c) for r in mp.get("rows", []) for n in r.get("nodes", []) for c in n.get("members", [])}
+            for c in sorted(placed - mem):
+                errors.append(f"[神經圖] {p.name}:節點裡的 {c} 不在樹幹成員裡")
+            for c in sorted(mem - placed):
+                errors.append(f"[神經圖] {p.name}:{c} 沒有放進任何節點(圖上會看不到)")
+            for i, l in enumerate(mp.get("links", []), 1):
+                if str(l.get("code")) not in mem or l.get("camp") not in camps:
+                    errors.append(f"[神經圖] {p.name}:連結 #{i} {l.get('code')}→{l.get('camp')} 指到不存在的成員或陣營")
+                if l.get("grade") not in ("A", "B", "C") or l.get("flag") not in ("✓", "?"):
+                    errors.append(f"[神經圖] {p.name}:連結 #{i} {l.get('code')}→{l.get('camp')} 沒標等級(A/B/C)或查證狀態(✓/?)")
 
 
 def check_no_secrets_tracked():

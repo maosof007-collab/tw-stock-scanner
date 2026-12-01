@@ -199,6 +199,23 @@ def load_val(code: str) -> dict:
 
 
 @st.cache_data(ttl=600, show_spinner=False)
+def load_fp(code: str) -> dict:
+    """財報指紋:只讀排程算好的 data/bulk_fin/fin_print.csv.gz(fin_print.py fill),這一頁不發請求。"""
+    import importlib
+
+    import fin_print as FP
+    FP = importlib.reload(FP)                                 # 迭代中模組:無條件重載(只在快取過期時跑一次)
+    t = FP.table()
+    r = None if t.empty else t[t.code == code]
+    if r is None or r.empty:
+        return dict(ok=False, na="", n=len(t))
+    r = r.iloc[0].to_dict()
+    if isinstance(r.get("na"), str):
+        return dict(ok=False, na=r["na"], n=len(t))
+    return dict(ok=True, r=r, peers=FP.peers(code, t), traits=FP.traits(r), scale=FP.scale_note(r), n=len(t))
+
+
+@st.cache_data(ttl=600, show_spinner=False)
 def load_meta(code: str) -> dict:
     sl = pd.read_csv(D / "stock_list.csv", dtype=str, encoding="utf-8-sig").drop_duplicates("code").set_index("code")
     m = dict(name=code, sector="", market="")
@@ -400,6 +417,72 @@ with t_ov:
                              [[f"{r.date:%m-%d}", f"{pm.get(r.date, np.nan):g}", sp(f"{r.外資:+,.0f}", r.外資), sp(f"{r.投信:+,.0f}", r.投信), sp(f"{r.自營商:+,.0f}", r.自營商)]
                               for r in inst.tail(5).iloc[::-1].itertuples()]), unsafe_allow_html=True)
             plain("柱子是近 20 日每天的買賣超(張),往上是買超。外資=外國機構、投信=國內基金、自營商=券商自己的部位(含避險)。")
+    with st.container(border=True):
+        FPD = load_fp(code)
+        if not FPD["ok"]:
+            head("財報指紋", "三張表合起來看這是什麼樣的生意", "財務九宮格", f"財務九宮格?code={code}")
+            if "金融" in meta["sector"]:
+                plain("金融保險業的報表沒有毛利、存貨這些項目,這套讀法不適用。")
+            elif FPD["na"]:
+                plain(f"這一檔算不出來:{FPD['na']}。")
+            else:
+                plain(f"這一檔的資產負債表和現金流量表還沒抓到。資料由排程每天補(追蹤股優先,其餘照營收大小),目前全市場已有 {FPD['n']:,} 檔;這一頁只讀本機、不發請求。")
+        else:
+            fr, fpe = FPD["r"], FPD["peers"]
+            has_split = isinstance(fr.get("split_q"), str) and pd.notna(fr.get("sell_r"))
+            has_peer = fpe.get("n", 0) >= 5
+            fv = lambda k: float(fr[k]) if k in fr and pd.notna(fr[k]) else np.nan
+            fn = lambda v, f="{:.1f}", u="": "—" if pd.isna(v) else f.format(v) + u
+            pm = lambda k, f="{:.1f}", u="": fn(float(fpe[k]), f, u) if has_peer and k in fpe and pd.notna(fpe[k]) else "—"
+            head("財報指紋", f"三張表合起來看這是什麼樣的生意 · 算到 {qlab(fr['q'])}", "財務九宮格", f"財務九宮格?code={code}")
+            if has_split:
+                sq = fr["split_q"]
+                mm = int(sq[5:7])
+                lab_now = f"{sq[:4]} " + ("全年" if mm == 12 else "第 1 季" if mm == 3 else f"前 {mm // 3} 季")
+                lab_ly = f"{int(sq[:4]) - 1} 同期"
+                oth = [100 - sum(fv(pf + k) for k in ("cost_r", "sell_r", "admin_r", "rd_r", "oi_r")) for pf in ("p_", "")]
+                segs = [("營業成本", [fv("p_cost_r"), fv("cost_r")], th.MUTED), ("推銷費用", [fv("p_sell_r"), fv("sell_r")], th.BLUE),
+                        ("管理費用", [fv("p_admin_r"), fv("admin_r")], th.PURPLE), ("研發費用", [fv("p_rd_r"), fv("rd_r")], th.GOLD)]
+                if any(pd.notna(v) and abs(v) >= 0.5 for v in oth):
+                    segs.append(("其他(淨)", oth, th.BORDER))
+                g = fig_base(150)
+                for nm_, xs, c_ in segs + [("營業利益", [fv("p_oi_r"), fv("oi_r")], None)]:
+                    g.add_bar(y=[lab_ly, lab_now], x=xs, name=nm_, orientation="h",
+                              marker=dict(color=c_ or [UP if (pd.notna(v) and v >= 0) else DN for v in xs], line=dict(color=th.DARK, width=2)),
+                              text=[f"{v:.0f}" if pd.notna(v) and abs(v) >= 5 else "" for v in xs], textposition="inside", insidetextanchor="middle",
+                              textfont=dict(color=th.TEXT if c_ == th.BORDER else th.DARK, size=11), hovertemplate=nm_ + " %{x:.1f} 元<extra></extra>")
+                g.update_layout(barmode="relative", showlegend=True, hovermode="closest", bargap=0.28,
+                                legend=dict(orientation="h", y=1.32, x=0, font=dict(size=11), traceorder="normal"))
+                g.update_xaxes(ticksuffix=" 元")
+                show(g, "ov_fp")
+            fa, fb, fc = st.columns([1.15, 1, 1.1])
+            with fa:
+                if has_split:
+                    rows_ = [[lab, fn(fv(k)), fn(fv("p_" + k)), pm(k)] for lab, k in (("營業成本", "cost_r"), ("推銷費用", "sell_r"), ("管理費用", "admin_r"),
+                                                                                   ("研發費用", "rd_r"), ("營業利益", "oi_r"))]
+                    st.markdown(grid(["每 100 元營收", lab_now, lab_ly, "同業中位數"], rows_), unsafe_allow_html=True)
+                else:
+                    st.markdown(grid(["每 100 元營收(近四季)", "這一檔", "同業中位數"],
+                                     [["營業成本", fn(100 - fv("gm")), fn(100 - float(fpe["gm"])) if has_peer and pd.notna(fpe.get("gm")) else "—"],
+                                      ["營業費用", fn(fv("opex_r")), pm("opex_r")], ["營業利益", fn(fv("om")), pm("om")]]), unsafe_allow_html=True)
+            with fb:
+                st.markdown(grid(["資金週轉", "這一檔", "同業中位數"],
+                                 [["收現天數", fn(fv("dso"), "{:.0f}", " 天"), pm("dso", "{:.0f}", " 天")], ["存貨天數", fn(fv("dio"), "{:.0f}", " 天"), pm("dio", "{:.0f}", " 天")],
+                                  ["付現天數", fn(fv("dpo"), "{:.0f}", " 天"), pm("dpo", "{:.0f}", " 天")], ["現金循環", fn(fv("ccc"), "{:.0f}", " 天"), pm("ccc", "{:.0f}", " 天")],
+                                  ["資產週轉(次/年)", fn(fv("at"), "{:.2f}"), pm("at", "{:.2f}")]]), unsafe_allow_html=True)
+            with fc:
+                st.markdown(grid(["資產與現金", "這一檔", "同業中位數"],
+                                 [["使用權資產占總資產", fn(fv("rou_a"), "{:.0f}", "%"), pm("rou_a", "{:.0f}", "%")],
+                                  ["廠房設備占總資產", fn(fv("ppe_a"), "{:.0f}", "%"), pm("ppe_a", "{:.0f}", "%")],
+                                  ["營業現金流÷淨利", fn(fv("ocf_ni"), "{:.1f}", " 倍"), pm("ocf_ni", "{:.1f}", " 倍")],
+                                  ["投入資本報酬率(估)", fn(fv("roic"), "{:.1f}", "%"), pm("roic", "{:.1f}", "%")],
+                                  ["營收/費用/營業利益 年增", "/".join("—" if pd.isna(fv(k)) else sp(f"{fv(k):+.0f}%", fv(k)) for k in ("rev_g", "opex_g", "oi_g")), ""]]),
+                            unsafe_allow_html=True)
+            msg = ("讀起來:" + ";".join(FPD["traits"]) + "。" if FPD["traits"] else "") + FPD["scale"] + "。"
+            msg += ("上面兩條是每 100 元營收怎麼分,今年累計對去年同期。" if has_split else "推銷/管理/研發的細項還沒抓到,先列營業費用合計。")
+            msg += "天數是期末餘額對近四季的營收或成本算的;現金循環=收現+存貨−付現,負的代表先收錢後付錢。投入資本報酬率把租賃也算進投入資本,租店面的公司會比不算租賃的算法低。"
+            msg += (f"同業=同產業「{fpe['sector']}」已算出的 {fpe['n']} 檔的中位數。" if has_peer else f"同產業「{fpe.get('sector', '')}」目前只算出 {fpe.get('n', 0)} 檔,不到 5 檔先不列同業。")
+            plain(msg + f"資料由排程每天補,全市場已有 {FPD['n']:,} 檔。")
     with st.container(border=True):
         if ins.empty:
             head("內部人持股增減", "還沒有這檔的資料")

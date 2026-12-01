@@ -23,8 +23,8 @@ KINDS = {
 }
 # 現有的非個股海報屬於哪一類(檔名「海報_」之前的部分);四位數代號一律個股;沒列到的當族群
 NAMED_KIND = {"資安": "group", "國家政策": "group", "低軌衛星": "group", "金融": "group", "電子通路": "group", "統一集團": "group",
-              "資安ETF": "compare", "選擇權SP防守": "compare", "內需防禦": "event", "限空令": "event", "流動性凍結": "event", "跳空漲停": "event", "季節與展覽": "event", "銀行停水": "event", "內部人質押": "event", "金融海嘯對照": "event",
-              "AI支出下修": "view", "族群強弱": "scan", "避險掃描": "scan", "錯殺": "scan", "轉虧為盈": "scan", "時碩工業分點": "stock"}
+              "資安ETF": "compare", "低波高息": "compare", "選擇權SP防守": "compare", "內需防禦": "event", "限空令": "event", "流動性凍結": "event", "跳空漲停": "event", "季節與展覽": "event", "銀行停水": "event", "內部人質押": "event", "金融海嘯對照": "event", "熊市走勢對照": "event", "回到高點要多久": "event", "金融風暴預警": "event",
+              "AI支出下修": "view", "甲骨文信用": "view", "領漲股先跌": "view", "族群強弱": "scan", "避險掃描": "scan", "錯殺": "scan", "轉虧為盈": "scan", "ETF溢價": "scan", "時碩工業分點": "stock"}
 
 
 def kind_of(filename: str) -> str:
