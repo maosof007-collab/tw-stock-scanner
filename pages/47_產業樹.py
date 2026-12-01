@@ -1,6 +1,8 @@
 """
 頁面47:產業樹 — 先垂直(樹幹:上游→下游)再水平(枝葉),再問慣性/痛點/限制
 =================================================================
+樹檔有 map 區塊的(目前:機器人),最上面多一張「神經圖」(tree_map.py):終端客戶 → 零組件 → 個股,
+每條線標證據等級;網址帶 ?tree=<檔名> 可以直接開那一棵(例:/產業樹?tree=robot)。
 一棵樹一個檔:data/industry_trees/<slug>.json(查證後人工入檔;✓=有來源,?=假設)。
 每個節點接系統既有讀數(industry_tree.readings):營收轉折、20日/距高/季線、
 外資・投信・大戶、買前體檢燈;「限制」用現金流量表的資本支出查核(industry_tree.capex_*)。
@@ -14,6 +16,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import streamlit as st
+import streamlit.components.v1 as components
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 import ui_theme as T
@@ -35,6 +38,10 @@ if not trees:
     st.stop()
 
 titles = {t.get("title", k): k for k, t in trees.items()}
+_qt = st.query_params.get("tree")                 # 海報等外部連結:/產業樹?tree=robot 直接開那一棵
+if _qt in trees and st.session_state.get("_tree_qp") != _qt:
+    st.session_state["tree_sel"] = trees[_qt].get("title", _qt)
+    st.session_state["_tree_qp"] = _qt
 sel = st.selectbox("選一棵樹(一個產業一棵,越種越多)", list(titles), key="tree_sel")
 tree = trees[titles[sel]]
 slug = tree["_slug"]
@@ -83,6 +90,22 @@ st.markdown(
     f"大戶 {E(R.attrs.get('bh_week', '') or '—')} 週|營收 {rev_ym}|財報 {cx_q}|"
     f"<span style='color:{T.GREEN}'>✓</span> 有來源查證 <span style='color:{T.GOLD}'>?</span> 假設待查</div></div>",
     unsafe_allow_html=True)
+
+# ── 神經圖(樹檔有 map 區塊才畫):終端客戶 → 零組件 → 個股,每條線標證據等級 ──────────
+if tree.get("map"):
+    import tree_map as _tm
+    _tm = importlib.reload(_tm)
+    _sm = _tm.summary(tree)
+    st.markdown("### 🧠 神經圖|誰供貨給誰、憑什麼這樣說")
+    _bad_map = _tm.validate_map(tree)
+    if _bad_map:
+        st.error("神經圖查核沒過:" + ";".join(_bad_map[:8]))
+    st.caption(f"{_sm['stocks']} 檔裡有 {_sm['linked']} 檔查到客戶連結,共 {_sm['links']} 條:"
+               f"A 公司自己說 {_sm['grade']['A']} 條、B 法人報告 {_sm['grade']['B']} 條、C 媒體點名或傳聞 {_sm['grade']['C']} 條;"
+               f"其中開過原文的 {_sm['opened']} 條、只說到送樣或洽談(還沒供貨)的 {_sm['tent']} 條。滑鼠移到格子上只留相關的線,點一下右邊(視窗窄的時候在圖的下方)列出每一檔的證據;圖和說明欄各自捲動;上方分頁可換成矩陣、關卡、成本結構、來源。")
+    components.html(_tm.build_html(tree, R, dict(bg=T.DARK, card=T.CARD, card2=T.CARD2, border=T.BORDER, grid=T.GRID, text=T.TEXT,
+                                                 muted=T.MUTED, accent=T.CYAN, up=T.RED, down=T.GREEN, gold=T.GOLD, blue=T.BLUE)),
+                    height=900, scrolling=False)
 
 # ── 哪一段在動(各段中位數) ────────────────────────────────────
 rows = []
