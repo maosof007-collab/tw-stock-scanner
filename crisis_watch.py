@@ -18,7 +18,6 @@
 from __future__ import annotations
 
 import os
-import subprocess
 import sys
 
 import numpy as np
@@ -50,16 +49,8 @@ DEEP = {"1997", "2000", "2002", "2007"}     # 最後跌超過 40% 的四次(高�
 
 
 def fetch() -> None:
-    os.makedirs(FDIR, exist_ok=True)
-    for sid in SERIES:
-        out = os.path.join(FDIR, sid + ".csv")
-        tmp = out + ".tmp"
-        r = subprocess.run(["curl", "-sS", "-m", "40", "--cacert", CA, "-o", tmp, "-w", "%{http_code}",
-                            f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"], capture_output=True, text=True)
-        ok = r.stdout.strip() == "200" and os.path.getsize(tmp) > 500
-        if ok:
-            os.replace(tmp, out)
-        print(sid, "ok" if ok else f"失敗({r.stdout.strip()} {r.stderr.strip()[:80]}),沿用舊檔")
+    import rate_path                    # FRED 的抓法只留一份(每日排程的利率路徑也用它)
+    rate_path.fetch_fred(SERIES)
     try:
         import yfinance as yf
         d = yf.download(YF, start="2024-11-01", auto_adjust=True, progress=False, threads=False)["Close"]

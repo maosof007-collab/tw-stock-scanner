@@ -148,6 +148,124 @@ st.caption(
     f"⚠️ 維持率為**推估**（成本以 MA60 近似、融資成數 0.6）。融資資料截至 **{last_date}**，"
     "若與今日差多天，代表 fetch_margin 未跟上每日更新。")
 
+# ═══════════════ 利率路徑(沒有點陣圖時,看市場怎麼押)═══════════════
+st.markdown("---")
+st.markdown("### 🪜 利率路徑(沒有點陣圖時,看市場怎麼押)")
+
+
+def _rate_path_block():
+    import rate_path as _RPM
+    _RPM = importlib.reload(_RPM)       # 迭代中:模組改了不用重開 app
+    _fd = Path(_RPM.FDIR)
+    if not (_fd / "DGS2.csv").exists() or not ((_fd / "DFEDTARU.csv").exists() or (_fd / "DFF.csv").exists()):
+        st.caption("還沒有利率資料(data/fred)。每日排程的 rate_path.py fetch 會抓;手動:python -X utf8 rate_path.py fetch")
+        return
+
+    @st.cache_data(ttl=3600, show_spinner=False)
+    def _rp_all(data_stamp: float, code_stamp: float):
+        return _RPM.snapshot(), _RPM.backtest(), _RPM.hit_rates(), _RPM.history(5), _RPM.turns()
+
+    _rs, _rbt, _rh, _rhist, _rturns = _rp_all(
+        max(_f.stat().st_mtime for _f in (_fd / f"{_s}.csv" for _s in _RPM.SERIES) if _f.exists()),
+        Path(_RPM.__file__).stat().st_mtime)
+    _gap = _rs["gap"]
+    _gcol = THEME["up"] if _rs["lean"] > 0 else (THEME["down"] if _rs["lean"] < 0 else THEME["muted"])
+    _gtxt = "市場押升息" if _rs["lean"] > 0 else ("市場押降息" if _rs["lean"] < 0 else "看不出方向")
+    _brow = _rbt.iloc[_rs["bucket"]]
+    _has_bt = int(_brow["月數"]) > 0
+    if _rs["stale_days"] > 6:
+        st.warning(f"利率資料只到 {_rs['asof']:%Y/%m/%d},比今天落後 {_rs['stale_days']} 天——每日排程的 rate_path.py fetch 沒有跑到。"
+                   "手動補:python -X utf8 rate_path.py fetch")
+    for _w in _rs["warn"]:
+        st.warning(_w)
+    _rng = _rs["policy_range"]
+    _q1, _q2, _q3, _q4 = st.columns(4)
+    _q1.markdown("<div class='metric-card'><div class='l'>美國政策利率"
+                 + ("(聯準會目標區間)" if _rng else "(有效利率)") + "</div>"
+                 + (f"<div class='v'>{_rng[0]:.2f}–{_rng[1]:.2f}%</div>" if _rng else f"<div class='v'>{_rs['policy']:.2f}%</div>")
+                 + "<div class='l'>" + (f"中間值 {_rs['policy']:.3f}%|" if _rng else "") + f"{_rs['asof']:%m/%d} 當天"
+                 + (f"|一年前 {_rs['policy_1y']:.3f}%" if _rs["policy_1y"] is not None else "") + "</div></div>", unsafe_allow_html=True)
+    _q2.markdown(f"<div class='metric-card'><div class='l'>兩年期美國公債殖利率</div>"
+                 f"<div class='v'>{_rs['y2']:.2f}%</div>"
+                 f"<div class='l'>資料到 {_rs['asof']:%m/%d}"
+                 + (f"|一年前 {_rs['y2_1y']:.2f}%" if _rs["y2_1y"] is not None else "") + "</div></div>", unsafe_allow_html=True)
+    _q3.markdown(f"<div class='metric-card'><div class='l'>差距(兩年期 − 政策利率)</div>"
+                 f"<div class='v' style='color:{_gcol}'>{_gap:+.2f}</div>"
+                 f"<div class='l'>{_gtxt}"
+                 + (f"|一年前 {_rs['gap_1y']:+.2f}" if _rs["gap_1y"] is not None else "") + "</div></div>", unsafe_allow_html=True)
+    _q4.markdown(f"<div class='metric-card'><div class='l'>歷史上差距在「{_rs['bucket_name']}」這一格</div>"
+                 + (f"<div class='v' style='font-size:1.05rem'>之後 12 個月升息 {_brow['之後 12 個月升息%']:.0f}%、降息 {_brow['降息%']:.0f}%</div>"
+                    f"<div class='l'>{int(_brow['月數'])} 個月|利率變化中位數 {_brow['利率變化中位數']:+.2f}</div>" if _has_bt
+                    else "<div class='v' style='font-size:1.05rem'>歷史上沒出現過</div>")
+                 + "</div>", unsafe_allow_html=True)
+
+    # 幾句話:政策利率剛變、市場押的路徑、這一輪什麼時候翻的
+    _lines = []
+    _pd = _rs["pending"]
+    if _pd:
+        _pb = _rbt.iloc[_pd["bucket"]]
+        _lines.append(f"**聯準會 {_pd['since']:%m/%d} 起把政策利率調到中間值 {_pd['policy']:.3f}%**,但兩年期殖利率只公布到 {_rs['asof']:%m/%d}。"
+                      f"拿 {_rs['asof']:%m/%d} 的殖利率對新的政策利率粗算,差距約 **{_pd['gap']:+.2f}**,落在「{_pd['bucket_name']}」"
+                      + (f"(歷史上之後 12 個月升息 {_pb['之後 12 個月升息%']:.0f}%、降息 {_pb['降息%']:.0f}%)" if int(_pb["月數"]) > 0 else "")
+                      + "。上面四張卡是調整前那一天的數字,殖利率更新後會自己對上。")
+    _path = " → ".join(f"{_c['name']} {_c['v']:.2f}%" for _c in _rs["curve"])
+    if _path:
+        _lines.append(f"各天期公債殖利率(可以讀成「到那時為止的平均利率」):政策利率 {_rs['policy']:.3f}% → {_path}。")
+    if _rs["fwd"] is not None:
+        _fdiff = _rs["fwd"] - _rs["policy"]
+        _lines.append(f"拆開來看,市場押一年後到兩年後那一年的平均利率約 **{_rs['fwd']:.2f}%**,比 {_rs['asof']:%m/%d} 的政策利率{'高' if _fdiff > 0 else '低'} {abs(_fdiff):.2f} 個百分點"
+                      f"(一碼是 0.25,相當於{_RPM.steps(_fdiff)};長天期本來就會多給一點利息,實際押的幅度比這個小)。")
+    _pos = _gap > 0
+    _flip = None
+    for _d, _g in reversed(_rturns):
+        if (_g > 0) != _pos:
+            break
+        _flip = _d
+    if _flip is not None and _rturns and _flip != _rturns[0][0]:
+        _lines.append(f"差距從 {_flip:%Y/%m} 月底起一直是{'正' if _pos else '負'}的(最近 13 個月底:"
+                      + "、".join(f"{_d:%y/%m} {_g:+.2f}" for _d, _g in _rturns[-13:]) + ")。")
+    for _ln in _lines:
+        st.markdown(f"- {_ln}")
+
+    # 圖:政策利率 vs 兩年期(同一個刻度)
+    _rf = go.Figure()
+    _rf.add_trace(go.Scatter(x=_rhist.index, y=_rhist["policy"], mode="lines", name="政策利率",
+                             line=dict(color=THEME["ma30"], width=2, shape="hv"), hovertemplate="%{y:.3f}%"))
+    _rf.add_trace(go.Scatter(x=_rhist.index, y=_rhist["y2"], mode="lines", name="兩年期公債殖利率",
+                             line=dict(color=THEME["accent"], width=2), hovertemplate="%{y:.2f}%"))
+    _rf.update_layout(height=340, template="plotly_dark", paper_bgcolor=THEME["bg"], plot_bgcolor=THEME["panel"],
+                      font=dict(color=THEME["text"], size=12), margin=dict(l=10, r=10, t=30, b=10), hovermode="x unified",
+                      legend=dict(orientation="h", yanchor="bottom", y=1.02, x=0))
+    _rf.update_xaxes(showgrid=True, gridcolor=THEME["grid"])
+    _rf.update_yaxes(title_text="%", gridcolor=THEME["grid"])
+    st.plotly_chart(_rf, width="stretch")
+    st.caption("青色線(兩年期)在金色線(政策利率)上面=市場押升息,在下面=押降息;通常是青色線先動。近 5 年。")
+
+    # 回測表:現在落在哪一格
+    _rshow = _rbt.copy()
+    _rcur = _rs["bucket"]
+    _rshow.insert(0, "現在", ["◀ 現在" if _i == _rcur else "" for _i in range(len(_rshow))])
+    st.dataframe(
+        _rshow.style.apply(lambda _r: ["background-color:rgba(0,229,255,0.12)" if _r.name == _rcur else "" for _ in _r], axis=1)
+              .format({"之後 12 個月升息%": "{:.0f}", "降息%": "{:.0f}", "沒什麼動%": "{:.0f}", "利率變化中位數": "{:+.2f}",
+                       "最多降": "{:+.2f}", "最多升": "{:+.2f}"}, na_rep="—"),
+        width="stretch", hide_index=True)
+    _uh, _dh = _rh["up_hit"], _rh["dn_hit"]
+    _verdict = ("**押降息比押升息準得多**——市場常常押了升息,後來沒升或反而降。" if _dh - _uh >= 15
+                else ("**押升息比押降息準。**" if _uh - _dh >= 15 else "兩邊準確率差不多。"))
+    st.caption(f"怎麼讀:{_rh['first']:%Y/%m} 以來每個月底({_rh['n']} 個月)照當時的差距分組,看之後 12 個月政策利率實際變多少;"
+               f"變動超過 {_RPM.MOVE} 個百分點才算升或降。月份互相重疊,樣本不是各自獨立。"
+               f"差距偏負(押降息)的 {_rh['dn_n']} 個月,之後真的降息 {_dh:.0f}%;偏正(押升息)的 {_rh['up_n']} 個月,之後真的升息 {_uh:.0f}%。{_verdict}"
+               "政策利率=聯準會目標區間的中間值(2008 年以前是單一目標);升降息隔天生效,殖利率的資料晚一個交易日,中間那一兩天上面會另外標出來。"
+               "資料:聖路易聯準銀行 FRED(DFEDTARU、DFEDTARL、DFEDTAR、DGS3MO、DGS6MO、DGS1、DGS2),"
+               "每日排程抓、頁面只讀快取;算法:rate_path.py。研究筆記,非投資建議。")
+
+
+try:
+    _rate_path_block()
+except Exception as _e:
+    st.caption(f"利率路徑這一塊畫不出來:{_e}(資料在 data/fred;手動重抓:python -X utf8 rate_path.py fetch force)")
+
 # ═══════════════ 大盤本益比河流圖(證交所官方月資料)═══════════════
 st.markdown("---")
 st.markdown("### 🌊 大盤本益比河流圖")

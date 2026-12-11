@@ -53,6 +53,10 @@ rem cash flow and MOPS expense split, only for stocks whose latest quarter is
 rem not cached yet (max 80 per slot, stops on rate limit). placed after
 rem notify_push so a slow fill never delays notifications.
 G:\python\python.exe -X utf8 fin_print.py fill 80 >> logs\daily_task.log 2>&1
+rem rate path (market-implied fed path, replaces the dot plot on the macro page):
+rem FRED public csv via curl. self-guarded - no request when files are under
+rem 7h old (so twice a day). after notify_push so a slow FRED never delays it.
+G:\python\python.exe -X utf8 rate_path.py fetch >> logs\daily_task.log 2>&1
 rem sync locally-generated Claude artifacts (sentiment/confidence) to git so
 rem the cloud app can display them without any API key
 rem directory-level add: gitignore keeps only sentiment_*/confidence_* csv;
