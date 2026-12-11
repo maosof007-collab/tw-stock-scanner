@@ -1,0 +1,1838 @@
+{
+ "stages": [
+  {
+   "id": "rack_odm",
+   "stage": "整櫃組裝(伺服器代工廠)",
+   "what": "把運算托盤、交換器托盤、電源、水冷管路裝進機櫃,做成一整座可以直接送進機房的 AI 機櫃。業界用 L6(只做主機板)、L10(整台伺服器)、L11(整座機櫃)、L12(多櫃連起來測完)來分做到哪一層。",
+   "note": "2026 年出貨主力還是 GB300(TrendForce,需求延續到 2027 上半年)。輝達 7/21 說 Vera Rubin 已交付主要客戶,微軟 8/21 說首批量產版到貨;鴻海說第四季放量、2027 年成主力。TrendForce 估 Vera Rubin 單價比 GB300 翻倍、2027 年這類 72 顆 GPU 機櫃出貨年增五成以上、產值超過 7,100 億美元。另一份未具名法人估 GB300 加 Vera Rubin 機櫃 2026 年約 6.9 萬櫃、2027 年約 8 萬櫃。鴻海自稱 AI 伺服器市占超過四成、目標五成;各家在 Vera Rubin 的份額沒有一致的公開數字。整櫃生意毛利率低:2026 第三季鴻海 6.02%、緯創 5.9%、英業達 4.17%、緯穎 8.9%。",
+   "src": "https://money.udn.com/money/story/5612/9722152",
+   "flag": "✓",
+   "global": "鴻海(含鴻佰、工業富聯)、廣達、緯創、緯穎、英業達、美超微、戴爾、技嘉、華碩、神達(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "chassis",
+   "stage": "機殼與機櫃結構件",
+   "what": "做托盤的金屬外殼、整座機櫃的鐵架,以及機櫃旁邊的水冷側櫃等結構件,再交給代工廠或雲端業者組裝。",
+   "note": "生意重心從單台機殼移到整座機櫃:勤誠說 2027 年機櫃營收比重可望突破兩成;晟銘電說今年代工專案八到九成是機櫃、東莞新線一天可做 60 座。出貨常被別的零件卡住:勤誠說客戶缺記憶體、GPU 或指定風扇時就放慢提貨,放在海外寄售倉的貨要等客戶拉走才算營收。",
+   "src": "https://money.udn.com/money/story/5612/9862340",
+   "flag": "✓",
+   "global": "勤誠、晟銘電、川湖(滑軌)、鴻海(自製)、營邦、迎廣(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "rack_test",
+   "stage": "出廠到開機的整櫃測試",
+   "what": "機櫃出廠前通電燒機、逐層檢查硬體、韌體、遠端管理、GPU 之間與網路的效能,任何一項沒過就不能往下走;到機房後還要再驗一次才開機。",
+   "note": "這次沒有查到「整櫃測試要幾天、測試產能卡多少」的公開數字。查得到的是華碩 2026/8/24 公布的六層驗證流程(含通電老化測試),以及 11/17 宣布 Vera Rubin 機櫃第四季放量出貨。一座 Vera Rubin 機櫃 72 顆 GPU、36 顆 CPU、尖峰用電 227 千瓦。華碩是自己賣整櫃的品牌廠,不是替別人測試的獨立測試站。",
+   "src": "https://www.unite.ai/?p=520720",
+   "flag": "✓",
+   "global": "多半是組裝廠自己做(鴻海、廣達、緯創、緯穎、華碩等),不是獨立的一站(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "bmc",
+   "stage": "伺服器管理晶片(BMC)",
+   "what": "BMC 是每塊板子上負責遠端開關機、監看溫度電壓、更新韌體的小晶片,主機當掉時也還能連進去救。",
+   "note": "高盛估信驊 BMC 出貨 2026 年 3,350 萬顆、2027 年 5,150 萬顆、2028 年 6,540 萬顆;新一代 AST2700 占出貨比重 2026 年 2%、2027 年 19%、2028 年 38%。新唐說一座 AI 機櫃的 BMC 從過去 10 到 20 顆增加到 80 到 120 顆。2026 年信驊的瓶頸在供應鏈(法人點名載板與封測漲價),林鴻明 7 月說下半年逐步緩解。輝達 Vera Rubin 一櫃用幾顆 BMC、用哪一代,沒有查到公司自己的說法。",
+   "src": "https://finance.technews.tw/2026/11/09/the-server-upcycle-has-driven-aspeeds-strong-growth/",
+   "flag": "✓",
+   "global": "信驊(記者敘述全球市占接近八成)、新唐、另有雲端業者自研方案"
+  },
+  {
+   "id": "firmware",
+   "stage": "開機韌體與管理韌體",
+   "what": "寫在板子上的軟體:開機時把硬體叫醒的開機韌體(BIOS)、跑在 BMC 上的管理韌體,以及確認韌體沒被竄改的信任根。",
+   "note": "系微 2026 年 11 月法說估一座 AI 機櫃有 250 到 300 多個韌體,其中開機韌體 19 個、BMC 韌體 39 個、信任根 27 個(共 85 個)是它最大的機會,但公司自己說無法全部拿到。這是「可以爭取的位置數」,不是已出貨數。",
+   "src": "https://uanalyze.com.tw/articles/1263559087",
+   "flag": "✓",
+   "global": "美商 AMI、系微、Phoenix,另有開源的 OpenBMC 由雲端業者自己維護(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "retimer",
+   "stage": "高速訊號重整晶片",
+   "what": "訊號在板子或銅纜上跑太遠會變形,這顆晶片把訊號接起來重新整理再送出去(重整器 retimer 會重新對時,重驅器 redriver 只放大)。",
+   "note": "法人估 2026 年 AI 伺服器用的 PCIe 重整晶片約 2,500 萬顆、2027 年 3,500 萬顆(搜尋摘要,未開原文)。譜瑞 2026/10/28 法說講的是伺服器超高速銅纜用的晶片還在雲端業者做系統測試,2027 年才開始有營收。",
+   "src": "https://uanalyze.com.tw/articles/8109557880",
+   "flag": "✓",
+   "global": "Astera Labs、博通、Marvell、瑞昱,台廠有譜瑞-KY(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "power_ic",
+   "stage": "電源晶片(GPU 與 CPU 旁邊的多相電源)",
+   "what": "把 12 伏或 48 伏的電降到 GPU、CPU 要的 1 伏以下大電流,由控制晶片加上多顆功率級晶片分相輸出。",
+   "note": "力智 2026 第一季 AI 相關營收占比剛過 5%、目標全年到雙位數;整體伺服器約占營收兩成。它已出貨的是伺服器電源供應器裡的氮化鎵驅動晶片(用在雲端業者 AI 加速器),GPU 旁的多相電源控制晶片還在跟著輝達、超微、英特爾新平台開發。",
+   "src": "https://udn.com/news/story/7253/9483375",
+   "flag": "✓",
+   "global": "MPS、英飛凌、瑞薩、亞德諾、德儀,台廠有力智、立錡(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "timing",
+   "stage": "石英振盪器",
+   "what": "提供穩定時脈的小零件,板子上每個高速晶片都要;AI 這波最缺的是光模組裡的高頻差動振盪器。",
+   "note": "晶技 AI 營收占比從 2025 年 11% 升到 2026 年 8 月的 16%,光模組用振盪器市占超過 20%,3.2T 規格送樣中。成長主要在光模組,不是伺服器托盤上。先探週刊 7 月報導高階振盪器產能吃緊、交期拉長。",
+   "src": "https://uanalyze.com.tw/articles/9413753708",
+   "flag": "✓",
+   "global": "日本愛普生、NDK、大真空,美國 SiTime(用矽做),台廠有晶技、希華、泰藝(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "mlcc",
+   "stage": "積層陶瓷電容與鉭質電容",
+   "what": "板子上密密麻麻的小電容,負責穩壓與濾掉雜訊;AI 伺服器電流大,用量和規格都比一般伺服器高很多。",
+   "note": "經銷商 Utmel 估每台 AI 伺服器用 1 萬到 4 萬顆,約一般伺服器 10 倍,單櫃電容產值從 1,530 美元升到 4,320 美元。摩根大通說部分日系廠第四季要漲 20% 到 30%,法人估台灣與大陸廠平均漲 10% 到 20%。國巨第三季 AI 營收占比約兩成(第二季 16%),2027 年電容擴產 10% 到 15%。",
+   "src": "https://money.udn.com/money/amp/story/5607/9746754",
+   "flag": "✓",
+   "global": "日本村田、太陽誘電、TDK,韓國三星電機,台廠國巨(含基美的鉭質電容)、華新科、禾伸堂"
+  },
+  {
+   "id": "ccl",
+   "stage": "銅箔基板(電路板的原料板)",
+   "what": "玻纖布浸樹脂再貼上銅箔壓成的板材,是電路板的原料;等級(M7、M8、M9)越高,高速訊號損耗越低。",
+   "note": "台光電 2026 第三季營收 608.85 億元、毛利率 37.7%,第四季全產品線漲價約 5% 到 20%;最高階的 M9 下半年量產、輝達先用。公司說產能全滿、長約訂單已超過規劃新增的 940 萬張,2030 年月產能要從 585 萬張擴到 1,525 萬張。上游玻纖布(E 布)台灣只有約兩家在做,公司估 2027 下半年才可能緩解。",
+   "src": "https://www.stockfeel.com.tw/?p=278478",
+   "flag": "✓",
+   "global": "台光電、台燿、聯茂、韓國斗山、日本松下、大陸生益(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "copper_foil",
+   "stage": "高速電路板用銅箔",
+   "what": "貼在板材上的銅箔;表面越平滑(HVLP 等級越高)高速訊號損耗越少,AI 伺服器與交換器板要用到 HVLP3、HVLP4。",
+   "note": "金居董事長李思賢 2026/6/8 說第三廠四條線共約 600 噸、目標 2027 第四季全開,主要做 HVLP4,年底送樣 HVLP5。同篇報導引分析師估 2027 年全球 HVLP4 每月缺口達 2,500 噸。",
+   "src": "https://udn.com/news/story/7254/9553670",
+   "flag": "✓",
+   "global": "日本三井金屬、古河、福田,盧森堡 Circuit Foil,台廠金居(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "pcb",
+   "stage": "伺服器與交換器電路板",
+   "what": "把銅箔基板做成幾十層的主機板、交換器板、背板與光模組小板。",
+   "note": "摩根士丹利估一座 Vera Rubin 機櫃的電路板約 11.7 萬美元,GB300 約 3.5 萬美元,增加 233%。金像電說下半年台灣產能比去年多五成、泰國產能開出後年增五到六倍,資本支出計畫約 170 億元。下一代 Kyber 機櫃因為電路板中介層板難做,SemiAnalysis 說延到 2028 年。",
+   "src": "https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/",
+   "flag": "✓",
+   "global": "金像電、大陸滬電與勝宏、美國 TTM、欣興、健鼎、華通(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "socket",
+   "stage": "CPU 插座與板上連接器",
+   "what": "讓 CPU 可以插拔的針腳座,以及記憶體模組座、水冷快接頭等板上連接件。",
+   "note": "嘉澤 2026 第三季伺服器占營收 53.1%、年增 55%。超微新平台 Venice 的插座目前滲透率低於 5%,公司估 2027 年平均 20%;英特爾新平台 2027 年第一季末才開始貢獻。這主要是 x86 伺服器的生意,和輝達機櫃的直接關係在記憶體模組座與水冷快接頭(各占 2026 年 8 月營收約 2%)。",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓",
+   "global": "嘉澤、鴻海旗下鴻騰精密、美國泰科與安費諾(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "fan",
+   "stage": "伺服器風扇",
+   "what": "氣冷與氣液混合機櫃裡的風扇;全水冷機櫃用量變少,所以風扇廠也往水冷板、冷卻液分配裝置走。",
+   "note": "建準 2026 年的公司說法這次沒查到。最近一次是 2025/11/6 法說:伺服器占營收 46.8%、AI 伺服器 23.5%,AI 伺服器裡七成是雲端業者自研晶片機種、三成是 GPU 機種;輝達 GB200、GB300 風扇 2025 年 9 月開始出貨;水冷板預計 2026 第一季量產。",
+   "src": "https://uanalyze.com.tw/articles/3459837862",
+   "flag": "✓",
+   "global": "台達電、建準、奇鋐,日本電產、山洋電氣(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  },
+  {
+   "id": "test_equip",
+   "stage": "測試設備",
+   "what": "兩種:一是測伺服器電源供應器的設備(電壓從 400 伏往 800 伏直流走);二是晶片封裝後整顆上電實測的系統級測試機台。",
+   "note": "致茂 2026 上半年營收 253.89 億元、年增 91%;電源測試與半導體測試約各占一半。法說備忘錄寫致茂是輝達最主要的系統級測試供應商,客戶已擴到超微、Google,並配合輝達做共同封裝光學的試產。系統級測試其實屬於晶片測試那一段,和機櫃組裝隔了好幾站。",
+   "src": "https://blog.fugle.tw/post/earnings-call-2360-2026-09-15",
+   "flag": "✓",
+   "global": "致茂,日本愛德萬,美國泰瑞達、是德(全球玩家名單是產業常識,這次沒有逐一查來源)"
+  }
+ ],
+ "members": [
+  {
+   "code": "2317",
+   "name": "鴻海",
+   "stage_id": "rack_odm",
+   "role": "從零件、托盤到整櫃都做的最大代工廠;2026 第三季 GPU 伺服器出貨年增約 70%、雲端業者自研晶片伺服器年增約 1.5 倍,公司說第四季 AI 機櫃再季增高雙位數、新一代機櫃市占比上一代高。",
+   "status": "A",
+   "share": "雲端網路產品占 2026 第三季營收 54%(含非 AI 的伺服器與網通)",
+   "src": "https://www.bnext.com.tw/article/93040/2026-foxconn--earnings-call-",
+   "flag": "✓"
+  },
+  {
+   "code": "2382",
+   "name": "廣達",
+   "stage_id": "rack_odm",
+   "role": "輝達 72 顆 GPU 機櫃與 8 顆 GPU 伺服器的主要代工廠之一;2026 第三季 AI 伺服器出貨櫃數略減、靠單價撐營收,公司說第四季也是櫃數略減、營收續增。",
+   "status": "A",
+   "share": "伺服器占營收超過 80%,其中 AI 伺服器占 75% 到 80%(媒體換算約占總營收六成)",
+   "src": "https://uanalyze.com.tw/articles/3809159071",
+   "flag": "✓"
+  },
+  {
+   "code": "3231",
+   "name": "緯創",
+   "stage_id": "rack_odm",
+   "role": "做 GPU 運算板一路到整櫃(公司說可做到 L11);美國德州廠已量產 GB300,超微 Helios 機櫃預計 2026 第四季出貨。",
+   "status": "A",
+   "share": "伺服器占 2026 第三季營收 83%",
+   "src": "https://uanalyze.com.tw/articles/5597760030",
+   "flag": "✓"
+  },
+  {
+   "code": "6669",
+   "name": "緯穎",
+   "stage_id": "rack_odm",
+   "role": "專替雲端大廠客製伺服器與機櫃,AI 這塊以雲端業者自研晶片機種為主;財務長說第三季通用伺服器與 AI(含自研晶片)機種各約一半,GPU 新平台第四季較晚出貨。",
+   "status": "A",
+   "share": "2026 第三季 AI(含自研晶片)機種約占一半;全年不超過 50%",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5569086",
+   "flag": "✓"
+  },
+  {
+   "code": "8210",
+   "name": "勤誠",
+   "stage_id": "chassis",
+   "role": "伺服器機殼與機櫃廠;公司說輝達、超微、雲端業者自研晶片三大陣營都有布局,GB200、GB300 到 Vera Rubin 都沒缺席,2027 年機櫃營收比重可望突破兩成。",
+   "status": "A",
+   "share": "",
+   "src": "https://money.udn.com/money/story/5612/9862340",
+   "flag": "✓"
+  },
+  {
+   "code": "2356",
+   "name": "英業達",
+   "stage_id": "rack_odm",
+   "role": "從主機板做到整櫃的代工廠;公司說輝達 Vera Rubin 做到 L11、L12,輝達 8 顆 GPU 機種做 L10、L11,超微主要只做主機板(L6),自研晶片(TPU 與 ARM)做 L6 與 L10。",
+   "status": "A",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/8576858857",
+   "flag": "✓"
+  },
+  {
+   "code": "2376",
+   "name": "技嘉",
+   "stage_id": "rack_odm",
+   "role": "用子公司技鋼的品牌賣 AI 伺服器與整櫃給新興雲端業者與企業;媒體報導 GB300 機櫃約占 AI 伺服器營收三成,公司預期訂單能見度到 2027 年底。",
+   "status": "A",
+   "share": "AI 伺服器占整體營收 78%(媒體敘述,未標來源)",
+   "src": "https://uanalyze.com.tw/articles/8323960032",
+   "flag": "✓"
+  },
+  {
+   "code": "3706",
+   "name": "神達",
+   "stage_id": "rack_odm",
+   "role": "子公司神雲做 AI 伺服器與液冷機櫃,並承接英特爾資料中心方案部門的業務;2026/11/26 法說說未來兩到三年投 5 億到 6 億美元在美國、台灣、越南擴液冷產能。",
+   "status": "A",
+   "share": "",
+   "src": "https://www.aiposthub.com/mitac-3706-nov26-earnings-call-600m-capex-liquid-cooling-20261127/",
+   "flag": "✓"
+  },
+  {
+   "code": "3013",
+   "name": "晟銘電",
+   "stage_id": "chassis",
+   "role": "機殼、機櫃到水冷側櫃都做;公司說今年代工專案八到九成是機櫃,輝達 Vera Rubin(VR200)陸續量產出貨、新機種都有參與。",
+   "status": "A",
+   "share": "機殼占營收 73%、整櫃水冷整合 18%(AI 與一般伺服器公司說分不開)",
+   "src": "https://blog.fugle.tw/post/earnings-call-3013-2026-10-01",
+   "flag": "✓"
+  },
+  {
+   "code": "2357",
+   "name": "華碩",
+   "stage_id": "rack_test",
+   "role": "自有品牌賣 AI 伺服器與整櫃給中小型雲端、新興雲端與主權 AI 專案,出廠前有自己的六層驗證流程;2026/11/17 宣布 Vera Rubin 機櫃第四季放量出貨。它是賣整櫃的品牌廠,不是替別人測試的獨立測試站。",
+   "status": "A",
+   "share": "伺服器占 2026 第三季品牌營收 30%",
+   "src": "https://www.unite.ai/?p=520720",
+   "flag": "✓"
+  },
+  {
+   "code": "5274",
+   "name": "信驊",
+   "stage_id": "bmc",
+   "role": "全球最大的 BMC 晶片廠;新一代 AST2700 在 2026 年提前放量(數百萬顆),高盛說它在美國自研晶片客戶的市占還在擴大。",
+   "status": "A",
+   "share": "",
+   "src": "https://udn.com/news/story/7240/9660418",
+   "flag": "✓"
+  },
+  {
+   "code": "4919",
+   "name": "新唐",
+   "stage_id": "bmc",
+   "role": "BMC 第二供應商;公司說已切入雲端業者的自研晶片 AI 伺服器,2026 第四季推 12 奈米新一代 BMC。沒有查到用在輝達機櫃的公開資料。",
+   "status": "A",
+   "share": "AI 與運算相關產品占 2026 第一季營收 35%",
+   "src": "https://uanalyze.com.tw/articles/6775551404",
+   "flag": "✓"
+  },
+  {
+   "code": "6231",
+   "name": "系微",
+   "stage_id": "firmware",
+   "role": "開機韌體與 BMC 韌體的軟體商,強項在筆電;AI 機櫃這塊公司自己說是「機會」(一櫃約 85 個可爭取的位置),沒有查到已量產出貨的客戶。",
+   "status": "B",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/1263559087",
+   "flag": "✓"
+  },
+  {
+   "code": "4966",
+   "name": "譜瑞-KY",
+   "stage_id": "retimer",
+   "role": "做高速訊號重整與重驅晶片;公司 2026/10/28 說伺服器超高速銅纜用的晶片還在雲端業者做系統測試,2027 年才開始有營收。",
+   "status": "B",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/8109557880",
+   "flag": "✓"
+  },
+  {
+   "code": "6719",
+   "name": "力智",
+   "stage_id": "power_ic",
+   "role": "電源晶片廠;已出貨的是伺服器電源供應器裡的氮化鎵驅動晶片,GPU 旁的多相電源控制晶片仍在跟著輝達、超微、英特爾新平台開發。",
+   "status": "B",
+   "share": "AI 相關營收 2026 第一季剛過 5%;整體伺服器約占營收 20%",
+   "src": "https://udn.com/news/story/7253/9483375",
+   "flag": "✓"
+  },
+  {
+   "code": "3042",
+   "name": "晶技",
+   "stage_id": "timing",
+   "role": "台灣最大石英元件廠;AI 相關營收主要來自光模組用的高頻振盪器(市占超過 20%),不是伺服器托盤。",
+   "status": "A",
+   "share": "AI 占營收 16%(2026 年 8 月,公司說年底單季有機會到 20%)",
+   "src": "https://uanalyze.com.tw/articles/9413753708",
+   "flag": "✓"
+  },
+  {
+   "code": "2484",
+   "name": "希華",
+   "stage_id": "timing",
+   "role": "石英元件廠;公司把 2027 年稱為高頻元年,還在布局高頻產品。媒體說光模組用的產品已小量交貨,但那篇原文打不開,沒辦法確認。",
+   "status": "B",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/1090353858",
+   "flag": "✓"
+  },
+  {
+   "code": "2327",
+   "name": "國巨",
+   "stage_id": "mlcc",
+   "role": "積層陶瓷電容、鉭質電容、電阻都做的被動元件大廠;2026 第三季 AI 相關營收占比約兩成,2027 年電容擴產 10% 到 15%。",
+   "status": "A",
+   "share": "AI 相關占 2026 第三季營收約 20%",
+   "src": "https://uanalyze.com.tw/articles/4227657979",
+   "flag": "✓"
+  },
+  {
+   "code": "2492",
+   "name": "華新科",
+   "stage_id": "mlcc",
+   "role": "積層陶瓷電容與電阻廠;2026/6/1 起調漲電阻與部分電容價格。它在 AI 伺服器占多少、供給誰,沒有查到公司自己的說法。",
+   "status": "C",
+   "share": "",
+   "src": "https://finance.technews.tw/2026/06/02/mlcc-vera-rubin/",
+   "flag": "✓"
+  },
+  {
+   "code": "2383",
+   "name": "台光電",
+   "stage_id": "ccl",
+   "role": "全球最大的高速銅箔基板廠;最高階 M9 在 2026 下半年量產,公司說輝達先用、明年其他客戶跟進。",
+   "status": "A",
+   "share": "基礎設施占 2026 第三季營收 75% 到 80%,其中 AI 伺服器 55% 到 65%(換算約占總營收四到五成)",
+   "src": "https://www.stockfeel.com.tw/?p=278478",
+   "flag": "✓"
+  },
+  {
+   "code": "6274",
+   "name": "台燿",
+   "stage_id": "ccl",
+   "role": "高速銅箔基板廠,主攻交換器與雲端業者自研晶片伺服器;最高階 M7、M8 占 2026 第二季營收 39%,泰國新廠第四季拚全產能。",
+   "status": "A",
+   "share": "M7、M8 高階板材占 2026 第二季營收 39%",
+   "src": "https://uanalyze.com.tw/articles/4528052554",
+   "flag": "✓"
+  },
+  {
+   "code": "6213",
+   "name": "聯茂",
+   "stage_id": "ccl",
+   "role": "台灣第二大銅箔基板廠;法人說它的 M9 材料已通過美系 GPU 客戶認證、預計 2027 年才小量出貨,目前出貨成長主要是次一級的 M7。",
+   "status": "B",
+   "share": "",
+   "src": "https://money.udn.com/money/amp/story/5607/9844289",
+   "flag": "✓"
+  },
+  {
+   "code": "8358",
+   "name": "金居",
+   "stage_id": "copper_foil",
+   "role": "做高速電路板用的平滑銅箔;第三廠四條線約 600 噸、2027 第四季全開,主要做 HVLP4。客戶是銅箔基板廠,不直接賣給雲端業者。",
+   "status": "A",
+   "share": "",
+   "src": "https://udn.com/news/story/7254/9553670",
+   "flag": "✓"
+  },
+  {
+   "code": "2368",
+   "name": "金像電",
+   "stage_id": "pcb",
+   "role": "伺服器與交換器電路板大廠;媒體稱它是四大雲端業者自研晶片伺服器電路板的主要供應商,2026 年台灣與泰國同步大擴產。",
+   "status": "A",
+   "share": "",
+   "src": "https://money.udn.com/money/amp/story/5607/9763767",
+   "flag": "✓"
+  },
+  {
+   "code": "3044",
+   "name": "健鼎",
+   "stage_id": "pcb",
+   "role": "電路板大廠,伺服器板以通用型為主,AI 伺服器只做部分配板,另一支柱是記憶體模組板。",
+   "status": "A",
+   "share": "",
+   "src": "https://money.udn.com/money/amp/story/5607/9517153",
+   "flag": "✓"
+  },
+  {
+   "code": "2313",
+   "name": "華通",
+   "stage_id": "pcb",
+   "role": "電路板廠,本業強項是低軌衛星板;公司說高階交換器板出貨穩定放量,光模組板陸續進入驗證或小量交貨,新產能 2026 第四季到 2027 第二季開出。",
+   "status": "B",
+   "share": "",
+   "src": "https://finance.technews.tw/2026/11/05/2313-4958-fr-2610/",
+   "flag": "✓"
+  },
+  {
+   "code": "3533",
+   "name": "嘉澤",
+   "stage_id": "socket",
+   "role": "CPU 插座廠;超微與英特爾新平台插座 2027 年才放量,和輝達機櫃有關的是記憶體模組座與水冷快接頭(各約占營收 2%)。",
+   "status": "A",
+   "share": "伺服器占 2026 第三季營收 53.1%",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓"
+  },
+  {
+   "code": "2421",
+   "name": "建準",
+   "stage_id": "fan",
+   "role": "伺服器風扇廠;2025/11 法說說輝達 GB200、GB300 風扇已出貨,AI 伺服器七成是自研晶片機種。2026 年的公司說法這次沒查到。",
+   "status": "A",
+   "share": "伺服器占營收 46.8%、AI 伺服器 23.5%(2025 第三季,較舊)",
+   "src": "https://uanalyze.com.tw/articles/3459837862",
+   "flag": "✓"
+  },
+  {
+   "code": "2360",
+   "name": "致茂",
+   "stage_id": "test_equip",
+   "role": "測試設備廠;做伺服器電源的測試設備,也是輝達晶片系統級測試的最主要供應商,客戶擴到超微、Google。",
+   "status": "A",
+   "share": "電源測試與半導體測試約各占營收一半",
+   "src": "https://blog.fugle.tw/post/earnings-call-2360-2026-09-15",
+   "flag": "✓"
+  },
+  {
+   "code": "2059",
+   "name": "川湖",
+   "stage_id": "chassis",
+   "role": "伺服器滑軌廠(補充)。只看到媒體把它列在 Vera Rubin 受惠名單的「散熱與電源機構件」裡,沒有查公司自己的說法。",
+   "status": "C",
+   "share": "",
+   "src": "https://www.setn.com/news/1880693",
+   "flag": "✓"
+  },
+  {
+   "code": "3026",
+   "name": "禾伸堂",
+   "stage_id": "mlcc",
+   "role": "積層陶瓷電容廠(補充)。只看到法說報導標題說 AI 電源用的電容需求暢旺,沒有打開原文。",
+   "status": "C",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/4103749544",
+   "flag": "?"
+  },
+  {
+   "code": "8289",
+   "name": "泰藝",
+   "stage_id": "timing",
+   "role": "石英元件廠(補充線索,未查證)。只看到優分析報導標題寫「1.6T 光模組帶動高頻石英需求,泰藝、晶技擴產」,沒有打開原文;一樣是光模組用,不是托盤上的零件。",
+   "status": "C",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/7892159473",
+   "flag": "?"
+  }
+ ],
+ "links": [
+  {
+   "code": "2317",
+   "camp": "nvidia",
+   "customer": "輝達 GPU 伺服器與 AI 機櫃的終端客戶(未點名)",
+   "grade": "A",
+   "what": "2026/11/12 法說:董事長劉揚偉說第三季 GPU 伺服器出貨年增約 70%;發言人巫俊毅說新一代 AI 機櫃市占比上一代提升、第四季 AI 機櫃出貨季增高雙位數。",
+   "date": "2026-11-12",
+   "src": "https://www.bnext.com.tw/article/93040/2026-foxconn--earnings-call-",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2317",
+   "camp": "undisclosed",
+   "customer": "雲端業者自研晶片伺服器客戶(未點名)",
+   "grade": "A",
+   "what": "2026/11/12 法說:劉揚偉說第三季自研晶片伺服器出貨量年增約 1.5 倍。",
+   "date": "2026-11-12",
+   "src": "https://www.bnext.com.tw/article/93040/2026-foxconn--earnings-call-",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2317",
+   "camp": "msft",
+   "customer": "微軟",
+   "grade": "C",
+   "what": "媒體報導首批 Vera Rubin 機櫃由鴻海旗下鴻佰組裝後交給微軟。只看到搜尋摘要;我打開的科技新報 8/24 報導只證實微軟 8/21 收到首批量產版,沒寫是誰組裝。",
+   "date": "2026-08",
+   "src": "https://www.mirrormedia.mg/external/setn_1899465",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "2382",
+   "camp": "nvidia",
+   "customer": "輝達平台的雲端客戶(未點名)",
+   "grade": "A",
+   "what": "2026/11/11 法說:公司說第三季每個客戶對輝達幾代平台(72 顆 GPU 機櫃與 8 顆 GPU 機種)的拉貨時間不同,所以櫃數略減、營收仍增。",
+   "date": "2026-11-11",
+   "src": "https://uanalyze.com.tw/articles/3809159071",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2382",
+   "camp": "meta",
+   "customer": "Meta(與晟銘電合作的自研晶片機櫃專案)",
+   "grade": "C",
+   "what": "2025/11 晟銘電法說報導:晟銘電做機櫃與水冷側櫃,廣達負責最終組裝。只看到搜尋摘要,不確定是公司原話還是法人說法。",
+   "date": "2025-11",
+   "src": "https://udn.com/news/story/7240/9137829",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "3231",
+   "camp": "nvidia",
+   "customer": "輝達 GB300、Vera Rubin",
+   "grade": "A",
+   "what": "2026/3/13 法說:總經理林建勳說新一代 Vera Rubin 採無纜線設計,組裝問題較少、良率會提升,緯創可做到 L11。另 11/18 媒體報導德州廠已量產 GB300(未標來源)。",
+   "date": "2026-03-13",
+   "src": "https://news.cnyes.com/news/id/6383437",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3231",
+   "camp": "amd",
+   "customer": "超微 Helios 機櫃",
+   "grade": "C",
+   "what": "2026/11/18 優分析報導:超微 Helios 預計 2026 第四季出貨,緯創為主要供應商。文章沒標這句的來源。",
+   "date": "2026-11-18",
+   "src": "https://uanalyze.com.tw/articles/5597760030",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3231",
+   "camp": "undisclosed",
+   "customer": "中小型新興雲端業者(未點名)",
+   "grade": "A",
+   "what": "2026/3/13 法說:林建勳說緯創的新興雲端客戶和企業客戶不同,「不會跟我們客人打架」;記者轉述大型雲端客戶由緯穎負責。",
+   "date": "2026-03-13",
+   "src": "https://news.cnyes.com/news/id/6383437",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6669",
+   "camp": "undisclosed",
+   "customer": "主要自研晶片客戶(報告未點名)",
+   "grade": "B",
+   "what": "高盛 2026/11 報告:主要自研晶片客戶的新一代氣冷 AI 伺服器 6 月起量產,液冷機種出貨增加,GPU 機櫃第四季放量。",
+   "date": "2026-11-16",
+   "src": "https://finance.technews.tw/2026/11/16/wiwynn-4000-target-price/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6669",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium 3 氣冷機櫃)",
+   "grade": "B",
+   "what": "法人估亞馬遜第三代自研晶片的氣冷機櫃第三季明顯放量、單價比前一代高 15% 到 20%。只看到搜尋摘要,出處網址是推測的那一篇。",
+   "date": "2026-07",
+   "src": "https://www.ctee.com.tw/news/20260731700295-430203",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "6669",
+   "camp": "meta",
+   "customer": "Meta(超微 Helios 機櫃)",
+   "grade": "B",
+   "what": "凱基投顧報告:緯穎第四季開始向 Meta 出貨超微 Helios 機櫃。只看到搜尋摘要,出處網址未能確認。",
+   "date": "2026-09",
+   "src": "https://www.ctee.com.tw/news/20260731700295-430203",
+   "flag": "?",
+   "tent": true
+  },
+  {
+   "code": "6669",
+   "camp": "brand",
+   "customer": "甲骨文(輝達 Vera Rubin 機櫃)",
+   "grade": "B",
+   "what": "凱基投顧報告:緯穎第四季向甲骨文出貨輝達 Vera Rubin 機櫃。只看到搜尋摘要,出處網址未能確認。",
+   "date": "2026-09",
+   "src": "https://www.ctee.com.tw/news/20260731700295-430203",
+   "flag": "?",
+   "tent": true
+  },
+  {
+   "code": "8210",
+   "camp": "nvidia",
+   "customer": "輝達 GB200、GB300、Vera Rubin",
+   "grade": "A",
+   "what": "2026/11/6 法說:執行長陳亞男說全面布局輝達、超微及雲端業者自研晶片三大陣營,從 GB200、GB300 到下一代 Vera Rubin 皆未缺席。",
+   "date": "2026-11-06",
+   "src": "https://money.udn.com/money/story/5612/9862340",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "8210",
+   "camp": "amd",
+   "customer": "超微",
+   "grade": "A",
+   "what": "同上,公司只說「布局」,沒說已出貨。",
+   "date": "2026-11-06",
+   "src": "https://money.udn.com/money/story/5612/9862340",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "8210",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium 3 水冷專案)",
+   "grade": "B",
+   "what": "法人報告:Vera Rubin 與亞馬遜水冷專案受缺料與設計變更影響,部分出貨遞延到 11 月。只看到搜尋摘要。",
+   "date": "2026-11",
+   "src": "https://uanalyze.com.tw/articles/6760356093",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "2356",
+   "camp": "nvidia",
+   "customer": "輝達 Vera Rubin 與 8 顆 GPU 機種",
+   "grade": "A",
+   "what": "2026/11/10 法說:輝達 Vera Rubin 主要做 L11 及 L12(整櫃),8 顆 GPU 架構以 L10 與 L11 為主。",
+   "date": "2026-11-10",
+   "src": "https://uanalyze.com.tw/articles/8576858857",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2356",
+   "camp": "amd",
+   "customer": "超微",
+   "grade": "A",
+   "what": "2026/11/10 法說:超微主要為 L6(只做主機板)。",
+   "date": "2026-11-10",
+   "src": "https://uanalyze.com.tw/articles/8576858857",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2356",
+   "camp": "google",
+   "customer": "Google(TPU)",
+   "grade": "A",
+   "what": "2026/11/10 法說:自研晶片涵蓋 TPU 與 ARM,目前主要提供 L6 及 L10。公司只說 TPU 沒說 Google,TPU 是 Google 的晶片,這一步是我的對應。",
+   "date": "2026-11-10",
+   "src": "https://uanalyze.com.tw/articles/8576858857",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2376",
+   "camp": "nvidia",
+   "customer": "輝達 GB 系列機櫃",
+   "grade": "A",
+   "what": "2026/5/15 法說:發言人劉文忠說輝達 GB 產品比重去年第四季約 20%,今年第二季起持續拉高。11/18 媒體報導 GB300 機櫃約占 AI 伺服器營收三成。",
+   "date": "2026-05-15",
+   "src": "https://udn.com/news/story/7253/9505519",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2376",
+   "camp": "undisclosed",
+   "customer": "新興雲端業者(未點名)",
+   "grade": "A",
+   "what": "2026/5/15 法說:共同總經理李宜泰說新興雲端供應商客戶崛起。",
+   "date": "2026-05-15",
+   "src": "https://udn.com/news/story/7253/9505519",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3706",
+   "camp": "undisclosed",
+   "customer": "大型雲端業者與北美企業客戶(未點名)",
+   "grade": "A",
+   "what": "2026/11/26 法說(部落格轉述,來源品質普通):總經理何繼武說 2027 年成長「毫無懸念」,雲端業者給的 2028 年需求沒有下修。",
+   "date": "2026-11-26",
+   "src": "https://www.aiposthub.com/mitac-3706-nov26-earnings-call-600m-capex-liquid-cooling-20261127/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3013",
+   "camp": "nvidia",
+   "customer": "輝達 Vera Rubin(VR200)",
+   "grade": "A",
+   "what": "2026/10/1 法說:總經理羅志吉說輝達 VR200 陸續量產出貨、第四季出貨量逐步上升;備忘錄寫已替輝達模組化伺服器平台開好 1U、2U、4U 機箱的模。",
+   "date": "2026-10-01",
+   "src": "https://uanalyze.com.tw/articles/2847056318",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3013",
+   "camp": "meta",
+   "customer": "Meta(與廣達合作的自研晶片機櫃專案)",
+   "grade": "C",
+   "what": "2025/11 法說報導:晟銘電負責機櫃、部分水冷零件與水冷側櫃,廣達最終組裝。只看到搜尋摘要。",
+   "date": "2025-11",
+   "src": "https://udn.com/news/story/7240/9137829",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "2357",
+   "camp": "nvidia",
+   "customer": "輝達 Vera Rubin 機櫃",
+   "grade": "A",
+   "what": "華碩 2026/11/17 宣布第四季放量出貨 Vera Rubin 機櫃;8/12 法說共同執行長胡書賓說整櫃機種占 AI 伺服器出貨 30% 到 35%。",
+   "date": "2026-11-17",
+   "src": "https://www.unite.ai/?p=520720",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2357",
+   "camp": "undisclosed",
+   "customer": "中小型雲端、新興雲端、主權 AI 專案(未點名)",
+   "grade": "A",
+   "what": "2026/11/12 法說:胡書賓說客戶高度分散,新興雲端客戶亞太占四到五成、歐洲約三成、北美兩到三成。",
+   "date": "2026-11-12",
+   "src": "https://uanalyze.com.tw/articles/3826359218",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "5274",
+   "camp": "undisclosed",
+   "customer": "美國自研晶片客戶(報告未點名)",
+   "grade": "B",
+   "what": "高盛 2026/11 報告:信驊順利擴大在美國自研晶片客戶的市占。",
+   "date": "2026-11-09",
+   "src": "https://finance.technews.tw/2026/11/09/the-server-upcycle-has-driven-aspeeds-strong-growth/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "5274",
+   "camp": "nvidia",
+   "customer": "輝達 Rubin 平台",
+   "grade": "B",
+   "what": "里昂報告:輝達 Rubin 平台 2026 年仍用上一代的 AST2600,新的 AST2700 要到 2027 年才先用在 Rubin Ultra。只看到搜尋摘要。",
+   "date": "2026-07",
+   "src": "https://wantrich.chinatimes.com/news/20260729900152-420101",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "5274",
+   "camp": "amd",
+   "customer": "超微、英特爾新平台",
+   "grade": "B",
+   "what": "未具名投顧法人:AST2700 搭配超微與英特爾新平台,出貨量明顯攀升。",
+   "date": "2026-09-09",
+   "src": "https://money.udn.com/money/amp/story/5607/9743351",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "4919",
+   "camp": "undisclosed",
+   "customer": "雲端業者(未點名;另有報導說是兩家)",
+   "grade": "A",
+   "what": "2026/5/5 法說:公司說產品切入雲端業者、AI 伺服器帶動 BMC 出貨、訂單能見度到 2028 年。全文沒有提到輝達。",
+   "date": "2026-05-05",
+   "src": "https://udn.com/news/story/7253/9483547",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6231",
+   "camp": "undisclosed",
+   "customer": "品牌廠與雲端業者(潛在客戶,未點名)",
+   "grade": "A",
+   "what": "2026/11 法說:一座 AI 機櫃約 85 個韌體位置是最大機會,但公司說無法全部取得;沒有說已拿到哪一家。",
+   "date": "2026-11-11",
+   "src": "https://uanalyze.com.tw/articles/1263559087",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "4966",
+   "camp": "undisclosed",
+   "customer": "雲端業者(未點名)",
+   "grade": "A",
+   "what": "2026/10/28 法說:董事長趙捷說伺服器超高速銅纜晶片正在雲端業者做系統層級測試,預期 2027 年開始有具體營收;合作夥伴是鴻騰精密。",
+   "date": "2026-10-28",
+   "src": "https://uanalyze.com.tw/articles/8109557880",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "6719",
+   "camp": "undisclosed",
+   "customer": "大型雲端業者的 AI 加速器(透過電源供應器大廠)",
+   "grade": "A",
+   "what": "2026/5/5 法說:總經理黃學偉說氮化鎵驅動晶片已推廣到大型雲端業者的 AI 加速器,客戶是全球一線伺服器電源廠,2025 年起貢獻營收。",
+   "date": "2026-05-05",
+   "src": "https://udn.com/news/story/7253/9483375",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6719",
+   "camp": "nvidia",
+   "customer": "輝達、超微、英特爾新世代平台",
+   "grade": "A",
+   "what": "2026/3/2 法說備忘錄:多相電源控制晶片為輝達、超微、英特爾新世代平台「持續開發」;公司自稱 GPU 平台長期合作夥伴但沒點名。",
+   "date": "2026-03-02",
+   "src": "https://blog.fugle.tw/post/earnings-call-6719-2026-03-02",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3042",
+   "camp": "undisclosed",
+   "customer": "主要光模組廠(未點名)",
+   "grade": "A",
+   "what": "2026/8/19 法說:執行長林萬興說光模組應用市占超過 20%、3.2T 產品送樣中;公司另說主要光模組廠不是已是客戶就是洽談中。",
+   "date": "2026-08-19",
+   "src": "https://uanalyze.com.tw/articles/9413753708",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2484",
+   "camp": "undisclosed",
+   "customer": "光模組客戶(未點名)",
+   "grade": "C",
+   "what": "2026/7 中時報導:對應 800G 的 156MHz 與 1.6T 的 312MHz 產品已小量交貨。原文打不開(403),只看到搜尋摘要。",
+   "date": "2026-07-02",
+   "src": "https://wantrich.chinatimes.com/news/20260702900227-420101",
+   "flag": "?",
+   "tent": true
+  },
+  {
+   "code": "2327",
+   "camp": "undisclosed",
+   "customer": "大型客戶(未點名)",
+   "grade": "A",
+   "what": "2026/10/29 法說:AI 相關應用營收占比約兩成,並說已與大型客戶達成重要協議。",
+   "date": "2026-10-29",
+   "src": "https://uanalyze.com.tw/articles/4227657979",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2327",
+   "camp": "nvidia",
+   "customer": "輝達架構(間接)",
+   "grade": "C",
+   "what": "2026/9/29 未具名法人:輝達架構仍採 12 伏供電,鉭質電容需求可望延續,國巨是主要受惠者。這是法人推論,不是供貨證據。",
+   "date": "2026-09-29",
+   "src": "https://money.udn.com/money/story/5612/9783186",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2492",
+   "camp": "undisclosed",
+   "customer": "未揭露",
+   "grade": "C",
+   "what": "2026/6/2 科技新報:華新科 6/1 起漲價,公司說是原物料成本;「因應 Vera Rubin 單櫃破百萬顆電容需求」只是市場解讀。",
+   "date": "2026-06-02",
+   "src": "https://finance.technews.tw/2026/06/02/mlcc-vera-rubin/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2383",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "A",
+   "what": "2026/10/29 法說:代理發言人王凱弘說 M9 今年下半年量產,輝達下半年先用,明年其他客戶也會採用。",
+   "date": "2026-10-29",
+   "src": "https://www.stockfeel.com.tw/?p=278478",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2383",
+   "camp": "google",
+   "customer": "Google(TPU)",
+   "grade": "B",
+   "what": "2026/3/19 經濟日報引未具名法人:台光電是 TPU 基板材料主要供應商,市占 70% 到 80%。公司因保密協定不評論單一客戶。",
+   "date": "2026-03-19",
+   "src": "https://udn.com/news/story/7253/9390015",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6274",
+   "camp": "undisclosed",
+   "customer": "自研晶片客戶(未點名)",
+   "grade": "B",
+   "what": "2026/3/18 未具名投顧法人:自研晶片客戶的新平台元月開始出貨。",
+   "date": "2026-03-18",
+   "src": "https://money.udn.com/money/amp/story/5607/9387531",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6274",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium)",
+   "grade": "B",
+   "what": "美系外資:台燿聚焦 400G、800G 以上交換器與亞馬遜 Trainium 等自研晶片應用。只看到搜尋摘要,出處網址未能確認。",
+   "date": "2026-09",
+   "src": "https://wantrich.chinatimes.com/news/20260916900200-420101",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "6213",
+   "camp": "undisclosed",
+   "customer": "美系 GPU 客戶(未點名,可能是輝達或超微)",
+   "grade": "B",
+   "what": "2026/10/29 未具名法人:聯茂的美系 GPU 客戶 M9 材料已通過認證,預計 2027 年開始小量出貨。",
+   "date": "2026-10-29",
+   "src": "https://money.udn.com/money/amp/story/5607/9844289",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "8358",
+   "camp": "undisclosed",
+   "customer": "一線大廠(未點名)",
+   "grade": "A",
+   "what": "2026/6/8 股東會後:董事長李思賢說已有一線大廠跳過銅箔基板廠,直接找日系銅箔廠談合作,也已接觸金居。還在接觸階段。",
+   "date": "2026-06-08",
+   "src": "https://udn.com/news/story/7254/9553670",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "2368",
+   "camp": "undisclosed",
+   "customer": "四大雲端業者的自研晶片伺服器(未點名)",
+   "grade": "C",
+   "what": "2025/11/19 自由財經:記者稱金像電是四大雲端業者自研晶片伺服器電路板主要供應商;美系外資說泰國廠 2026 年供應第二家自研晶片客戶。",
+   "date": "2025-11-19",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5250677",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2368",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium 3)",
+   "grade": "B",
+   "what": "法人分析:Trainium 3 在 2026 第三季量產,電路板價值提升 20% 到 30%。只看到搜尋摘要。",
+   "date": "2026",
+   "src": "https://money.udn.com/money/story/5607/9161207",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "3044",
+   "camp": "undisclosed",
+   "customer": "未揭露",
+   "grade": "B",
+   "what": "2026/5/21 大型本國投顧:伺服器與網通業務專注通用型伺服器、部分 AI 伺服器配板。",
+   "date": "2026-05-21",
+   "src": "https://money.udn.com/money/amp/story/5607/9517153",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2313",
+   "camp": "undisclosed",
+   "customer": "光模組客戶(未點名)",
+   "grade": "A",
+   "what": "2026/11/5 公司說明:不同客戶的光模組產品陸續進入驗證或小量生產與交貨。",
+   "date": "2026-11-05",
+   "src": "https://finance.technews.tw/2026/11/05/2313-4958-fr-2610/",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "2313",
+   "camp": "undisclosed",
+   "customer": "高階交換器客戶(未點名)",
+   "grade": "A",
+   "what": "2026/11/5 公司說明:AI 與傳統伺服器需求延續,高階交換器出貨穩定放量。",
+   "date": "2026-11-05",
+   "src": "https://finance.technews.tw/2026/11/05/2313-4958-fr-2610/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3533",
+   "camp": "amd",
+   "customer": "超微(Venice 平台插座)",
+   "grade": "A",
+   "what": "2026/11/13 法說:超微 Venice 目前滲透率低於 5%,預計 2027 年平均 20%。",
+   "date": "2026-11-13",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3533",
+   "camp": "msft",
+   "customer": "微軟(客製化插座)",
+   "grade": "A",
+   "what": "2026/11/13 法說:微軟客製化插座預計 2027 下半年開始貢獻。",
+   "date": "2026-11-13",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3533",
+   "camp": "nvidia",
+   "customer": "輝達規格的記憶體模組座(公司未點名輝達)",
+   "grade": "A",
+   "what": "2026/11/13 法說:記憶體模組座 2026 年 8 月約占營收 2%、持續成長。這種模組是輝達新平台用的規格,公司沒有點名客戶,對應是我的推論。",
+   "date": "2026-11-13",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2421",
+   "camp": "nvidia",
+   "customer": "輝達 GB200、GB300",
+   "grade": "A",
+   "what": "2025/11/6 法說:執行副總吳晉賜說輝達 GB200、GB300 風扇已於 9 月開始出貨。(一年前的說法,2026 年沒查到更新)",
+   "date": "2025-11-06",
+   "src": "https://uanalyze.com.tw/articles/3459837862",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2421",
+   "camp": "undisclosed",
+   "customer": "雲端業者自研晶片伺服器(未點名)",
+   "grade": "A",
+   "what": "2025/11/6 法說:吳晉賜說第三季 AI 伺服器裡 GPU 機種占 30%、自研晶片機種占 70%。",
+   "date": "2025-11-06",
+   "src": "https://uanalyze.com.tw/articles/3459837862",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2360",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "A",
+   "what": "2026/9 法說備忘錄(富果整理,非逐字稿):致茂為輝達最主要的系統級測試供應商,並配合輝達做共同封裝光學試產。",
+   "date": "2026-09-15",
+   "src": "https://blog.fugle.tw/post/earnings-call-2360-2026-09-15",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2360",
+   "camp": "amd",
+   "customer": "超微",
+   "grade": "A",
+   "what": "同一份備忘錄:客戶群已從輝達擴大至超微、Google 等。",
+   "date": "2026-09-15",
+   "src": "https://blog.fugle.tw/post/earnings-call-2360-2026-09-15",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2360",
+   "camp": "google",
+   "customer": "Google",
+   "grade": "A",
+   "what": "同一份備忘錄:客戶群已從輝達擴大至超微、Google 等。",
+   "date": "2026-09-15",
+   "src": "https://blog.fugle.tw/post/earnings-call-2360-2026-09-15",
+   "flag": "✓",
+   "tent": false
+  }
+ ],
+ "bottlenecks": [
+  {
+   "title": "玻纖布不夠,銅箔基板滿載又漲價",
+   "text": "台光電說台灣做 E 級玻纖布的約只有兩家、大陸的布不能進口,估 2027 下半年才可能緩解;銅箔基板未來兩年都滿產,第四季全產品線漲 5% 到 20%。觀音新廠原訂兩年各增 60 萬張,延到 2029 年。",
+   "who": "台光電(月產能 585 萬張擴到 2030 年 1,525 萬張)、台燿泰國廠、聯茂",
+   "stage_id": "ccl",
+   "grade": "A",
+   "date": "2026-10-29",
+   "src": "https://www.stockfeel.com.tw/?p=278478",
+   "flag": "✓"
+  },
+  {
+   "title": "高階平滑銅箔(HVLP4)缺口",
+   "text": "分析師估 2027 年全球 HVLP4 每月缺 2,500 噸;金居第三廠四條線約 600 噸要到 2027 第四季才全開。",
+   "who": "金居、日本三井金屬等",
+   "stage_id": "copper_foil",
+   "grade": "B",
+   "date": "2026-06-08",
+   "src": "https://udn.com/news/story/7254/9553670",
+   "flag": "✓"
+  },
+  {
+   "title": "BMC 卡在載板與封測",
+   "text": "信驊 2026 年營收受供應鏈限制,林鴻明 7 月說瓶頸逐步緩解、下半年明顯優於上半年;法人說封測與載板漲價壓毛利,第三季毛利率因原料成本降到 69.5%。",
+   "who": "信驊(法人說新一代 AST2700 已開始改用另一種載板玻纖材料)",
+   "stage_id": "bmc",
+   "grade": "A",
+   "date": "2026-07-30",
+   "src": "https://udn.com/news/story/7240/9660418",
+   "flag": "✓"
+  },
+  {
+   "title": "高容值電容滿載、全面漲價",
+   "text": "摩根大通說部分日系廠第四季要漲 20% 到 30%,法人估台陸廠平均漲 10% 到 20%;法人說這輪漲價已從成本推動變成供需推動,新產能多半 2027 年後才開。國巨接單出貨比升到 2.2。",
+   "who": "國巨(2027 年擴產 10% 到 15%)、華新科、日韓大廠",
+   "stage_id": "mlcc",
+   "grade": "B",
+   "date": "2026-09-10",
+   "src": "https://money.udn.com/money/amp/story/5607/9746754",
+   "flag": "✓"
+  },
+  {
+   "title": "機殼做好了,客戶零件沒到齊",
+   "text": "勤誠說客戶缺記憶體、GPU 或指定風扇時會放慢提貨;放在海外寄售倉的貨要等客戶零件到齊、正式拉貨才認列營收。9 到 10 月新舊專案交接還要調參數。",
+   "who": "勤誠、各代工廠",
+   "stage_id": "chassis",
+   "grade": "A",
+   "date": "2026-11-06",
+   "src": "https://money.udn.com/money/story/5612/9862340",
+   "flag": "✓"
+  },
+  {
+   "title": "整櫃做越多,代工廠毛利率越薄",
+   "text": "英業達 2026 第三季毛利率 4.17%,比去年同期少 0.97 個百分點;鴻海 6.02%(年減 0.33 個百分點,公司說是原物料漲價與產品組合);緯創 5.9%。整櫃裡最貴的 GPU 與記憶體是過手,代工廠賺的是組裝與自製零件。",
+   "who": "鴻海(自製零件已過半)、各代工廠往 L11、L12 走",
+   "stage_id": "rack_odm",
+   "grade": "A",
+   "date": "2026-11-10",
+   "src": "https://uanalyze.com.tw/articles/8576858857",
+   "flag": "✓"
+  },
+  {
+   "title": "下一代 Kyber 機櫃的電路板做不出來",
+   "text": "SemiAnalysis 7/5 說 Kyber 機櫃因電路板中介層板(把托盤直插在一起的那塊大板)製造困難,延後超過 12 個月到 2028 年。",
+   "who": "輝達與電路板廠",
+   "stage_id": "pcb",
+   "grade": "B",
+   "date": "2026-07-05",
+   "src": "https://technews.tw/2026/07/06/nvidias-next-gen-ai-rack-system-delayed-to-2028-on-manufacturing-snags/",
+   "flag": "✓"
+  },
+  {
+   "title": "光模組用高頻振盪器吃緊",
+   "text": "先探週刊 7 月報導全球高階差動振盪器產能吃緊、交期明顯拉長,龍頭廠帶頭漲價(沒點名是誰、沒給漲幅)。",
+   "who": "晶技(2026 年資本支出 10.78 億元,約八成給 AI)、希華、泰藝",
+   "stage_id": "timing",
+   "grade": "C",
+   "date": "2026-07-08",
+   "src": "https://udn.com/news/story/6851/9614511",
+   "flag": "✓"
+  },
+  {
+   "title": "代工廠第四季櫃數沒增加",
+   "text": "廣達說第三季 AI 機櫃出貨櫃數略減、第四季再略減,營收靠單價撐;原因是各客戶在幾代輝達平台之間換機的時間不同。廣達不給 2027 年櫃數預估。",
+   "who": "廣達",
+   "stage_id": "rack_odm",
+   "grade": "A",
+   "date": "2026-11-11",
+   "src": "https://uanalyze.com.tw/articles/3809159071",
+   "flag": "✓"
+  }
+ ],
+ "bom": [
+  {
+   "item": "整櫃(Vera Rubin 72 顆 GPU 機櫃)",
+   "text": "摩根士丹利 2026/5 估一櫃物料成本約 780 萬美元,比 GB300 高約 95%。若雲端業者自己買部分記憶體,可降到約 670 萬美元(後半句只看到搜尋摘要)。",
+   "grade": "B",
+   "src": "https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/",
+   "flag": "✓"
+  },
+  {
+   "item": "整櫃(另一種估法)",
+   "text": "伯恩斯坦 2026/6 估一櫃可到 910 萬美元,認為摩根士丹利用的記憶體價格太舊;差額幾乎都在記憶體。",
+   "grade": "B",
+   "src": "https://wccftech.com/bernstein-warns-nvidias-vera-rubin-racks-will-hit-9-1-million-as-hbm4-prices-triple-to-53-per-gigabyte/",
+   "flag": "✓"
+  },
+  {
+   "item": "GPU",
+   "text": "摩根士丹利:72 顆 Rubin GPU 約 400 萬美元(每顆約 5.5 萬美元),GB300 那一代約 250 萬美元,增加 57%。約占整櫃一半。",
+   "grade": "B",
+   "src": "https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/",
+   "flag": "✓"
+  },
+  {
+   "item": "CPU",
+   "text": "摩根士丹利:36 顆 Vera CPU 合計約 18 萬美元(每顆約 5,000 美元)。",
+   "grade": "B",
+   "src": "https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/",
+   "flag": "✓"
+  },
+  {
+   "item": "記憶體",
+   "text": "摩根士丹利:高頻寬記憶體加低功耗記憶體合計約 200 萬美元,占整櫃 26%;GB300 是約 37 萬美元、占 9%,增加 435%。伯恩斯坦估約 320 萬美元。",
+   "grade": "B",
+   "src": "https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/",
+   "flag": "✓"
+  },
+  {
+   "item": "電路板",
+   "text": "摩根士丹利:約 11.7 萬美元,GB300 約 3.5 萬美元,增加 233%。占整櫃約 1.5%。",
+   "grade": "B",
+   "src": "https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/",
+   "flag": "✓"
+  },
+  {
+   "item": "其餘(交換器、網路晶片、散熱、電源、載板、電容等)",
+   "text": "摩根士丹利:合計約 200 萬美元,報導沒有再細分各項,所以網路、散熱、電源各占多少查不到。",
+   "grade": "B",
+   "src": "https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/",
+   "flag": "✓"
+  },
+  {
+   "item": "電容",
+   "text": "經銷商 Utmel 估單櫃積層陶瓷電容產值從 1,530 美元升到 4,320 美元(增加 182%),每台 AI 伺服器 1 萬到 4 萬顆。金額占整櫃不到千分之一。",
+   "grade": "C",
+   "src": "https://money.udn.com/money/amp/story/5607/9746754",
+   "flag": "✓"
+  },
+  {
+   "item": "單價趨勢與市場規模",
+   "text": "TrendForce 2026/8 估 Vera Rubin 平均單價比 GB300 翻倍;2027 年這類機櫃(GB300、VR200、VR300)總產值超過 7,100 億美元、年增 214%,出貨量年增五成以上。",
+   "grade": "B",
+   "src": "https://finance.technews.tw/2026/08/28/nvidia-nvl72-over-710000000000usd-2027/",
+   "flag": "✓"
+  },
+  {
+   "item": "出貨櫃數",
+   "text": "未具名法人 2026/10 估 GB300 與 VR200 機櫃 2026 年約 6.9 萬櫃、2027 年約 8 萬櫃,另有 8 顆 GPU 機種約 15 萬櫃。",
+   "grade": "B",
+   "src": "https://money.udn.com/money/amp/story/5607/9818556",
+   "flag": "✓"
+  },
+  {
+   "item": "組裝廠毛利率",
+   "text": "沒有查到「組一櫃賺多少」的公開估計。只能看公司整體毛利率(2026 第三季):鴻海 6.02%、緯創 5.9%、英業達 4.17%、緯穎 8.9%(高盛報告)、技嘉 14%(媒體敘述)。",
+   "grade": "A",
+   "src": "https://www.bnext.com.tw/article/93040/2026-foxconn--earnings-call-",
+   "flag": "✓"
+  },
+  {
+   "item": "鴻海自己的估法",
+   "text": "外電報導鴻海估一櫃約 910 萬美元、一座 100 萬瓩的 Vera Rubin 資料中心最高約 470 億美元。只看到搜尋摘要。",
+   "grade": "C",
+   "src": "https://wccftech.com/foxconn-pegs-nvidia-vera-rubin-ai-datacenter-at-47-billion-per-gigawatt/",
+   "flag": "?"
+  },
+  {
+   "item": "互相矛盾的另一個數字",
+   "text": "247wallst 9 月報導寫物料成本約 400 萬美元、七成是 GPU,和摩根士丹利的 780 萬美元對不上,也沒交代來源。只看到搜尋摘要,不建議採用。",
+   "grade": "C",
+   "src": "https://247wallst.com/investing/2026/09/15/its-all-about-the-gpus-70-of-nvidias-ai-supercomputer-cost-goes-to-vera-rubin-chips/",
+   "flag": "?"
+  }
+ ],
+ "claims": [
+  {
+   "code": "2317",
+   "say": "董事長劉揚偉:目前沒有看到 AI 需求減緩;2027 年 AI 機櫃全年可望維持高雙位數成長,零組件自製已過半。",
+   "date": "2026-11-12",
+   "src": "https://www.bnext.com.tw/article/93040/2026-foxconn--earnings-call-",
+   "flag": "✓"
+  },
+  {
+   "code": "2317",
+   "say": "輪值執行長蔣集恆(8 月法說):第三季 AI 機櫃出貨季增高雙位數,Vera Rubin 第四季放量、明年成主力,AI 伺服器市占朝五成邁進。",
+   "date": "2026-08",
+   "src": "https://money.udn.com/money/story/5612/9722152",
+   "flag": "✓"
+  },
+  {
+   "code": "2382",
+   "say": "公司:第四季出貨總櫃數比第三季略減、營收繼續季增;不提供 2027 年 AI 機櫃櫃數預估。",
+   "date": "2026-11-11",
+   "src": "https://uanalyze.com.tw/articles/3809159071",
+   "flag": "✓"
+  },
+  {
+   "code": "2382",
+   "say": "公司:Vera Rubin 第四季小量出貨,較大量要到 2027 第一季。(只看到搜尋摘要)",
+   "date": "2026-11-11",
+   "src": "https://statementdog.com/news/17848",
+   "flag": "?"
+  },
+  {
+   "code": "3231",
+   "say": "總經理林建勳:Vera Rubin 採無纜線設計,組裝問題較少、良率會提升。(2026 年 11 月法說的原話這次沒查到,只有第三季數字的媒體報導)",
+   "date": "2026-03-13",
+   "src": "https://news.cnyes.com/news/id/6383437",
+   "flag": "✓"
+  },
+  {
+   "code": "6669",
+   "say": "財務長陳昌偉:第三季通用伺服器與 AI(含自研晶片)機種各占約一半,第四季自研晶片比重再提高,AI GPU 新平台第四季較晚出貨;明年美國廠產能占比拚兩成。",
+   "date": "2026-09-10",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5569086",
+   "flag": "✓"
+  },
+  {
+   "code": "8210",
+   "say": "執行長陳亞男:AI 長線建置需求仍在,不會泡沫化;2027 年機櫃營收比重可望突破兩成。",
+   "date": "2026-11-06",
+   "src": "https://money.udn.com/money/story/5612/9862340",
+   "flag": "✓"
+  },
+  {
+   "code": "2356",
+   "say": "總經理蔡枝安:GPU 及自研晶片 AI 伺服器比重占最大宗,明年相關營收與出貨量都年增高雙位數。",
+   "date": "2026-11-10",
+   "src": "https://uanalyze.com.tw/articles/8576858857",
+   "flag": "✓"
+  },
+  {
+   "code": "2376",
+   "say": "共同總經理李宜泰:有信心維持 AI 業務三位數成長;公司說今年整體產能比去年翻倍。",
+   "date": "2026-05-15",
+   "src": "https://udn.com/news/story/7253/9505519",
+   "flag": "✓"
+  },
+  {
+   "code": "3706",
+   "say": "總經理何繼武:對 2027 年「充滿信心、毫無懸念」,未來兩到三年資本支出 5 億到 6 億美元。(部落格轉述法說)",
+   "date": "2026-11-26",
+   "src": "https://www.aiposthub.com/mitac-3706-nov26-earnings-call-600m-capex-liquid-cooling-20261127/",
+   "flag": "✓"
+  },
+  {
+   "code": "3013",
+   "say": "總經理羅志吉:今年代工專案八到九成聚焦機櫃,輝達 VR200 陸續量產出貨,第四季出貨量逐步上升。",
+   "date": "2026-10-01",
+   "src": "https://uanalyze.com.tw/articles/2847056318",
+   "flag": "✓"
+  },
+  {
+   "code": "2357",
+   "say": "財務長吳長榮:第四季伺服器營收估季增 150%、年增 280%;共同執行長胡書賓:明年伺服器雙位數甚至高雙位數成長有把握。",
+   "date": "2026-11-12",
+   "src": "https://uanalyze.com.tw/articles/3826359218",
+   "flag": "✓"
+  },
+  {
+   "code": "5274",
+   "say": "董事長林鴻明:AST2700 今年提前放量、出貨可達數百萬顆,明年有機會倍數跳增;供應鏈瓶頸緩解,下半年營收明顯優於上半年。",
+   "date": "2026-07-30",
+   "src": "https://udn.com/news/story/7240/9660418",
+   "flag": "✓"
+  },
+  {
+   "code": "4919",
+   "say": "公司:AI 機櫃的 BMC 從每櫃 10 到 20 顆增加到 80 到 120 顆;2026 第四季推出 12 奈米新一代 BMC。",
+   "date": "2026-05-06",
+   "src": "https://uanalyze.com.tw/articles/6775551404",
+   "flag": "✓"
+  },
+  {
+   "code": "6231",
+   "say": "公司:一座 AI 機櫃約 250 到 300 多個韌體,其中 85 個是系微最大機會,但無法全部取得。",
+   "date": "2026-11-11",
+   "src": "https://uanalyze.com.tw/articles/1263559087",
+   "flag": "✓"
+  },
+  {
+   "code": "4966",
+   "say": "董事長趙捷:伺服器超高速銅纜晶片 2027 年開始有具體營收,多款客製晶片 2027 下半年量產。",
+   "date": "2026-10-28",
+   "src": "https://uanalyze.com.tw/articles/8109557880",
+   "flag": "✓"
+  },
+  {
+   "code": "6719",
+   "say": "公司:AI 相關營收占比第一季已突破 5%,今年目標雙位數。",
+   "date": "2026-05-05",
+   "src": "https://udn.com/news/story/7253/9483375",
+   "flag": "✓"
+  },
+  {
+   "code": "3042",
+   "say": "總經理郭雅屏:AI 占比由去年 11% 提高到目前 16%;公司說年底單季有機會挑戰 20%。",
+   "date": "2026-08-19",
+   "src": "https://uanalyze.com.tw/articles/9413753708",
+   "flag": "✓"
+  },
+  {
+   "code": "2484",
+   "say": "公司把 2027 年稱為「高頻元年」。(媒體轉述,沒有查到公司談 AI 伺服器的原話)",
+   "date": "2026-08-21",
+   "src": "https://uanalyze.com.tw/articles/1090353858",
+   "flag": "✓"
+  },
+  {
+   "code": "2327",
+   "say": "公司:第三季 AI 相關營收占比約兩成(第二季 16%);2027 年鉭質電容與積層陶瓷電容產能增加 10% 到 15%。",
+   "date": "2026-10-29",
+   "src": "https://uanalyze.com.tw/articles/4227657979",
+   "flag": "✓"
+  },
+  {
+   "code": "2492",
+   "say": "公司:6/1 起調漲電阻與部分電容,是為了反映金屬與石化原料成本的「必要措施」,不採齊頭式調漲。",
+   "date": "2026-06-02",
+   "src": "https://finance.technews.tw/2026/06/02/mlcc-vera-rubin/",
+   "flag": "✓"
+  },
+  {
+   "code": "2383",
+   "say": "代理發言人王凱弘:M9 下半年量產、輝達先用;現在產能全滿,長約訂單已超過要新增的 940 萬張;第四季漲價主要反映原物料成本。",
+   "date": "2026-10-29",
+   "src": "https://www.stockfeel.com.tw/?p=278478",
+   "flag": "✓"
+  },
+  {
+   "code": "6274",
+   "say": "公司(7/30 法說,媒體轉述):M7、M8 占比由 38% 升到 39%,泰國廠第四季達全產能,積極備料確保原料供應。",
+   "date": "2026-07-30",
+   "src": "https://uanalyze.com.tw/articles/4528052554",
+   "flag": "✓"
+  },
+  {
+   "code": "6213",
+   "say": "沒有查到聯茂 2026 年自己的原話;只有未具名法人說 M9 已通過美系 GPU 客戶認證、2027 年小量出貨。",
+   "date": "2026-10-29",
+   "src": "https://money.udn.com/money/amp/story/5607/9844289",
+   "flag": "✓"
+  },
+  {
+   "code": "8358",
+   "say": "董事長李思賢:第三廠四條線約 600 噸、2027 第四季全開,主要做 HVLP4;年底送樣 HVLP5。",
+   "date": "2026-06-08",
+   "src": "https://udn.com/news/story/7254/9553670",
+   "flag": "✓"
+  },
+  {
+   "code": "2368",
+   "say": "公司公告與報導:下半年台灣產能比去年多五成,泰國產能開出後年增五到六倍,資本支出計畫約 170 億元。",
+   "date": "2026-09-18",
+   "src": "https://money.udn.com/money/amp/story/5607/9763767",
+   "flag": "✓"
+  },
+  {
+   "code": "3044",
+   "say": "公司:預期下半年逐季成長,下半年持續投資,全年資本支出 100 億到 150 億元。",
+   "date": "2026-09-18",
+   "src": "https://money.udn.com/money/amp/story/5607/9763767",
+   "flag": "✓"
+  },
+  {
+   "code": "2313",
+   "say": "公司:高階交換器出貨穩定放量,光模組產品陸續驗證或小量交貨;2026 到 2028 年每年資本支出都在 200 億元以上。",
+   "date": "2026-11-05",
+   "src": "https://finance.technews.tw/2026/11/05/2313-4958-fr-2610/",
+   "flag": "✓"
+  },
+  {
+   "code": "3533",
+   "say": "公司:2027 年伺服器占營收可望超過六成;超微 Venice 插座 2027 年平均滲透率約 20%,水冷快接頭 2027 年營收占比有望接近 10%。",
+   "date": "2026-11-13",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓"
+  },
+  {
+   "code": "2421",
+   "say": "執行副總吳晉賜:輝達 GB200、GB300 已於 9 月開始出貨;水冷板 2026 第一季量產。(2025 年 11 月的說法,2026 年沒查到)",
+   "date": "2025-11-06",
+   "src": "https://uanalyze.com.tw/articles/3459837862",
+   "flag": "✓"
+  },
+  {
+   "code": "2360",
+   "say": "公司(法說備忘錄):客戶正導入高壓直流電源架構帶動電源測試;系統級測試是半導體業務裡最大的產品線,光電測試成長最快。",
+   "date": "2026-09-15",
+   "src": "https://blog.fugle.tw/post/earnings-call-2360-2026-09-15",
+   "flag": "✓"
+  }
+ ],
+ "excluded": [
+  [
+   "2357",
+   "華碩",
+   "不是「整櫃測試」這一站的獨立廠商。它是自己賣 AI 伺服器與整櫃的品牌廠,測試是它出貨流程的一部分;建議改掛在整櫃組裝(品牌伺服器)那一站。仍保留在 members,站別先照清單。"
+  ],
+  [
+   "2484",
+   "希華",
+   "查不到任何用在 AI 伺服器托盤上的出貨證據。查到的只有光模組用高頻振盪器「布局中、小量交貨」(而且那篇原文打不開)。建議移到光模組那一段、狀態最多算開發中。"
+  ],
+  [
+   "3042",
+   "晶技",
+   "確實有 AI 營收(16%),但公司講的都是光模組用振盪器,不是托盤上的零件。建議主要掛在光模組那一段,這裡只留一條註記。"
+  ],
+  [
+   "4966",
+   "譜瑞-KY",
+   "清單寫「高速訊號重整晶片」,但公司 2026/10 法說談的是銅纜用晶片還在雲端業者測試、2027 年才有營收;沒有查到已出貨給 AI 伺服器的重整晶片客戶。只能算開發中。"
+  ],
+  [
+   "6231",
+   "系微",
+   "公司自己用的詞是「機會」。一櫃 85 個位置是可爭取的上限,不是已拿到的;清單的線索也說它強項在筆電。只能算開發中。"
+  ],
+  [
+   "6719",
+   "力智",
+   "清單寫「GPU 多相電源晶片」,但查到已出貨的是電源供應器裡的氮化鎵驅動晶片;GPU 旁的多相電源仍在開發。AI 營收才剛過 5%。"
+  ],
+  [
+   "3044",
+   "健鼎",
+   "伺服器板以通用型為主,AI 伺服器只做部分配板;它的成長主要來自通用伺服器與記憶體模組板,掛在 AI 機櫃鏈上要註明是邊緣角色。"
+  ],
+  [
+   "2313",
+   "華通",
+   "本業強項是低軌衛星板;和 AI 有關的光模組板還在驗證與小量交貨,比較適合掛在光模組那一段。"
+  ],
+  [
+   "2360",
+   "致茂",
+   "系統級測試是測晶片的,屬於晶片封裝測試那一段;和這一段有關的只有伺服器電源的測試設備。兩邊要分開掛。"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "鴻海Q3營益暴增64%首破千億(數位時代)",
+   "url": "https://www.bnext.com.tw/article/93040/2026-foxconn--earnings-call-",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "廣達 AI 機櫃出貨變少、營收仍成長(優分析)",
+   "url": "https://uanalyze.com.tw/articles/3809159071",
+   "date": "2026-11-11"
+  },
+  {
+   "title": "輝達雙引擎發動 新一代產品價格翻倍(經濟日報)",
+   "url": "https://money.udn.com/money/story/5612/9722152",
+   "date": "2026-08-30"
+  },
+  {
+   "title": "緯創第三季營收首破兆元 伺服器占比 83%(優分析)",
+   "url": "https://uanalyze.com.tw/articles/5597760030",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "高盛重申緯穎買進、目標價 4,000 元(科技新報)",
+   "url": "https://finance.technews.tw/2026/11/16/wiwynn-4000-target-price/",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "勤誠法說:明年機櫃營收比重可望達 2 成(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/4802258560",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "勤誠法說(經濟日報)",
+   "url": "https://money.udn.com/money/story/5612/9862340",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "英業達法說:明年 GPU 及 ASIC 營收及出貨量皆高雙位數年增(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/8576858857",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "技嘉第三季毛利率衝上 14% AI 伺服器占比 78%(優分析)",
+   "url": "https://uanalyze.com.tw/articles/8323960032",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "技嘉法說會:今年 AI 業務維持三位數成長(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9505519",
+   "date": "2026-05-15"
+  },
+  {
+   "title": "晟銘電法說會備忘錄 20261001(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3013-2026-10-01",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "晟銘電聚焦機櫃業務 Q4 旺季出貨逐步上升(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/2847056318",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "華碩法說:Q4 伺服器營收季增 150%(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/3826359218",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "華碩法說:全年伺服器營收目標上修(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/1924453287",
+   "date": "2026-08-12"
+  },
+  {
+   "title": "ASUS ramps Vera Rubin NVL72 volume shipments(Unite.AI)",
+   "url": "https://www.unite.ai/?p=520720",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "高盛:伺服器上升循環帶動信驊成長(科技新報)",
+   "url": "https://finance.technews.tw/2026/11/09/the-server-upcycle-has-driven-aspeeds-strong-growth/",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "信驊林鴻明談 AST2700 放量(經濟日報)",
+   "url": "https://udn.com/news/story/7240/9660418",
+   "date": "2026-07-30"
+  },
+  {
+   "title": "法人調高信驊獲利預估及目標價(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9743351",
+   "date": "2026-09-09"
+  },
+  {
+   "title": "新唐法說:AI 伺服器推升 BMC 需求(優分析)",
+   "url": "https://uanalyze.com.tw/articles/6775551404",
+   "date": "2026-05-06"
+  },
+  {
+   "title": "新唐產品切入雲端服務供應商 能見度到 2028 年(聯合報)",
+   "url": "https://udn.com/news/story/7253/9483547",
+   "date": "2026-05-05"
+  },
+  {
+   "title": "系微:一台 AI 機櫃至少 250 個韌體(優分析)",
+   "url": "https://uanalyze.com.tw/articles/1263559087",
+   "date": "2026-11-11"
+  },
+  {
+   "title": "譜瑞法說:多款 ASIC 與超高速銅纜明年放量(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/8109557880",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "力智法說會:AI 營收首季突破 5%(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9483375",
+   "date": "2026-05-05"
+  },
+  {
+   "title": "力智法說會備忘錄 20260302(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-6719-2026-03-02",
+   "date": "2026-03-02"
+  },
+  {
+   "title": "晶技展望:AI 及車載營收占比將突破 5 成(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/9413753708",
+   "date": "2026-08-19"
+  },
+  {
+   "title": "1.6T 是關鍵:晶技的優勢、希華的機會(優分析)",
+   "url": "https://uanalyze.com.tw/articles/1090353858",
+   "date": "2026-08-21"
+  },
+  {
+   "title": "石英元件高規應用颳起漲風(聯合新聞網/先探)",
+   "url": "https://udn.com/news/story/6851/9614511",
+   "date": "2026-07-08"
+  },
+  {
+   "title": "國巨法說:AI 營收比重達 2 成 明年擴產 10-15%(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/4227657979",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "Vera Rubin 引爆百萬顆 MLCC 需求 華新科 6 月漲價(科技新報)",
+   "url": "https://finance.technews.tw/2026/06/02/mlcc-vera-rubin/",
+   "date": "2026-06-02"
+  },
+  {
+   "title": "MLCC 迎超級周期 ODM 廠積極搶貨(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9746754",
+   "date": "2026-09-10"
+  },
+  {
+   "title": "被動元件供需缺口擴大(經濟日報)",
+   "url": "https://money.udn.com/money/story/5612/9783186",
+   "date": "2026-09-29"
+  },
+  {
+   "title": "台光電 2026Q3 法說會重點(股感)",
+   "url": "https://www.stockfeel.com.tw/?p=278478",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "台光電盤中漲停 法人看 M9 世代(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9390015",
+   "date": "2026-03-19"
+  },
+  {
+   "title": "台燿法說會:泰國新廠第四季全產能(優分析)",
+   "url": "https://uanalyze.com.tw/articles/4528052554",
+   "date": "2026-07-31"
+  },
+  {
+   "title": "ASIC 訂單延續 法人上修台燿目標價(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9387531",
+   "date": "2026-03-18"
+  },
+  {
+   "title": "AI 伺服器推升 CCL 升級潮 台光電、聯茂成長看俏(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9844289",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "聯茂 M7 占比提升(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9580990",
+   "date": "2026-06-22"
+  },
+  {
+   "title": "金居股東會後李思賢受訪(經濟日報)",
+   "url": "https://udn.com/news/story/7254/9553670",
+   "date": "2026-06-09"
+  },
+  {
+   "title": "金像電、健鼎營運喊衝(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9763767",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "金像電第 1 季獲利創新高(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9512091",
+   "date": "2026-05-19"
+  },
+  {
+   "title": "金像電:AI ASIC 訂單接不完(自由財經)",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5250677",
+   "date": "2025-11-19"
+  },
+  {
+   "title": "伺服器需求強勁 法人調高健鼎目標價(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9517153",
+   "date": "2026-05-21"
+  },
+  {
+   "title": "華通第三季財報與展望(科技新報/中央社)",
+   "url": "https://finance.technews.tw/2026/11/05/2313-4958-fr-2610/",
+   "date": "2026-11-05"
+  },
+  {
+   "title": "嘉澤法說會備忘錄 20261113(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "致茂法說會備忘錄 20260915(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-2360-2026-09-15",
+   "date": "2026-09-15"
+  },
+  {
+   "title": "建準看好各事業群明年成長 水冷板明年 Q1 量產(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/3459837862",
+   "date": "2025-11-06"
+  },
+  {
+   "title": "建準法說:AI 貢獻開始發威(優分析)",
+   "url": "https://uanalyze.com.tw/articles/8244711183",
+   "date": "2025-03-07"
+  },
+  {
+   "title": "AI 伺服器需求續旺 10 檔台廠供應鏈(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9818556",
+   "date": "2026-10-16"
+  },
+  {
+   "title": "TrendForce:2027 年 NVL72 機櫃產值破 7,100 億美元(科技新報)",
+   "url": "https://finance.technews.tw/2026/08/28/nvidia-nvl72-over-710000000000usd-2027/",
+   "date": "2026-08-28"
+  },
+  {
+   "title": "緯穎美國廠啟動量產 明年產能占比拚 2 成(自由財經)",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5569086",
+   "date": "2026-09-10"
+  },
+  {
+   "title": "緯穎法說會:AI 營收占比將持續提升(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9347081",
+   "date": "2026-02-26"
+  },
+  {
+   "title": "緯創法說:AI 伺服器展望正向(鉅亨網)",
+   "url": "https://news.cnyes.com/news/id/6383437",
+   "date": "2026-03-13"
+  },
+  {
+   "title": "輝達下一代 Kyber 機櫃延到 2028(科技新報/MoneyDJ)",
+   "url": "https://technews.tw/2026/07/06/nvidias-next-gen-ai-rack-system-delayed-to-2028-on-manufacturing-snags/",
+   "date": "2026-07-06"
+  },
+  {
+   "title": "Vera Rubin rack BoM $7.8M per Morgan Stanley(Wccftech)",
+   "url": "https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/",
+   "date": "2026-05-21"
+  },
+  {
+   "title": "Bernstein: Vera Rubin racks to hit $9.1M(Wccftech)",
+   "url": "https://wccftech.com/bernstein-warns-nvidias-vera-rubin-racks-will-hit-9-1-million-as-hbm4-prices-triple-to-53-per-gigabyte/",
+   "date": "2026-06-08"
+  },
+  {
+   "title": "輝達 VR 平台帶旺台系鏈(經濟日報)",
+   "url": "https://udn.com/news/story/7240/9645015",
+   "date": "2026-07-23"
+  },
+  {
+   "title": "微軟首批量產版 Vera Rubin 到貨(科技新報)",
+   "url": "https://technews.tw/2026/08/24/microsoft-first-vera-rubin-shipments-800vdc-power-battle/",
+   "date": "2026-08-24"
+  },
+  {
+   "title": "Vera Rubin 測試機架交付 台股 18 檔(三立新聞網)",
+   "url": "https://www.setn.com/news/1880693",
+   "date": "2026-07-30"
+  },
+  {
+   "title": "神達 11/26 法說(AI郵報,部落格)",
+   "url": "https://www.aiposthub.com/mitac-3706-nov26-earnings-call-600m-capex-liquid-cooling-20261127/",
+   "date": "2026-11-27"
+  }
+ ]
+}

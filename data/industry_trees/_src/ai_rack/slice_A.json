@@ -1,0 +1,1773 @@
+{
+ "stages": [
+  {
+   "id": "foundry",
+   "stage": "晶圓代工(先進製程)",
+   "what": "把設計好的運算晶片(繪圖處理器、雲端業者自己設計的特製晶片)做在矽晶圓上,目前主力是 3 奈米,2 奈米剛開始量產。",
+   "global": "台積電(幾乎獨占人工智慧晶片的先進製程)、三星、英特爾",
+   "note": "台積電 2026-07-16 法說把 2026 年資本支出從 520–560 億美元上修到 600–640 億美元;魏哲家說 3 奈米以下供需缺口「相當大」、人工智慧需求可能一路強到 2029 或 2030 年,蓋一座新廠要 2–3 年「沒有捷徑」。4 月法說已先講 2027 年產能仍吃緊。美國亞利桑那再加碼 1,000 億美元(累計 2,650 億美元)。沒查到 10 月法說的內容。",
+   "src": "https://www.bnext.com.tw/article/91523/tsmc-2026q2",
+   "flag": "✓"
+  },
+  {
+   "id": "wafer",
+   "stage": "矽晶圓、光罩盒與研磨耗材",
+   "what": "晶圓廠開工前要先有的東西:矽晶圓(晶片的底材)、極紫外光光罩盒與晶圓傳送盒(保護光罩和晶圓不沾灰塵的載具)、鑽石碟(化學機械研磨時用來修整研磨墊的耗材)與再生晶圓(回收重磨、拿來測機台的晶圓)。",
+   "global": "矽晶圓:信越、勝高(SUMCO)、環球晶、世創(Siltronic)、SK Siltron;極紫外光光罩盒:家登、美國英特格(Entegris)",
+   "note": "環球晶 2026-11 法說:扣掉還在拉產能的新線,既有 12 吋產能已滿載,8 吋和 6 吋也接近滿載;徐秀蘭預期 2027 年全球矽晶圓比 2026 年更缺,正在跟客戶談新長約和漲價。中砂 2026-03 法說:再生晶圓月產能 33 萬片滿載,6 月底拚 40 萬片。",
+   "src": "https://statementdog.com/news/17997",
+   "flag": "✓"
+  },
+  {
+   "id": "memory",
+   "stage": "高頻寬記憶體(HBM)與一般記憶體",
+   "what": "高頻寬記憶體是把多層記憶體晶片用矽穿孔(在晶片上打直通孔)疊起來,緊貼在運算晶片旁邊餵資料;台灣沒有公司量產這種記憶體,台廠做的是被它排擠而缺貨的一般型與客製化記憶體,以及記憶體封裝。",
+   "global": "SK 海力士、三星、美光(三家寡占)",
+   "note": "韓聯社報導(TrendForce 2026-01-28 轉述):輝達 Vera Rubin 平台的第四代高頻寬記憶體(HBM4)約三分之二給 SK 海力士;12 層 HBM4 單價預期超過 600 美元。TrendForce 2026-08-10:三星 HBM4 良率從 2 月量產時不到 60% 拉到 80%,2027 年高頻寬記憶體位元出貨預估年增 50–60%,仍追不上需求,原廠到 2027 年都握有定價權。排擠效應:南亞科第 3 季平均售價季增約 60%,華邦電說 2027 年比 2026 年更緊。",
+   "src": "https://www.trendforce.com/news/2026/08/10/news-samsungs-hbm4-yield-reportedly-hits-80-as-race-to-supply-vera-rubin-heats-up-sk-hynix-labor-talks-add-a-twist/",
+   "flag": "✓"
+  },
+  {
+   "id": "test",
+   "stage": "晶片測試與測試介面",
+   "what": "晶片封裝前後都要通電檢查:探針卡(晶圓階段用來接觸每顆晶粒的針盤)、測試座(封裝後放晶片的插座)、分選機(自動把晶片送進測試機並控溫的設備)、預燒(高溫高電流長時間通電,先把早夭的晶片篩掉),以及幫客戶做這些事的代工測試廠。",
+   "global": "測試機:愛德萬、泰瑞達;探針卡:福達電子(FormFactor)、Technoprobe、旺矽;代工測試:京元電、日月光、艾克爾(Amkor)",
+   "note": "京元電 2026 年資本支出從 393.72 億元上修到 500 億元(2025 年為 370 億元),法人估產能擴 30–50%。穎崴探針月產能要從 2026 年底 900 萬支擴到 2027 年底至少 2,400 萬支,新廠 2027 年第 1 季完工。鴻勁 2026 年底前產能全滿,部分訂單排到 2027 年第 1 季,2027 年要擴產五成。旺矽三條探針卡產品線全滿,客戶合作開發計畫看到 2028 年。",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓"
+  },
+  {
+   "id": "cowos",
+   "stage": "CoWoS 先進封裝",
+   "what": "CoWoS 是台積電的先進封裝做法:把運算晶片和高頻寬記憶體並排放在一片中介層上,再整個裝到載板;前段(晶片放上中介層)多半台積電自己做,後段「上載板」與測試有一部分外包給封測廠。",
+   "global": "台積電(主力)、日月光投控(含矽品)、艾克爾(Amkor);英特爾有自己的 EMIB 做法,三星也有類似方案",
+   "note": "法人估台積電 CoWoS 月產能 2026 年底 13–14 萬片、2027 年底 18–20 萬片(經濟日報 2026-06-12,未具名法人)。魏哲家 2026-07-16:先進封裝產能非常緊,緊到會限制客戶產品上市,歡迎同業提供額外封裝產能。日月光投控 2026-10-29:自己做完整套 CoWoS 的營收 2026 年約 3 億美元、2027 年超過 10 億美元,瓶頸是廠房空間,台灣同時有 22 個建廠案。市場消息:輝達占台積電 CoWoS 產能 2026 年 53.4%,2027 年降到 45.6%。",
+   "src": "https://money.udn.com/money/amp/story/5607/9562151",
+   "flag": "✓"
+  },
+  {
+   "id": "cowos_eq",
+   "stage": "先進封裝設備",
+   "what": "封裝廠產線上的機器:濕製程(清洗、蝕刻)、點膠(把底部填充膠打進晶片底下)、晶粒挑揀與黏晶、壓膜與烘烤、除泡(用高壓把膠裡的氣泡擠掉)、散熱片貼合、雷射與電漿加工。台廠多是各做一兩站。",
+   "global": "日本迪思科(Disco)、荷蘭貝思(Besi)、ASMPT、東京威力科創等國際大廠;台廠是在地供應商",
+   "note": "部分半導體設備交期從 6–9 個月拉長到 9–12 個月(三立 2026-09-06)。弘塑 2026-05 法說:近兩年稼動率 100–120%,訂單遠超預期,要靠租廠和併購補產能。印能 2026-12 說明年產能要擴到今年的兩倍,封測廠要求 2027 年第 2 季前交完原訂全年的設備。萬潤訂單看到 2027 年第 2 季,自稱最大挑戰是「產能跟不跟得上」。",
+   "src": "https://www.ctee.com.tw/news/20260527700608-430201",
+   "flag": "✓"
+  },
+  {
+   "id": "substrate",
+   "stage": "ABF 載板",
+   "what": "載板是晶片和主機板之間的轉接板;人工智慧晶片用的是 ABF 載板(用日本味之素的增層絕緣膜一層層疊出細線路),晶片越大、層數越多,吃掉的產能越多。",
+   "global": "日本揖斐電(Ibiden)、欣興、新光電氣、奧特斯(AT&S)、南電、景碩、三星電機",
+   "note": "高盛估 ABF 載板供不應求的缺口:2026 年下半年 14%、2027 年 34%、2028 年 51%(經濟日報 2026-09-17);另一家未具名法人估 2027 年缺 22%、2028 年缺 29%,並說輝達 Rubin 平台的載板面積需求比 Blackwell 多 71%(經濟日報 2026-07-25)。欣興 2026-02 法說:ABF 稼動率約 90%,2026 年資本支出約 340 億元;法人說它今年 ABF 產能增加 40%。景碩 2027 年 ABF 產能估增約 25%。臻鼎高雄廠 2026 年第 3–4 季量產。",
+   "src": "https://money.udn.com/money/amp/story/5607/9761579",
+   "flag": "✓"
+  },
+  {
+   "id": "sub_mat",
+   "stage": "載板材料與設備(玻纖布、壓膜機)",
+   "what": "載板的骨架是玻纖布,人工智慧晶片用的大載板要用低熱膨脹玻纖布(日東紡的商品名叫 T-glass,受熱不容易翹);把增層膜壓到板子上要用真空壓膜機。這兩樣都是少數廠商獨大。",
+   "global": "低熱膨脹玻纖布:日東紡(台玻說它在高階電子級玻纖布市占逾五成);台玻自稱高階市占約 40%;真空壓膜機:長廣精機(日本子公司生產)",
+   "note": "日東紡 2026-11-05 財報:要投約 200 億日圓擴充台灣和福島據點,2029 年度 T-glass 產能拉到 2025 年度的 3.6 倍(原計畫是 2028 年度 3 倍、投 150 億日圓),福島新廠預計 2027 年 7 月出貨;目前滿載、客戶要求增產。台玻林伯豐 2026-06-12:日東紡最快 2027 年下半年才有新產能。高盛說 ABF 真空壓膜機交期已排到 2031 年;長廣精機日本廠月產能要從 18 台拉到 28 台(2027 年中),豐田新廠 2030 年初才投產。",
+   "src": "https://finance.technews.tw/2026/11/06/fiberglass-cloth-boom-nitto-boseki-raises-forecast-boosts-t-glass-expansion/",
+   "flag": "✓"
+  }
+ ],
+ "members": [
+  {
+   "code": "2330",
+   "name": "台積電",
+   "stage_id": "foundry",
+   "role": "替輝達等客戶代工人工智慧晶片,同時是 CoWoS 先進封裝的主力;2026-07 法說把全年美元營收成長上修到略高於 40%、資本支出上修到 600–640 億美元,並說先進封裝產能緊到限制客戶產品上市。",
+   "status": "A",
+   "share": "",
+   "src": "https://www.bnext.com.tw/article/91523/tsmc-2026q2",
+   "flag": "✓"
+  },
+  {
+   "code": "6488",
+   "name": "環球晶",
+   "stage_id": "wafer",
+   "role": "供應矽晶圓;公司說高頻寬記憶體、先進封裝、矽光子都在增加矽晶圓用量,既有 12 吋產能滿載,並規劃與美光簽 10 年供貨協議。",
+   "status": "A",
+   "share": "",
+   "src": "https://statementdog.com/news/17997",
+   "flag": "✓"
+  },
+  {
+   "code": "3680",
+   "name": "家登",
+   "stage_id": "wafer",
+   "role": "做極紫外光光罩盒與晶圓傳送盒;2026-03 法說說 2 奈米量產帶動兩者出貨明顯增加、部分供不應求,先進封裝用的載具還在客戶驗證。2025 年營收光罩載具占 53%、晶圓載具占 38%。",
+   "status": "A",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/2427748905",
+   "flag": "✓"
+  },
+  {
+   "code": "1560",
+   "name": "中砂",
+   "stage_id": "wafer",
+   "role": "做鑽石碟與再生晶圓,主要用在晶圓代工的 3 奈米、2 奈米與先進封裝(占最大單一客戶營收 63%);記憶體客戶是次要,公司說 2026 年在主要記憶體客戶的市占要從 30% 以下拉到 30% 以上。清單把它掛在記憶體站,實際重心在晶圓代工。",
+   "status": "A",
+   "share": "",
+   "src": "https://blog.fugle.tw/post/earnings-call-1560-2026-03-10",
+   "flag": "✓"
+  },
+  {
+   "code": "8028",
+   "name": "昇陽半導體",
+   "stage_id": "wafer",
+   "role": "(清單外補充)做再生晶圓;只查到投顧法人把它點名為台積電 2 奈米受惠股,沒有查公司自己的說法。",
+   "status": "C",
+   "share": "",
+   "src": "https://money.udn.com/money/amp/story/5607/9467963",
+   "flag": "✓"
+  },
+  {
+   "code": "2449",
+   "name": "京元電",
+   "stage_id": "test",
+   "role": "代工測試廠,做人工智慧晶片的成品測試與預燒;2026-10 董事會通過與輝達簽預付款協議,在美國子公司替輝達保留專屬測試產能;2026 年資本支出上修到 500 億元。清單把它掛在記憶體站,實際是運算晶片測試。",
+   "status": "A",
+   "share": "法人估 2025 年人工智慧測試占營收超過 25%、2026 年可超過 3 成(不是公司數字)",
+   "src": "https://finance.technews.tw/2026/10/14/king-yuan-electric-and-nvidia-agree-to-prepayment-to-expand-us-production-capacity/",
+   "flag": "✓"
+  },
+  {
+   "code": "6223",
+   "name": "旺矽",
+   "stage_id": "test",
+   "role": "做探針卡(垂直式、微機電、懸臂式三種),三條產品線全滿並擴產,2027 年下半年自己的電路板新產能投產;客戶沒有具名,合作開發計畫看到 2028 年。",
+   "status": "A",
+   "share": "",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓"
+  },
+  {
+   "code": "6510",
+   "name": "精測",
+   "stage_id": "test",
+   "role": "做探針卡與測試板;總經理黃水可說 2026 年第 3 季高效能運算占探針卡營收 44.9%(去年同期 12.7%),並在蓋三廠(工程款逾 25 億元)。客戶沒有具名。",
+   "status": "A",
+   "share": "高效能運算占 2026 年第 3 季整體營收 65.9%(公司說;高效能運算不等於人工智慧伺服器)",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓"
+  },
+  {
+   "code": "6515",
+   "name": "穎崴",
+   "stage_id": "test",
+   "role": "做測試座與探針,鎖定封裝後段測試;董事長王嘉煌說從主要人工智慧客戶的需求預測看,2027 年確定比 2026 年好,探針月產能要從 900 萬支擴到至少 2,400 萬支。客戶沒有具名。",
+   "status": "A",
+   "share": "",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓"
+  },
+  {
+   "code": "7769",
+   "name": "鴻勁",
+   "stage_id": "test",
+   "role": "做測試分選機與主動溫控系統(測試時幫高功耗晶片散熱控溫),用在成品測試與系統級測試;清單掛在先進封裝,實際是測試設備。2026 年底前產能全滿,2027 年擴產五成。",
+   "status": "A",
+   "share": "人工智慧、高效能運算與特製晶片合計占 2026 年前三季營收 78%(公司說,2025 年為 72%)",
+   "src": "https://blog.fugle.tw/post/earnings-call-7769-2026-10-28",
+   "flag": "✓"
+  },
+  {
+   "code": "6683",
+   "name": "雍智科技",
+   "stage_id": "test",
+   "role": "(清單外補充)測試介面廠;總經理劉安炫說「TPU 專案」2026 年下半年開始有小量營收、2027 年放量,今年產能至少提升 50%。",
+   "status": "B",
+   "share": "",
+   "src": "https://money.udn.com/money/amp/story/5607/9593760",
+   "flag": "✓"
+  },
+  {
+   "code": "6239",
+   "name": "力成",
+   "stage_id": "memory",
+   "role": "記憶體封測廠;公司自己說 2026 年暫緩高頻寬記憶體新案(既有客戶照常),採矽穿孔的 DDR5 預計 2026 年第 4 季量產、當作日後做高頻寬記憶體的基礎;主攻面板級扇出封裝(把晶片排在方形大板上封裝),目標 2027 年量產,並宣布成為超微人工智慧晶片的供應鏈夥伴。目前沒有證據顯示它在量產高頻寬記憶體。",
+   "status": "B",
+   "share": "覆晶、面板級扇出與 2.5D/3D 等先進封裝占集團營收三成以上(公司說,不是人工智慧專屬)",
+   "src": "https://technews.tw/2026/07/28/powertechs-second-quarter-revenue-hit-a-three-year-high/",
+   "flag": "✓"
+  },
+  {
+   "code": "2408",
+   "name": "南亞科",
+   "stage_id": "memory",
+   "role": "做一般型記憶體(DDR4、DDR5),不做高頻寬記憶體的主流產品;總經理李培瑛 2026-10-12 說與美西客戶合作的人工智慧特製晶片用客製記憶體已少量出貨,長約覆蓋率 50–70%,有客戶想入股搶產能。搜尋摘要有「已切入高頻寬記憶體並貢獻初步營收」的說法,但打開的兩篇報導都沒這句,未採用。",
+   "status": "A",
+   "share": "人工智慧基礎設施(伺服器、網路、儲存、系統管理)占營收超過 20%(公司 2026-10-12 說)",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5603835",
+   "flag": "✓"
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "stage_id": "memory",
+   "role": "做一般型與客製化記憶體、編碼型快閃記憶體;替代高頻寬記憶體的客製化超高頻寬元件(公司叫 CUBE)還沒量產,總經理陳沛銘說 2027 年下半年起才有多家客戶量產。公司提到 Vera Rubin 平台一個機櫃用超過 600 顆編碼型快閃記憶體,但沒說自己占多少。",
+   "status": "B",
+   "share": "客製化記憶體占 2026 年第 3 季營收 58%(公司說,不是人工智慧專屬)",
+   "src": "https://finance.technews.tw/2026/11/04/winbond-electronics-is-positioning-itself-to-capitalize-on-the-ai-%e2%80%8b%e2%80%8bcomputing-power-wave/",
+   "flag": "✓"
+  },
+  {
+   "code": "3711",
+   "name": "日月光投控",
+   "stage_id": "cowos",
+   "role": "封測龍頭(含矽品),做 CoWoS 後段上載板、測試,也開始自己做整套 CoWoS;2026-10-29 法說把先進封裝測試營收目標上修到超過 40 億美元、2027 年再翻倍,整套 CoWoS 營收 2026 年約 3 億美元、2027 年超過 10 億美元,資本支出上修到 115 億美元。",
+   "status": "A",
+   "share": "封測事業「運算類」占比 2026 年第 3 季 34%(2025 年第 1 季為 22%;公司說先進封裝測試主要算在這一類)",
+   "src": "https://blog.fugle.tw/post/earnings-call-3711-2026-10-29",
+   "flag": "✓"
+  },
+  {
+   "code": "6187",
+   "name": "萬潤",
+   "stage_id": "cowos_eq",
+   "role": "做精密點膠(底部填充膠、散熱材料)與貼合設備,並開發光纖對準耦合設備;2026-08 法說說訂單看到 2027 年第 2 季,因保密協定不講客戶。日月光投控公告子公司向萬潤買設備、含稅約 10.86 億元。",
+   "status": "A",
+   "share": "",
+   "src": "https://blog.fugle.tw/post/earnings-call-6187-2026-08-27",
+   "flag": "✓"
+  },
+  {
+   "code": "3131",
+   "name": "弘塑",
+   "stage_id": "cowos_eq",
+   "role": "做封裝濕製程設備(清洗、蝕刻),子公司添鴻賣配套化學品;2026-05 法說說訂單遠超預期、稼動率 100–120%,2.5D/3D 封裝成長最快,記憶體相關設備出機量幾乎翻倍。客戶只說「封測代工客戶」。",
+   "status": "A",
+   "share": "",
+   "src": "https://www.ctee.com.tw/news/20260527700608-430201",
+   "flag": "✓"
+  },
+  {
+   "code": "3583",
+   "name": "辛耘",
+   "stage_id": "cowos_eq",
+   "role": "自製濕製程設備(單晶圓清洗、蝕刻),另有設備代理與再生晶圓;只查到媒體與供應鏈消息說它拿到較多 CoWoS 設備訂單,沒查到公司自己的說法。清單線索的「薄晶圓貼合」沒查到來源。2026 年第 2 季合約負債 149.81 億元,但報導提醒不能全當成 CoWoS 訂單。",
+   "status": "A",
+   "share": "",
+   "src": "https://technews.tw/2024/10/18/cowos-equipment-factory/",
+   "flag": "✓"
+  },
+  {
+   "code": "6640",
+   "name": "均華",
+   "stage_id": "cowos_eq",
+   "role": "做晶粒挑揀機與黏晶機;投顧法人說挑揀機已站穩「晶圓代工大廠」供應鏈,黏晶機配合多家封測大廠準備放量。公司法說只說持續受惠先進封裝擴產。",
+   "status": "A",
+   "share": "先進封裝設備約占營收 7 成(2024 年公司預估,不是人工智慧專屬)",
+   "src": "https://www.ctee.com.tw/news/20260115700548-430201",
+   "flag": "✓"
+  },
+  {
+   "code": "2467",
+   "name": "志聖",
+   "stage_id": "cowos_eq",
+   "role": "做壓膜、撕膜、烘烤設備,載板與先進封裝都用得到;2023 年底拿到台積電優良供應商獎。2026 年 1–4 月營收 31.53 億元、年增 76.55%,公司說來自先進封裝與高階電路板製程需求。清單線索的「暫時接合與拆離」沒查到來源。",
+   "status": "A",
+   "share": "先進封裝相關設備占 40%(2025 年上半年,報導未註明出處)",
+   "src": "https://money.udn.com/money/story/5607/9490739",
+   "flag": "✓"
+  },
+  {
+   "code": "5443",
+   "name": "均豪",
+   "stage_id": "cowos_eq",
+   "role": "(清單外補充)與志聖、均華同一聯盟,做光學檢測、研磨與面板級封裝的量測設備;只查到 2024 年的報導,沒有它已出貨給人工智慧伺服器鏈的具體證據。",
+   "status": "C",
+   "share": "",
+   "src": "https://www.bnext.com.tw/article/80350/g2c-alliance-pre-semicon-2024",
+   "flag": "✓"
+  },
+  {
+   "code": "7734",
+   "name": "印能",
+   "stage_id": "cowos_eq",
+   "role": "做高壓除泡烤箱與翹曲抑制設備;公司 2026-12 說除泡烤箱市占約 95%、「只要是先進封裝幾乎都是客戶」,第三代設備用在 3D 封裝,記憶體廠與晶圓代工客戶的需求看到 2028 年,明年產能翻倍。",
+   "status": "A",
+   "share": "",
+   "src": "https://technews.tw/2026/12/02/ableprint-technology-advanced-packaging/",
+   "flag": "✓"
+  },
+  {
+   "code": "7751",
+   "name": "竑騰",
+   "stage_id": "cowos_eq",
+   "role": "做散熱片貼合前後的點膠、植片、壓合設備與光學檢測設備;總經理徐嘉新說全球十大封測廠有七家是客戶。2026 年第 1 季營收 6.18 億元、年增 73%。沒查到 2026 年的公司法說內容。",
+   "status": "A",
+   "share": "",
+   "src": "https://www.bnext.com.tw/article/84307/Hungten-AI-Heat-Dissipation",
+   "flag": "✓"
+  },
+  {
+   "code": "8027",
+   "name": "鈦昇",
+   "stage_id": "cowos_eq",
+   "role": "做雷射與電漿加工設備;查到的進度是 2026 年 6 月起出貨給美系處理器大廠的 EMIB 封裝產線,玻璃基板鑽孔要到 2027 年第 2 季才有量,2025 年每股虧 0.93 元、連虧兩年。沒查到它在 CoWoS 產線的具體出貨證據。",
+   "status": "B",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/1863961217",
+   "flag": "✓"
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "stage_id": "substrate",
+   "role": "ABF 載板龍頭;輝達 2026 年 10 月公開宣布與欣興、揖斐電合作擴充載板產能。公司 2026-02 法說:ABF 稼動率約 90%、2026 年資本支出約 340 億元。",
+   "status": "A",
+   "share": "載板的人工智慧占比 2025 年 40%、2026 年目標 60%;公司整體 2026 年目標 60% 以上(公司 2026-02 法說)",
+   "src": "https://www.stockfeel.com.tw/欣興-2025q4-法說會-重點/",
+   "flag": "✓"
+  },
+  {
+   "code": "8046",
+   "name": "南電",
+   "stage_id": "substrate",
+   "role": "做 ABF 與 BT 載板;公司 2026-09-02 說沒跟客戶簽長約、已反映成本調價,低熱膨脹玻纖布等原料持續吃緊的話 ABF 還有漲價空間。沒查到它供貨給哪個人工智慧客戶的公開說法,三家載板廠中直接證據最薄。",
+   "status": "A",
+   "share": "",
+   "src": "https://money.udn.com/money/story/5607/9731359",
+   "flag": "✓"
+  },
+  {
+   "code": "3189",
+   "name": "景碩",
+   "stage_id": "substrate",
+   "role": "做 ABF 與 BT 載板;輝達 2026-11-18 法說宣布與景碩合作載板,公司第 2 季法說喊出要拿下輝達 Vera 中央處理器載板 100% 的份額(是目標不是訂單)。",
+   "status": "A",
+   "share": "高盛估人工智慧占 2026 年營收約 10%、2027 年 15–20%",
+   "src": "https://statementdog.com/news/18099",
+   "flag": "✓"
+  },
+  {
+   "code": "4958",
+   "name": "臻鼎-KY",
+   "stage_id": "substrate",
+   "role": "透過子公司禮鼎做 ABF 載板;深圳一廠 2026 年第 1 季轉盈,高雄廠今年開出並「導入國際大型客戶」,載板營收全年目標成長 70% 以上。客戶只說「主要繪圖處理器及特製晶片客戶」。",
+   "status": "A",
+   "share": "ABF 載板營收超過 60% 來自人工智慧算力產品(截至 2025 年底);載板加伺服器與光通訊合計占 2026 年第 1 季營收接近兩成(公司說)",
+   "src": "https://udn.com/news/story/7253/9497754",
+   "flag": "✓"
+  },
+  {
+   "code": "7795",
+   "name": "長廣精機",
+   "stage_id": "sub_mat",
+   "role": "做 ABF 載板用的真空壓膜機(日本子公司生產);2026-08-11 法說:7 月 1 日起全產品線漲價約 20%,依客戶預測能見度看到 2030 年,日本廠月產能 2027 年中從 18 台拉到 28 台。2026 年上半年營收 8.9 億元、高階機種占比降到 35%。",
+   "status": "A",
+   "share": "",
+   "src": "https://blog.fugle.tw/post/earnings-call-7795-2026-08-11",
+   "flag": "✓"
+  },
+  {
+   "code": "5340",
+   "name": "建榮",
+   "stage_id": "sub_mat",
+   "role": "日東紡持股 47.65%,替母公司代工織玻纖布、由日東紡賣給客戶;公司自己講的應用是 5G 通訊、車用、衛星,低介電的高階布(NE、NER 等級)還在客戶認證、預計 2027 年度量產。沒查到它織載板用低熱膨脹布的公司說法。",
+   "status": "B",
+   "share": "特殊玻纖布占產能 30% 以上、營收 70%(公司說,不是人工智慧專屬)",
+   "src": "https://www.moneyweekly.com.tw/_Article?AID=259780",
+   "flag": "✓"
+  },
+  {
+   "code": "1303",
+   "name": "南亞",
+   "stage_id": "sub_mat",
+   "role": "2025-11-28 宣布與日東紡策略合作:預計到 2027 年,日東紡供應市場的特殊玻纖布有 20% 由南亞協助織造,日東紡則長期供應南亞第二代低介電玻璃原紗。報導沒說代織的是不是載板用的低熱膨脹布。",
+   "status": "B",
+   "share": "",
+   "src": "https://udn.com/news/story/7241/9170268",
+   "flag": "✓"
+  },
+  {
+   "code": "1802",
+   "name": "台玻",
+   "stage_id": "sub_mat",
+   "role": "做電子級玻纖布;董事長林伯豐 2026-06-12 說已通過兩代低介電布與低熱膨脹布共三款認證(沒說誰認證、也沒說低熱膨脹布是否已量產出貨),再投 20 億元擴第三期、2027 年完工。",
+   "status": "B",
+   "share": "高階電子級玻纖布市占約 40%(公司自述);玻纖布營收占比目標 40%",
+   "src": "https://money.udn.com/money/story/5612/9562886",
+   "flag": "✓"
+  },
+  {
+   "code": "1815",
+   "name": "富喬",
+   "stage_id": "sub_mat",
+   "role": "做電子級玻纖布;公司 2026-11-30 法說說用在晶片載板的低熱膨脹布已通過客戶認證、進入小量出貨,主力成長仍是第二代低介電布。客戶沒有具名。",
+   "status": "A",
+   "share": "低介電與低熱膨脹兩類高階布 2027 年合計營收占比可望過六成(公司估,不是人工智慧專屬)",
+   "src": "https://money.udn.com/money/amp/story/5607/9912724",
+   "flag": "✓"
+  }
+ ],
+ "links": [
+  {
+   "code": "2330",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "A",
+   "what": "輝達執行長黃仁勳 2026-05-23 在台北說 Vera Rubin 晶片已量產,被問到 CoWoS 是否短缺時說「與台積電合作得非常好,台積電全力支持輝達」。這是客戶端具名說法,不是台積電自己點名。",
+   "date": "2026-05-23",
+   "src": "https://technews.tw/2026/05/23/jensen-huang-vera-rubin-mass-production-taiwan-supply-chain-h2-busy/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2330",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "C",
+   "what": "市場消息:輝達占台積電 CoWoS 總產能 2026 年 53.4%,2027 年降到 45.6%(2027 年需求約 122 萬片)。報導沒註明是哪家機構。",
+   "date": "2026-11-27",
+   "src": "https://finance.technews.tw/2026/11/27/nvidias-share-of-tsmcs-cowos-capacity-is-set-to-decrease/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2330",
+   "camp": "google",
+   "customer": "Google(經博通)",
+   "grade": "C",
+   "what": "同一篇報導說新增的 CoWoS 產能流向雲端業者的特製晶片,舉例是博通向美國證管會申報的文件提到 Anthropic 2027 年起經博通採用約 3.5 GW(百萬瓩)的 Google TPU 算力。台積電與 Google 的關係是報導推論。",
+   "date": "2026-11-27",
+   "src": "https://finance.technews.tw/2026/11/27/nvidias-share-of-tsmcs-cowos-capacity-is-set-to-decrease/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2330",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "魏哲家 2026-07-16 法說:先進封裝產能非常緊、甚至限制客戶產品上市;公司照例不點名客戶。",
+   "date": "2026-07-16",
+   "src": "https://www.bnext.com.tw/article/91523/tsmc-2026q2",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3711",
+   "camp": "nvidia",
+   "customer": "輝達(對象是子公司矽品)",
+   "grade": "A",
+   "what": "輝達 2026-10-21 宣布與矽品擴充台灣的共同封裝光學光引擎產能,目標 2027 年中達當時的 15 倍(富果整理日月光 10-29 法說時引用)。這是光通訊封裝,不是 CoWoS。",
+   "date": "2026-10-21",
+   "src": "https://blog.fugle.tw/post/earnings-call-3711-2026-10-29",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3711",
+   "camp": "nvidia",
+   "customer": "輝達(對象是子公司矽品)",
+   "grade": "A",
+   "what": "輝達財務長克瑞斯在 2026-11-18 第 3 季法說宣布與矽品的先進封裝合作(財報狗轉述)。客戶端具名,日月光自己不評論特定客戶。",
+   "date": "2026-11-18",
+   "src": "https://statementdog.com/news/18099",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3711",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "日月光 2026-10-29 法說:整套 CoWoS 良率已到可大量出貨水準、已有多個客戶專案;管理層多次表示不評論特定客戶。",
+   "date": "2026-10-29",
+   "src": "https://blog.fugle.tw/post/earnings-call-3711-2026-10-29",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2449",
+   "camp": "nvidia",
+   "customer": "輝達(NVIDIA International)",
+   "grade": "A",
+   "what": "京元電董事會通過與輝達簽客戶預付款協議:京元電與美國全資子公司在美建測試產能、替輝達保留專屬產能,預付款日後用測試費抵;金額沒揭露。",
+   "date": "2026-10",
+   "src": "https://finance.technews.tw/2026/10/14/king-yuan-electric-and-nvidia-agree-to-prepayment-to-expand-us-production-capacity/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2449",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "A",
+   "what": "財報狗轉述:輝達 2026 年 10 月宣布與揖斐電、欣興、艾克爾及京元電合作(客戶端宣布)。",
+   "date": "2026-10",
+   "src": "https://statementdog.com/news/18099",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6488",
+   "camp": "memory",
+   "customer": "美光",
+   "grade": "A",
+   "what": "環球晶董事會通過私募可轉換公司債,上限 5 億美元、10 年期,美光是唯一應募人(還要股東會同意);徐秀蘭說搭配規劃中的 10 年供貨協議。協議還在規劃、未生效。",
+   "date": "2026-11",
+   "src": "https://statementdog.com/news/17997",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3680",
+   "camp": "undisclosed",
+   "customer": "未具名(公司只說 2 奈米量產需求)",
+   "grade": "A",
+   "what": "家登 2026-03 法說:2 奈米量產帶動極紫外光光罩盒與晶圓傳送盒出貨明顯增加。公司沒點名客戶;在台灣量產 2 奈米的是台積電,這一層是推論。",
+   "date": "2026-03-12",
+   "src": "https://uanalyze.com.tw/articles/2427748905",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3680",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "邱銘乾 2026-08-31:先進封裝載具客戶遍及全球、規格還沒統一,2026–2028 年占比逐步提高;3 月法說則說這類載具還在客戶驗證。",
+   "date": "2026-08-31",
+   "src": "https://uanalyze.com.tw/articles/2683754321",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "1560",
+   "camp": "undisclosed",
+   "customer": "未具名(公司稱「最大單一客戶」)",
+   "grade": "A",
+   "what": "中砂 2026-03-10 法說:最大單一客戶用在 3 奈米、2 奈米及先進封裝的產品占比從 61% 升到 63%,該客戶 2 奈米鑽石碟營收季增 36.7%。",
+   "date": "2026-03-10",
+   "src": "https://blog.fugle.tw/post/earnings-call-1560-2026-03-10",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "1560",
+   "camp": "tsmc",
+   "customer": "台積電",
+   "grade": "B",
+   "what": "金控旗下投顧(未具名):中砂鑽石碟在大客戶 2 奈米、3 奈米的市占都超過七成;報導標題直接稱它是台積電供應鏈,內文用「晶圓代工客戶」。",
+   "date": "2026-01-20",
+   "src": "https://money.udn.com/money/amp/story/5607/9276528",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "1560",
+   "camp": "memory",
+   "customer": "未具名(投顧稱美系記憶體客戶)",
+   "grade": "A",
+   "what": "中砂 2026-03-10 法說:預期 2026 年在主要記憶體客戶的市占從 30% 以下提高到 30% 以上,並說鑽石碟在高頻寬記憶體相關應用會扮演重要角色。",
+   "date": "2026-03-10",
+   "src": "https://blog.fugle.tw/post/earnings-call-1560-2026-03-10",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6223",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "旺矽:三條探針卡產品線全滿,客戶合作開發計畫能見度到 2028 年,看好 2027 年營收續有雙位數成長(TechNews 2026-12-01 轉述公司先前說法)。",
+   "date": "2026-12-01",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6223",
+   "camp": "nvidia",
+   "customer": "輝達(Rubin 專案)",
+   "grade": "B",
+   "what": "某金控投顧 2025 年 8 月報告把旺矽列為輝達 Rubin 測試供應鏈的探針卡廠。只看到搜尋摘要,原頁打不開。",
+   "date": "2025-08",
+   "src": "https://wantrich.chinatimes.com/news/20250806900418-420101",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "6510",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "精測總經理黃水可:2026 年第 3 季高效能運算占整體營收 65.9%,手機與通訊客戶轉向人工智慧與高效能運算;沒點名客戶。",
+   "date": "2026-12-01",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6510",
+   "camp": "nvidia",
+   "customer": "輝達(Rubin 專案)",
+   "grade": "B",
+   "what": "同一份 2025 年 8 月投顧報告把中華精測列為 Rubin 測試板供應商。只看到搜尋摘要。",
+   "date": "2025-08",
+   "src": "https://wantrich.chinatimes.com/news/20250806900418-420101",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "6515",
+   "camp": "undisclosed",
+   "customer": "未具名(公司稱「主要人工智慧客戶」)",
+   "grade": "A",
+   "what": "穎崴董事長王嘉煌:從主要人工智慧客戶的需求預測看,2027 年需求確定優於 2026 年;高階晶片往 2 萬支腳位以上、封裝尺寸大於 150×150 毫米發展。",
+   "date": "2026-12-01",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6515",
+   "camp": "nvidia",
+   "customer": "輝達(Rubin 專案)",
+   "grade": "B",
+   "what": "同一份 2025 年 8 月投顧報告把穎崴列為 Rubin 測試座供應商。只看到搜尋摘要。",
+   "date": "2025-08",
+   "src": "https://wantrich.chinatimes.com/news/20250806900418-420101",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "7769",
+   "camp": "undisclosed",
+   "customer": "未具名(美系客戶、主要封測廠、台灣晶圓代工大廠)",
+   "grade": "A",
+   "what": "鴻勁 2026-10-28 法說:前三季人工智慧、高效能運算與特製晶片占營收 78%,應用提到繪圖處理器與 TPU 測試;客戶一律不具名。",
+   "date": "2026-10-28",
+   "src": "https://blog.fugle.tw/post/earnings-call-7769-2026-10-28",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6683",
+   "camp": "google",
+   "customer": "Google(公司只說「TPU 專案」)",
+   "grade": "A",
+   "what": "雍智總經理劉安炫:TPU 專案 2026 年下半年開始有小量營收、2027 年放量。報導沒直接寫 Google,TPU 是 Google 晶片的名稱。",
+   "date": "2026-06-28",
+   "src": "https://money.udn.com/money/amp/story/5607/9593760",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "6239",
+   "camp": "amd",
+   "customer": "超微",
+   "grade": "A",
+   "what": "力成 2026-07-28 法說:成為超微人工智慧晶片的供應鏈合作夥伴、提供先進封裝;面板級扇出封裝目標 2027 年中以前量產。10 月法說執行長補充另一家人工智慧公司的大尺寸封裝案與超微無關。",
+   "date": "2026-07-28",
+   "src": "https://technews.tw/2026/07/28/powertechs-second-quarter-revenue-hit-a-three-year-high/",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "6239",
+   "camp": "brand",
+   "customer": "博通",
+   "grade": "A",
+   "what": "力成與博通在新加坡設合資公司做光通訊封裝:2026 年底小量生產光學引擎,2027 年下半年做共同封裝光學交換器。",
+   "date": "2026-07-28",
+   "src": "https://technews.tw/2026/07/28/powertechs-second-quarter-revenue-hit-a-three-year-high/",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "6239",
+   "camp": "memory",
+   "customer": "未具名(既有高頻寬記憶體客戶)",
+   "grade": "A",
+   "what": "蔡篤恭 2025-10-28:2026 年暫緩高頻寬記憶體新案,既有客戶合作與支援照常,2027 年再重啟新客戶與新專案。",
+   "date": "2025-10-28",
+   "src": "https://finance.technews.tw/2025/10/28/pti-foplp-hbm/",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "2408",
+   "camp": "undisclosed",
+   "customer": "未具名(公司稱「美西客戶」)",
+   "grade": "A",
+   "what": "南亞科李培瑛 2026-10-12 法說:與美西客戶合作的人工智慧特製晶片記憶體專案已開始少量出貨,後續看客戶開發進度擴產。",
+   "date": "2026-10-12",
+   "src": "https://technews.tw/2026/10/12/nanya-technology-2026-q3-financial-report-2/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2408",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "李培瑛同場:長約覆蓋率約 50–70%,有部分客戶想用入股、策略夥伴方式確保產能,還在協商。",
+   "date": "2026-10-12",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5603835",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "2344",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "華邦電陳沛銘 2026-11-03 法說:CUBE 鎖定人工智慧推論與特製晶片,2027 年第 2 季進展會更明確,下半年起多家客戶進入量產。",
+   "date": "2026-11-03",
+   "src": "https://finance.technews.tw/2026/11/04/winbond-electronics-is-positioning-itself-to-capitalize-on-the-ai-%e2%80%8b%e2%80%8bcomputing-power-wave/",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "6187",
+   "camp": "brand",
+   "customer": "日月光半導體(清單內 3711 的子公司,是封測廠不是品牌)",
+   "grade": "A",
+   "what": "日月光投控公告子公司日月光半導體向萬潤取得設備,含稅約 10.86 億元,約等於萬潤 2025 年營收 53.66 億元的 20.2%(優分析轉述客戶公告)。",
+   "date": "2026-08",
+   "src": "https://uanalyze.com.tw/articles/8639154225",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6187",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "萬潤 2026-08 法說:訂單看到 2027 年第 2 季,因保密協定不透露客戶製程;光纖耦合設備 2026 年第 4 季開始交貨。",
+   "date": "2026-08-27",
+   "src": "https://blog.fugle.tw/post/earnings-call-6187-2026-08-27",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3131",
+   "camp": "brand",
+   "customer": "日月光、艾克爾(封測廠)",
+   "grade": "C",
+   "what": "TechNews 2024-10-18 記者敘述:弘塑是全球一線封測廠關鍵供應商,獲日月光、美光、艾克爾、中系封測廠採用。不是公司說的,也舊了。",
+   "date": "2024-10-18",
+   "src": "https://technews.tw/2024/10/18/cowos-equipment-factory/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3131",
+   "camp": "undisclosed",
+   "customer": "未具名(公司稱封測代工客戶)",
+   "grade": "A",
+   "what": "弘塑 2026-05 櫃買法說:訂單遠超預期,2027 年已有不少客戶訂單要在東南亞交貨;全場沒點名客戶。",
+   "date": "2026-05-27",
+   "src": "https://www.ctee.com.tw/news/20260527700608-430201",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3583",
+   "camp": "tsmc",
+   "customer": "台積電(報導稱晶圓代工龍頭嘉義廠)",
+   "grade": "C",
+   "what": "經濟日報 2026-03-12 引供應鏈消息:晶圓代工龍頭嘉義先進封裝廠第一期將大舉採用辛耘的單晶圓清洗、蝕刻設備。但那一期是做蘋果專用的封裝,不是人工智慧伺服器。",
+   "date": "2026-03-12",
+   "src": "https://udn.com/news/story/7240/9374619",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3583",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "C",
+   "what": "TechNews 2024-10-18 記者敘述:CoWoS 濕製程設備主要是弘塑、辛耘,辛耘「在 CoWoS 設備較同業享有較多訂單」。",
+   "date": "2024-10-18",
+   "src": "https://technews.tw/2024/10/18/cowos-equipment-factory/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6640",
+   "camp": "tsmc",
+   "customer": "未具名(投顧稱「晶圓代工大廠」)",
+   "grade": "B",
+   "what": "投顧法人:均華多面晶粒挑揀機已站穩晶圓代工大廠供應鏈,黏晶機配合多家封測大廠準備放量(工商時報 2026-01-15)。",
+   "date": "2026-01-15",
+   "src": "https://www.ctee.com.tw/news/20260115700548-430201",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2467",
+   "camp": "tsmc",
+   "customer": "台積電",
+   "grade": "A",
+   "what": "志聖 2023 年底獲台積電優良供應商獎,報導稱是十年來首家獲獎的本土設備商(數位時代 2024-08-30;這是客戶端的公開表揚)。",
+   "date": "2023-12",
+   "src": "https://www.bnext.com.tw/article/80350/g2c-alliance-pre-semicon-2024",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "7734",
+   "camp": "undisclosed",
+   "customer": "未具名(記憶體廠、晶圓代工、封測廠)",
+   "grade": "A",
+   "what": "印能 2026-12 櫃買業績發表會:第三代設備來自記憶體廠與晶圓代工客戶的需求看到 2028 年;封測廠要求 2027 年第 2 季前交完原訂全年設備。",
+   "date": "2026-12-02",
+   "src": "https://technews.tw/2026/12/02/ableprint-technology-advanced-packaging/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "7734",
+   "camp": "memory",
+   "customer": "SK 海力士等高頻寬記憶體廠",
+   "grade": "A",
+   "what": "富果整理印能 2026-03 法說:把 SK 海力士等高頻寬記憶體廠列為清除助焊劑殘留設備的潛在機會,沒有確認是正式客戶。",
+   "date": "2026-03-11",
+   "src": "https://blog.fugle.tw/post/earnings-call-7734-2026-03-11",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "7751",
+   "camp": "undisclosed",
+   "customer": "未具名(十大封測廠中的七家)",
+   "grade": "A",
+   "what": "竑騰總經理徐嘉新:「全球十大封測廠,有七家都是我們的客戶。」",
+   "date": "2025-08-27",
+   "src": "https://www.bnext.com.tw/article/84307/Hungten-AI-Heat-Dissipation",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "7751",
+   "camp": "brand",
+   "customer": "日月光投控(含矽品)、台積電、力成、江蘇長電",
+   "grade": "C",
+   "what": "數位時代 2025-08-27 記者敘述:這幾家都採購竑騰設備,矽品台中廠、日月光高雄廠在用,並與日月光合作開發點膠植片一體機。",
+   "date": "2025-08-27",
+   "src": "https://www.bnext.com.tw/article/84307/Hungten-AI-Heat-Dissipation",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "7751",
+   "camp": "nvidia",
+   "customer": "輝達(經封測協力廠)",
+   "grade": "C",
+   "what": "搜尋摘要:經濟日報報導稱公司證實主要服務對象是輝達的先進封裝協力廠;原頁打不開。另一篇萬寶週刊(已開頁)只寫「市場傳出」取得輝達新平台散熱製程設備訂單。",
+   "date": "2026-01-01",
+   "src": "https://money.udn.com/money/story/5607/9028310",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "8027",
+   "camp": "brand",
+   "customer": "美系處理器大廠(EMIB 產線,即英特爾的封裝技術)",
+   "grade": "C",
+   "what": "優分析 2026-11-25:鈦昇 2026 年 6 月起對美系處理器大廠 EMIB 產線出貨、交機延續到第 4 季;報導沒標示這句的來源。",
+   "date": "2026-11-25",
+   "src": "https://uanalyze.com.tw/articles/1863961217",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3037",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "A",
+   "what": "財報狗轉述:輝達 2026 年 10 月宣布與揖斐電、欣興合作載板(客戶端宣布,不是欣興自己說)。",
+   "date": "2026-10",
+   "src": "https://statementdog.com/news/18099",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3037",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "C",
+   "what": "萬寶週刊作者估欣興在輝達 Blackwell 載板市占 30–40%(作者推估)。",
+   "date": "2026-03-31",
+   "src": "https://money.udn.com/money/amp/story/5607/9412054",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3037",
+   "camp": "undisclosed",
+   "customer": "未具名(特製晶片客戶)",
+   "grade": "C",
+   "what": "經濟日報 2026-06-18:欣興是人工智慧特製晶片主要載板供應商、市占逾 70%,繪圖處理器載板市占與日本對手差距有限;文章沒註明出處。",
+   "date": "2026-06-18",
+   "src": "https://udn.com/news/story/7253/9574443",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3189",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "A",
+   "what": "輝達財務長克瑞斯 2026-11-18 第 3 季法說:新宣布與景碩、三星電機的載板合作(客戶端宣布)。",
+   "date": "2026-11-18",
+   "src": "https://statementdog.com/news/18099",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3189",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "A",
+   "what": "景碩第 2 季法說喊出目標是拿下 Vera 中央處理器載板 100% 的份額;TechNews 提醒這是目標,不是已確定的獨家訂單。",
+   "date": "2026-08-04",
+   "src": "https://finance.technews.tw/2026/08/04/vera-cpu/",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3189",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "B",
+   "what": "投顧法人估:景碩在輝達 Vera 中央處理器載板的份額 2027 年從上一代的 50% 提高到 80–100%,Rubin 繪圖處理器載板 15–20%。",
+   "date": "2026-09-16",
+   "src": "https://money.udn.com/money/amp/story/5607/9757810",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "8046",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "南電 2026-09-02 法人電話會議:與終端客戶沒簽長約,已調高報價;ABF 相關原料持續吃緊就還有漲價空間。沒點名客戶。",
+   "date": "2026-09-02",
+   "src": "https://money.udn.com/money/story/5607/9731359",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "4958",
+   "camp": "undisclosed",
+   "customer": "未具名(主要繪圖處理器及特製晶片客戶)",
+   "grade": "A",
+   "what": "臻鼎 2026-03-12 法說:ABF 載板營收超過 60% 來自人工智慧算力產品,技術做到 158×158 毫米、28 層。",
+   "date": "2026-03-12",
+   "src": "https://blog.fugle.tw/post/earnings-call-4958-2026-03-12",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "4958",
+   "camp": "undisclosed",
+   "customer": "未具名(國際大型客戶)",
+   "grade": "A",
+   "what": "臻鼎 2026-05-12:高雄 ABF 廠今年產能開出並將導入國際大型客戶;3 月法說說高雄產能正與多家歐美重要客戶洽談。",
+   "date": "2026-05-12",
+   "src": "https://udn.com/news/story/7253/9497754",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "7795",
+   "camp": "undisclosed",
+   "customer": "未具名(美國中央處理器大廠、台灣半導體龍頭、日本力森諾科)",
+   "grade": "A",
+   "what": "長廣精機 2026-08-11 法說:替美國中央處理器大廠做 EMIB 專用機、替台灣半導體龍頭做晶圓級 ABF 設備、參加力森諾科的材料聯盟;能見度依客戶預測看到 2030 年,但正式訂單沒簽到那麼遠。",
+   "date": "2026-08-11",
+   "src": "https://blog.fugle.tw/post/earnings-call-7795-2026-08-11",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "5340",
+   "camp": "brand",
+   "customer": "日東紡(母公司,材料廠不是品牌)",
+   "grade": "A",
+   "what": "建榮公司說明:主要配合母公司日東紡代工生產,原紗由日東紡統一採購、產品也由日東紡賣到客戶端(理財周刊 2026-11-04)。",
+   "date": "2026-11-04",
+   "src": "https://www.moneyweekly.com.tw/_Article?AID=259780",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "1303",
+   "camp": "brand",
+   "customer": "日東紡(材料廠不是品牌)",
+   "grade": "A",
+   "what": "南亞 2025-11-28 宣布與日東紡策略合作:預計到 2027 年,日東紡供應市場的特殊玻纖布有 20% 由南亞協助織造。",
+   "date": "2025-11-28",
+   "src": "https://udn.com/news/story/7241/9170268",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "1802",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "台玻林伯豐 2026-06-12 股東會後:已通過兩代低介電布與低熱膨脹布三款認證;沒說認證的是誰、也沒說低熱膨脹布是否已出貨。",
+   "date": "2026-06-12",
+   "src": "https://money.udn.com/money/story/5612/9562886",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "1802",
+   "camp": "tsmc",
+   "customer": "台積電",
+   "grade": "C",
+   "what": "搜尋摘要:一篇期貨評論寫台玻低熱膨脹布「已過台積電認證,量產有望提前」。沒開頁,也不是公司說的;日期是依文章編號推估。",
+   "date": "2025-12",
+   "src": "https://udn.com/news/story/7255/9202634",
+   "flag": "?",
+   "tent": true
+  },
+  {
+   "code": "1815",
+   "camp": "undisclosed",
+   "customer": "未具名",
+   "grade": "A",
+   "what": "富喬 2026-11-30 法說:用在晶片載板的低熱膨脹布已通過客戶認證、進入小量出貨。",
+   "date": "2026-11-30",
+   "src": "https://money.udn.com/money/amp/story/5607/9912724",
+   "flag": "✓",
+   "tent": false
+  }
+ ],
+ "bottlenecks": [
+  {
+   "title": "先進製程晶圓不夠",
+   "text": "魏哲家 2026-07-16:3 奈米以下供需缺口「相當大」,需求可能強到 2029 或 2030 年;蓋新廠要 2–3 年。2026 年資本支出上修到 600–640 億美元,未來三年會更高。",
+   "who": "台積電(台灣與亞利桑那擴產,亞利桑那累計投資 2,650 億美元)",
+   "stage_id": "foundry",
+   "grade": "A",
+   "date": "2026-07-16",
+   "src": "https://www.bnext.com.tw/article/91523/tsmc-2026q2",
+   "flag": "✓"
+  },
+  {
+   "title": "CoWoS 封裝產能",
+   "text": "魏哲家說先進封裝產能緊到限制客戶產品上市。法人估台積電 CoWoS 月產能 2026 年底 13–14 萬片、2027 年底 18–20 萬片。",
+   "who": "台積電擴產;日月光投控接後段並自己做整套(2027 年營收目標超過 10 億美元);艾克爾",
+   "stage_id": "cowos",
+   "grade": "B",
+   "date": "2026-06-12",
+   "src": "https://money.udn.com/money/amp/story/5607/9562151",
+   "flag": "✓"
+  },
+  {
+   "title": "封測廠房空間",
+   "text": "日月光投控 2026-10-29:瓶頸是廠房空間不是訂單,2027 年需求會遠高於交得出的產能;台灣 22 個建廠案同時進行,2026 年資本支出上修到 115 億美元,空間不夠時先給封裝、測試往後排。",
+   "who": "日月光投控",
+   "stage_id": "cowos",
+   "grade": "A",
+   "date": "2026-10-29",
+   "src": "https://blog.fugle.tw/post/earnings-call-3711-2026-10-29",
+   "flag": "✓"
+  },
+  {
+   "title": "封裝設備交期拉長",
+   "text": "部分設備交期從 6–9 個月拉長到 9–12 個月。弘塑稼動率 100–120%、缺人缺廠房;印能明年產能翻倍;萬潤說挑戰是產能跟不跟得上。",
+   "who": "弘塑(租廠、併購)、印能、萬潤(找海外代工夥伴)",
+   "stage_id": "cowos_eq",
+   "grade": "C",
+   "date": "2026-09-06",
+   "src": "https://www.setn.com/news/1902156",
+   "flag": "✓"
+  },
+  {
+   "title": "高頻寬記憶體供不應求",
+   "text": "2027 年位元出貨預估年增 50–60% 仍不及需求,原廠到 2027 年握有定價權;輝達 Vera Rubin 用的 HBM4 約三分之二給 SK 海力士,三星良率已到 80%。",
+   "who": "SK 海力士、三星、美光",
+   "stage_id": "memory",
+   "grade": "B",
+   "date": "2026-08-10",
+   "src": "https://www.trendforce.com/news/2026/08/10/news-samsungs-hbm4-yield-reportedly-hits-80-as-race-to-supply-vera-rubin-heats-up-sk-hynix-labor-talks-add-a-twist/",
+   "flag": "✓"
+  },
+  {
+   "title": "一般記憶體被排擠",
+   "text": "南亞科第 3 季平均售價季增約 60%,長約覆蓋 50–70%,客戶想把 3 個月合約拉長到 3 年、甚至用入股搶產能;明年產能增幅有限,新廠要到 2027 年底才有貢獻。華邦電說 2027 年比 2026 年更緊,高雄新廠 2029 年底才量產。",
+   "who": "南亞科(新廠)、華邦電(高雄廠擴建,731 億元)",
+   "stage_id": "memory",
+   "grade": "A",
+   "date": "2026-10-12",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5603835",
+   "flag": "✓"
+  },
+  {
+   "title": "矽晶圓明年更緊",
+   "text": "環球晶既有 12 吋產能滿載,8 吋、6 吋接近滿載,預期 2027 年全球矽晶圓比 2026 年更缺,正談新長約與漲價。",
+   "who": "環球晶(新產線拉產能中)",
+   "stage_id": "wafer",
+   "grade": "A",
+   "date": "2026-11-05",
+   "src": "https://statementdog.com/news/17997",
+   "flag": "✓"
+  },
+  {
+   "title": "高階測試產能",
+   "text": "京元電 2026 年資本支出兩度上修到 500 億元;鴻勁產能滿到 2026 年底、2027 年擴五成;穎崴探針月產能要從 900 萬支拉到 2,400 萬支;精測蓋三廠。",
+   "who": "京元電、鴻勁、穎崴、旺矽、精測",
+   "stage_id": "test",
+   "grade": "A",
+   "date": "2026-12-01",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓"
+  },
+  {
+   "title": "ABF 載板缺口擴大",
+   "text": "高盛估缺口 2026 年下半年 14%、2027 年 34%、2028 年 51%;另一法人估 2027 年 22%、2028 年 29%。原因是晶片變大、層數變多,Rubin 的載板面積需求比 Blackwell 多 71%。",
+   "who": "欣興(今年 ABF 產能增 40%)、景碩(2027 年增約 25%)、臻鼎(高雄、深圳二廠)、揖斐電",
+   "stage_id": "substrate",
+   "grade": "B",
+   "date": "2026-09-17",
+   "src": "https://money.udn.com/money/amp/story/5607/9761579",
+   "flag": "✓"
+  },
+  {
+   "title": "低熱膨脹玻纖布",
+   "text": "日東紡滿載、客戶要求增產;福島新廠 2027 年 7 月才出貨,2029 年度產能目標是 2025 年度的 3.6 倍。台玻林伯豐說日東紡最快 2027 年下半年才有新產能。",
+   "who": "日東紡(加碼到約 200 億日圓,擴台灣與福島);南亞代織;台玻、富喬搶認證",
+   "stage_id": "sub_mat",
+   "grade": "A",
+   "date": "2026-11-05",
+   "src": "https://finance.technews.tw/2026/11/06/fiberglass-cloth-boom-nitto-boseki-raises-forecast-boosts-t-glass-expansion/",
+   "flag": "✓"
+  },
+  {
+   "title": "真空壓膜機排隊",
+   "text": "高盛說 ABF 真空壓膜機交期已排到 2031 年。長廣精機日本廠月產能 18 台,2027 年中拉到 28 台;豐田新廠(年產 350 台)2029 年中完工、2030 年初投產;2026-07-01 起全線漲價約 20%。",
+   "who": "長廣精機",
+   "stage_id": "sub_mat",
+   "grade": "A",
+   "date": "2026-08-11",
+   "src": "https://blog.fugle.tw/post/earnings-call-7795-2026-08-11",
+   "flag": "✓"
+  }
+ ],
+ "bom": [
+  {
+   "item": "整座機櫃售價",
+   "text": "摩根士丹利估:輝達 Vera Rubin(72 顆繪圖處理器的機櫃)售價約 780 萬美元,上一代 GB300 約 400 萬美元(TechNews 轉載 MoneyDJ,2026-05-22)。",
+   "grade": "B",
+   "src": "https://finance.technews.tw/2026/05/22/nvidias-memory-costs-soar-485-percent/",
+   "flag": "✓"
+  },
+  {
+   "item": "記憶體",
+   "text": "摩根士丹利估:Vera Rubin 一櫃的記憶體成本約 200 萬美元、約占 25%,比上一代暴增 435%;其中低功耗記憶體 54TB 約 40.8–54 萬美元,儲存型快閃記憶體約 100 萬美元或更多。",
+   "grade": "B",
+   "src": "https://finance.technews.tw/2026/05/22/nvidias-memory-costs-soar-485-percent/",
+   "flag": "✓"
+  },
+  {
+   "item": "運算晶片單價",
+   "text": "摩根士丹利假設:每顆 Rubin 繪圖處理器批發價 5.5 萬美元、每顆 Vera 中央處理器 5,000 美元(一櫃 72 顆繪圖處理器,單純相乘約 396 萬美元)。",
+   "grade": "B",
+   "src": "https://finance.technews.tw/2026/05/22/nvidias-memory-costs-soar-485-percent/",
+   "flag": "✓"
+  },
+  {
+   "item": "繪圖處理器占比",
+   "text": "搜尋摘要轉述摩根士丹利:繪圖處理器金額從 GB300 的約 252 萬美元增到約 396 萬美元,但占整櫃成本從 65% 降到 51%。原頁打不開,只看到摘要。",
+   "grade": "B",
+   "src": "https://wantrich.chinatimes.com/news/20260522900478-420101",
+   "flag": "?"
+  },
+  {
+   "item": "ABF 載板",
+   "text": "搜尋摘要轉述摩根士丹利:Vera Rubin 一櫃的 ABF 載板價值比上一代多約 82%;沒查到絕對金額。另一法人說 Rubin 載板面積需求比 Blackwell 多 71%(經濟日報 2026-07-25,已開頁)。",
+   "grade": "B",
+   "src": "https://udn.com/news/story/7251/9650547",
+   "flag": "?"
+  },
+  {
+   "item": "高頻寬記憶體單價",
+   "text": "韓國媒體報導(TrendForce 2026-01-28 轉述):12 層 HBM4 單價預期超過 600 美元。",
+   "grade": "C",
+   "src": "https://www.trendforce.com/news/2026/01/28/news-sk-hynix-reportedly-to-supply-about-two-thirds-of-nvidia-hbm4-samsung-targets-early-delivery/",
+   "flag": "✓"
+  }
+ ],
+ "claims": [
+  {
+   "code": "2330",
+   "say": "魏哲家:人工智慧需求比先前預估「更強、更強、再更強」,先進封裝產能非常緊;2026 年資本支出上修到 600–640 億美元。(沒查到 10 月法說內容)",
+   "date": "2026-07-16",
+   "src": "https://www.bnext.com.tw/article/91523/tsmc-2026q2",
+   "flag": "✓"
+  },
+  {
+   "code": "6488",
+   "say": "徐秀蘭:半導體進入新一波超級循環,2027 年矽晶圓比 2026 年更缺,正與客戶談新長約與漲價;美光將認購 5 億美元可轉債。(日期為報導日)",
+   "date": "2026-11-05",
+   "src": "https://statementdog.com/news/17997",
+   "flag": "✓"
+  },
+  {
+   "code": "3680",
+   "say": "邱銘乾:2026–2028 年先進封裝相關營收占比逐步提升,可望維持雙位數成長,方形圓形規格都配合。",
+   "date": "2026-08-31",
+   "src": "https://uanalyze.com.tw/articles/2683754321",
+   "flag": "✓"
+  },
+  {
+   "code": "1560",
+   "say": "2 奈米鑽石碟營收季增 36.7%、先進封裝用鑽石碟季增 26.3%;再生晶圓 6 月底拚月產 40 萬片,新增產能全給先進製程客戶。",
+   "date": "2026-03-10",
+   "src": "https://blog.fugle.tw/post/earnings-call-1560-2026-03-10",
+   "flag": "✓"
+  },
+  {
+   "code": "2449",
+   "say": "與輝達簽預付款協議可深化長期合作並擴充美國測試產能;金額不公開。(日期為報導日)",
+   "date": "2026-10-14",
+   "src": "https://finance.technews.tw/2026/10/14/king-yuan-electric-and-nvidia-agree-to-prepayment-to-expand-us-production-capacity/",
+   "flag": "✓"
+  },
+  {
+   "code": "6223",
+   "say": "三條探針卡產品線全滿並擴產,2027 年下半年自有電路板產能投產,看好 2027 年營收續有雙位數成長。(日期為報導日)",
+   "date": "2026-12-01",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓"
+  },
+  {
+   "code": "6510",
+   "say": "黃水可:第 3 季高效能運算占整體營收 65.9%;與日本夥伴開發的特殊材料製程設備 2026 年 12 月底到 2027 年 1 月量產,用在大晶片高溫高電流測試。(日期為報導日)",
+   "date": "2026-12-01",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓"
+  },
+  {
+   "code": "6515",
+   "say": "王嘉煌:2027 年需求確定優於 2026 年;新廠 2027 年第 1 季完工,探針月產能擴到至少 2,400 萬支。(日期為報導日)",
+   "date": "2026-12-01",
+   "src": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "flag": "✓"
+  },
+  {
+   "code": "7769",
+   "say": "前三季營收 407.13 億元、毛利率 56.46%;2027 年產值目標擴充 50%,部分客戶把 20–30% 訂單分給新機型。",
+   "date": "2026-10-28",
+   "src": "https://blog.fugle.tw/post/earnings-call-7769-2026-10-28",
+   "flag": "✓"
+  },
+  {
+   "code": "6683",
+   "say": "劉安炫:TPU 專案下半年開始有小量營收、明年放量。(日期為報導日)",
+   "date": "2026-06-28",
+   "src": "https://money.udn.com/money/amp/story/5607/9593760",
+   "flag": "✓"
+  },
+  {
+   "code": "6239",
+   "say": "採矽穿孔的記憶體驗證順利、量產計畫不變;面板級扇出封裝朝 2027 年量產推進;今年已公告資本支出超過 250 億元。",
+   "date": "2026-10-27",
+   "src": "https://www.stockfeel.com.tw/%E5%8A%9B%E6%88%90-6239-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+   "flag": "✓"
+  },
+  {
+   "code": "2408",
+   "say": "李培瑛:人工智慧基礎設施占營收超過 20%;第 4 季價格續漲、毛利率可望優於第 3 季;有客戶想入股確保產能,還在協商。",
+   "date": "2026-10-12",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5603835",
+   "flag": "✓"
+  },
+  {
+   "code": "2344",
+   "say": "陳沛銘:CUBE 與矽電容 2027 年下半年起陸續有明顯量產貢獻;2027、2028 年市況「絕對沒有問題」。",
+   "date": "2026-11-03",
+   "src": "https://finance.technews.tw/2026/11/04/winbond-electronics-is-positioning-itself-to-capitalize-on-the-ai-%e2%80%8b%e2%80%8bcomputing-power-wave/",
+   "flag": "✓"
+  },
+  {
+   "code": "3711",
+   "say": "2026 年先進封裝測試營收目標上修到超過 40 億美元,2027 年翻倍;資本支出上修到 115 億美元;瓶頸是廠房空間。",
+   "date": "2026-10-29",
+   "src": "https://blog.fugle.tw/post/earnings-call-3711-2026-10-29",
+   "flag": "✓"
+  },
+  {
+   "code": "6187",
+   "say": "發言人:訂單看到 2027 年第 2 季,「人工智慧持續的好,我們就跟著往上」,挑戰在產能;上半年營收 37.66 億元。",
+   "date": "2026-08-27",
+   "src": "https://blog.fugle.tw/post/earnings-call-6187-2026-08-27",
+   "flag": "✓"
+  },
+  {
+   "code": "3131",
+   "say": "執行長張鴻泰:訂單需求遠超預期,既有產能與空間不夠,要靠租廠與併購補;稼動率 100–120%。",
+   "date": "2026-05-27",
+   "src": "https://www.ctee.com.tw/news/20260527700608-430201",
+   "flag": "✓"
+  },
+  {
+   "code": "3131",
+   "say": "搜尋摘要:11 月底櫃買法說預期 2027 年設備需求年增逾五成、2028 年續增。原頁打不開。",
+   "date": "2026-11-30",
+   "src": "https://wantrich.chinatimes.com/news/20261130900314-420101",
+   "flag": "?"
+  },
+  {
+   "code": "6640",
+   "say": "公司先前法說預期營運持續受惠先進封裝擴產,對全年維持正向看法(工商時報轉述,無具名主管)。",
+   "date": "2026-01-15",
+   "src": "https://www.ctee.com.tw/news/20260115700548-430201",
+   "flag": "✓"
+  },
+  {
+   "code": "2467",
+   "say": "獲利改善來自高附加價值產品比重提高與先進封裝需求成長;1–4 月營收 31.53 億元、年增 76.55%。",
+   "date": "2026-05-08",
+   "src": "https://money.udn.com/money/story/5607/9490739",
+   "flag": "✓"
+  },
+  {
+   "code": "7734",
+   "say": "除泡烤箱市占約 95%;第三代設備需求看到 2028 年;明年產能擴到今年兩倍;前三季每股盈餘 47.46 元。",
+   "date": "2026-12-02",
+   "src": "https://technews.tw/2026/12/02/ableprint-technology-advanced-packaging/",
+   "flag": "✓"
+  },
+  {
+   "code": "7751",
+   "say": "總經理徐嘉新:全球十大封測廠有七家是客戶。(沒查到 2026 年的公司法說說法)",
+   "date": "2025-08-27",
+   "src": "https://www.bnext.com.tw/article/84307/Hungten-AI-Heat-Dissipation",
+   "flag": "✓"
+  },
+  {
+   "code": "8027",
+   "say": "公司最新說法:玻璃基板鑽孔 2026 年小量、2027 年第 2 季才大量(比 2024 年講的時程晚了一年多);董事會 11-24 再決議買回庫藏股。",
+   "date": "2026-11-24",
+   "src": "https://uanalyze.com.tw/articles/1863961217",
+   "flag": "✓"
+  },
+  {
+   "code": "3037",
+   "say": "2025 年第 4 季法說:ABF 稼動率約 90%,載板人工智慧占比 2026 年目標 60%,低熱膨脹玻纖布仍是關鍵瓶頸;資本支出約 340 億元。(7 月還有一場法說,沒開到內容)",
+   "date": "2026-02-25",
+   "src": "https://www.stockfeel.com.tw/欣興-2025q4-法說會-重點/",
+   "flag": "✓"
+  },
+  {
+   "code": "8046",
+   "say": "法人電話會議:ABF 原料持續吃緊就還有漲價空間;BT 載板第 4 季起無意再漲。",
+   "date": "2026-09-02",
+   "src": "https://money.udn.com/money/story/5607/9731359",
+   "flag": "✓"
+  },
+  {
+   "code": "3189",
+   "say": "第 2 季法說:目標拿下輝達 Vera 中央處理器載板 100% 份額。(日期為報導日)",
+   "date": "2026-08-04",
+   "src": "https://finance.technews.tw/2026/08/04/vera-cpu/",
+   "flag": "✓"
+  },
+  {
+   "code": "3189",
+   "say": "財報狗相關新聞標題:「景碩:ABF 載板利用率 95% 已滿載,玻璃基板估 2029 年量產」。只看到標題,沒開內文。",
+   "date": "2026-11-24",
+   "src": "https://statementdog.com/news/18099",
+   "flag": "?"
+  },
+  {
+   "code": "4958",
+   "say": "深圳 ABF 一廠第 1 季轉盈、高雄廠今年開出;載板營收全年目標成長 70% 以上;禮鼎規劃到香港上市。",
+   "date": "2026-05-12",
+   "src": "https://udn.com/news/story/7253/9497754",
+   "flag": "✓"
+  },
+  {
+   "code": "7795",
+   "say": "7 月 1 日起全產品線漲價約 20%;日本廠 2027 年中月產能 28 台;玻璃基板壓膜技術已成熟,但大規模應用估要到 2030 年。",
+   "date": "2026-08-11",
+   "src": "https://blog.fugle.tw/post/earnings-call-7795-2026-08-11",
+   "flag": "✓"
+  },
+  {
+   "code": "5340",
+   "say": "今年產量與去年差不多,重點是設備更新、拉高特殊玻纖布比重;NE、NER 等級預計 2027 年度量產。(日期為報導日)",
+   "date": "2026-11-04",
+   "src": "https://www.moneyweekly.com.tw/_Article?AID=259780",
+   "flag": "✓"
+  },
+  {
+   "code": "1303",
+   "say": "宣布與日東紡策略合作,2027 年日東紡特殊玻纖布兩成由南亞協助織造。(沒查到 2026 年的更新說法)",
+   "date": "2025-11-28",
+   "src": "https://udn.com/news/story/7241/9170268",
+   "flag": "✓"
+  },
+  {
+   "code": "1802",
+   "say": "林伯豐:再投 20 億元擴第三期、2027 年完工;日東紡最快 2027 年下半年才有新產能。",
+   "date": "2026-06-12",
+   "src": "https://money.udn.com/money/story/5612/9562886",
+   "flag": "✓"
+  },
+  {
+   "code": "1815",
+   "say": "低熱膨脹布已通過客戶認證、小量出貨;明年兩類高階布合計營收占比可望過六成;泰國一期新廠明年第 3 季量產。",
+   "date": "2026-11-30",
+   "src": "https://money.udn.com/money/amp/story/5607/9912724",
+   "flag": "✓"
+  }
+ ],
+ "excluded": [],
+ "sources": [
+  {
+   "title": "台積電法說懶人包:資本支出狂飆640億美元、加碼千億投美(數位時代)",
+   "url": "https://www.bnext.com.tw/article/91523/tsmc-2026q2",
+   "date": "2026-07-16"
+  },
+  {
+   "title": "台積電法說會/首度上修全年美元展望(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9445832",
+   "date": "2026-04-16"
+  },
+  {
+   "title": "黃仁勳:Vera Rubin 量產,台灣供應鏈下半年會很忙碌(TechNews)",
+   "url": "https://technews.tw/2026/05/23/jensen-huang-vera-rubin-mass-production-taiwan-supply-chain-h2-busy/",
+   "date": "2026-05-23"
+  },
+  {
+   "title": "輝達占台積電 CoWoS 產能比例將被 ASIC 削弱(TechNews)",
+   "url": "https://finance.technews.tw/2026/11/27/nvidias-share-of-tsmcs-cowos-capacity-is-set-to-decrease/",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "輝達 Rubin 首季貢獻近 200 億美元 加碼載板合作、景碩漲逾 6%(財報狗)",
+   "url": "https://statementdog.com/news/18099",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "大摩:輝達記憶體成本飆 435% Vera Rubin 恐天價(TechNews/MoneyDJ)",
+   "url": "https://finance.technews.tw/2026/05/22/nvidias-memory-costs-soar-485-percent/",
+   "date": "2026-05-22"
+  },
+  {
+   "title": "環球晶看好半導體超級循環 2027 年矽晶圓供需更吃緊(財報狗)",
+   "url": "https://statementdog.com/news/17997",
+   "date": "2026-11-05"
+  },
+  {
+   "title": "環球晶:客戶庫存健康 矽晶圓產能滿載(中央社)",
+   "url": "https://www.cna.com.tw/news/afe/202608040296.aspx",
+   "date": "2026-08-04"
+  },
+  {
+   "title": "家登今年營收估增逾1成(優分析轉載鉅亨網)",
+   "url": "https://uanalyze.com.tw/articles/2427748905",
+   "date": "2026-03-12"
+  },
+  {
+   "title": "〈SEMICON〉家登先進封裝載具增長雙位數 方圓規格通吃(優分析)",
+   "url": "https://uanalyze.com.tw/articles/2683754321",
+   "date": "2026-08-31"
+  },
+  {
+   "title": "中砂 2026-03-10 法說會整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-1560-2026-03-10",
+   "date": "2026-03-10"
+  },
+  {
+   "title": "通吃台系、美系客戶訂單 法人調高這檔台積電供應鏈目標價33%(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9276528",
+   "date": "2026-01-20"
+  },
+  {
+   "title": "台積電2奈米量產爬坡 法人按讚三檔供應鏈(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9467963",
+   "date": "2026-04-27"
+  },
+  {
+   "title": "京元電擴資本支出至500億元創新高 AI測試需求強(中央社)",
+   "url": "https://www.cna.com.tw/news/afe/202604100185.aspx",
+   "date": "2026-04-10"
+  },
+  {
+   "title": "深化 AI 晶片布局,京元電與輝達協議預付款擴建美國產能(TechNews)",
+   "url": "https://finance.technews.tw/2026/10/14/king-yuan-electric-and-nvidia-agree-to-prepayment-to-expand-us-production-capacity/",
+   "date": "2026-10-14"
+  },
+  {
+   "title": "探針卡三雄創高並積極擴產(TechNews)",
+   "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "AI 高階晶片測試需求強勁 法人點名四檔測試介面廠(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9593760",
+   "date": "2026-06-28"
+  },
+  {
+   "title": "鴻勁 2026Q3 法說會整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-7769-2026-10-28",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "鴻勁法說會|AI與HPC測試需求暴增(優分析)",
+   "url": "https://uanalyze.com.tw/articles/2845252551",
+   "date": "2026-07-31"
+  },
+  {
+   "title": "鴻勁精密登興櫃!扮CoWoS後段測試要角(數位時代)",
+   "url": "https://www.bnext.com.tw/article/81080/hpi-investor-conference",
+   "date": "2024-10-29"
+  },
+  {
+   "title": "力成 2026Q3 法說會重點(股感)",
+   "url": "https://www.stockfeel.com.tw/%E5%8A%9B%E6%88%90-6239-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "力成第二季營收創三年新高,攜手 AMD、博通(TechNews)",
+   "url": "https://technews.tw/2026/07/28/powertechs-second-quarter-revenue-hit-a-three-year-high/",
+   "date": "2026-07-28"
+  },
+  {
+   "title": "力成:明年資本支出看 400 億元,專注 FOPLP 擴產暫緩開發 HBM(TechNews/中央社)",
+   "url": "https://finance.technews.tw/2025/10/28/pti-foplp-hbm/",
+   "date": "2025-10-28"
+  },
+  {
+   "title": "DRAM 缺貨潮延續!南亞科看好 Q4 毛利率再迎高峰,ASIC 專案已少量出貨(TechNews)",
+   "url": "https://technews.tw/2026/10/12/nanya-technology-2026-q3-financial-report-2/",
+   "date": "2026-10-12"
+  },
+  {
+   "title": "南亞科:Q4毛利率還會再成長 策略夥伴洽談入股搶產能(自由財經)",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5603835",
+   "date": "2026-10-12"
+  },
+  {
+   "title": "華邦電股價跌停迎法說…總座:未來兩年市況絕沒問題(今周刊)",
+   "url": "https://www.businesstoday.com.tw/article/category/183015/post/202611030039/",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "華邦電布局 AI 算力浪潮,矽電容與 CUBE 雙引擎 2027 年迎量產收割期(TechNews)",
+   "url": "https://finance.technews.tw/2026/11/04/winbond-electronics-is-positioning-itself-to-capitalize-on-the-ai-%e2%80%8b%e2%80%8bcomputing-power-wave/",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "華邦電:記憶體2027年更吃緊 啟動高雄廠擴建計畫(中央社)",
+   "url": "https://www.cna.com.tw/news/afe/202608060211.aspx",
+   "date": "2026-08-06"
+  },
+  {
+   "title": "SK hynix Reportedly to Supply About Two-Thirds of NVIDIA HBM4(TrendForce)",
+   "url": "https://www.trendforce.com/news/2026/01/28/news-sk-hynix-reportedly-to-supply-about-two-thirds-of-nvidia-hbm4-samsung-targets-early-delivery/",
+   "date": "2026-01-28"
+  },
+  {
+   "title": "Samsung's HBM4 Yield Reportedly Hits 80%(TrendForce)",
+   "url": "https://www.trendforce.com/news/2026/08/10/news-samsungs-hbm4-yield-reportedly-hits-80-as-race-to-supply-vera-rubin-heats-up-sk-hynix-labor-talks-add-a-twist/",
+   "date": "2026-08-10"
+  },
+  {
+   "title": "HBM4 驗證將於 2Q26 完成,三大原廠供應 NVIDIA 格局有望成形(TechNews)",
+   "url": "https://finance.technews.tw/2026/02/13/hbm4-2q26-nvidia/",
+   "date": "2026-02-13"
+  },
+  {
+   "title": "日月光投控 2026-10-29 法說會整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3711-2026-10-29",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "CoWoS產能缺口持續擴大 弘塑拉貨動能逐季走強(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9562151",
+   "date": "2026-06-12"
+  },
+  {
+   "title": "先進封裝需求超預期 弘塑加速擴產、營運續拚高(工商時報)",
+   "url": "https://www.ctee.com.tw/news/20260527700608-430201",
+   "date": "2026-05-27"
+  },
+  {
+   "title": "萬潤 2026-08 法說會整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-6187-2026-08-27",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "萬潤訂單看到2027年第二季,成長關鍵從需求轉向產能(優分析)",
+   "url": "https://uanalyze.com.tw/articles/8639154225",
+   "date": "2026-08-28"
+  },
+  {
+   "title": "拆解台積電先進封裝鏈!「合約負債」藏玄機 萬潤、弘塑、辛耘(理財周刊)",
+   "url": "https://www.moneyweekly.com.tw/_Article?AID=243680",
+   "date": "2026-08-19"
+  },
+  {
+   "title": "日月光投控積極擴產 鈦昇、萬潤、辛耘跟著旺(經濟日報)",
+   "url": "https://udn.com/news/story/7240/9374619",
+   "date": "2026-03-12"
+  },
+  {
+   "title": "CoWoS 產能連兩年倍增還不夠!設備廠好光景直達 2026 年(TechNews)",
+   "url": "https://technews.tw/2024/10/18/cowos-equipment-factory/",
+   "date": "2024-10-18"
+  },
+  {
+   "title": "均華上季每股賺3.35元 去年獲利寫次高(工商時報)",
+   "url": "https://www.ctee.com.tw/news/20260115700548-430201",
+   "date": "2026-01-15"
+  },
+  {
+   "title": "FOPLP、CoWoS扮演要角!G2C聯盟是什麼來頭?(數位時代)",
+   "url": "https://www.bnext.com.tw/article/80350/g2c-alliance-pre-semicon-2024",
+   "date": "2024-08-30"
+  },
+  {
+   "title": "志聖營收/4月年成長逾86% 先進封裝 PCB 高階設備需求旺(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9490739",
+   "date": "2026-05-08"
+  },
+  {
+   "title": "志聖 2025 年業績再創新猷 先進封裝設備成長動能延續至 2026 年(財報狗)",
+   "url": "https://statementdog.com/news/15560",
+   "date": "2026-01-14"
+  },
+  {
+   "title": "先進封裝商機無限大 台廠10檔必收(三立新聞網)",
+   "url": "https://www.setn.com/news/1902156",
+   "date": "2026-09-06"
+  },
+  {
+   "title": "今明年營運無淡季!印能科技拚明年產能翻倍,訂單能見度至 2028 年(TechNews)",
+   "url": "https://technews.tw/2026/12/02/ableprint-technology-advanced-packaging/",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "印能科技 2026-03 法說會整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-7734-2026-03-11",
+   "date": "2026-03-11"
+  },
+  {
+   "title": "花三年EPS從33元到106元,它解決先進封裝四核心痛點(經濟日報/萬寶週刊)",
+   "url": "https://money.udn.com/money/amp/story/5607/9419589",
+   "date": "2026-04-04"
+  },
+  {
+   "title": "鐵皮廠翻身!竑騰科技躍升「散熱片設備」龍頭(數位時代)",
+   "url": "https://www.bnext.com.tw/article/84307/Hungten-AI-Heat-Dissipation",
+   "date": "2025-08-27"
+  },
+  {
+   "title": "竑騰財報/首季營收、獲利同創新高 EPS 7元(經濟日報)",
+   "url": "https://udn.com/news/story/7254/9495483",
+   "date": "2026-05-11"
+  },
+  {
+   "title": "卡位AI晶片散熱流程,這檔設備中長線黑馬股(經濟日報/萬寶週刊)",
+   "url": "https://money.udn.com/money/amp/story/5607/9237678",
+   "date": "2026-01-01"
+  },
+  {
+   "title": "鈦昇連虧兩年後,TGV與EMIB訂單同時到齊!(優分析)",
+   "url": "https://uanalyze.com.tw/articles/1863961217",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "欣興 2025Q4 法說會重點(股感)",
+   "url": "https://www.stockfeel.com.tw/欣興-2025q4-法說會-重點/",
+   "date": "2026-02-25"
+  },
+  {
+   "title": "利多題材不斷 法人上修欣興獲利預估值及目標價(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9574443",
+   "date": "2026-06-18"
+  },
+  {
+   "title": "EPS從12元到20元,載板超級大循環的受惠股(經濟日報/萬寶週刊)",
+   "url": "https://money.udn.com/money/amp/story/5607/9412054",
+   "date": "2026-03-31"
+  },
+  {
+   "title": "南電喊 ABF 載板第4季有望續漲、為何股價竟殺跌停?(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9731359",
+   "date": "2026-09-03"
+  },
+  {
+   "title": "南電、景碩 高盛喊買(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9761579",
+   "date": "2026-09-17"
+  },
+  {
+   "title": "豪語奪 Vera 載板 100% 獨家訂單!高盛調高景碩目標價至 1,125 元(TechNews)",
+   "url": "https://finance.technews.tw/2026/08/04/vera-cpu/",
+   "date": "2026-08-04"
+  },
+  {
+   "title": "AI 動能強勁 法人調高景碩獲利預估值及目標價(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9757810",
+   "date": "2026-09-16"
+  },
+  {
+   "title": "熱門族群》ABF載板下半年再漲價 明年供應缺口擴大(自由財經)",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5516791",
+   "date": "2026-07-26"
+  },
+  {
+   "title": "ABF載板結構性供需失衡將擴大 法人調升三雄目標價(經濟日報)",
+   "url": "https://udn.com/news/story/7251/9650547",
+   "date": "2026-07-25"
+  },
+  {
+   "title": "臻鼎財報/首季每股獲利1.33元(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9497754",
+   "date": "2026-05-12"
+  },
+  {
+   "title": "臻鼎-KY 2026-03-12 法說會整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-4958-2026-03-12",
+   "date": "2026-03-12"
+  },
+  {
+   "title": "長廣精機 2026-08-11 法說會整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-7795-2026-08-11",
+   "date": "2026-08-11"
+  },
+  {
+   "title": "9月營收連7月年月雙增 法人看好建榮明年EPS年增率可達40%(理財周刊)",
+   "url": "https://www.moneyweekly.com.tw/_Article?AID=259780",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "南亞攜日企大廠日東紡 攻特殊玻纖布(經濟日報)",
+   "url": "https://udn.com/news/story/7241/9170268",
+   "date": "2025-11-29"
+  },
+  {
+   "title": "玻纖布熱潮,日東紡上修財測、加碼擴產 T-Glass(TechNews/MoneyDJ)",
+   "url": "https://finance.technews.tw/2026/11/06/fiberglass-cloth-boom-nitto-boseki-raises-forecast-boosts-t-glass-expansion/",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "高階玻纖布供不應求 台玻林伯豐:再砸20億元、第三期產能目標明年投產(經濟日報)",
+   "url": "https://money.udn.com/money/story/5612/9562886",
+   "date": "2026-06-12"
+  },
+  {
+   "title": "玻纖布四檔漲停 富喬估明年高階品占比逾六成(經濟日報)",
+   "url": "https://money.udn.com/money/amp/story/5607/9912724",
+   "date": "2026-12-01"
+  }
+ ]
+}

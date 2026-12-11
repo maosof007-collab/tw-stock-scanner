@@ -1,0 +1,1471 @@
+{
+ "stages": [
+  {
+   "id": "copper",
+   "stage": "機櫃內銅纜與電源線束",
+   "what": "機櫃裡面距離只有一兩公尺,晶片與交換器之間多半用銅線連;同一批廠商也做把大電流送到每一層的電源線束與匯流排(粗銅排)。訊號線分被動銅纜與主動式電纜(兩端加訊號處理晶片、可以拉得比較遠的銅纜)。",
+   "global": "Amphenol、TE、Molex(線纜與背板);Credo、Marvell(主動式電纜的晶片與成品);立訊;台灣有貿聯-KY,另有嘉基、佳必琪、宏致在開發或小量出貨",
+   "note": "分工是「機櫃內用銅、機櫃之間用光」。TrendForce:2027 年 GPU 機櫃內的高速連線仍以銅纜為主,到 2028 年機櫃內改用光的頻寬占比才升到近兩成。LightCounting(2024 年報告)估全球高速線材 2029 年達 67 億美元,是 2024 年的三倍以上。Credo 到 2026-10-31 為止的一季營收 5.4 億美元、年增約一倍,但單一客戶 xAI 就占約一半。貿聯前 9 月電力連接年增 97%、資料連接年增 49%,成長較快的是送電這一邊。",
+   "src": "https://www.bnext.com.tw/article/92981/aec-active-electrical-cable-concept-stocks",
+   "flag": "✓"
+  },
+  {
+   "id": "connector",
+   "stage": "連接器與晶片插槽",
+   "what": "把線、電路板、晶片接起來的接點:處理器插槽、高速訊號連接器、記憶體模組插槽。",
+   "global": "Amphenol、TE、Molex、Samtec;台灣有嘉澤(清單外補充)",
+   "note": "這一段由美系大廠主導。Amphenol 2026 年第 3 季銷售 102 億美元、年增 65%,訂單 122 億美元、訂單出貨比 1.19 倍(優分析引述其財報)。嘉澤第 3 季伺服器占營收 53.1%。機櫃裡連接器與銅纜值多少錢,查不到公開估計。",
+   "src": "https://uanalyze.com.tw/articles/4195059515",
+   "flag": "✓"
+  },
+  {
+   "id": "switch",
+   "stage": "交換器",
+   "what": "把機櫃裡與機櫃之間的伺服器連成一張網的設備,光模組與銅纜都插在這裡。雲端大廠多半自己設計、找代工廠做(白牌)。",
+   "global": "Celestica、NVIDIA、Arista、Cisco;台灣有智邦",
+   "note": "Dell'Oro:2026 年第 2 季,AI 運算網路(後端)交換器銷售首度超過一般資料中心網路(前端);乙太網路 AI 後端的排名是 Celestica、NVIDIA、Arista、Cisco。800G 是主流,1.6T 在第 2 季開始送樣、下半年放量;市場是「供給受限、不是需求受限」。2025 年第 3 季 Dell'Oro 點名智邦、Celestica、NVIDIA 市占增加最多。Dell'Oro 另估 2030 年 AI 後端交換器支出超過 1,000 億美元。",
+   "src": "https://www.lightwaveonline.com/home/article/55403498/ethernet-broadens-its-lead-in-ai-back-end-networks",
+   "flag": "✓"
+  },
+  {
+   "id": "opt_epi",
+   "stage": "光通訊:磊晶",
+   "what": "在基板上長出會發光的結構,是雷射與檢光晶片的原料片。(整段引自系統既有的光通訊樹,2026-11-16 版)",
+   "global": "IQE、聯亞、全新、IET;Lumentum、Coherent 有自己的磊晶",
+   "note": "三家台廠都說訂單滿、但出貨被磷化銦基板卡住。是台廠在光通訊樹上位置最前面的一段。",
+   "src": "https://www.cna.com.tw/news/afe/202608260210.aspx",
+   "flag": "✓"
+  },
+  {
+   "id": "opt_chip",
+   "stage": "光通訊:雷射與檢光晶片",
+   "what": "把磊晶片做成一顆顆雷射與檢光晶片。(引自光通訊樹)",
+   "global": "電吸收調變雷射(EML):Lumentum、Broadcom、三菱電機合計約 72%;連續波雷射(CW):Broadcom、住友、Coherent,加上聯亞與光環合計約 74% 產能(TrendForce 2026-06)",
+   "note": "EML 是最缺的零件(Lumentum 2026 年 5 月稱缺口大於三成、訂單排到 2027 年底),缺貨把客戶推向「CW 雷射加矽光」,台廠吃到的是這條替代路線。",
+   "src": "https://www.marketbeat.com/instant-alerts/lumentum-q3-earnings-call-highlights-2026-05-05/",
+   "flag": "✓"
+  },
+  {
+   "id": "opt_passive",
+   "stage": "光通訊:光被動元件與光纖連接",
+   "what": "把光導進、導出、分波、接線(光纖陣列、濾光片、高芯數光纜)。(引自光通訊樹)",
+   "global": "光纖陣列:天孚、Coherent、Corning、Senko;法拉第旋轉片:Granopt 等美日廠",
+   "note": "把光元件搬進晶片封裝(共同封裝光學)之後光纖數量暴增,這一段用量跟著放大。法拉第旋轉片 2025 年累計漲五成。光聖自己說瓶頸是缺料,不是產能。",
+   "src": "https://blog.fugle.tw/post/earnings-call-6442-2026-09-10",
+   "flag": "✓"
+  },
+  {
+   "id": "opt_module",
+   "stage": "光通訊:封裝、次模組與光收發模組",
+   "what": "把雷射、檢光、透鏡、電晶片組成可以插進交換器的模組。(引自光通訊樹)",
+   "global": "中際旭創、新易盛、Coherent(2025 年前三名);中國廠約占全球代工產能 56%",
+   "note": "台廠在這一段做代工與次模組,不是品牌。模組廠存貨在堆高,訊芯、眾達的存貨天數也比去年同期高。",
+   "src": "https://technews.tw/2026/08/05/china-56-global-optical-module-oem-market-supply-chain-decoupling-difficult-bans/",
+   "flag": "?"
+  },
+  {
+   "id": "asic",
+   "stage": "雲端大廠自研晶片的設計服務",
+   "what": "Google、亞馬遜、微軟、Meta 自己定規格的 AI 晶片與伺服器處理器,後段設計、向台積電投片、封裝測試交給設計服務公司代辦,按顆收錢。",
+   "global": "Broadcom(Counterpoint 估 2027 年市占約 60%)、Marvell(約 8%);台灣有聯發科、世芯-KY、創意、智原",
+   "note": "TrendForce:2026 年用自研晶片的 AI 伺服器占全部 AI 伺服器出貨 27.8%,2030 年近四成。Counterpoint:前十大業者的自研晶片伺服器出貨 2024 到 2027 年成長三倍;2024 年 Google 占 64%、亞馬遜 36%;聯發科取得以推論為主的 Google TPU v8x 設計案。DIGITIMES 估 2027 年自研晶片出貨 1,526 萬顆、年增約 111%,首度超過 GPU(只看到搜尋摘要)。對應關係(多為法人與媒體說法,公司都不點名):Google TPU→Broadcom 加聯發科;亞馬遜 Trainium→世芯-KY;Google 與微軟的伺服器處理器、微軟 Maia→創意。聯發科自己說 2026 年這塊營收目標 25 億美元;奇鋐預期 2027 年自研晶片帶來的散熱營收超過 GPU。",
+   "src": "https://udn.com/news/story/7240/9291278",
+   "flag": "✓"
+  },
+  {
+   "id": "coldplate",
+   "stage": "機櫃水冷:冷板、分歧管、均熱片",
+   "what": "冷板是貼在晶片上、裡面走冷卻液的金屬板;分歧管是把冷卻液分送到每一層的立管;均熱片是晶片封裝上蓋的金屬蓋(嚴格說屬於封裝段,因為和冷板直接相接所以放在這裡)。",
+   "global": "冷板:Cooler Master、奇鋐、BOYD、雙鴻(TrendForce 列的主要供應商);均熱片:健策",
+   "note": "TrendForce(2026-08):水冷在 AI 晶片的滲透率 2025 年約 33%、2026 年 53%、2027 年近 60%;Google 的 AI 伺服器水冷比例已超過 80%;2026 年輝達整櫃出貨估翻倍、2027 年 GPU 機櫃再增三成以上。奇鋐(2026-11-10):到 2027 年底 GPU 與自研晶片全面水冷,目前「供給還是遠遠不足這個需求」、價格未見壓力,2027 年水冷產能再擴 50% 以上。大摩估一座 GB300 機櫃的水冷零件約 5 萬美元(見 bom)。",
+   "src": "https://finance.ettoday.net/news/3220835",
+   "flag": "✓"
+  },
+  {
+   "id": "qd",
+   "stage": "機櫃水冷:快接頭",
+   "what": "水路上的免工具接頭,插拔伺服器時自動封住、不漏液。一座機櫃用上百顆,漏一顆就可能毀掉整層。",
+   "global": "CPC 等歐美廠為主(市占查不到可靠來源);台灣有富世達、嘉澤,奇鋐與雙鴻傳自製",
+   "note": "2024 到 2025 年一度傳吃緊,CPC 2025 年 5 月稱已把產能提高 8 倍。富世達說客戶通常認證 2 到 3 家供應商,「除了歐美廠商外就是我們」;2026 年第 3 季前後把月產能再提高 50%,更大口徑的新款 2027 年第 1 季底開始量產爬坡。嘉澤 2026 年 7 月才開始有營收(約 1%),稱產能滿載、一季內加倍。新進廠商多,2026 年下半年看起來已不是最缺的一環(這是我的判讀,沒有機構數字)。",
+   "src": "https://uanalyze.com.tw/articles/4120458319",
+   "flag": "✓"
+  },
+  {
+   "id": "rail",
+   "stage": "伺服器滑軌",
+   "what": "讓每一層伺服器像抽屜一樣拉出來維修的軌道。AI 機櫃一層重達數十公斤又接著水管,滑軌要承重、要對位,單價比一般伺服器高。",
+   "global": "川湖(法人估 AI 機櫃滑軌市占九成以上,只看到搜尋摘要);第二供應商:南俊國際、富世達",
+   "note": "川湖 2026 年第 2 季營收 108.3 億元、年增 156%。本土法人(2026-11):第 3 季稼動率由 7、8 月的八成降到 9 月的六成(客戶記憶體缺料、新創客戶一次性建置完成),卡的不是滑軌本身;休士頓廠 9 到 10 月已出貨給首批客戶,完整開出約增兩成產能。客戶在找第二供應商:南俊自己承認 GB 系列新品導入速度落後同業。一座機櫃滑軌值多少錢,查不到公開數字。",
+   "src": "https://uanalyze.com.tw/articles/4965058661",
+   "flag": "✓"
+  },
+  {
+   "id": "cdu",
+   "stage": "冷卻液分配裝置",
+   "what": "機櫃水路的幫浦加熱交換站(英文縮寫 CDU):把機櫃裡的熱水和機房冰水隔著熱交換器換熱,再把冷卻液打回去。有放在機櫃內、機櫃旁、整排機櫃共用(列間)三種,越大越貴。",
+   "global": "Vertiv(QYResearch 稱 2025 年銷售額市占約 30%,只看到摘要)、Schneider(Motivair)、Eaton(Boyd)、nVent、CoolIT;台灣有台達電、雙鴻、奇鋐、高力,仁寶子公司剛發表",
+   "note": "趨勢是從「液對氣」(熱排到機房空氣)轉向「液對液」(熱排到冰水),單台功率從數十瓩拉到百萬瓦級。台達電 2026 年第 3 季液冷業務約 250 億元、占營收 13%。雙鴻 2026 年出貨數百台、集中下半年,2027 年挑戰 2,000 台,並說高功率機種的瓶頸在測試。Vertiv 2026 年第 3 季銷售 43.1 億美元、年增 61%,訂單成長超過一倍(只看到摘要)。",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5622904",
+   "flag": "✓"
+  },
+  {
+   "id": "heat",
+   "stage": "機房排熱:熱交換器與冰水主機",
+   "what": "把整棟機房的熱排到室外:板式熱交換器(兩種液體隔著金屬板換熱)、冰水主機(做冰水的大型壓縮機)、冷卻水塔。水冷只是把熱從晶片搬到水裡,最後還是要靠這一段排出去。",
+   "global": "Trane、Carrier、Johnson Controls、Vertiv;台灣有東元(冰水主機)、高力(板式熱交換器)",
+   "note": "美系大廠訂單排得很長:Carrier 稱 2025 年第 4 季北美資料中心訂單年增 400%,2026 年資料中心營收約 15 億美元(2025 年約 10 億);Trane 在手訂單 121 億美元、年增 70%,Johnson Controls 在手訂單創新高(後兩項只看到搜尋摘要)。台廠在這一段多半還在卡位:東元 2026 年 10 月才宣布空調事業轉攻 AI 機房,高力的板式熱交換器法人稱 2026 年下半年才開始出貨給美系雲端業者。",
+   "src": "https://finance.yahoo.com/news/carrier-ceo-north-american-data-161502760.html",
+   "flag": "✓"
+  }
+ ],
+ "members": [
+  {
+   "code": "2345",
+   "name": "智邦",
+   "stage_id": "switch",
+   "role": "替雲端大廠代工資料中心交換器(800G 為主;1.6T 自 2026 年初開始出貨,已供應全液冷 1.6T 系統),另代工 AI 加速卡;2026 到 2027 年規劃投資逾 10 億美元擴產",
+   "status": "A",
+   "share": "交換器占 2026 年前三季營收 47.8%、年增 127%(優分析引用,未標明是否公司口徑)",
+   "src": "https://uanalyze.com.tw/articles/6354361933",
+   "flag": "✓"
+  },
+  {
+   "code": "3380",
+   "name": "明泰",
+   "stage_id": "switch",
+   "role": "交換器;800G 還在送樣階段(引自系統光通訊樹,不在這次清單上)",
+   "status": "B",
+   "share": "",
+   "src": "https://blog.fugle.tw/post/earnings-call-3380-2026-02-26",
+   "flag": "?"
+  },
+  {
+   "code": "3665",
+   "name": "貿聯-KY",
+   "stage_id": "copper",
+   "role": "機櫃電源線束、匯流排、電源鞭(機櫃電源引線)與高速傳輸線;800G 主動式電纜放量、1.6T 開發中(媒體整理);2026 年 9 月下旬併入 Interplex,多了機構件與匯流排產能",
+   "status": "A",
+   "share": "高效能運算占 2026 年第 3 季營收 46%(第 2 季 42%);大摩估其中送電約 65–70%、資料傳輸約 30–35%(約占總營收 15%)",
+   "src": "https://uanalyze.com.tw/articles/4195059515",
+   "flag": "✓"
+  },
+  {
+   "code": "3533",
+   "name": "嘉澤",
+   "stage_id": "connector",
+   "role": "(清單外補充)伺服器處理器插槽與高速連接器;微軟客製插槽預計 2027 年下半年開始貢獻",
+   "status": "A",
+   "share": "伺服器占 2026 年第 3 季營收 53.1%",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓"
+  },
+  {
+   "code": "3081",
+   "name": "聯亞",
+   "stage_id": "opt_epi",
+   "role": "磷化銦磊晶;矽光用連續波雷射磊晶片(引自光通訊樹)",
+   "status": "A",
+   "share": "矽光產品約占營收 75–80%",
+   "src": "https://www.cna.com.tw/news/afe/202608260210.aspx",
+   "flag": "✓"
+  },
+  {
+   "code": "2455",
+   "name": "全新",
+   "stage_id": "opt_epi",
+   "role": "磷化銦與砷化鎵磊晶;800G 接收端檢光元件磊晶(引自光通訊樹)",
+   "status": "A",
+   "share": "光電子占營收升到約四成",
+   "src": "https://technews.tw/?p=1596694",
+   "flag": "?"
+  },
+  {
+   "code": "3234",
+   "name": "光環",
+   "stage_id": "opt_chip",
+   "role": "幫客戶做連續波雷射後段代工(客戶供磊晶片),不是自有晶片為主(引自光通訊樹)",
+   "status": "A",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/8628457422",
+   "flag": "✓"
+  },
+  {
+   "code": "4979",
+   "name": "華星光",
+   "stage_id": "opt_chip",
+   "role": "雷射後段製程,另做 400G/800G 光模組,橫跨晶片與模組兩段(引自光通訊樹)",
+   "status": "A",
+   "share": "",
+   "src": "https://www.ctee.com.tw/news/20260723701022-430204",
+   "flag": "✓"
+  },
+  {
+   "code": "3105",
+   "name": "穩懋",
+   "stage_id": "opt_chip",
+   "role": "砷化鎵代工為主;磷化銦檢光元件代工階段性量產,雷射大量貢獻要到 2028 年(引自光通訊樹)",
+   "status": "B",
+   "share": "光通訊只占營收一成多",
+   "src": "https://www.stockfeel.com.tw/?p=278338",
+   "flag": "?"
+  },
+  {
+   "code": "3363",
+   "name": "上詮",
+   "stage_id": "opt_passive",
+   "role": "共同封裝光學用光纖陣列,台積電矽光平台供應鏈(媒體說法);2026 上半年營業虧損 2.48 億(引自光通訊樹)",
+   "status": "B",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/8277656872",
+   "flag": "✓"
+  },
+  {
+   "code": "3163",
+   "name": "波若威",
+   "stage_id": "opt_passive",
+   "role": "光纖連接與被動元件(多芯連接器、光纖重排盒、光纖陣列)、濾光片本業;共同封裝光學產品 2026 年第 4 季千級出貨(引自光通訊樹)",
+   "status": "A",
+   "share": "",
+   "src": "https://money.udn.com/money/story/5607/9465556",
+   "flag": "✓"
+  },
+  {
+   "code": "6442",
+   "name": "光聖",
+   "stage_id": "opt_passive",
+   "role": "光被動(配線架、高芯數光纜),客戶是美系資料中心(引自光通訊樹)",
+   "status": "A",
+   "share": "光被動約占營收八成",
+   "src": "https://blog.fugle.tw/post/earnings-call-6442-2026-09-10",
+   "flag": "✓"
+  },
+  {
+   "code": "3450",
+   "name": "聯鈞",
+   "stage_id": "opt_module",
+   "role": "雷射封裝、光學次模組;子公司做 400G/800G 模組與主動式光纜(引自光通訊樹)",
+   "status": "A",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/4828253648",
+   "flag": "✓"
+  },
+  {
+   "code": "6451",
+   "name": "訊芯-KY",
+   "stage_id": "opt_module",
+   "role": "高速光收發模組代工;共同封裝光學小量量產(引自光通訊樹)",
+   "status": "A",
+   "share": "光收發模組代工約占六成、系統級封裝約三成",
+   "src": "https://news.cnyes.com/news/id/6513256",
+   "flag": "?"
+  },
+  {
+   "code": "4977",
+   "name": "眾達-KY",
+   "stage_id": "opt_module",
+   "role": "光收發模組、共同封裝光學外置光源;Broadcom 夥伴是媒體說法,2026 年量產進度與擴產都查不到(引自光通訊樹)",
+   "status": "B",
+   "share": "",
+   "src": "",
+   "flag": "?"
+  },
+  {
+   "code": "4908",
+   "name": "前鼎",
+   "stage_id": "opt_module",
+   "role": "光收發模組;800G 部分量產(引自光通訊樹)",
+   "status": "A",
+   "share": "光收發模組占營收九成以上",
+   "src": "https://blog.fugle.tw/post/earnings-call-4908-2026-04-17",
+   "flag": "?"
+  },
+  {
+   "code": "2454",
+   "name": "聯發科",
+   "stage_id": "asic",
+   "role": "替雲端大廠做 AI 加速器的設計服務:第一顆已進入量產,2026 年營收目標三度上修到 25 億美元;已拿到第二家雲端客戶(非中國),2028 年才貢獻;第三代規劃 2029 年底量產。公司不點名客戶,研究機構指是 Google TPU",
+   "status": "A",
+   "share": "公司稱 2026 年第 4 季約占單季營收三成",
+   "src": "https://finance.technews.tw/2026/10/30/mediateks-asic-revenue-will-reach-2-5-billion-in-2026/",
+   "flag": "✓"
+  },
+  {
+   "code": "3661",
+   "name": "世芯-KY",
+   "stage_id": "asic",
+   "role": "AI 加速器設計服務:北美大客戶 3 奈米加速器 2026 年 5 月底開始出貨、第 3 季放量,下一代 2 奈米 2027 年加入。公司不點名,法人指是亞馬遜 Trainium 3 與 4",
+   "status": "A",
+   "share": "",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5539932",
+   "flag": "✓"
+  },
+  {
+   "code": "3443",
+   "name": "創意",
+   "stage_id": "asic",
+   "role": "設計服務(台積電轉投資):2026 年放量的主力是雲端大廠的伺服器處理器而不是 AI 加速器,法人指是 Google Axion 與微軟 Cobalt;微軟 Maia、Meta 加速器要到 2028 年下半年。2026 年第 3 季營收 187.5 億元、季增 34.9%",
+   "status": "A",
+   "share": "",
+   "src": "https://money.udn.com/money/story/5607/9846972",
+   "flag": "✓"
+  },
+  {
+   "code": "3035",
+   "name": "智原",
+   "stage_id": "asic",
+   "role": "設計服務(聯電系):2026-10-27 宣布接到美系雲端 AI 的 2 奈米大型專案(三星代工、數千萬美元),2027 年上半年才開始貢獻;高階封裝專案多數遞延到 2027 年。還在設計階段,不是已出貨",
+   "status": "B",
+   "share": "AI 相關約占營收 8%(媒體說法,只看到搜尋摘要)",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5620466",
+   "flag": "✓"
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
+   "stage_id": "coldplate",
+   "role": "水冷板(含自研晶片用的雙面水冷板)、分歧管、冷卻液分配裝置、機箱;2026 年下半年水冷模組月產能由 20 萬組拉到 100 萬組、分歧管由 1,000 套到 7,000 套;2027 年水冷產能再擴 50% 以上,預期自研晶片營收超過 GPU。快接頭自製只看到媒體報導",
+   "status": "A",
+   "share": "",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5636154",
+   "flag": "✓"
+  },
+  {
+   "code": "3324",
+   "name": "雙鴻",
+   "stage_id": "coldplate",
+   "role": "水冷板、分歧管;泰國廠為主要生產地。法人估 2026 年水冷板營收年增六到七成",
+   "status": "A",
+   "share": "法人估水冷占 2026 年營收約 61%、2027 年 70%",
+   "src": "https://money.udn.com/money/story/5739/9769265",
+   "flag": "✓"
+  },
+  {
+   "code": "3324",
+   "name": "雙鴻",
+   "stage_id": "cdu",
+   "role": "列間冷卻液分配裝置:1.6 百萬瓦機種已陸續出貨,往 2 到 5 百萬瓦推進;2026 年出貨數百台、集中下半年,2027 年挑戰 2,000 台",
+   "status": "A",
+   "share": "",
+   "src": "https://www.ctee.com.tw/news/20260602702024-430503",
+   "flag": "✓"
+  },
+  {
+   "code": "3653",
+   "name": "健策",
+   "stage_id": "coldplate",
+   "role": "主力是均熱片(晶片封裝上蓋,屬封裝段):散熱產品占前三季營收 76%,三片式新設計 2027 年量產。伺服器水冷板才起步:里昂稱 Rubin 用水冷板已通過輝達認證;公司的水冷模組前三季反而年減 1%(電動車拖累),說 2027 年 AI 水冷會明顯成長",
+   "status": "A",
+   "share": "散熱產品占 2026 年前三季營收 76%;里昂估水冷板 2026 年占 11%、2027 年 16%",
+   "src": "https://blog.fugle.tw/post/earnings-call-3653-2026-11-26",
+   "flag": "✓"
+  },
+  {
+   "code": "6805",
+   "name": "富世達",
+   "stage_id": "qd",
+   "role": "水冷快接頭(從手機摺疊軸承轉過來):已通過國際大廠相容性測試,月產能再提高 50%,更大口徑新款 2027 年第 1 季底量產爬坡",
+   "status": "A",
+   "share": "伺服器產品占 2026 年前三季營收 65.1%(去年同期 33.7%)",
+   "src": "https://uanalyze.com.tw/articles/4120458319",
+   "flag": "✓"
+  },
+  {
+   "code": "6805",
+   "name": "富世達",
+   "stage_id": "rail",
+   "role": "伺服器滑軌:亞馬遜 Trainium 3 機種滑軌 2026 年第 2 季量產出貨,其他雲端客戶專案還在驗證;滑軌月產能擴到 30 萬套",
+   "status": "A",
+   "share": "",
+   "src": "https://blog.fugle.tw/post/earnings-call-6805-2026-05-05",
+   "flag": "✓"
+  },
+  {
+   "code": "3533",
+   "name": "嘉澤",
+   "stage_id": "qd",
+   "role": "(清單外補充)水冷快接頭:2026 年 7 月開始有營收,產能滿載、一季內加倍;毛利率低於公司平均",
+   "status": "A",
+   "share": "快接頭占營收 7 月約 1%、8 月約 2%,年底估 3–5%,2027 年接近 10%",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓"
+  },
+  {
+   "code": "2059",
+   "name": "川湖",
+   "stage_id": "rail",
+   "role": "伺服器滑軌龍頭,AI 機櫃滑軌幾乎獨供;休士頓廠 2026 年 9 到 10 月開始出貨,台灣新廠提前動工。2026 年第 3 季稼動率一度由八成降到六成",
+   "status": "A",
+   "share": "",
+   "src": "https://uanalyze.com.tw/articles/4965058661",
+   "flag": "✓"
+  },
+  {
+   "code": "6584",
+   "name": "南俊國際",
+   "stage_id": "rail",
+   "role": "伺服器滑軌第二供應商:主力仍是一般伺服器;輝達 GB 系列滑軌已出貨但量小,Vera Rubin 滑軌 2026 年 8 月少量出貨,另一家雲端客戶的自研晶片氣冷機種 9 月量產。公司自承 GB 系列新品導入落後同業",
+   "status": "A",
+   "share": "2026 上半年純 GB 系列約占營收 5%;加計交換器等泛 AI 產品約 15–20%",
+   "src": "https://blog.fugle.tw/post/earnings-call-6584-2026-08-27",
+   "flag": "✓"
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "stage_id": "cdu",
+   "role": "液冷系統代工:從浸沒式起家,做冷卻液分配裝置與水箱整機的客製製造,法人稱另有分歧管與系統代工;2026 年前三季液冷營收年增一倍以上。另一半營收是燃料電池的高溫反應模組(屬供電段)",
+   "status": "A",
+   "share": "2026 年前三季燃料電池加液冷合計近八成,液冷略多於燃料電池(約四成)",
+   "src": "https://blog.fugle.tw/post/earnings-call-8996-2026-12-02",
+   "flag": "✓"
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "stage_id": "heat",
+   "role": "板式熱交換器:法人稱已切入美系雲端業者,用在列間冷卻液分配裝置裡,目標 2026 年下半年開始出貨;是否已出貨沒有查到公司說法",
+   "status": "B",
+   "share": "",
+   "src": "https://money.udn.com/money/story/5607/9580374",
+   "flag": "✓"
+  },
+  {
+   "code": "2308",
+   "name": "台達電",
+   "stage_id": "cdu",
+   "role": "(清單外補充)液冷系統:機櫃旁液對氣機種切入大型資料中心,3 百萬瓦冷卻液分配裝置 2026 年 3 月起出貨(後者只看到搜尋摘要);本業是機櫃電源",
+   "status": "A",
+   "share": "液冷占 2026 年第 3 季營收約 13%(約 250 億元);資料中心相關近五成",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5622904",
+   "flag": "✓"
+  },
+  {
+   "code": "2324",
+   "name": "仁寶",
+   "stage_id": "cdu",
+   "role": "本業是伺服器與筆電代工;子公司瑞宏新技 2026-07-07 發表整套冷卻液分配裝置(機櫃旁液對氣 50 瓩、機櫃內、列間液對液到數百萬瓦)。只有產品發表,出貨與客戶都查不到",
+   "status": "B",
+   "share": "",
+   "src": "https://udn.com/news/story/7240/9612789",
+   "flag": "✓"
+  },
+  {
+   "code": "1504",
+   "name": "東元",
+   "stage_id": "heat",
+   "role": "馬達與機電:冰水主機(千噸級、磁浮式)、變壓器、配電盤,加上資料中心機電統包。2026-10 宣布空調事業轉攻 AI 機房熱管理;已交付的大量冰水機是給電路板廠與電子代工廠的廠房,AI 機房的冰水主機出貨查不到",
+   "status": "B",
+   "share": "資料中心占營收 2025 年不到 3%、2026 年目標 8–10%(媒體分析,只看到搜尋摘要)",
+   "src": "https://finance.technews.tw/2026/10/20/commercial-chilled-water-unit/",
+   "flag": "✓"
+  }
+ ],
+ "links": [
+  {
+   "code": "2345",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium 3 加速卡與交換器托盤)",
+   "grade": "B",
+   "what": "經濟日報 2026-07-09 引投顧法人:智邦受益於亞馬遜 Trainium 3 AI 加速卡開始出貨,以及新的大型雲端客戶交換器出貨增加;Trainium 3 新增機櫃內交換器托盤",
+   "date": "2026-07-09",
+   "src": "https://money.udn.com/money/story/5607/9617541",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2345",
+   "camp": "meta",
+   "customer": "Meta(交換器)",
+   "grade": "C",
+   "what": "聯合新聞網 2026-04-13 轉載專欄作者文章:「智邦是 AWS 和 Meta 的核心交換器供應商」、雲端客戶約占營收三分之二。沒有具名分析師或公司說法",
+   "date": "2026-04-13",
+   "src": "https://udn.com/news/story/7251/9437953",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2345",
+   "camp": "undisclosed",
+   "customer": "未具名(1.6T 交換器客戶)",
+   "grade": "A",
+   "what": "智邦 2026 年 11 月底法說:今年初已開始出貨 1.6T 產品,目前也已供應全液冷 1.6T 系統;沒有點名客戶",
+   "date": "2026-11",
+   "src": "https://uanalyze.com.tw/articles/6354361933",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3665",
+   "camp": "undisclosed",
+   "customer": "未具名(「主要 AI 產業參與者」)",
+   "grade": "A",
+   "what": "貿聯 2026-11-13 法說:前 9 月高效能運算年增 77%,其中電力連接年增 97%、資料連接年增 49%;產品從單一線材延伸到匯流排、電力線束、連接器;全程沒有點名客戶",
+   "date": "2026-11-13",
+   "src": "https://blog.fugle.tw/post/earnings-call-3665-2026-11-13",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3665",
+   "camp": "undisclosed",
+   "customer": "一線美系雲端業者與新興雲端業者(未具名)",
+   "grade": "B",
+   "what": "經濟日報 2026-10-12 引法人:貿聯與一線美系雲端業者及新興雲端業者關係穩固,在 GPU 與自研晶片平台維持高市占;看好 2027 年主動式電纜營收。沒有任何來源點名是輝達或哪一家雲端",
+   "date": "2026-10-12",
+   "src": "https://money.udn.com/money/story/5607/9809276",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2454",
+   "camp": "google",
+   "customer": "Google(TPU v8x)",
+   "grade": "B",
+   "what": "Counterpoint Research(經濟日報 2026-01-27 轉述):聯發科取得以推論為主的 TPU v8x 設計合作案。公司從未證實客戶名稱",
+   "date": "2026-01-27",
+   "src": "https://udn.com/news/story/7240/9291278",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2454",
+   "camp": "undisclosed",
+   "customer": "未具名(第一家雲端客戶)",
+   "grade": "A",
+   "what": "聯發科 2026-10-30 法說,執行長蔡力行:第一代已進入量產,2026 年雲端客製晶片營收目標上調到 25 億美元,第 4 季占單季營收三成",
+   "date": "2026-10-30",
+   "src": "https://finance.technews.tw/2026/10/30/mediateks-asic-revenue-will-reach-2-5-billion-in-2026/",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2454",
+   "camp": "undisclosed",
+   "customer": "未具名(第二家雲端客戶,非中國)",
+   "grade": "A",
+   "what": "同場法說:已確認取得第二家雲端客戶,不是中國市場,已展開設計,預估 2028 年開始貢獻營收",
+   "date": "2026-10-30",
+   "src": "https://finance.technews.tw/2026/10/30/mediateks-asic-revenue-will-reach-2-5-billion-in-2026/",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3661",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium 3、4)",
+   "grade": "B",
+   "what": "經濟日報 2026-07-07 引投顧法人:世芯-KY 為 Trainium 3、4 主要合作夥伴,3 奈米 AI 晶片 6 月開始出貨;亞馬遜把第 3 季 Trainium 3 伺服器出貨目標上修約二到三成",
+   "date": "2026-07-07",
+   "src": "https://udn.com/news/story/7255/9612341",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3661",
+   "camp": "undisclosed",
+   "customer": "未具名(北美大客戶)",
+   "grade": "A",
+   "what": "世芯 2026-08-14 法說,董事長沈翔霖:「北美大客戶 3 奈米 AI 加速器已於 5 月底啟動出貨」,第 3 季持續放量;下一代 2 奈米 2027 年加入",
+   "date": "2026-08-14",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5539932",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3661",
+   "camp": "undisclosed",
+   "customer": "未具名(另一家大型雲端新客戶)",
+   "grade": "A",
+   "what": "同場法說:對近期再取得一家大型雲端新客戶「抱持高度信心」,尚未確定",
+   "date": "2026-08-14",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5539932",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3443",
+   "camp": "google",
+   "customer": "Google(Axion 伺服器處理器,不是 TPU)",
+   "grade": "B",
+   "what": "經濟日報 2026-10-30 引投顧法人:Google Axion 處理器 2027 年出貨預估上修到 400 萬顆(同報 10-07 稿估 2026 年 125 萬顆)。公司沒有點名客戶",
+   "date": "2026-10-30",
+   "src": "https://money.udn.com/money/story/5607/9846972",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3443",
+   "camp": "msft",
+   "customer": "微軟(Cobalt 200 處理器、Maia 加速器)",
+   "grade": "B",
+   "what": "同篇法人說法:微軟 Cobalt 200 於 2027 年出貨估 130 萬顆;Maia 400 預計 2028 年下半年量產,單價高於現有 Maia 200",
+   "date": "2026-10-30",
+   "src": "https://money.udn.com/money/story/5607/9846972",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3443",
+   "camp": "meta",
+   "customer": "Meta(下一代加速器)",
+   "grade": "B",
+   "what": "同篇法人說法:Meta 加速器(代號 Phoebe)預計 2028 年下半年量產,沒有出貨或營收估計",
+   "date": "2026-10-30",
+   "src": "https://money.udn.com/money/story/5607/9846972",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3443",
+   "camp": "aws",
+   "customer": "亞馬遜(Graviton 處理器)",
+   "grade": "B",
+   "what": "同篇法人說法:認為亞馬遜 Graviton 處理器 2028 年會加入創意產品線;屬預期,未接單",
+   "date": "2026-10-30",
+   "src": "https://money.udn.com/money/story/5607/9846972",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3035",
+   "camp": "undisclosed",
+   "customer": "未具名(美系雲端 AI 客戶)",
+   "grade": "A",
+   "what": "智原 2026-10-27 法說,總經理王國雍:接獲美系雲端 AI 的 2 奈米大型專案,採三星晶圓代工並與聯電合作,規模數千萬美元,明年上半年開始貢獻營收。是設計案,不是量產出貨",
+   "date": "2026-10-27",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5620466",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3017",
+   "camp": "nvidia",
+   "customer": "輝達",
+   "grade": "A",
+   "what": "奇鋐 2026-11-10 法說:「輝達、超微等 GPU 業者仍是重要客戶」;法人另稱奇鋐維持輝達水冷板主要份額、良率約八成",
+   "date": "2026-11-10",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5636154",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3017",
+   "camp": "amd",
+   "customer": "超微",
+   "grade": "A",
+   "what": "同場法說把超微與輝達並列為重要 GPU 客戶;沒有產品細節",
+   "date": "2026-11-10",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5636154",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3017",
+   "camp": "google",
+   "customer": "Google(TPU v8 水冷產品)",
+   "grade": "B",
+   "what": "經濟日報 2026-09-18 引投顧法人:奇鋐預計 2026 年第 4 季陸續出貨 Google TPU v8、亞馬遜 Trainium 3 的水冷產品。公司法說只說客戶是大型雲端業者、沒有點名",
+   "date": "2026-09-18",
+   "src": "https://money.udn.com/money/story/5607/9762915",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3017",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium 3 雙面水冷板)",
+   "grade": "B",
+   "what": "同篇法人說法:Trainium 3 採雙面水冷板,單一托盤產值高於預期,第 4 季陸續出貨",
+   "date": "2026-09-18",
+   "src": "https://money.udn.com/money/story/5607/9762915",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3324",
+   "camp": "nvidia",
+   "customer": "輝達(GB300 水冷板)",
+   "grade": "C",
+   "what": "市場分析稱雙鴻在 GB300 世代提前取得認證、水冷板市占估 20–25%;公司未證實(只看到搜尋摘要)。2025-11-14 法說董事長林育申談到為輝達下一代平台與客戶打樣開模",
+   "date": "2025-11-14",
+   "src": "https://uanalyze.com.tw/articles/6324538910",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "3324",
+   "camp": "undisclosed",
+   "customer": "未具名(冷卻液分配裝置客戶)",
+   "grade": "A",
+   "what": "工商時報 2026-06-02,董事長林育申:高功率列間冷卻液分配裝置已陸續出貨;客戶要求提高在地生產與自製率,主要散熱產品改由泰國廠生產。沒有點名客戶",
+   "date": "2026-06-02",
+   "src": "https://www.ctee.com.tw/news/20260602702024-430503",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6805",
+   "camp": "nvidia",
+   "customer": "輝達(GB 系列快接頭)",
+   "grade": "A",
+   "what": "富世達 2026-05-05 法說:公司正配合 NVIDIA 的 GB200 等平台及各家雲端業者的 AI 伺服器專案;快接頭已通過國際大廠相容性測試;客戶通常有 2 到 3 家快接頭供應商,「除了歐美廠商外就是我們」",
+   "date": "2026-05-05",
+   "src": "https://blog.fugle.tw/post/earnings-call-6805-2026-05-05",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6805",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium 3 機種滑軌)",
+   "grade": "A",
+   "what": "同場法說:AWS TR3 滑軌「預計於 2026 年第二季開始量產出貨」",
+   "date": "2026-05-05",
+   "src": "https://blog.fugle.tw/post/earnings-call-6805-2026-05-05",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6805",
+   "camp": "google",
+   "customer": "Google、Meta、微軟(其他雲端專案)",
+   "grade": "A",
+   "what": "同場法說問答提到亞馬遜與 Google TPU 的快接頭設計不同,以及 Meta、微軟等客戶進度;其他雲端客戶專案「仍在驗證當中」",
+   "date": "2026-05-05",
+   "src": "https://blog.fugle.tw/post/earnings-call-6805-2026-05-05",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "6805",
+   "camp": "brand",
+   "customer": "華為(液冷)",
+   "grade": "A",
+   "what": "同場法說:本來就是華為摺疊手機軸承主要供應商,液冷產品「陸續切入華為供應鏈」",
+   "date": "2026-05-05",
+   "src": "https://blog.fugle.tw/post/earnings-call-6805-2026-05-05",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3533",
+   "camp": "msft",
+   "customer": "微軟(客製晶片插槽)",
+   "grade": "A",
+   "what": "嘉澤 2026-11-13 法說:「Microsoft 的客製化 Socket 預計將在 2027 下半年開始貢獻」",
+   "date": "2026-11-13",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3533",
+   "camp": "undisclosed",
+   "customer": "未具名(快接頭客戶)",
+   "grade": "A",
+   "what": "同場法說:快接頭占營收從 7 月約 1% 升到 8 月約 2%,產能滿載;沒有點名終端客戶",
+   "date": "2026-11-13",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3653",
+   "camp": "nvidia",
+   "customer": "輝達(Rubin 均熱片)",
+   "grade": "B",
+   "what": "TrendForce(ETtoday 2026-08-17 轉述):Rubin 平台均熱片由健策獨家供應;原規劃兩片式,因基板翹曲暫以一片式過渡",
+   "date": "2026-08-17",
+   "src": "https://finance.ettoday.net/news/3220835",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3653",
+   "camp": "nvidia",
+   "customer": "輝達(Rubin 運算板水冷板)",
+   "grade": "B",
+   "what": "里昂證券(經濟日報 2026-04-05 轉述):健策的 Rubin 運算板專用水冷板已通過輝達認證並在 2026 年 GTC 展示;估水冷板 2026 年占營收 11%。只說到認證,出貨量沒有公司說法",
+   "date": "2026-04-05",
+   "src": "https://money.udn.com/money/story/5607/9423686",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "3653",
+   "camp": "undisclosed",
+   "customer": "未具名(含至少一家自研晶片客戶)",
+   "grade": "A",
+   "what": "健策 2026-11-26 法說:三片式均熱片 2027 年量產,導入的客戶不只一家晶片或終端客戶,包含至少一家自研晶片客戶;單一客戶營收占比都不到 25%",
+   "date": "2026-11-26",
+   "src": "https://blog.fugle.tw/post/earnings-call-3653-2026-11-26",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "2059",
+   "camp": "nvidia",
+   "customer": "輝達(GB300、Vera Rubin 機櫃滑軌)",
+   "grade": "B",
+   "what": "經濟日報 2026-08-02 引法人:6 月營收創高來自輝達 GB300 拉貨強勁。另 2025-11 外資報告轉述川湖管理層在海外法說的回應:代工廠仍用川湖滑軌設計機櫃,不會被排除在 Rubin 供應鏈外",
+   "date": "2026-08-02",
+   "src": "https://money.udn.com/money/story/5607/9665144",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2059",
+   "camp": "aws",
+   "customer": "亞馬遜(Trainium 3 機櫃滑軌)",
+   "grade": "B",
+   "what": "同篇法人說法:亞馬遜自研晶片 T3 需求強勁,帶動川湖營收",
+   "date": "2026-08-02",
+   "src": "https://money.udn.com/money/story/5607/9665144",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2059",
+   "camp": "brand",
+   "customer": "xAI(GB300 機櫃)",
+   "grade": "B",
+   "what": "同篇法人說法:xAI 上修 GB300 訂單 1.3 萬櫃,是川湖 6 月營收的動能之一",
+   "date": "2026-08-02",
+   "src": "https://money.udn.com/money/story/5607/9665144",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6584",
+   "camp": "nvidia",
+   "customer": "輝達(GB200、GB300、Vera Rubin 滑軌)",
+   "grade": "A",
+   "what": "南俊 2025-08-20 法說:「公司已取得 Nvidia GB200 及 GB300 的 RVL 資格」(列入輝達參考供應商名單)。2026-08 法說:Vera Rubin 滑軌 8 月少量出貨、第 3 季量產,但 2026 上半年純 GB 系列只占營收約 5%",
+   "date": "2026-08-27",
+   "src": "https://blog.fugle.tw/post/earnings-call-6584-2026-08-27",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6584",
+   "camp": "undisclosed",
+   "customer": "兩家雲端客戶(公司只用代號 A、M)",
+   "grade": "A",
+   "what": "南俊 2025-08-20 法說:兩大雲端客戶 A 與 M 各占伺服器營收約三到四成;M 客戶 2019 年起合作並有 GB200/GB300 專案,A 客戶 2022 年導入、雲林三廠原為 A 客戶專廠。公司沒有說代號是誰",
+   "date": "2025-08-20",
+   "src": "https://blog.fugle.tw/post/earnings-call-6584-2025-08-20",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6584",
+   "camp": "undisclosed",
+   "customer": "代號 B 的雲端客戶(自研晶片氣冷機種)",
+   "grade": "A",
+   "what": "南俊 2026-08 法說:「B 客戶的 ASIC 氣冷專案滑軌,預計 2026 年 9 月開始量產出貨」",
+   "date": "2026-08-27",
+   "src": "https://blog.fugle.tw/post/earnings-call-6584-2026-08-27",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6584",
+   "camp": "brand",
+   "customer": "美超微",
+   "grade": "A",
+   "what": "南俊 2025-08-20 法說:美超微約占伺服器營收二到三成,合作始於 2002 年(以一般伺服器為主)",
+   "date": "2025-08-20",
+   "src": "https://blog.fugle.tw/post/earnings-call-6584-2025-08-20",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "8996",
+   "camp": "undisclosed",
+   "customer": "單一美系大型伺服器品牌廠(未具名)",
+   "grade": "B",
+   "what": "經濟日報 2026-06-22 引大型本國投顧:高力過去資料中心液冷營收主要集中在單一美系大型伺服器品牌廠;文中沒有點名",
+   "date": "2026-06-22",
+   "src": "https://money.udn.com/money/story/5607/9580374",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "8996",
+   "camp": "undisclosed",
+   "customer": "美系雲端業者(未具名,板式熱交換器)",
+   "grade": "B",
+   "what": "同篇法人說法:高力以板式熱交換器切入美系雲端業者供應鏈,用在列間冷卻液分配裝置,「目標今年下半年開始出貨」。12 月法說摘要沒有提到是否已出貨",
+   "date": "2026-06-22",
+   "src": "https://money.udn.com/money/story/5607/9580374",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "2308",
+   "camp": "undisclosed",
+   "customer": "未具名(液冷客戶)",
+   "grade": "A",
+   "what": "台達電 2026-10-29 法說,董事長鄭平:資料中心相關業務已占營收近五成,液冷業務到第 3 季規模約 250 億元、占營收約 13%;沒有點名客戶",
+   "date": "2026-10-29",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5622904",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "2324",
+   "camp": "undisclosed",
+   "customer": "未具名(目標客群:大型資料中心、雲端業者)",
+   "grade": "A",
+   "what": "仁寶子公司瑞宏新技 2026-07-07 新聞稿:推出整套冷卻液分配裝置。只講目標客群,沒有出貨、客戶或時程",
+   "date": "2026-07-07",
+   "src": "https://udn.com/news/story/7240/9612789",
+   "flag": "✓",
+   "tent": true
+  },
+  {
+   "code": "1504",
+   "camp": "utility",
+   "customer": "東南亞與日本資料中心業主(未具名)",
+   "grade": "A",
+   "what": "東元 2026-08-13 法說:東南亞資料中心訂單占整體資料中心接單約三成;日本資料中心專案最快年底貢獻。是機電與電力設備統包,不是機櫃零件",
+   "date": "2026-08-13",
+   "src": "https://uanalyze.com.tw/articles/6989353373",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "1504",
+   "camp": "brand",
+   "customer": "鴻海(擴廠用變壓器、配電盤、冰水機)",
+   "grade": "A",
+   "what": "同場法說:配合鴻海在台灣、美國等地擴廠,持續供貨變壓器、配電盤及冰水機。這是蓋工廠用的設備,不是 AI 機房的排熱",
+   "date": "2026-08-13",
+   "src": "https://uanalyze.com.tw/articles/6989353373",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "6442",
+   "camp": "undisclosed",
+   "customer": "美系資料中心(未具名)",
+   "grade": "A",
+   "what": "引自系統光通訊樹:光聖 2026-09-10 法說稱客戶是美系資料中心,瓶頸是上游缺料不是產能",
+   "date": "2026-09-10",
+   "src": "https://blog.fugle.tw/post/earnings-call-6442-2026-09-10",
+   "flag": "✓",
+   "tent": false
+  },
+  {
+   "code": "3363",
+   "camp": "tsmc",
+   "customer": "台積電(矽光平台)",
+   "grade": "C",
+   "what": "引自系統光通訊樹:上詮的共同封裝光學光纖陣列在台積電矽光平台供應鏈,屬媒體說法",
+   "date": "2026-10",
+   "src": "https://uanalyze.com.tw/articles/8277656872",
+   "flag": "?",
+   "tent": false
+  },
+  {
+   "code": "4977",
+   "camp": "brand",
+   "customer": "Broadcom(共同封裝光學)",
+   "grade": "C",
+   "what": "引自系統光通訊樹:眾達-KY 是 Broadcom 共同封裝光學夥伴,屬媒體說法,原樹沒有留網址,2026 年量產進度查不到",
+   "date": "",
+   "src": "",
+   "flag": "?",
+   "tent": true
+  }
+ ],
+ "bottlenecks": [
+  {
+   "title": "水冷零件供不應求",
+   "text": "奇鋐 2026-11-10 法說:「供給還是遠遠不足這個需求」,價格還沒有壓力,客戶更在意交期;預期 2027 年底 GPU 與自研晶片全面水冷。",
+   "who": "奇鋐(2027 年水冷產能擴 50% 以上、資本支出 150–200 億元,以越南為主)、雙鴻(泰國二期)、健策(大園三廠 2027 年第 1 季完工,台灣廠房面積增六成以上)",
+   "stage_id": "coldplate",
+   "grade": "A",
+   "date": "2026-11-10",
+   "src": "https://uanalyze.com.tw/articles/4058458913",
+   "flag": "✓"
+  },
+  {
+   "title": "先進製程與封裝產能限制自研晶片出貨",
+   "text": "世芯說 2026 年出貨受晶圓產能限制、更大增量在 2027 年(只看到搜尋摘要),並強調有信心取得台積電 2027 到 2028 年的先進封裝產能;智原的高階封裝專案因客戶晶片交付、驗證與封測廠工程資源不足,多數遞延到 2027 年(只看到搜尋摘要)。",
+   "who": "台積電(產能分配);世芯-KY、聯發科、創意各自卡位",
+   "stage_id": "asic",
+   "grade": "A",
+   "date": "2026-08-14",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5539932",
+   "flag": "?"
+  },
+  {
+   "title": "高功率冷卻液分配裝置卡在測試",
+   "text": "雙鴻董事長林育申(2026-06-02):高功率機種的主要瓶頸是測試,要有夠大的熱源才能驗機,公司自建以瓦斯鍋爐產生熱源的測試設施。",
+   "who": "雙鴻(自建測試)、台達電(泰國新廠量產液冷系統)",
+   "stage_id": "cdu",
+   "grade": "A",
+   "date": "2026-06-02",
+   "src": "https://www.ctee.com.tw/news/20260602702024-430503",
+   "flag": "✓"
+  },
+  {
+   "title": "交換器:供給受限,不是需求受限",
+   "text": "Dell'Oro(2026 年第 2 季):AI 後端交換器市場是供給受限。智邦說 1.6T 比 800G 複雜,為避免關鍵零件卡量產已「提前數年備料」;第 3 季毛利率因產品組合降到 17.6%。",
+   "who": "智邦(2026–2027 年投資逾 10 億美元,2027 年擴產幅度高於 2026 年)",
+   "stage_id": "switch",
+   "grade": "B",
+   "date": "2026-09-08",
+   "src": "https://www.lightwaveonline.com/home/article/55403498/ethernet-broadens-its-lead-in-ai-back-end-networks",
+   "flag": "✓"
+  },
+  {
+   "title": "快接頭:曾經吃緊,新進者湧入",
+   "text": "2025 年 5 月 CPC 稱產能已提高 8 倍,並提醒很多沒做過快接頭的廠商接連投入。富世達月產能再加 50%、嘉澤產能滿載一季內加倍。風險從缺貨轉到品質(漏液)與認證。",
+   "who": "CPC、富世達、嘉澤",
+   "stage_id": "qd",
+   "grade": "A",
+   "date": "2026-11-04",
+   "src": "https://uanalyze.com.tw/articles/4120458319",
+   "flag": "✓"
+  },
+  {
+   "title": "滑軌不缺,缺的是上游料",
+   "text": "本土法人(2026-11-08):川湖第 3 季稼動率由 7、8 月的八成降到 9 月的六成,原因是客戶記憶體缺料與新創客戶一次性建置完成。滑軌的議題是專利與第二供應商,不是產能。",
+   "who": "川湖(休士頓廠、台灣新廠,完工後產能至少三倍)、南俊國際與富世達(第二供應商)",
+   "stage_id": "rail",
+   "grade": "B",
+   "date": "2026-11-08",
+   "src": "https://uanalyze.com.tw/articles/4965058661",
+   "flag": "✓"
+  },
+  {
+   "title": "銅纜晶片廠客戶高度集中",
+   "text": "Credo 到 2026-10-31 的一季營收約 5.4 億美元,單一客戶 xAI 約占一半;任何一家大客戶改設計或延後,整段銅纜鏈都會感受到。貿聯自己也說新供電架構各家客戶導入時間不會一致。",
+   "who": "Credo、貿聯-KY",
+   "stage_id": "copper",
+   "grade": "A",
+   "date": "2026-12-02",
+   "src": "https://fool.com/investing/2026/12/02/why-credo-technology-group-stock-tumbled-today",
+   "flag": "✓"
+  },
+  {
+   "title": "冰水主機訂單排到 2027 年以後",
+   "text": "Carrier:2025 年第 4 季北美資料中心訂單年增 400%,2026 年資料中心營收約 15 億美元、全數已在手上。Trane 在手訂單 121 億美元、年增 70%,其中約 60 億排在 2027 年以後(只看到搜尋摘要)。",
+   "who": "Trane、Carrier、Johnson Controls(擴廠);台廠東元剛起步",
+   "stage_id": "heat",
+   "grade": "A",
+   "date": "2026-03-05",
+   "src": "https://finance.yahoo.com/news/carrier-ceo-north-american-data-161502760.html",
+   "flag": "✓"
+  }
+ ],
+ "bom": [
+  {
+   "item": "機櫃水冷零件(GB300,72 顆 GPU 的機櫃)",
+   "text": "摩根士丹利估約 49,860 美元:18 個運算托盤每個約 2,260 美元(合計 40,680),9 個交換器托盤每個約 1,020 美元(合計 9,180);處理器與 GPU 冷板每片約 300 美元、交換晶片冷板約 200 美元。這是科技新報 2025-11-06 轉述網路流傳的大摩報告,不是原始報告。快接頭、分歧管的單項金額沒有列。",
+   "grade": "B",
+   "src": "https://technews.tw/2025/11/06/cooling-system-for-a-single-nvidia-blackwell-ultra-nvl72-rack-costs-a-staggering-50000/",
+   "flag": "✓"
+  },
+  {
+   "item": "機櫃水冷零件(Vera Rubin 下一代機櫃)",
+   "text": "同一份大摩估計約 55,710 美元:運算托盤每個 2,660 美元(合計 47,880)、冷板每片約 400 美元;交換器托盤每個 870 美元(合計 7,830)。報導寫「上升 17%」,但照所列數字算只增加約 12%,兩者對不上。",
+   "grade": "B",
+   "src": "https://technews.tw/2025/11/06/cooling-system-for-a-single-nvidia-blackwell-ultra-nvl72-rack-costs-a-staggering-50000/",
+   "flag": "✓"
+  },
+  {
+   "item": "水冷占整櫃比重",
+   "text": "大摩 2026 年 5 月估 GB300 整櫃代工採購價約 399 萬美元、Rubin 機櫃約 780 萬美元(主要增在記憶體;只看到搜尋摘要)。用 5 萬美元去除,水冷零件只占 GB300 整櫃約 1.2%(這個比例是我自己算的)。奇鋐法說也說「散熱占 AI 伺服器整機材料清單的比重一直以來都不高」。",
+   "grade": "B",
+   "src": "https://wantrich.chinatimes.com/news/20260522900478-420101",
+   "flag": "?"
+  },
+  {
+   "item": "機櫃內銅纜、連接器",
+   "text": "查不到每櫃金額的公開估計。只查到數量:一座 GB200 機櫃的背板約有 5,000 多條銅纜(非機構來源,只看到搜尋摘要)。",
+   "grade": "C",
+   "src": "https://the-machine-behind-ai.pages.dev/chapters/ch12-connectors-cables",
+   "flag": "?"
+  },
+  {
+   "item": "滑軌、冷卻液分配裝置、冰水主機",
+   "text": "查不到每櫃金額的公開估計。只有定性說法:本土法人稱 GB300 與 Rubin 的單櫃滑軌金額高於過往產品;雙鴻稱列間冷卻液分配裝置單價高但占營收比重仍低。",
+   "grade": "B",
+   "src": "https://uanalyze.com.tw/articles/4965058661",
+   "flag": "✓"
+  }
+ ],
+ "claims": [
+  {
+   "code": "2345",
+   "say": "年初已開始出貨 1.6T,也已供應全液冷 1.6T 系統;為避免零件卡量產已提前數年備料;2026–2027 年投資逾 10 億美元",
+   "date": "2026-11-27",
+   "src": "https://uanalyze.com.tw/articles/6354361933",
+   "flag": "✓"
+  },
+  {
+   "code": "3665",
+   "say": "前 9 月高效能運算年增 77%(電力連接 +97%、資料連接 +49%);2027 年主要成長仍來自 AI;新供電架構各客戶導入時間不會一致",
+   "date": "2026-11-13",
+   "src": "https://uanalyze.com.tw/articles/4195059515",
+   "flag": "✓"
+  },
+  {
+   "code": "3533",
+   "say": "伺服器占第 3 季營收 53.1%;快接頭產能滿載、一季內加倍,2027 年占營收可接近 10%;微軟客製插槽 2027 下半年貢獻",
+   "date": "2026-11-13",
+   "src": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "flag": "✓"
+  },
+  {
+   "code": "2454",
+   "say": "2026 年雲端客製晶片營收目標上調到 25 億美元,第 4 季占單季營收三成;第二家客戶(非中國)2028 年貢獻",
+   "date": "2026-10-30",
+   "src": "https://finance.technews.tw/2026/10/30/mediateks-asic-revenue-will-reach-2-5-billion-in-2026/",
+   "flag": "✓"
+  },
+  {
+   "code": "3661",
+   "say": "北美大客戶 3 奈米 AI 加速器 5 月底啟動出貨,第 3、第 4 季逐季創高;2 奈米 2027 年加入;有信心再拿一家大型雲端客戶",
+   "date": "2026-08-14",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5539932",
+   "flag": "✓"
+  },
+  {
+   "code": "3443",
+   "say": "公司自己的法說說法這次沒查到;法人估第 4 季營收再季增 35–40%,毛利率因量產比重升高被壓低",
+   "date": "2026-10-07",
+   "src": "https://money.udn.com/money/story/5607/9800312",
+   "flag": "✓"
+  },
+  {
+   "code": "3035",
+   "say": "接獲美系雲端 AI 的 2 奈米大型專案(三星代工),規模數千萬美元、公司史上最大,明年上半年開始貢獻",
+   "date": "2026-10-27",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5620466",
+   "flag": "✓"
+  },
+  {
+   "code": "3017",
+   "say": "2027 年自研晶片營收將超過 GPU;水冷產能再擴 50% 以上;供給遠不足需求、價格無壓力;2027 年資本支出 150–200 億元",
+   "date": "2026-11-10",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5636154",
+   "flag": "✓"
+  },
+  {
+   "code": "3324",
+   "say": "高功率列間冷卻液分配裝置已陸續出貨,2027 年挑戰 2,000 台;接單以毛利率為先;10 月另稱第 4 季液冷占營收可達七成(後者只看到搜尋摘要)",
+   "date": "2026-06-02",
+   "src": "https://www.ctee.com.tw/news/20260602702024-430503",
+   "flag": "✓"
+  },
+  {
+   "code": "6805",
+   "say": "前三季伺服器占營收 65.1%;快接頭月產能提高 50%;雲端專案驗證完成後自研晶片比重會提高;新款快接頭 2027 年第 1 季底量產爬坡",
+   "date": "2026-11-04",
+   "src": "https://uanalyze.com.tw/articles/4120458319",
+   "flag": "✓"
+  },
+  {
+   "code": "3653",
+   "say": "三片式均熱片 2027 年量產,客戶含至少一家自研晶片廠;AI 伺服器水冷模組 2027 年顯著成長;大園三廠 2027 年第 1 季完工",
+   "date": "2026-11-26",
+   "src": "https://blog.fugle.tw/post/earnings-call-3653-2026-11-26",
+   "flag": "✓"
+  },
+  {
+   "code": "2059",
+   "say": "公司近期原話沒查到;總經理林淑珍先前稱休士頓廠 2026 年第 3 季量產;法人稱 9 到 10 月已出貨給首批客戶",
+   "date": "2026-08-02",
+   "src": "https://money.udn.com/money/story/5607/9665144",
+   "flag": "✓"
+  },
+  {
+   "code": "6584",
+   "say": "第 2 季是營運低點;Vera Rubin 滑軌 8 月少量出貨、第 3 季量產;GB 系列新品導入落後同業;上半年純 GB 系列約占營收 5%",
+   "date": "2026-08-27",
+   "src": "https://blog.fugle.tw/post/earnings-call-6584-2026-08-27",
+   "flag": "✓"
+  },
+  {
+   "code": "8996",
+   "say": "前三季液冷營收年增一倍以上,燃料電池加液冷近八成營收;散熱新廠第 4 季底前進駐;燃料電池既有產能下半年全滿",
+   "date": "2026-12-02",
+   "src": "https://blog.fugle.tw/post/earnings-call-8996-2026-12-02",
+   "flag": "✓"
+  },
+  {
+   "code": "2308",
+   "say": "資料中心相關占營收近五成,液冷第 3 季約 250 億元、占 13%;第 4 季營收高於第 3 季",
+   "date": "2026-10-29",
+   "src": "https://ec.ltn.com.tw/article/breakingnews/5622904",
+   "flag": "✓"
+  },
+  {
+   "code": "2324",
+   "say": "子公司瑞宏新技發表整套冷卻液分配裝置,從機櫃旁 50 瓩到列間數百萬瓦;沒提出貨與客戶",
+   "date": "2026-07-07",
+   "src": "https://udn.com/news/story/7240/9612789",
+   "flag": "✓"
+  },
+  {
+   "code": "1504",
+   "say": "空調事業「全面啟動戰略轉型」,重心擴到 AI 機房熱管理與大型商用冰水主機;明年商用空調加資料中心占該事業營收要過六成",
+   "date": "2026-10-20",
+   "src": "https://finance.technews.tw/2026/10/20/commercial-chilled-water-unit/",
+   "flag": "✓"
+  }
+ ],
+ "excluded": [
+  [
+   "8086",
+   "宏捷科",
+   "手機功率放大器代工仍占營收約七成到七成五;光通訊只說已切入 400G/800G 產品,公司自己在 2026 年 7 月法說稱光通訊等非射頻產品最快 2028 年前後才有明顯成長(只看到搜尋摘要)。系統的光通訊樹查過這一段也沒有收它。現階段是題材,不是已出貨的環節"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "智邦一度攻上漲停:1.6T 成下一波成長關鍵(優分析)",
+   "url": "https://uanalyze.com.tw/articles/6354361933",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "6 月、第 2 季營收同創新高 法人調高智邦獲利預估(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9617541",
+   "date": "2026-07-09"
+  },
+  {
+   "title": "網通股集體被低估?智邦營收飆新高(聯合新聞網轉載專欄)",
+   "url": "https://udn.com/news/story/7251/9437953",
+   "date": "2026-04-13"
+  },
+  {
+   "title": "貿聯-KY:電力連接年增 97%(優分析)",
+   "url": "https://uanalyze.com.tw/articles/4195059515",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "貿聯-KY 2026-11-13 法說整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3665-2026-11-13",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "大摩下調貿聯-KY 目標價至 2,500 元(科技新報)",
+   "url": "https://finance.technews.tw/2026/11/16/morgan-stanley-lowered-its-target-price-for-tradelink-ky-to-nt2500/",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "併購效應逐漸顯現 法人調升貿聯獲利預估(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9809276",
+   "date": "2026-10-12"
+  },
+  {
+   "title": "AI 伺服器的「聰明銅線」:主動式電纜概念股(數位時代)",
+   "url": "https://www.bnext.com.tw/article/92981/aec-active-electrical-cable-concept-stocks",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Why Credo Technology Group Stock Tumbled Today(Motley Fool)",
+   "url": "https://fool.com/investing/2026/12/02/why-credo-technology-group-stock-tumbled-today",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "嘉澤 2026-11-13 法說整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3533-2026-11-13",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "Dell'Oro:Ethernet broadens its lead in AI back-end networks(Lightwave)",
+   "url": "https://www.lightwaveonline.com/home/article/55403498/ethernet-broadens-its-lead-in-ai-back-end-networks",
+   "date": "2026-09-08"
+  },
+  {
+   "title": "Dell'Oro:Data Center Switch Market Doubled in Three Years",
+   "url": "https://www.delloro.com/newsroom/data-center-switch-market-doubled-in-three-years-hits-record-3q-2025/",
+   "date": "2025-12-16"
+  },
+  {
+   "title": "聯發科上調 2026 年雲端客製晶片營收目標至 25 億美元(科技新報)",
+   "url": "https://finance.technews.tw/2026/10/30/mediateks-asic-revenue-will-reach-2-5-billion-in-2026/",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Counterpoint:客製化晶片出貨到 2027 年成長三倍(經濟日報)",
+   "url": "https://udn.com/news/story/7240/9291278",
+   "date": "2026-01-27"
+  },
+  {
+   "title": "TrendForce:CSPs Accelerate ASIC Push in 2H26",
+   "url": "https://www.trendforce.com/news/2026/03/20/news-csps-accelerate-asic-push-in-2h26-challenging-nvidia-as-mediatek-guc-alchip-benefit/",
+   "date": "2026-03-20"
+  },
+  {
+   "title": "世芯法說會:下半年營收逐季創高(自由財經)",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5539932",
+   "date": "2026-08-14"
+  },
+  {
+   "title": "AWS 上修 AI ASIC 出貨目標 法人點名兩檔受惠(經濟日報)",
+   "url": "https://udn.com/news/story/7255/9612341",
+   "date": "2026-07-07"
+  },
+  {
+   "title": "看好未來成長動能 法人調高創意獲利預估(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9846972",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "第 3 季營收大幅超標 法人調高創意獲利預估(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9800312",
+   "date": "2026-10-07"
+  },
+  {
+   "title": "智原:斬獲 2 奈米雲端 AI 大型專案(自由財經)",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5620466",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "奇鋐看明年 ASIC 營收超越 GPU 水冷產能擴逾 5 成(自由財經)",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5636154",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "奇鋐:2027 年底水冷採用率看 100%(優分析)",
+   "url": "https://uanalyze.com.tw/articles/4058458913",
+   "date": "2026-11-11"
+  },
+  {
+   "title": "ASIC 水冷產品助威 法人調升奇鋐獲利預估(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9762915",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "奇鋐法說會:下半年水冷需求大爆發(經濟日報)",
+   "url": "https://udn.com/news/story/7253/9503298",
+   "date": "2026-05-14"
+  },
+  {
+   "title": "雙鴻 CDU 放量起跑 2027 年出貨挑戰 2,000 台(工商時報)",
+   "url": "https://www.ctee.com.tw/news/20260602702024-430503",
+   "date": "2026-06-02"
+  },
+  {
+   "title": "奇鋐、雙鴻 鎖定長天期(經濟日報)",
+   "url": "https://money.udn.com/money/story/5739/9769265",
+   "date": "2026-09-22"
+  },
+  {
+   "title": "雙鴻液冷散熱成長還能旺 2、3 年(優分析轉鉅亨)",
+   "url": "https://uanalyze.com.tw/articles/6324538910",
+   "date": "2025-11-14"
+  },
+  {
+   "title": "富世達伺服器營收占比升至 65%(優分析)",
+   "url": "https://uanalyze.com.tw/articles/4120458319",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "富世達 2026-05-05 法說整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-6805-2026-05-05",
+   "date": "2026-05-05"
+  },
+  {
+   "title": "健策 2026-11-26 法說整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3653-2026-11-26",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "里昂:健策目標價上調到 5,700 元(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9423686",
+   "date": "2026-04-05"
+  },
+  {
+   "title": "TrendForce:液冷明年滲透率有望達六成(ETtoday)",
+   "url": "https://finance.ettoday.net/news/3220835",
+   "date": "2026-08-17"
+  },
+  {
+   "title": "緯創、川湖、研華法說連發(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9665144",
+   "date": "2026-08-02"
+  },
+  {
+   "title": "川湖迎 Vera Rubin 量產與周邊機櫃導入導軌(優分析轉鉅亨)",
+   "url": "https://uanalyze.com.tw/articles/4965058661",
+   "date": "2026-11-08"
+  },
+  {
+   "title": "外資:川湖不會被排除在 Rubin 供應鏈外(科技新報)",
+   "url": "https://technews.tw/2025/11/21/king-slide-will-not-be-excluded-from-rubin-supply-chain/",
+   "date": "2025-11-21"
+  },
+  {
+   "title": "南俊國際 2026-08 法說整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-6584-2026-08-27",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "南俊國際 2025-08-20 法說整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-6584-2025-08-20",
+   "date": "2025-08-20"
+  },
+  {
+   "title": "南俊財報:第 1 季 EPS 3.37 元(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9495896",
+   "date": "2026-05-11"
+  },
+  {
+   "title": "高力 2026-12 法說整理(富果)",
+   "url": "https://blog.fugle.tw/post/earnings-call-8996-2026-12-02",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "兩大產品傳捷報 法人調升高力目標價(經濟日報)",
+   "url": "https://money.udn.com/money/story/5607/9580374",
+   "date": "2026-06-22"
+  },
+  {
+   "title": "東元法說:東南亞資料中心訂單占三成(優分析轉鉅亨)",
+   "url": "https://uanalyze.com.tw/articles/6989353373",
+   "date": "2026-08-13"
+  },
+  {
+   "title": "東元空調啟動戰略轉型攻 AI 散熱(科技新報)",
+   "url": "https://finance.technews.tw/2026/10/20/commercial-chilled-water-unit/",
+   "date": "2026-10-20"
+  },
+  {
+   "title": "仁寶旗下瑞宏新技打造完整 CDU 解決方案(經濟日報)",
+   "url": "https://udn.com/news/story/7240/9612789",
+   "date": "2026-07-07"
+  },
+  {
+   "title": "台達電 AI 業務占比近五成(自由財經)",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5622904",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "傳輝達 AI 機櫃液冷報價驚人:大摩估每櫃約 5 萬美元(科技新報)",
+   "url": "https://technews.tw/2025/11/06/cooling-system-for-a-single-nvidia-blackwell-ultra-nvl72-rack-costs-a-staggering-50000/",
+   "date": "2025-11-06"
+  },
+  {
+   "title": "快接頭大廠 CPC 擴產 8 倍(DIGITIMES)",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=13&id=722564",
+   "date": "2025-05-21"
+  },
+  {
+   "title": "Carrier CEO: North American Data Center Orders Surged 400% in Q4(Yahoo Finance)",
+   "url": "https://finance.yahoo.com/news/carrier-ceo-north-american-data-161502760.html",
+   "date": "2026-03-05"
+  },
+  {
+   "title": "系統既有光通訊樹(data/industry_trees/optical.json,2026-11-16 版)",
+   "url": "",
+   "date": "2026-11-16"
+  }
+ ]
+}

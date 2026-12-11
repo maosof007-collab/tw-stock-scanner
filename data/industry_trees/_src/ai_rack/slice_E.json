@@ -1,0 +1,189 @@
+{
+ "stages": [
+  {
+   "id": "connector",
+   "stage": "高速連接器",
+   "what": "",
+   "global": "",
+   "note": ""
+  },
+  {
+   "id": "gen",
+   "stage": "燃料電池現場發電",
+   "what": "",
+   "global": "",
+   "note": ""
+  }
+ ],
+ "members": [
+  {
+   "code": "3605",
+   "name": "宏致",
+   "stage_id": "connector",
+   "status": "A",
+   "flag": "✓",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "share": "AI 占營收 2026 年第 2 季 20%,公司目標第 4 季 30%",
+   "role": "伺服器高速連接器與機內高速線:2024 年起做輝達 GB200、GB300 的小板(每台約 10 顆),2026 年導入雲端業者自研晶片平台的主板加小板(每台 20–25 顆,價值與出貨量倍增);機內高速線 2026 年第 2 季開始出貨。公司估 2027 年 Gen 6 規格占比超過一半、單價高 10–15%"
+  },
+  {
+   "code": "3605",
+   "name": "宏致",
+   "stage_id": "gen",
+   "status": "A",
+   "flag": "✓",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "share": "Bloom Energy 相關 2026 上半年約 2 億元、全年目標超過 10 億元",
+   "role": "替 Bloom Energy 的燃料電池發電系統做三類電纜(高溫反應爐模組用、電力轉換模組用、系統控制用),累計約 600 個料號;正式訂單排到 2027 年 9–10 月"
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "stage_id": "gen",
+   "status": "A",
+   "flag": "✓",
+   "src": "https://finance.technews.tw/2026/11/11/bloom-energy-expansion-boosts-kss-koalaty-aces-october-revenues/",
+   "share": "",
+   "role": "Bloom Energy 燃料電池的高溫反應模組與熱交換器(Bloom 台灣區總經理點名);公司 12 月法說稱燃料電池既有產能下半年全滿"
+  },
+  {
+   "code": "6282",
+   "name": "康舒",
+   "stage_id": "gen",
+   "status": "A",
+   "flag": "✓",
+   "src": "https://finance.technews.tw/2026/11/11/bloom-energy-expansion-boosts-kss-koalaty-aces-october-revenues/",
+   "share": "",
+   "role": "Bloom Energy 燃料電池系統的逆變器:Bloom 台灣區總經理說康舒是全球獨家供應商;宏致的電力轉換模組電纜也是出貨給康舒、Sanmina 這些組裝廠"
+  }
+ ],
+ "links": [
+  {
+   "code": "3605",
+   "camp": "nvidia",
+   "customer": "輝達(GB200、GB300 的小板連接器)",
+   "grade": "A",
+   "flag": "✓",
+   "tent": false,
+   "date": "2026-12-10",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-10",
+   "what": "富果整理宏致 2026-12-10 法說:2024 年切入輝達 GB200、GB300 的小板,每台約 10 顆高速連接器。12-09 那場另說主板約 15 顆。兩份都是依法說影音做的摘要,不是逐字稿。"
+  },
+  {
+   "code": "3605",
+   "camp": "aws",
+   "customer": "亞馬遜(摘要舉例 Trainium 3 平台)",
+   "grade": "A",
+   "flag": "✓",
+   "tent": false,
+   "date": "2026-12-09",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "what": "富果整理 12-09、12-10 兩場法說:2026 年導入雲端業者自研晶片平台(摘要舉例是亞馬遜),主板加小板每台 20–25 顆,價值與出貨量同步倍增。另一份現場筆記記的是「和亞馬遜討論把大小板機種都納入設計、該板約 25 顆」,哪些機種已出貨、哪些還在談,兩邊說法有落差。9-17 法說只說「切入雲端業者自研晶片平台主板」,沒點名。"
+  },
+  {
+   "code": "3605",
+   "camp": "chain",
+   "customer": "Bloom Energy(燃料電池發電系統)",
+   "grade": "A",
+   "flag": "✓",
+   "tent": false,
+   "date": "2026-12-09",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "what": "宏致 12-09 法說(富果摘要):系統控制線纜直接交到 Bloom Energy 美國、墨西哥、印度的組裝廠,單價與附加價值最高;2026 上半年約 2 億元、下半年 8 億元以上、全年超過 10 億元(對應 Bloom 今年 1.5GW 目標);2027 年目標 3.5–4GW、營收等比成長;正式訂單排到 2027 年 9–10 月。"
+  },
+  {
+   "code": "3605",
+   "camp": "chain",
+   "customer": "高力(Bloom 高溫反應爐模組用的電纜)",
+   "grade": "A",
+   "flag": "✓",
+   "tent": false,
+   "date": "2026-12-09",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "what": "12-09 法說摘要:耐高溫電纜出貨給高力與一家印度廠商(摘要寫 Eltek,另一份現場筆記記 MTOP,名稱待核)。12-10 那場的摘要卻寫這類電纜直接出貨給 Bloom,兩場說法不一致。"
+  },
+  {
+   "code": "3605",
+   "camp": "chain",
+   "customer": "Sanmina、康舒(Bloom 電力轉換模組的組裝廠)",
+   "grade": "A",
+   "flag": "✓",
+   "tent": false,
+   "date": "2026-12-09",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "what": "12-09、12-10 兩場法說摘要一致:電力轉換模組用的電纜出貨給 Sanmina、康舒等系統組裝廠。價值排序是系統控制線纜最高、電力轉換其次、高溫模組線最低。"
+  },
+  {
+   "code": "6282",
+   "camp": "chain",
+   "customer": "Bloom Energy(燃料電池系統的逆變器)",
+   "grade": "A",
+   "flag": "✓",
+   "tent": false,
+   "date": "2026-11-11",
+   "src": "https://finance.technews.tw/2026/11/11/bloom-energy-expansion-boosts-kss-koalaty-aces-october-revenues/",
+   "what": "科技新報 2026-11-11:Bloom Energy 台灣區總經理黃柏儒說全球設備逾 30% 零組件來自台灣供應商,康舒是逆變器全球獨家供應商。這是客戶端說法。"
+  },
+  {
+   "code": "8996",
+   "camp": "chain",
+   "customer": "Bloom Energy(燃料電池的熱交換器與反應模組)",
+   "grade": "A",
+   "flag": "✓",
+   "tent": false,
+   "date": "2026-11-11",
+   "src": "https://finance.technews.tw/2026/11/11/bloom-energy-expansion-boosts-kss-koalaty-aces-october-revenues/",
+   "what": "同一篇:Bloom Energy 台灣區總經理說高力供應熱交換器。宏致 12-09 法說也說高溫反應爐模組用的電纜是出貨給高力。"
+  }
+ ],
+ "bottlenecks": [
+  {
+   "stage_id": "connector",
+   "title": "Gen 6 換代比預期慢",
+   "grade": "A",
+   "flag": "✓",
+   "date": "2026-12-09",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "who": "宏致(3605)、嘉澤(3533)",
+   "text": "宏致 12-09 法說(富果摘要):Gen 6 整體供應鏈極為複雜、有長短料,導入沒有原先預期快;12-10 那場另提記憶體、處理器、載板缺貨讓機種時程前後調整。公司仍估 2027 年 Gen 6 占比超過一半、單價比 Gen 5 高 10–15%。"
+  }
+ ],
+ "bom": [],
+ "claims": [
+  {
+   "code": "3605",
+   "date": "2026-12-09",
+   "flag": "✓",
+   "src": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "say": "高速連接器從輝達小板擴到雲端業者自研晶片平台的主板,每台 20–25 顆;Bloom Energy 電纜今年超過 10 億元、正式訂單到 2027 年 9–10 月;負面是 Gen 6 有長短料、換代沒那麼快,以及第四季拉貨通常不如預期、第一季才轉強"
+  }
+ ],
+ "excluded": [],
+ "sources": [
+  {
+   "title": "宏致 2026-12-09 法說會備忘錄(富果直送,依法說影音做的摘要)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-09",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "宏致 2026-12-10 法說會備忘錄(富果直送,依法說影音做的摘要)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3605-2026-12-10",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "宏致 2026-09-17 法說會備忘錄(富果直送)",
+   "url": "https://blog.fugle.tw/post/earnings-call-3605-2026-09-17",
+   "date": "2026-09-17"
+  },
+  {
+   "title": "宏致 AI 占比兩年衝破 30%、Bloom Energy 訂單看到明年 8 月(優分析)",
+   "url": "https://uanalyze.com.tw/articles/7387055597",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "Bloom Energy 擴產帶動康舒、高力、宏致 10 月營收(科技新報)",
+   "url": "https://finance.technews.tw/2026/11/11/bloom-energy-expansion-boosts-kss-koalaty-aces-october-revenues/",
+   "date": "2026-11-11"
+  }
+ ]
+}
