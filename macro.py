@@ -6,7 +6,7 @@ macro.py — 總經/總體環境指標
   · 現值   = 個股收盤 × 融資餘額(張)
   · 成本   = 個股 MA60（融資平均買進成本推估）× 融資餘額(張)
   · 融資成數 = 0.6（上市），故剛買進(現值=成本)時 ≈ 1/0.6 = 166.7%
-  · 越低＝槓桿壓力越大、越接近追繳(130%)/斷頭(120%)
+  · 越低＝槓桿壓力越大、越接近追繳線(2026-11-24 起 120%,之前 130%;定義在 margin_rules.py)
 資料：data/margin/*.csv（融資餘額，張）+ data/{code}.csv（收盤）。維持率為推估。
 """
 from __future__ import annotations
@@ -14,6 +14,8 @@ import glob, os
 from pathlib import Path
 import numpy as np
 import pandas as pd
+
+from margin_rules import call_line, note as call_note
 
 DATA = Path(__file__).parent / "data"
 CACHE = DATA / "_market_margin.csv"
@@ -241,15 +243,18 @@ def market_margin_conclusion(tbl: pd.DataFrame) -> list[str]:
     else:
         out.append(f"➖ 全市場融資近5日 {d5:+,.0f} 張({pct5:+.1f}%),槓桿變化平穩。")
     # ② 維持率
-    if mr < 130:
-        out.append(f"🚨 **大盤維持率推估 {mr:.1f}%,跌破追繳線(130)**——全市場融資戶進入追繳/斷頭區,"
+    _day = t["日期"].iloc[-1] if "日期" in t.columns else None
+    cl = call_line(_day)                               # 追繳線:2026-11-24 起 120%,之前 130%
+    _cn = f"({call_note(_day)})" if call_note(_day) else ""
+    if mr < cl:
+        out.append(f"🚨 **大盤維持率推估 {mr:.1f}%,跌破追繳線({cl:.0f})**{_cn}——全市場融資戶進入追繳區,"
                    "強制賣壓與跌深反彈會劇烈交錯,槓桿者先降倉。")
-    elif mr < 140:
-        out.append(f"⚠️ **大盤維持率推估 {mr:.1f}%(130~140 高壓區)**——距追繳線僅"
-                   f" {mr-130:.1f} 個百分點,指數再跌 {max((1-130/mr)*100,0):.0f}% 就見系統性斷頭潮,"
-                   "此區歷史上常出現急殺與 V 彈並存。")
+    elif mr < cl + 10:
+        out.append(f"⚠️ **大盤維持率推估 {mr:.1f}%({cl:.0f}~{cl + 10:.0f} 高壓區)**{_cn}——距追繳線"
+                   f" {mr - cl:.1f} 個百分點,指數再跌約 {max((1 - cl / mr) * 100, 0):.0f}% 會碰到"
+                   "(這是全市場推估值,個股和個別帳戶會更早碰到)。此區歷史上常出現急殺與 V 彈並存。")
     elif mr < 150:
-        out.append(f"🟡 大盤維持率推估 {mr:.1f}%(警戒區)——融資普遍套牢,反彈到解套區賣壓重。")
+        out.append(f"🟡 大盤維持率推估 {mr:.1f}%(警戒區){_cn}——融資普遍套牢,反彈到解套區賣壓重。")
     elif mr >= 166:
         out.append(f"🟢 大盤維持率推估 {mr:.1f}%(≥166 健康)——融資結構乾淨,槓桿風險低。")
     else:
@@ -286,11 +291,11 @@ def market_margin_conclusion(tbl: pd.DataFrame) -> list[str]:
 
 
 def margin_status(ratio: float, warn: float = 150.0) -> tuple[str, str]:
-    """回傳 (狀態文字, 顏色鍵)。130 追繳、120 斷頭。"""
+    """回傳 (狀態文字, 顏色鍵)。低於追繳線(margin_rules.call_line,現行 120%)= 進入追繳。"""
     if ratio is None or np.isnan(ratio):
         return "無資料", "muted"
-    if ratio < 130:
-        return "⚠️ 接近追繳/斷頭", "down"
+    if ratio < call_line():
+        return "⚠️ 低於追繳線", "down"
     if ratio < warn:
         return "警戒（槓桿偏高）", "ma30"
     if ratio >= 175:

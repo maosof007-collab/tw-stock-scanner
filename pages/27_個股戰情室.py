@@ -380,7 +380,9 @@ with _lx2:
 # ── Row2.7:融資壓力對照(tetsu壓力圖融合版;10/16研究:紅盤×高融資=-15.6%最毒)──
 with st.expander("🩸 融資壓力對照(推估維持率 × 大盤急跌區)", expanded=False):
     try:
+        import importlib as _il_ms
         import margin_stress as _ms
+        _ms = _il_ms.reload(_ms)             # 模組改了不用重開 app(追繳線 2026-12-11 改讀 margin_rules)
         _fig, _mr2 = _ms.chart(code)
         if _fig is None:
             st.info("此股無融資資料(data/margin)。")
@@ -388,8 +390,11 @@ with st.expander("🩸 融資壓力對照(推估維持率 × 大盤急跌區)", 
             _cd = _mr2["cards"]
             _m1, _m2, _m3, _m4 = st.columns(4)
             _lv = _cd["最新維持率%"]
+            import margin_rules as _MR27
+            _MR27 = _il_ms.reload(_MR27)
+            _cl27 = _MR27.call_line()                  # 追繳線:2026-11-24 起 120%,之前 130%
             _m1.metric("最新推估維持率", f"{_lv}%" if _lv else "—",
-                       "⚠️近斷頭" if _lv and _lv < 130 else
+                       "⚠️低於追繳線" if _lv and _lv < _cl27 else
                        ("偏低" if _lv and _lv < 150 else None), delta_color="inverse")
             _m2.metric("期間股價(130日)", f"{_cd['期間股價%']:+.1f}%")
             _m3.metric("融資使用率", f"{_cd['融資使用率%']}%" if _cd["融資使用率%"] else "—",
@@ -400,7 +405,7 @@ with st.expander("🩸 融資壓力對照(推估維持率 × 大盤急跌區)", 
                        f"該日維持率 {_wk.get('該日維持率','—')}%")
             st.plotly_chart(_fig, width="stretch", config={"displayModeBar": False})
             st.caption("維持率為「推估」(餘額增量×當日價推加權成本;上市成數0.6/上櫃0.5)"
-                       "——看趨勢與130%追繳線距離,別當精確值。紅底=大盤急跌區"
+                       f"——看趨勢與{_cl27:.0f}%追繳線距離({_MR27.note() or '現行標準'}),別當精確值。紅底=大盤急跌區"
                        "(5日≤-4%或距20日高≤-8%)。家規對接:維持率<130或使用率≥30,"
                        "大跌日嚴禁接刀(紅盤×高融資=60日-15.6%最毒象限)。")
     except Exception as _e:

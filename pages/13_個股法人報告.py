@@ -28,8 +28,7 @@ _sn.bar("研究中心")
 # 熱更新防護:雲端 git pull 後模組快取可能是舊版,缺新名字就 reload
 import importlib
 import analyst_report as _ar
-if not hasattr(_ar, "generate_flash_note"):     # 熱更新防護:缺最新函式就 reload
-    _ar = importlib.reload(_ar)
+_ar = importlib.reload(_ar)                     # 無條件重載(守則:不用 hasattr 判斷;2026-12-11 追繳線文字改了,舊模組會留著 130)
 build_digest = _ar.build_digest
 forecast_monthly = _ar.forecast_monthly
 eps_scenarios = _ar.eps_scenarios

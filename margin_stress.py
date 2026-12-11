@@ -110,11 +110,15 @@ def chart(code: str, days: int = 130):
                              line=dict(color="#9aa0a6", width=1.5)))
     fig.add_trace(go.Scatter(x=df["Date"], y=df["維持率"], name="推估維持率%",
                              line=dict(color="#f85149", width=2, dash="dot"), yaxis="y2"))
-    fig.add_hline(y=130, line=dict(color="#f85149", width=1, dash="dash"),
-                  yref="y2", annotation_text="130% 追繳線", annotation_font_color="#f85149")
+    import margin_rules
+    _cl = margin_rules.call_line()                     # 追繳線:2026-11-24 起 120%,之前 130%
+    fig.add_hline(y=_cl, line=dict(color="#f85149", width=1, dash="dash"),
+                  yref="y2", annotation_text=f"{_cl:.0f}% 追繳線", annotation_font_color="#f85149")
+    _mr = df["維持率"].dropna()                         # 線是 shape,不會撐開座標軸:右軸範圍要自己把追繳線包進去
+    _y2 = [min(_cl, _mr.min()) - 6, max(_cl, _mr.max()) + 6] if len(_mr) else None
     fig.update_layout(height=380, margin=dict(l=10, r=10, t=30, b=10),
                       yaxis=dict(title="相對位置(=100)"),
-                      yaxis2=dict(title="維持率%", overlaying="y", side="right"),
+                      yaxis2=dict(title="維持率%", overlaying="y", side="right", range=_y2),
                       legend=dict(orientation="h", y=1.12),
                       paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)")
     return fig, r

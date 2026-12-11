@@ -208,8 +208,10 @@ def margin_conclusion(tbl: pd.DataFrame) -> list[str]:
     # ② 維持率
     if "維持率(推估)%" in t.columns and pd.notna(t["維持率(推估)%"].iloc[-1]):
         mr = float(t["維持率(推估)%"].iloc[-1])
-        if mr < 130:
-            out.append(f"⚠️ **維持率推估 {mr:.0f}%,逼近追繳線(130)**——融資戶瀕臨斷頭,"
+        import margin_rules
+        _cl = margin_rules.call_line(t["日期"].iloc[-1] if "日期" in t.columns else None)   # 追繳線:那一天適用的(2026-11-24 起 120%,之前 130%)
+        if mr < max(_cl + 10, 130):
+            out.append(f"⚠️ **維持率推估 {mr:.0f}%,{'跌破' if mr < _cl else '逼近'}追繳線({_cl:.0f})**——融資戶瀕臨斷頭,"
                        "既是殺盤引信也是跌深反彈的彈簧,嚴設停損。")
         elif mr < 150:
             out.append(f"🟡 維持率推估 {mr:.0f}%(150 以下偏低)——融資戶普遍套牢,上方解套賣壓重。")

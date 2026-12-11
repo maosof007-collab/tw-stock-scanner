@@ -18,6 +18,8 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
+import margin_rules
+
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 import ui_theme as T
@@ -126,7 +128,7 @@ def _mb_block(mb: dict) -> None:
         chg_col: st.column_config.NumberColumn("漲跌%", format="%+.2f%%"),
         px_col: st.column_config.NumberColumn(format="%.2f"),
         "維持率%": st.column_config.NumberColumn("維持率", format="%.1f%%",
-                                              help="現價÷估算融資成本÷0.6。推估值;130% 是追繳線"),
+                                              help=f"現價÷估算融資成本÷0.6。推估值;追繳線現在是 {margin_rules.call_line():.0f}%"),
         "前低%": st.column_config.NumberColumn("前低", format="%.1f%%", help="破底之前,這段期間最低的維持率"),
         "跌破%": st.column_config.NumberColumn("跌破幅度", format="%+.2f%%"),
         "量比": st.column_config.NumberColumn(format="%.1f", help="盤中:累積量÷(5日均量×這個時間平常成交的比例);收盤:當日量÷前5日均量"),

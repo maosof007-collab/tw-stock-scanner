@@ -3,7 +3,8 @@
 # Tasks had "No start on batteries" + no catch-up => data stale for 5+ hours.
 # Fix: StartWhenAvailable (run ASAP after a missed start), allow batteries,
 #      don't stop on battery, wake machine to run.
-# Also registers tw_intraday_engine (weekdays 08:58) if missing.
+# Also registers tw_intraday_engine (weekdays 08:58) if missing, and gives it
+# catch-up triggers through the morning (step 3b).
 # Run as the logged-in user:
 #   powershell -NoProfile -ExecutionPolicy Bypass -File G:\Stock\tw_backtest\tw_backtest\fix_schedule.ps1
 
@@ -58,6 +59,26 @@ try {
     Write-Output "$daily : 5 independent triggers (15:10/17:10/19:10/21:10/23:10), limit 8h"
 } catch {
     Write-Output "$daily : trigger fix FAIL - $_"
+}
+
+# 3b) intraday engine: several independent triggers + 6h limit (2026-12-11).
+#     The single 08:58 trigger was missed on 12/08, 12/10 and 12/11 although the
+#     machine was on (no sleep events), so those mornings had snapshots only
+#     while the money-flow page happened to be open. The cause cannot be proven
+#     (task history logging is off); the 3h limit set in step 2 is also shorter
+#     than the engine's 08:58-13:33 run. Extra triggers are harmless: IgnoreNew
+#     plus the engine's own single-instance lock mean only one copy ever runs.
+try {
+    $trgI = "08:58", "09:05", "09:15", "09:30", "10:00", "11:00", "12:00" | ForEach-Object {
+        New-ScheduledTaskTrigger -Weekly -DaysOfWeek $days -At $_
+    }
+    $setEng = New-ScheduledTaskSettingsSet -StartWhenAvailable `
+        -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -WakeToRun `
+        -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 6)
+    Set-ScheduledTask -TaskName $eng -Trigger $trgI -Settings $setEng | Out-Null
+    Write-Output "$eng : 7 independent triggers (08:58..12:00), limit 6h"
+} catch {
+    Write-Output "$eng : trigger fix FAIL - $_"
 }
 
 # 4) evening light task: watchdog + notifications only, independent of the

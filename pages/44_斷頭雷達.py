@@ -29,6 +29,13 @@ require_login(); logout_button()
 page_header("斷頭雷達(融資維持率)", "MARGIN CALL RADAR", "💥")
 
 import margin_alert as MA
+import margin_rules as _MR
+
+import importlib as _il_mr
+_MR = _il_mr.reload(_MR)                               # CALL_LINES 加一列不用重開 app
+_CL, _PL = _MR.call_line(), _MR.relief_line()          # 追繳線:2026-11-24 起 120%,之前 130%;_PL=放寬前的標準(沒放寬就是 None)
+_SINCE = _MR.since_text()
+_CAP = f"({_MR.note()};{_CL:.0f}–{_PL:.0f}% 是舊制的追繳區)" if _PL else (f"({_MR.note()})" if _MR.note() else "")
 
 # ══════════════ ⓪ 大盤殺夠了沒(整體維持率溫度計) ══════════════
 # 口徑:上市融資擔保市值(Σ張數×收盤×1000)÷ TWSE 公布融資金額餘額(真值)
@@ -69,8 +76,10 @@ if len(_mk):
         zi, zl = "🟢", "還沒殺到——融資老神在在"
     elif cur >= 160:
         zi, zl = "🟡", "降溫中"
-    elif cur >= 130:
+    elif cur >= max(130, _CL):
         zi, zl = "🟠", "關鍵壓力區——歷史常見底部"
+    elif cur >= _CL:
+        zi, zl = "🟠", f"舊制追繳區——{_SINCE} 起低於 {_CL:.0f}% 才追繳"
     else:
         zi, zl = "🔴", "全面追繳——極端恐慌"
 
@@ -78,15 +87,16 @@ if len(_mk):
     c0 = st.columns(4)
     c0[0].metric(f"整體維持率({cur_d:%m-%d})", f"{cur:.0f}%",
                  f"{zi} {zl}", delta_color="off")
-    c0[1].metric("溫度分區", "130|160|180",
-                 "追繳←壓力區←降溫←沒殺到", delta_color="off")
+    c0[1].metric("溫度分區", (f"{_CL:.0f}|" if _CL < 130 else "") + "130|160|180",
+                 ("追繳←舊制追繳區←" if _CL < 130 else "追繳←") + "壓力區←降溫←沒殺到", delta_color="off")
     c0[2].metric("近一年低點", f"{lo:.0f}%", f"{lo_d:%m/%d}", delta_color="off")
     c0[3].metric("低點以來大盤",
                  f"{tw_ret:+.1f}%" if tw_ret is not None else "—",
                  "殺進壓力區=歷史常見買點", delta_color="off")
 
     figm = go.Figure()
-    for _y0, _y1, _fc in [(100, 130, "rgba(214,69,65,.28)"),
+    for _y0, _y1, _fc in [(100, min(_CL, 130), "rgba(214,69,65,.28)"),
+                          *([(_CL, 130, "rgba(214,69,65,.14)")] if _CL < 130 else []),
                           (130, 160, "rgba(230,126,34,.20)"),
                           (160, 180, "rgba(241,196,15,.12)"),
                           (180, 230, "rgba(46,204,113,.10)")]:
@@ -98,14 +108,14 @@ if len(_mk):
     figm.add_annotation(x=lo_d, y=lo, text=f"低點 {lo:.0f}%",
                         showarrow=True, arrowhead=2, ay=28)
     figm.update_layout(height=300, margin=dict(l=10, r=10, t=12, b=10),
-                       yaxis_range=[min(122, lo - 8), max(198, cur + 10)],
+                       yaxis_range=[min(_CL - 8, 122, lo - 8), max(198, cur + 10)],
                        showlegend=False)
     st.plotly_chart(figm, use_container_width=True)
     _note = ("" if _col == "ratio_real"
              else "(真值金額回補中,暫以 MA60 推估口徑顯示)")
     st.caption("口徑:上市融資擔保市值(Σ張數×收盤)÷ 證交所公布融資金額餘額(分母真值)"
                + _note + "。判讀:**180%+ 融資還老神在在、殺不夠**;160–180% 降溫中;"
-               "**130–160% 關鍵壓力區=歷史常見底部**;<130% 全面追繳。"
+               f"**130–160% 關鍵壓力區=歷史常見底部**;<{_CL:.0f}% 全面追繳{_CAP}。"
                "下面的個股投降日訊號只在大盤「殺夠+止穩」後才有肉——"
                "這條溫度計就是那個「殺夠了沒」的判斷。")
     st.divider()
@@ -134,7 +144,7 @@ c = st.columns(4)
 c[0].metric("資料日", d[5:])
 c[1].metric("警戒池(維持率<135%)", len(pool), "火藥庫:斷頭賣壓候選", delta_color="off")
 c[2].metric("投降日", cap_n, "融資單日大減≥5%(真值)", delta_color="off")
-c[3].metric("追繳/斷頭線", "130/120%", "券商通例", delta_color="off")
+c[3].metric("追繳線", f"{_CL:.0f}%", f"{_SINCE} 起,之前 {_PL:.0f}%" if _PL else f"{_SINCE} 起", delta_color="off")
 
 st.markdown(f"#### 💥 {d[5:]} 警戒池(維持率低到高;投降日置頂)")
 f1, f2 = st.columns([1, 3])
@@ -239,8 +249,8 @@ if q.strip():
         c2 = st.columns(5)
         c2[0].metric(f"{name} {code}", f"{r['收盤']:.1f}",
                      f"{(r['收盤']/s['收盤'].iloc[-2]-1)*100:+.2f}%", delta_color="inverse")
-        lvl = "🔴" if r["維持率%"] < 130 else ("🟡" if r["維持率%"] < 150 else "🟢")
-        c2[1].metric("估算維持率", f"{r['維持率%']:.1f}%", f"{lvl} 追繳線130%",
+        lvl = "🔴" if r["維持率%"] < _CL else ("🟡" if r["維持率%"] < 150 else "🟢")
+        c2[1].metric("估算維持率", f"{r['維持率%']:.1f}%", f"{lvl} 追繳線{_CL:.0f}%",
                      delta_color="off")
         c2[2].metric("融資餘額", f"{r['融資餘額']:,.0f} 張",
                      f"今日 {r['日增減']:+,.0f}", delta_color="off")
@@ -266,10 +276,11 @@ if q.strip():
         fig.add_scatter(x=s.index, y=s["維持率%"], name="維持率%", mode="lines",
                         line=dict(color=T.RED if r["維持率%"] < 135 else T.GREEN,
                                   width=2), row=2, col=1)
-        fig.add_hline(y=130, line_color=T.MUTED, line_dash="dash", row=2, col=1,
-                      annotation_text="追繳130")
-        fig.add_hline(y=120, line_color=T.RED, line_dash="dot", row=2, col=1,
-                      annotation_text="斷頭120")
+        fig.add_hline(y=_CL, line_color=T.RED, line_dash="dash", row=2, col=1,
+                      annotation_text=f"追繳{_CL:.0f}")
+        if _PL:
+            fig.add_hline(y=_PL, line_color=T.MUTED, line_dash="dot", row=2, col=1,
+                          annotation_text=f"舊制{_PL:.0f}")
         fig.update_layout(height=560, margin=dict(l=10, r=10, t=40, b=10),
                           legend=dict(orientation="h", y=1.08))
         st.plotly_chart(fig, use_container_width=True)

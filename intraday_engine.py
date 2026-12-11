@@ -11,7 +11,8 @@ intraday_engine.py — 盤中引擎(當沖自動化 第①②步,2026-11-09)
 模擬倉:data/_paper_short.csv(日期,代號,進場,停損,出場,原因,報酬%)。
 跑 2~4 週對帳回放統計(毛利 +1.21%/筆)後,才談券商 API 真單。
 下單永遠是人:引擎只推 LINE,不碰任何下單 API。
-排程:intraday_task.bat → 工作排程器 tw_intraday_engine(平日 08:58)。
+排程:intraday_task.bat → 工作排程器 tw_intraday_engine(平日 08:58,另在 09:05/09:15/09:30/10:00/11:00/12:00 補叫;
+      2026-12-10、12-11 排程漏掉 08:58 那一次,整個早上只有開著頁面的時候才有快照。同時只會有一個引擎,見 _single_instance)。
 手動測試:python intraday_engine.py --once(跑一輪就退出)
 """
 import sys
@@ -75,11 +76,45 @@ def _save(df: pd.DataFrame) -> None:
     df.to_csv(LEDGER, index=False, encoding="utf-8-sig")
 
 
+def _single_instance():
+    """同時只准一個引擎。排程會在盤中多個時間點補叫(漏掉 08:58 那一次也追得回來),已經有一個在跑就讓後來的直接退出。
+    回傳要一直握著的檔案物件;搶不到鎖回 None。鎖檔在 logs/(不進 git),行程結束系統會自動放掉。"""
+    try:
+        import msvcrt
+    except ImportError:                 # 不是 Windows:不擋
+        return True
+    try:
+        (ROOT / "logs").mkdir(exist_ok=True)
+        f = open(ROOT / "logs" / "intraday_engine.lock", "a+")
+    except OSError as e:                # 鎖檔開不了(G: 偶發 I/O 錯誤等):寧可照跑,不能因為鎖讓整個早上沒快照
+        _log(f"鎖檔開不了({e}),不擋、照常啟動。")
+        return True
+    try:
+        f.seek(0)
+        msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+    except OSError:
+        f.close()
+        return None
+    return f
+
+
 def run(once: bool = False) -> None:
     t0 = now_tw()
     if t0.weekday() >= 5:
         _log("週末,收工。")
         return
+    if not once and (t0.hour, t0.minute) >= HALT:
+        _log(f"已過收工時間({t0:%H:%M}),不啟動。")
+        return
+    lock = None if once else _single_instance()
+    if not once and lock is None:
+        _log("已經有一個引擎在跑,這次不重複啟動。")
+        return
+    # 晚了才啟動(排程補叫):照常錄快照、管已經進場的模擬單,但今天不再進新的模擬空單——
+    # 進場價記的是開盤價,晚到才記等於用一個當下成交不到的價格,會把模擬帳的統計弄歪
+    late = (not once) and (t0.hour, t0.minute) > (9, 0)
+    if late:
+        _log(f"晚了才啟動({t0:%H:%M});之前的分鐘沒有快照,從現在開始錄。今天不進新的模擬空單。")
     today = f"{t0:%Y-%m-%d}"
     while now_tw().hour < 9 and not once:
         time.sleep(20)
@@ -114,7 +149,7 @@ def run(once: bool = False) -> None:
 
         # ── 空方觸發(09:30 前;開盤價一出現就判,只判開盤價)──
         todo = [c for c in cand if c not in entered]
-        if todo and (t.hour, t.minute) <= ENTRY_CUTOFF:
+        if todo and not late and (t.hour, t.minute) <= ENTRY_CUTOFF:
             q = _quotes(todo)
             hits = []
             for c in todo:

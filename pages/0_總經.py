@@ -2,7 +2,7 @@
 頁面9：總體環境觀測（總經）
 ================================
 核心指標：大盤融資維持率（推估）— 市場槓桿風險溫度計。
-越低＝槓桿壓力越大、越接近追繳(130%)/斷頭(120%)；越高＝籌碼安定。
+越低＝槓桿壓力越大、越接近追繳線(2026-11-24 起 120%,之前 130%)；越高＝籌碼安定。
 疊大盤指數看背離。資料：全市場融資餘額 + 收盤（維持率為推估）。
 """
 import sys
@@ -42,9 +42,10 @@ except Exception:
     pass
 
 import importlib
+import margin_rules as _MRU
 import macro as _mc
-if not hasattr(_mc, "market_margin_conclusion"):
-    _mc = importlib.reload(_mc)
+_MRU = importlib.reload(_MRU)        # 追繳線改了(CALL_LINES 加一列)不用重開 app;先載規則再載 macro
+_mc = importlib.reload(_mc)
 build_market_margin_series = _mc.build_market_margin_series
 margin_status = _mc.margin_status
 cache_is_stale = _mc.cache_is_stale
@@ -99,9 +100,10 @@ if s["twii"].notna().any():
                              line=dict(color=THEME["muted"], width=1.2, dash="dot"), name="加權指數"),
                   secondary_y=True)
 # 參考線
+_cl, _pl = _MRU.call_line(), _MRU.relief_line()       # 追繳線:2026-11-24 起 120%;舊制 130% 留一條淡線對照
 for y, cc, lab in [(warn, THEME["ma30"], f"警戒 {warn}"),
-                   (130, THEME["down"], "追繳 130"),
-                   (120, "#B03050", "斷頭 120"),
+                   (_cl, THEME["down"], f"追繳 {_cl:.0f}"),
+                   *([(_pl, "#B03050", f"舊制追繳 {_pl:.0f}")] if _pl else []),
                    (166.7, THEME["muted"], "基準 166.7")]:
     fig.add_hline(y=y, line_dash="dash", line_color=cc, line_width=1,
                   annotation_text=lab, annotation_position="right",
@@ -147,6 +149,9 @@ st.caption(
 st.caption(
     f"⚠️ 維持率為**推估**（成本以 MA60 近似、融資成數 0.6）。融資資料截至 **{last_date}**，"
     "若與今日差多天，代表 fetch_margin 未跟上每日更新。")
+if _MRU.note():
+    st.caption(f"📌 **{_MRU.note()}**(證交所、櫃買公告;金管會沒有訂調回時間)。圖上的維持率是全市場推估值,"
+               "個股和個別帳戶會更早碰到追繳線;斷頭沒有固定的線,是追繳後沒在期限內補足才會被處分。")
 
 # ═══════════════ 利率路徑(沒有點陣圖時,看市場怎麼押)═══════════════
 st.markdown("---")

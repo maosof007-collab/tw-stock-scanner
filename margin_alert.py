@@ -30,7 +30,8 @@ MARGIN_DIR = ROOT / "data" / "margin"
 LOG = ROOT / "data" / "_margin_alert_log.csv"
 SENT = ROOT / "data" / "_margin_alert_sent.json"
 
-WARN_RATIO = 135.0   # 警戒線(%):追繳 130% 之前一步
+WARN_RATIO = 135.0   # 警戒線(%):舊制追繳 130% 之前一步。2026-11-24 追繳線降到 120%(margin_rules.py)後這裡沒有跟著改:
+                     # 投降日的回測是用 135 做的,要改得先重跑回測
 CAPIT_PCT = 5.0      # 投降日:當日融資減幅門檻(%)
 MIN_BAL = 500        # 前日融資餘額至少(張)——太小的減幅都是雜訊
 MIN_PRICE = 10.0     # 雞蛋水餃股不看
