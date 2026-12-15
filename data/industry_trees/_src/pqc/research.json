@@ -1,0 +1,279 @@
+{
+  "asof": "2026-12-15",
+  "trigger": {
+    "summary": "2026-12-02(美東,週三)美國 NSA 發布資安建議書《Immediate Actions to Push Toward Post-Quantum》,列出六項可立即著手的動作;同日 ONCD、NSA、CISA 另發聯合聲明,Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家公司發表聯合聲明支持盡快採用 NIST 後量子標準。導火線據 Al Jazeera 報導是 Anthropic 於 11-30(週一)表示發現一個「理論上」可攻擊後量子標準的演算法,加上先前數日關於 AI 破解舊加密的傳言。台股 12-04 起 PQC 與量子題材股大漲。重要的是文件「沒有說」的部分:(1) 政府聯合聲明明講目前評估「不構成立即且廣泛的威脅」;(2) Anthropic 自己說沒有實際、現實世界的威脅;(3) 沒有任何文件規定全球企業要在 2027 年完成遷移,2027 是美國國家安全系統(NSS)新採購須支援抗量子演算法的門檻(CNSA 2.0/行政命令 14412),2030 是汰換舊系統的節點;(4) NSA 六步驟仍以 RSA-3K/P-384 作為根憑證基礎,屬過渡與混合,不是一夜全換。對台廠的實際意義是:銷美且進入政府/國安供應鏈的硬體(伺服器管理晶片、信任根、安全快閃、網安設備)要在 2027 起具備 PQC 韌體簽章與安全啟動能力;對一般企業是盤點與混合式 TLS。注意:NSA 官網原文在本次查證中回傳 403,無法直接開啟,以上內容來自開啟過的 Al Jazeera、FoneArena 與台灣媒體整理,屬二手來源。",
+    "events": [
+      {"date": "2022-09", "what": "NSA 公布 CNSA 2.0 演算法套件與時程(軟體/韌體簽章最早轉換;新採購的國家安全系統 2027 年起須符合;2030 前後淘汰舊演算法)。本次未能開啟 NSA 原文,時程細節以華邦電 2024 新聞稿與 FoneArena 報導的轉述為準。", "source": "https://www.winbond.com/hq/about-winbond/news-and-events/news/2024_0327_winbond_pqc_secure_flash_supply_chain_management.html"},
+      {"date": "2024-08", "what": "NIST 定案 FIPS 203(ML-KEM)、FIPS 204(ML-DSA)、FIPS 205(SLH-DSA)三項後量子標準。", "source": "https://www.aljazeera.com/news/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"},
+      {"date": "2025-04", "what": "台灣數位發展部數位產業署與後量子資安產業聯盟(PQC-CIA)發布《後量子密碼遷移指引》1.0 版(資策會制定),為參考指引,未訂政府機關強制期限。(僅見搜尋摘要,原文未開啟)", "source": "https://tw.stock.yahoo.com/news/%E5%8A%A0%E5%AF%86%E6%A9%9F%E5%88%B6%E6%81%90%E9%81%AD%E7%A0%B4%E8%A7%A3-%E6%95%B8%E7%99%BC%E9%83%A8%E5%85%AC%E5%B8%83%E5%BE%8C%E9%87%8F%E5%AD%90%E5%AF%86%E7%A2%BC%E9%81%B7%E7%A7%BB%E6%8C%87%E5%BC%95-111514117.html"},
+      {"date": "2026-06-18", "what": "金管會發布「金融業後量子密碼遷移參考指引」:短期 2026–2027 建治理與密碼清冊(CBOM)、中期 2027–2029 試辦驗證、中長期至 2035 完成高風險系統遷移;七大面向;性質為參考,報導未提罰則。", "source": "https://udn.com/news/story/7239/9575116"},
+      {"date": "2026-06-22", "what": "美國行政命令 14412《Securing the Nation Against Advanced Cryptographic Attacks》,加快聯邦系統密碼轉型;高價值系統節點落在 2030–2031。(日期取自台灣財經網站整理,名稱取自 FoneArena;白宮原文未開啟)", "source": "https://www.my-finance.com.tw/tw/News_Detail/2353"},
+      {"date": "2026-11-30", "what": "Anthropic 表示發現一個理論上可攻擊後量子標準的演算法,並稱沒有實際威脅;此前數日已有 AI 破解舊加密的未證實傳言。", "source": "https://www.aljazeera.com/news/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"},
+      {"date": "2026-12-02", "what": "NSA 發布《Immediate Actions to Push Toward Post-Quantum》六步驟:盤點密碼相依(TLS/IPsec/SSH/PKI/程式碼簽章)、TLS 1.3 加混合金鑰交換、建立 PQC-ready 的 CA 與信任根、更換憑證並以新演算法重簽軟韌體、升級軟韌體啟用 PQC、無法升級的系統做隔離與偵測。並重申 2027 新採購 NSS 須支援抗量子演算法、2030 汰換舊系統。", "source": "https://fonearena.com/blog/497942/nsa-post-quantum-cryptography-transition.html"},
+      {"date": "2026-12-02", "what": "ONCD、NSA、CISA 聯合聲明:前沿 AI 的進展可能影響密碼安全,但目前評估不構成立即且廣泛的威脅,呼籲產官盡速升級。", "source": "https://www.aljazeera.com/news/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"},
+      {"date": "2026-12-02", "what": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家聯合聲明,強力支持政府指引,主張盡快採用 NIST 後量子標準。聲明沒有訂期限,也沒有點名任何供應商。", "source": "https://www.aljazeera.com/news/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"},
+      {"date": "2026-12-03", "what": "NIST 表示對現行 PQC 標準仍有信心,並將重新評估舊演算法的淘汰期限。(取自台灣財經網站整理,NIST 原文未開啟)", "source": "https://www.my-finance.com.tw/tw/News_Detail/2353"},
+      {"date": "2026-12-04", "what": "台股反應:金寶(2312)、力旺(3529)、全景軟體(8272)早盤一度漲停;TechNews 同日發表「三波商機」分析,但該文對多數台廠只寫「可望受惠」,沒有產品或訂單證據。(newtalk 報導僅見搜尋摘要)", "source": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/"}
+    ],
+    "tw_policy": "台灣目前沒有查到政府機關或企業的強制 PQC 期限。(1) 數發部數位產業署與後量子資安產業聯盟 2025 年 4 月發布《後量子密碼遷移指引》1.0(資策會制定),是給企業的參考流程:建立量子準備計畫、盤點加密資產、與供應商討論、確認供應鏈準備度;資策會同時提醒美國 2027 起政府新採購要求 PQC,台灣資通訊產品外銷可能受影響(此段僅見搜尋摘要)。(2) 金管會 2026-06-18 發布「金融業後量子密碼遷移參考指引」:2026–2027 治理與盤點、2027–2029 試辦、至 2035 完成高風險系統遷移;為參考性質,中華資安公開表示「目前還沒有法遵的驅動力」;資策會資安所進駐五家銀行與一家證券商做先導盤點(僅見搜尋摘要)。(3) 證交所辦過證券商後量子遷移研討會。未查到資安院(NICS)自己公布的政府機關遷移時程。"
+  },
+  "layers": [
+    {"key": "a", "name": "安全矽智財 / PUF / 信任根 IP", "note": "賣的是授權金與權利金,從設計導入到量產收權利金通常要二到三年。台廠只有力旺(子公司熵碼)有查到 NIST CAVP 驗證過的 PQC IP,但沒有查到任何具名授權客戶。"},
+    {"key": "b", "name": "安全晶片 / BMC / 信任根晶片 / 安全 MCU / 安全快閃", "note": "CNSA 2.0 最先落地的是韌體簽章與安全啟動,所以這一層是 2027 採購門檻最直接對應的硬體。注意演算法差異:華邦電用的是 LMS(NIST SP 800-208 雜湊式簽章,CNSA 2.0 認可於韌體簽章),不是 FIPS 203/204/205;信驊走 OCP Caliptra 路線。匯智安全為未上市公司,列入是因為它是「國產 PQC 晶片」報導的實際主體。"},
+    {"key": "c", "name": "HSM / 憑證 / PKI / 加密軟體", "note": "普鴻是這一層唯一查到 CAVP 編號且有公司具名發言的上市櫃公司。池安量子未查到任何掛牌資料。"},
+    {"key": "d", "name": "網通與系統設備", "note": "本次沒有查到任何一家台灣上市櫃網通/資安設備廠公開宣布已出貨支援 PQC 的韌體。TechNews 12-04 的名單(立端、瑞祺電通、其陽、智邦、中磊、啟碁、智易等)是推論「硬體會汰換」,不是產品證據。"},
+    {"key": "e", "name": "系統整合與遷移顧問", "note": "中華資安自己定位為「遷移顧問加 WAF 服務,不做晶片與軟體」,所以放這一層而不是 c。其他被列入的系統整合商(東捷、驊宏資、仁大、資拓宏宇、零壹、安碁)沒有查到具體 PQC 產品,見 excluded。金管會先導盤點由資策會資安所(非上市公司)執行。"},
+    {"key": "f", "name": "相鄰但不是 PQC(量子電腦硬體 / QKD / 低溫零件)", "note": "PQC 是在傳統晶片與軟體上跑的新數學演算法,跟量子電腦硬體是兩回事。量子電腦題材股見 adjacent,不要混標。"}
+  ],
+  "companies": [
+    {
+      "code": "3529", "name": "力旺(子公司熵碼科技 PUFsecurity)", "market": "上櫃", "layer": "a",
+      "main_business": "嵌入式非揮發性記憶體矽智財(OTP/MTP,如 NeoFuse)授權金與權利金;PUF 安全 IP 由子公司熵碼經營,占比小(一般認知,本次未查營收結構)。",
+      "pqc_product": "PUF-PQC 架構(熵碼 2025-07-08 新聞稿):以 NeoPUF 與 PUFtrng 產生的亂數作為 PQC 種子,整合在密碼協同處理器內,支援 FIPS 203(ML-KEM)與 FIPS 204(ML-DSA)。2026 年 1 月據稱再加 FIPS 205(SLH-DSA)與 SP 800-208(LMS/XMSS),此段僅見搜尋摘要。",
+      "certification": "新聞稿寫 NIST CAVP 驗證編號 #39639(ML-KEM、ML-DSA)。NIST 網站搜尋摘要另見 A7029(韌體實作,2025-06-11,含 ML-DSA/ML-KEM/LMS/SLH-DSA),兩個編號的關係未釐清。CAVP 只驗演算法正確性,不是 FIPS 140-3 模組認證。",
+      "status": "已發表產品(未見出貨)", "tentative": false,
+      "customers": "新聞稿沒有任何具名客戶、設計導入或授權案。",
+      "rev_share": "未揭露。IP 授權到權利金入帳需時,推定目前極小。",
+      "mark": "✓",
+      "sources": [
+        {"url": "https://www.pufsecurity.com/pufsecurity-a-subsidiary-of-ememory-achieves-nist-cavp-certification-for-pqc-algorithms-launches-pufpqc-architecture-for-quantum-resilient-socs/", "date": "2025-07-08", "says": "熵碼宣布 PQC 演算法通過 NIST CAVP(#39639),推出 PUF-PQC 架構,支援 ML-KEM 與 ML-DSA;未提客戶或出貨。"},
+        {"url": "https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=19771", "date": "2025-06-11", "says": "(僅搜尋摘要)NIST CAVP 列有 PUFsecurity 的 PQC 韌體實作 A7029。"}
+      ]
+    },
+    {
+      "code": "5274", "name": "信驊", "market": "上櫃", "layer": "b",
+      "main_business": "伺服器遠端管理晶片(BMC)全球龍頭,另有平台信任根(PRoT/PFR)晶片與 Cupola360 影像(一般認知)。",
+      "pqc_product": "AST1080 第二代平台信任根 SoC,新聞稿稱「PQC ready」。演算法細節(Caliptra 2.x、LMS、ML-DSA、ML-KEM)與新一代 BMC AST2700 導入 Caliptra(1.x 已支援 LMS,2.0 規劃加 ML-DSA-87 與 ML-KEM)來自搜尋摘要中的 iThome 與 SemiWiki,原文 403 未能開啟。",
+      "certification": "未見 PQC 相關 CAVP 或 FIPS 認證資料。",
+      "status": "已發表產品(未見出貨)", "tentative": false,
+      "customers": "未具名。新聞稿只說 AST1080 首次投片成功,沒有量產日期與客戶。",
+      "rev_share": "未揭露。PQC 是 BMC/信任根晶片的規格升級,不是獨立營收項目。",
+      "mark": "✓",
+      "sources": [
+        {"url": "https://www.eejournal.com/industry_news/agile-analog-provides-aspeed-technology-with-robust-security-and-power-ip-for-pqc-ready-platform-root-of-trust-solution/", "date": "2026-11-30", "says": "Agile Analog 新聞稿:類比與安全 IP 用於信驊 PQC-ready 的 AST1080 信任根晶片,信驊業務副總 Charles Kuan 表示首次投片成功。"},
+        {"url": "https://www.ithome.com.tw/pr/172884", "date": "", "says": "(未能開啟,僅搜尋摘要)信驊研發主管稱 Caliptra 1.x 已支援 LMS,2.0 將加入 ML-DSA-87 與 ML-KEM 以因應 2027 後美國採購規範。"}
+      ]
+    },
+    {
+      "code": "4919", "name": "新唐", "market": "上市", "layer": "b",
+      "main_business": "微控制器、音訊晶片、BMC 與 TPM 安全晶片,以及日本子公司的車用/工業半導體(一般認知)。",
+      "pqc_product": "NuMicro M2354 安全 MCU(Cortex-M23、TrustZone)以 MicroPQC 框架實作 ML-KEM、ML-DSA,以及韓國候選演算法 AIMer128f、SMAUG-T1;ML-KEM-768 記憶體用量低於 12KB。屬於既有量產 MCU 上的軟體實作。TPM(NPCT7xx)在 NIST CAVP 只見傳統演算法,未見 PQC。",
+      "certification": "PQC 實作本身未見 CAVP;晶片有 PSA Certified、SESIP Level 3(非 PQC 認證)。",
+      "status": "已發表產品(未見出貨)", "tentative": false,
+      "customers": "未具名,只列目標市場(伺服器、無人機、機器人、物聯網)。",
+      "rev_share": "未揭露,推定極小。",
+      "mark": "✓",
+      "sources": [
+        {"url": "https://www.eeworldonline.com/secure-mcu-supports-post-quantum-cryptography-in-under-12-kb-ram/", "date": "2026-06-12", "says": "新唐宣布 M2354 以 MicroPQC 框架實作 ML-KEM/ML-DSA;未提認證、量產或客戶。"}
+      ]
+    },
+    {
+      "code": "2344", "name": "華邦電", "market": "上市", "layer": "b",
+      "main_business": "利基型 DRAM 與編碼型快閃記憶體(NOR/NAND);TrustME 安全快閃是其中一條小產品線(一般認知)。",
+      "pqc_product": "TrustME W77Q 安全快閃(256Mb/512Mb/1Gb,官網系列名 W77Q-NW),採 LMS/LMS-OTS(NIST SP 800-208)做安全 OTA 與供應鏈驗證,官網稱符合 CNSA 2.0 韌體簽章指引、不需改板。另有 Octal 介面 W77T-NW(僅搜尋摘要)。注意:這是 LMS,不是 FIPS 203/204/205。",
+      "certification": "官網產品頁列 Common Criteria EAL 2+、FIPS 140-3 CMVP、SESIP Level 2;未列 CAVP 編號。2024 新聞稿當時的說法是「設計上符合」。",
+      "status": "已發表產品(未見出貨)", "tentative": false,
+      "customers": "未具名。2024-03-27 新聞稿稱樣品已可提供;官網未標示量產狀態。台灣財經網站稱「產業報導指已有出貨」,未找到原始出處。",
+      "rev_share": "未揭露;台灣財經網站形容「仍小」,無數字。",
+      "mark": "✓",
+      "sources": [
+        {"url": "https://www.winbond.com/hq/about-winbond/news-and-events/news/2024_0327_winbond_pqc_secure_flash_supply_chain_management.html", "date": "2024-03-27", "says": "華邦電發表 W77Q 新容量並稱為首款實作 LMS 後量子簽章的記憶體,樣品已可提供;未提量產與客戶。"},
+        {"url": "https://winbond.com/hq/product/code-storage-flash/trustme-secure/w77q-nw/", "date": "2026-12-15", "says": "產品頁列 W77Q-NW 支援 LMS、符合 CNSA 2.0,並列出 CC EAL2+、FIPS 140-3、SESIP L2;未標示量產狀態。"}
+      ]
+    },
+    {
+      "code": "2337", "name": "旺宏", "market": "上市", "layer": "b",
+      "main_business": "NOR Flash、ROM、NAND;ArmorFlash/ArmorBoot 安全快閃(一般認知)。代號非來源所載,依一般認知。",
+      "pqc_product": "未查到。ArmorFlash(MX78/MX76)公開資料與 NIST CAVP 條目只見 AES、ECDSA、HMAC 等傳統演算法,沒有 PQC。",
+      "certification": "無 PQC 相關。",
+      "status": "只在名單上", "tentative": false,
+      "customers": "",
+      "rev_share": "無",
+      "mark": "?",
+      "sources": [
+        {"url": "https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=15921", "date": "", "says": "(僅搜尋摘要)旺宏 MX78 的 CAVP 條目為 AES、ECDSA、HMAC 等傳統演算法。"}
+      ]
+    },
+    {
+      "code": "6526", "name": "達發", "market": "上市", "layer": "b",
+      "main_business": "藍牙音訊晶片、寬頻閘道器(xPON/xDSL)晶片、乙太網路晶片(一般認知)。",
+      "pqc_product": "媒體名單寫「新世代寬頻閘道器 SoC 的安全啟動」,但查不到達發自己的新聞稿、產品頁、演算法、認證或時程。",
+      "certification": "未見。",
+      "status": "只在名單上", "tentative": true,
+      "customers": "",
+      "rev_share": "無",
+      "mark": "?",
+      "sources": [
+        {"url": "https://www.my-finance.com.tw/tw/News_Detail/2353", "date": "2026-12-04", "says": "財經網站把達發列為 A 組「閘道器安全啟動」,未附產品、認證或客戶。"}
+      ]
+    },
+    {
+      "code": "7913", "name": "通寶半導體", "market": "興櫃", "layer": "b",
+      "main_business": "影像處理與精密運動控制 SoC(事務機、工業印表機、醫療影像、邊緣 AI、無人機);2026 年前 8 月營收約 4.22 億元,成長主要來自晶片銷售與併入新加坡 SinChip。",
+      "pqc_product": "公司公告稱自研「PQC 防護主控晶片」通過 NIST PQC 驗證,並導入美系客戶實測與專案。媒體與券商稱是 QB7 系列(台積電 12 奈米、Cortex-A76 四核),安全啟動採 ML-DSA,工程樣品完成、量產目標 2027 下半年——QB7、ML-DSA 與量產時點皆未在公司具名來源中看到。",
+      "certification": "輔導券商凱基稱 2025 年通過 NIST CAVP;未查到 CAVP 編號。公司用語「NIST 最高等級 PQC 驗證」不是正式認證名稱。",
+      "status": "已發表產品(未見出貨)", "tentative": true,
+      "customers": "「美系客戶」未具名,階段是實測與專案導入,不是量產出貨。",
+      "rev_share": "未揭露;現有營收來自影像/運動控制 SoC,PQC 晶片尚未量產,推定為零或極小。",
+      "mark": "✓",
+      "sources": [
+        {"url": "https://uanalyze.com.tw/articles/6191755138", "date": "2026-09-11", "says": "(鉅亨網轉載)公司公告 PQC 主控晶片通過 NIST 驗證並導入美系客戶實測與專案;8 月營收 6,224 萬元;規劃第四季申請上市。"},
+        {"url": "https://money.udn.com/money/story/5636/9503140", "date": "2026-05-15", "says": "通寶(7913)登錄興櫃;凱基證券稱其 QB7 系列通過 NIST CAVP、是少數把 PQC 整合進 SoC 的台灣設計公司;Arm 於 2026 年入股。"}
+      ]
+    },
+    {
+      "code": "", "name": "匯智安全科技(WiSECURE)", "market": "未上市櫃(未查到掛牌資料)", "layer": "b",
+      "main_business": "安全晶片與硬體安全模組設計(一般認知)。",
+      "pqc_product": "2026-09-03 於 SEMICON Taiwan 發表「國產後量子安全晶片」:工研院開發 PQC 公版 IP 並移轉,匯智負責整合設計與量產,同時支援 FIPS 203、204、205。",
+      "certification": "報導未列認證編號。",
+      "status": "已發表產品(未見出貨)", "tentative": false,
+      "customers": "報導未點名客戶或代工廠。普鴻曾表示正與「NIST 認證的國產 PQC 晶片廠商」洽談,是否就是匯智未證實。",
+      "rev_share": "非公開公司,無資料。",
+      "mark": "✓",
+      "sources": [
+        {"url": "https://ec.ltn.com.tw/article/breakingnews/5562022", "date": "2026-09-03", "says": "工研院與匯智發表支援三項 NIST PQC 標準的通用安全晶片,稱可量產並正式上市;未提客戶。"}
+      ]
+    },
+    {
+      "code": "6590", "name": "普鴻", "market": "上櫃", "layer": "c",
+      "main_business": "金融支付系統(跨行通匯、ATM、行動支付、央行 RTGS 等)與硬體安全模組(HSM);2025 年營收約 6.64 億元、毛利率約 48%(理財周刊整理)。",
+      "pqc_product": "「PQC inside by ProVision」產品線(2026 年 10 月發表):PQC-6000 硬體安控卡/HSM、ProCLM 憑證生命週期管理、ProEKM 企業金鑰管理、ProPQD 後量子遷移盤點工具與顧問、ProCBOM、ProCaas 加密敏捷中台、資安融合機。自研 13 項演算法程式涵蓋 ML-KEM、ML-DSA、SLH-DSA 與 AES 三種模式。",
+      "certification": "NIST CAVP 驗證編號 A9146(FIPS 203/204/205 與 AES-CBC/ECB/GCM),公司於 2026-10 宣布;本次無法在 NIST 網站載入該筆紀錄。媒體稱硬體安控晶片具 FIPS 140-3 Level 3 與 CC EAL 4+(是否指含 PQC 的新模組未釐清)。",
+      "status": "已發表產品(未見出貨)", "tentative": false,
+      "customers": "無具名客戶。媒體稱已有 4–5 家非金融客戶測試並下單、另有十多家評估中(搜尋摘要稱出自董事長,開啟到的理財周刊文未註明出處);未見交付或金額。授權資褓儲存代理 ProTrust 產品線。",
+      "rev_share": "未揭露。公司內部目標是資安融合機加 PQC 產品在 2028 年貢獻一半獲利(媒體轉述),反推目前占比不高。",
+      "mark": "✓",
+      "sources": [
+        {"url": "https://uanalyze.com.tw/articles/2948657034", "date": "2026-10-14", "says": "(鉅亨網轉載)普鴻自研 13 項 PQC 演算法取得 CAVP #A9146;董事長林群國稱 2024 年起布局並獲數發部補助,正與國產 PQC 晶片廠洽談。"},
+        {"url": "https://www.moneyweekly.com.tw/_Article?AID=264751", "date": "2026-11-25", "says": "分析師專欄:10 月發表 PQC6000 與融合機;已有 4–5 家非金融客戶下單、十多家評估;2028 年目標貢獻一半獲利;未提出貨。"}
+      ]
+    },
+    {
+      "code": "8272", "name": "全景軟體", "market": "上櫃或興櫃(未查證;媒體稱其「漲停」,推測非興櫃)", "layer": "c",
+      "main_business": "PKI、身分認證、電子簽章與文件安全軟體(一般認知)。",
+      "pqc_product": "公司新聞稿(iThome 刊登)方向:結合既有 PKI、HSM、KMS 與物聯網安全方案做 PQC 技術驗證,重點在程式碼簽章、韌體簽章、Secure Boot、OTA。媒體名單稱「後量子簽章整合無密碼登入,已完成整合測試」,未指明演算法。兩者原文都未能開啟(iThome 403)。",
+      "certification": "未見。",
+      "status": "開發中", "tentative": true,
+      "customers": "未見。",
+      "rev_share": "未揭露,推定為零或極小。",
+      "mark": "?",
+      "sources": [
+        {"url": "https://www.ithome.com.tw/pr/177152", "date": "", "says": "(未能開啟,僅搜尋摘要)全景軟體表示將持續進行 PQC 技術驗證與應用情境整合。"},
+        {"url": "https://school.gugu.fund/blog/concept-stocks/5949204077", "date": "2026-12-08", "says": "媒體整理稱全景把後量子簽章整合到無密碼登入並完成整合測試。"}
+      ]
+    },
+    {
+      "code": "2412", "name": "中華電", "market": "上市", "layer": "c",
+      "main_business": "電信服務;另經營政府與金融憑證(PKI)服務(一般認知)。",
+      "pqc_product": "媒體名單稱中華電信研究院已實作並驗證符合 NIST 標準的 PQC 演算法函式庫;未開啟到中華電信自己的頁面。",
+      "certification": "未見編號。",
+      "status": "開發中", "tentative": true,
+      "customers": "",
+      "rev_share": "對營收可忽略。",
+      "mark": "?",
+      "sources": [
+        {"url": "https://www.my-finance.com.tw/tw/News_Detail/2353", "date": "2026-12-04", "says": "財經網站列為 B 組:研究院 PQC 軟體實作與驗證,屬研發階段。"}
+      ]
+    },
+    {
+      "code": "", "name": "池安量子資安(Chelpis)", "market": "未查到上市/上櫃/興櫃掛牌資料", "layer": "c",
+      "main_business": "專做後量子密碼實作的新創,產品含 PQC 模組、抗量子冷錢包智慧卡,並把 PQC 安全晶片整合到無人機與機器人平台(公司新聞稿說法,僅見搜尋摘要)。",
+      "pqc_product": "自研 PQC 模組;早期產品 AORTA 加密方案。",
+      "certification": "公司稱通過 NIST CAVP(驗證編號 #39634),自稱台灣首家;原文未能開啟。",
+      "status": "已發表產品(未見出貨)", "tentative": false,
+      "customers": "未見具名客戶;投資人含國發基金(搜尋摘要)。",
+      "rev_share": "非公開公司,無資料。",
+      "mark": "?",
+      "sources": [
+        {"url": "https://www.ithome.com.tw/pr/169765", "date": "", "says": "(未能開啟,僅搜尋摘要)池安量子宣布 PQC 模組通過 NIST CAVP #39634。"}
+      ]
+    },
+    {
+      "code": "6245", "name": "立端", "market": "上櫃", "layer": "d",
+      "main_business": "網路安全與網通硬體平台(防火牆、SD-WAN、uCPE 設備代工),客戶為國際資安品牌(一般認知)。",
+      "pqc_product": "媒體名單寫「後量子網安設備、SD-WAN 產品布局」,但中英文搜尋都找不到立端自己的 PQC 產品發表。2026-10 取得 IEC 62443-4-2 認證(與 PQC 無關)。立端做的是硬體平台,PQC 韌體通常由品牌客戶自己實作。",
+      "certification": "無 PQC 相關。",
+      "status": "只在名單上", "tentative": true,
+      "customers": "",
+      "rev_share": "無",
+      "mark": "?",
+      "sources": [
+        {"url": "https://school.gugu.fund/blog/concept-stocks/5949204077", "date": "2026-12-08", "says": "媒體整理列立端為「後量子網安設備、SD-WAN」產品布局,無佐證。"},
+        {"url": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/", "date": "2026-12-04", "says": "TechNews 推論立端等資安設備代工廠「可望」承接防火牆與 uCPE 汰換訂單,非已確認訂單。"}
+      ]
+    },
+    {
+      "code": "3704", "name": "合勤控", "market": "上市", "layer": "d",
+      "main_business": "Zyxel 品牌網通設備(中小企業與電信用路由器、交換器、防火牆)(一般認知)。代號非來源所載,依一般認知。",
+      "pqc_product": "TechNews 稱其透過國防資安子公司發展整合 PQC 的軍用級設備;未找到公司新聞稿或產品頁。",
+      "certification": "未見。",
+      "status": "開發中", "tentative": true,
+      "customers": "",
+      "rev_share": "未揭露。",
+      "mark": "?",
+      "sources": [
+        {"url": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/", "date": "2026-12-04", "says": "媒體稱合勤控旗下國防資安子公司在開發整合 PQC 的軍規設備,未提出貨。"}
+      ]
+    },
+    {
+      "code": "7765", "name": "中華資安", "market": "上市(創新板,未再查證)", "layer": "e",
+      "main_business": "資安服務(資安監控、檢測、顧問),中華電信子公司;2026 年研發重心在 AI 相關產品。",
+      "pqc_product": "兩個方向:PQC 遷移顧問,以及以後量子加密為主的 WAF 服務(客戶網站不必改寫,由 WAF 節點處理對外加密)。2026 年 12 月啟動 POC,2027 年第 1 季推出服務。公司明講不做晶片與軟體。",
+      "certification": "無。",
+      "status": "開發中", "tentative": true,
+      "customers": "尚未進入客戶正式環境。",
+      "rev_share": "目前為零。公司說法:距離貢獻營收還有一段時間,且金管會指引無罰則,「還沒有法遵的驅動力」。",
+      "mark": "✓",
+      "sources": [
+        {"url": "https://uanalyze.com.tw/articles/5544559340", "date": "2026-11-12", "says": "公司表示 12 月啟動 PQC POC、2027Q1 推 WAF 服務,目前無營收、無法遵推力。"}
+      ]
+    }
+  ],
+  "links": [
+    {"code": "5274", "to": "Agile Analog(英國類比 IP 商,為信驊的供應商,不是客戶)", "level": "A", "tent": false, "date": "2026-11-30", "url": "https://www.eejournal.com/industry_news/agile-analog-provides-aspeed-technology-with-robust-security-and-power-ip-for-pqc-ready-platform-root-of-trust-solution/", "says": "Agile Analog 的安全與電源類比 IP 用於信驊 AST1080 信任根晶片,信驊主管具名證實首次投片成功。"},
+    {"code": "5274", "to": "OCP Caliptra 開放信任根架構(平台)", "level": "C", "tent": true, "date": "", "url": "https://www.ithome.com.tw/pr/172884", "says": "信驊主管稱 AST2700 導入 Caliptra,1.x 支援 LMS、2.0 規劃 ML-DSA 與 ML-KEM;原文未能開啟,暫列 C。"},
+    {"code": "6590", "to": "4–5 家非金融客戶(未具名)", "level": "C", "tent": false, "date": "2026-11-25", "url": "https://www.moneyweekly.com.tw/_Article?AID=264751", "says": "媒體稱已有 4–5 家非金融客戶下單、十多家評估中;無名稱、無金額、未見出貨。"},
+    {"code": "6590", "to": "資褓儲存(經銷代理)", "level": "C", "tent": false, "date": "2026-11-25", "url": "https://www.moneyweekly.com.tw/_Article?AID=264751", "says": "普鴻授權資褓儲存代理 ProTrust 全產品線,拓展非金融通路。"},
+    {"code": "6590", "to": "國產 PQC 晶片廠商(未具名)", "level": "A", "tent": true, "date": "2026-10-14", "url": "https://uanalyze.com.tw/articles/2948657034", "says": "普鴻表示正與通過 NIST 認證的國產 PQC 晶片廠商洽談合作;屬洽談階段。"},
+    {"code": "6590", "to": "數位發展部(研發補助)", "level": "A", "tent": false, "date": "2026-10-14", "url": "https://uanalyze.com.tw/articles/2948657034", "says": "董事長稱 PQC 演算法、金鑰管理與 FPGA 晶片研發獲數發部補助。"},
+    {"code": "7913", "to": "美系客戶(未具名)", "level": "A", "tent": true, "date": "2026-09-11", "url": "https://uanalyze.com.tw/articles/6191755138", "says": "公司公告 PQC 主控晶片導入美系客戶實測與專案;屬驗證階段,非量產出貨。"},
+    {"code": "7913", "to": "Arm(投資人)", "level": "C", "tent": false, "date": "2026-05-15", "url": "https://money.udn.com/money/story/5636/9503140", "says": "Arm 於 2026 年策略入股通寶;券商稱安全技術是入股原因之一。"},
+    {"code": "", "to": "工研院 → 匯智安全科技(IP 移轉)", "level": "A", "tent": false, "date": "2026-09-03", "url": "https://ec.ltn.com.tw/article/breakingnews/5562022", "says": "工研院開發 PQC 公版 IP 移轉匯智,由匯智完成晶片整合與量產;兩者皆非上市櫃公司。"}
+  ],
+  "adjacent": [
+    {"code": "2312", "name": "金寶", "kind": "量子電腦硬體(控制電子)", "note": "12-04 漲停被歸因於 12-03 法說揭露量子電腦布局加上 PQC 新聞。實際業務是入股並與美國量子電腦新創 SEEQC 合作開發控制電子設備,與後量子密碼無關(僅見搜尋摘要,未開啟原文)。"},
+    {"code": "2324", "name": "仁寶", "kind": "量子電腦題材(金仁寶集團連動)", "note": "隨金寶的量子電腦題材連動上漲,未查到 PQC 產品。代號與內容為一般認知,本次未查證。"},
+    {"code": "2317", "name": "鴻海", "kind": "量子運算研究(鴻海研究院)", "note": "研究院有量子計算研究單位,屬量子電腦研究,不是 PQC 產品。一般認知,本次未查證。"},
+    {"code": "", "name": "QKD(量子金鑰分發)相關", "kind": "QKD", "note": "QKD 用光學硬體分發金鑰,NSA 並不採用它作為國安系統解法,與 PQC 是不同路線。本次未查到具體台灣上市櫃 QKD 產品,若日後名單出現請單獨標示。"}
+  ],
+  "excluded": [
+    {"code": "6690", "name": "安碁資訊", "why": "媒體列為延伸題材(資安監控與顧問),名單本身就寫未揭露具體 PQC 產品。"},
+    {"code": "6697", "name": "東捷資訊", "why": "只在名單的延伸觀察組,無 PQC 產品敘述。"},
+    {"code": "6148", "name": "驊宏資", "why": "只在名單的延伸觀察組,無 PQC 產品敘述。"},
+    {"code": "7767", "name": "仁大資訊", "why": "只在名單的延伸觀察組,無 PQC 產品敘述。"},
+    {"code": "6614", "name": "資拓宏宇", "why": "只在名單的延伸觀察組,無 PQC 產品敘述。"},
+    {"code": "3029", "name": "零壹", "why": "資安產品代理商,名單列為延伸題材;可能代理國外 PQC 產品,但未查到自有產品或具體案子。"},
+    {"code": "6416", "name": "瑞祺電通", "why": "TechNews 推論「網安設備升級可望受惠」,沒有 PQC 產品或訂單證據。"},
+    {"code": "3564", "name": "其陽", "why": "同上,僅為硬體汰換的推論。代號非來源所載,依一般認知。"},
+    {"code": "2345", "name": "智邦", "why": "TechNews 以資料中心交換器與線上加密卸載需求推論受惠,未提 PQC 產品。代號依一般認知。"},
+    {"code": "5388", "name": "中磊", "why": "列為電信寬頻設備「間接受惠」,文中明寫未提 PQC 產品。代號依一般認知。"},
+    {"code": "6285", "name": "啟碁", "why": "同中磊,間接受惠推論。代號依一般認知。"},
+    {"code": "3596", "name": "智易", "why": "同中磊,間接受惠推論。代號依一般認知。"},
+    {"code": "6216", "name": "居易", "why": "TechNews 反而列為「成本承壓」的 VPN 路由器品牌,未提 PQC 產品。代號依一般認知。"},
+    {"code": "2332", "name": "友訊", "why": "同居易,列為成本承壓品牌,未提 PQC 產品。代號依一般認知。"},
+    {"code": "2312", "name": "金寶", "why": "量子電腦硬體題材,不是 PQC;見 adjacent。"}
+  ],
+  "open_questions": [
+    "NSA 原始文件(nsa.gov)與 iThome、工商/中時旺得富頁面在本次查證都回傳 403;NSA 六步驟、行政命令 14412、NIST 12-03 聲明的內容都來自二手報導,2027/2030 節點的精確條文需看原文。",
+    "普鴻 CAVP A9146 在 NIST 網站查詢頁載不出內容,目前只有公司對媒體的說法;「4–5 家客戶下單」是否已交付認列營收、金額多少,需看 12 月以後月營收與法說。",
+    "力旺/熵碼兩個 CAVP 編號(新聞稿 #39639、NIST 摘要 A7029)的關係未釐清;有沒有任何客戶把 PUF-PQC 設計進晶片,沒有公開資料。",
+    "信驊 AST1080 與 AST2700 的 PQC 演算法支援細節與量產時點,沒有開啟到信驊自己的頁面;AST2700 目前出貨版本是否已啟用 LMS 需向公司確認。",
+    "華邦電 W77Q 是否已量產出貨、賣給誰,官網與新聞稿都沒寫;FIPS 140-3 CMVP 證書編號未查。",
+    "通寶 QB7 是否真的採 ML-DSA、CAVP 編號、美系客戶是誰、2027 下半年量產是否為公司正式說法,皆未在公司具名來源中確認;興櫃股流動性低。",
+    "達發、旺宏、立端沒有找到任何自己的 PQC 發表;若公司法說有提,需補資料。",
+    "全景軟體的市場別(上櫃或興櫃)與 PQC 整合測試的演算法、時程未確認。",
+    "池安量子、匯智安全是否有掛牌計畫、是否與任何上市櫃公司有供貨關係(例如普鴻洽談的「國產 PQC 晶片廠」是誰)未確認。",
+    "資安院(NICS)是否有政府機關 PQC 遷移時程,未查到。",
+    "companies 中 status 為「只在名單上」者等同未找到證據,因任務指定要逐一查證而留在 companies;其餘媒體名單放在 excluded。"
+  ]
+}

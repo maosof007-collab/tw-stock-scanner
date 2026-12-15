@@ -1,0 +1,276 @@
+{
+ "asof": "2026-12-15",
+ "companies": [
+  {
+   "code": "2395",
+   "name": "研華",
+   "main_business": "全球工業電腦龍頭,賣嵌入式板卡/系統、產業電腦與工業控制、邊緣 AI 伺服器,客戶分散在半導體設備、工廠自動化、醫療、零售、網通等各產業。",
+   "non_ipc": "無大型非工業電腦併表事業;但有兩塊不是純硬體:智能服務事業群 iService(智慧物流/醫療/零售服務,2025 全年占 10.5%)與綜合服務及其他 AS+(全球維修、技術支援、售後加值,2025 全年占 12.3%)。",
+   "product_mix": [
+    {"item": "嵌入式事業群 Embedded(嵌入式板卡、系統、週邊、網通系統平台、協同設計服務)", "pct": "36.1%(255.66 億元,由年報金額換算)", "period": "2025 全年", "mark": "✓", "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf"},
+    {"item": "智能系統事業群 iSystem(工業物聯網、雲平台及伺服器、影像方案、企業網路)", "pct": "33.9%(240.19 億元,由年報金額換算)", "period": "2025 全年", "mark": "✓", "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf"},
+    {"item": "綜合服務事業及其他 AS+ and Others", "pct": "12.3%(87.07 億元,由年報金額換算)", "period": "2025 全年", "mark": "✓", "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf"},
+    {"item": "智能服務事業群 iService", "pct": "10.5%(74.50 億元,由年報金額換算)", "period": "2025 全年", "mark": "✓", "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf"},
+    {"item": "物聯網自動化事業群 iAutomation(智能通訊、工業自動化)", "pct": "7.3%(51.40 億元,由年報金額換算)", "period": "2025 全年", "mark": "✓", "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf"},
+    {"item": "年報另一種分法:產業電腦及工業控制 / 嵌入式板卡及系統 / 售後服務及其他", "pct": "51.7% / 37.0% / 11.3%(由年報金額換算)", "period": "2025 全年", "mark": "✓", "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf"},
+    {"item": "法說口徑(美元計):iSystems / Embedded / AS+其他 / iAutomation / iService", "pct": "42% / 32% / 15% / 6% / 5%", "period": "2026 前三季", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"}
+   ],
+   "application_mix": [
+    {"item": "半導體相關", "pct": "約 15%", "period": "2026 前三季(2026-11-04 法說)", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"item": "其他產業別(工廠自動化、醫療、零售、交通…)", "pct": "未揭露", "period": "", "mark": "", "src": ""}
+   ],
+   "region_mix": [
+    {"item": "北美", "pct": "33%", "period": "2026 前三季(法說口徑,美元計)", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"item": "中國", "pct": "22%", "period": "2026 前三季", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"item": "歐洲", "pct": "15%", "period": "2026 前三季", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"item": "北亞(日本、韓國)", "pct": "9%", "period": "2026 前三季", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"item": "其他亞洲與新興市場", "pct": "9%", "period": "2026 前三季", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"item": "台灣", "pct": "8%", "period": "2026 前三季", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"item": "子公司與其他", "pct": "4%", "period": "2026 前三季", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"item": "年報口徑:亞洲(不含台灣)/ 美洲 / 歐洲 / 其他地區 / 台灣", "pct": "34.2% / 31.9% / 19.7% / 7.5% / 6.8%(由年報金額換算)", "period": "2025 全年", "mark": "✓", "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf"}
+   ],
+   "customers": "客戶很分散:年報寫明 2025 與 2024 年度都沒有單一客戶占營收 10% 以上(✓,2025 年度合併財報附註十四)。前幾大客戶名單與占比未揭露。",
+   "theme_share": [
+    {"theme": "AI邊緣", "says": "高階邊緣 AI(HAI)占營收 24.5%,金額 6.03 億美元、年增 109%;管理層今年目標占比 30%", "period": "2026 前三季", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"theme": "機器人", "says": "占比未揭露;公司說營收仍小,今年預期成長 200%–300%", "period": "2026-11-04 法說", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"theme": "網安", "says": "未揭露", "period": "", "mark": "", "src": ""}
+   ],
+   "recent": [
+    {"date": "2026-11-04", "what": "第三季法說:2026Q3 營收 324.40 億元(年增 83%、季增 24%),毛利率 36.7%,EPS 7.15 元;Q3 接單出貨比 1.64(美國 2.12、歐洲 1.52、中國 1.54);第四季營收指引 9.7–9.9 億美元;在手訂單約 25 億美元", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"date": "2026-12-08", "what": "11 月營收 116.94 億元,單月新高,月增 3%、年增 98%;北美年增 183%、台灣 100%、中國 56%、歐洲 54%;智慧系統事業群年增 126%、嵌入式 47%、物聯網自動化 53%,智慧服務個位數年減(引述摩根士丹利報告)", "mark": "✓", "src": "https://finance.technews.tw/2026/12/08/intelligent-system/"},
+    {"date": "2026-12-09", "what": "同業比較報導:研華 11 月成長主要來自半導體設備用工業電腦,北美另有機器人與雲端基礎建設需求", "mark": "✓", "src": "https://uanalyze.com.tw/articles/2774862992"}
+   ],
+   "not_found": ["應用/產業別完整占比(只有半導體約 15%)", "前幾大客戶名單與占比(只知無單一客戶達 10%)", "網安占比", "機器人占比"],
+   "sources": [
+    {"url": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf", "date": "2026-02-26(PDF 建立日)", "says": "研華 2025 年度合併財報:五個事業群收入、產品別、地區別金額,無 10% 以上單一客戶;2025 合併營收 708.82 億元", "opened": true},
+    {"url": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/", "date": "2026-11-05", "says": "2026Q3 法說整理:前三季事業群與地區占比、HAI 24.5%、半導體約 15%、B/B、Q4 指引", "opened": true},
+    {"url": "https://finance.technews.tw/2026/12/08/intelligent-system/", "date": "2026-12-08", "says": "11 月營收 116.94 億元與各事業群、各區域年增率", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/2774862992", "date": "2026-12-09", "says": "九家工業電腦廠 11 月營收合計 340.17 億元、年增 46.9%,扣除研華後年增 29.5%", "opened": true},
+    {"url": "https://udn.com/news/story/7252/9359019", "date": "2026 年初", "says": "研華 2025Q4 法說報導:Q4 營收 179.21 億元、B/B 1.33(只看到搜尋摘要)", "opened": false}
+   ]
+  },
+  {
+   "code": "6414",
+   "name": "樺漢",
+   "main_business": "鴻海集團旗下的工業電腦與系統整合集團,三大事業群:工業物聯網(工業電腦硬體,含 POS/ATM 等客製機台)、智慧工廠與廠務(半導體廠務工程)、智慧軟體與方案。(鴻海集團關係為背景知識,本次未開頁查證)",
+   "non_ipc": "很大。智慧工廠與廠務(主體子公司是帆宣 6196,做半導體廠務/無塵室工程與設備)2026 前三季占營收 42.6%,2026Q3 單季 45% 已超過工業物聯網;智慧軟體與方案占 11.7%。另持有歐洲 Kontron 近 49%(2026-10),2026-06 以每股 23.5 歐元公開收購。純工業電腦硬體不到一半。",
+   "product_mix": [
+    {"item": "工業物聯網(工控物聯網)", "pct": "45.7%(616.8 億元)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6414-2026-10-16"},
+    {"item": "智慧工廠與廠務(帆宣為主體)", "pct": "42.6%(574.2 億元)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6414-2026-10-16"},
+    {"item": "智慧軟體與方案", "pct": "11.7%(158.3 億元)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6414-2026-10-16"},
+    {"item": "單季:智慧工廠 / 工業物聯網 / 智慧軟體與方案", "pct": "45% / 44% / 11%(智慧工廠年增 91%、工業物聯網年增 30%)", "period": "2026Q3", "mark": "✓", "src": "https://uanalyze.com.tw/articles/8132659077"},
+    {"item": "智慧軟體與方案(毛利率最高)", "pct": "16%(2024 年為 12%)", "period": "2025 全年", "mark": "✓", "src": "https://udn.com/news/story/7253/9412376"}
+   ],
+   "application_mix": [
+    {"item": "智慧工廠內部(以廠務營收為分母):EUV 相關設備", "pct": "超過 40%", "period": "2026Q3 法說(2026-11 報導)", "mark": "✓", "src": "https://uanalyze.com.tw/articles/8132659077"},
+    {"item": "智慧工廠內部(以廠務營收為分母):CoWoS 與 CPO 合計", "pct": "超過 20%", "period": "2026Q3 法說(2026-11 報導)", "mark": "✓", "src": "https://uanalyze.com.tw/articles/8132659077"},
+    {"item": "集團層級應用別(零售 POS、博弈、交通、網安…)", "pct": "未揭露", "period": "", "mark": "", "src": ""}
+   ],
+   "region_mix": [
+    {"item": "歐洲", "pct": "36.9%", "period": "2025 全年", "mark": "✓", "src": "https://udn.com/news/story/7253/9412376"},
+    {"item": "其他市場", "pct": "27.9%", "period": "2025 全年", "mark": "✓", "src": "https://udn.com/news/story/7253/9412376"},
+    {"item": "美洲", "pct": "26.4%(業績年減 14.7%)", "period": "2025 全年", "mark": "✓", "src": "https://udn.com/news/story/7253/9412376"},
+    {"item": "中國大陸", "pct": "8.8%", "period": "2025 全年", "mark": "✓", "src": "https://udn.com/news/story/7253/9412376"}
+   ],
+   "customers": "客戶集中度未揭露。具名的有:北美客戶 NCR Voyix(NCRV),訂單 2026Q2 起放量、全年可望貢獻約 120 億元營收(2026-03-30 法說,✓);替 ASML 做客製化機器設備(2026-11 報導,✓,無金額);與 Google 有雲端資安維運合作(2026-10-16 法說,✓)。",
+   "theme_share": [
+    {"theme": "網安", "says": "占比未揭露。OT 資安採訂閱制(每台設備每月約 1 美元),毛利率超過 80%,預裝量增加中", "period": "2026-10-16 法說", "mark": "✓", "src": "https://www.stockfeel.com.tw/%E6%A8%BA%E6%BC%A2-6414-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"},
+    {"theme": "機器人", "says": "占比未揭露。公司說機器人還在 POC,獲利顯著貢獻要到 2030 年前後;目標三年內 25% 研發人力投入實體 AI 與機器人。股感摘要另出現「中國大陸(以機器人為主)占比 5.5%」,分母與期間不明,不宜直接引用", "period": "2026-10-16 法說", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6414-2026-10-16"},
+    {"theme": "AI邊緣", "says": "未揭露", "period": "", "mark": "", "src": ""}
+   ],
+   "recent": [
+    {"date": "2026-06-11", "what": "對 Kontron 持股跨過 30%,依德國法令啟動公開收購,每股 23.5 歐元現金,預計 2026 年 8 月底前完成", "mark": "✓", "src": "https://udn.com/news/story/7253/9559942"},
+    {"date": "2026-10-16", "what": "法說:前三季營收 1,349.4 億元(年增 31.3%),Q3 494.4 億元(年增 47.1%);在手訂單超過 2,550 億元;Kontron 持股近 49%;Kontron 目標營收由 2026 年 16 億歐元成長到 2030 年 26 億歐元", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6414-2026-10-16"},
+    {"date": "2026-11-11", "what": "Q3 集團毛利率 19.5%(去年同期 21.7%),因低毛利的智慧工廠占比升到 45%;智慧軟體與方案營收衰退、訂單遞延", "mark": "✓", "src": "https://uanalyze.com.tw/articles/8132659077"},
+    {"date": "2026-12-07", "what": "11 月營收 160.9 億元(月減 0.8%、年增 21.7%),前 11 月 1,672.5 億元(年增 31%);在手訂單逾 2,800 億元;智慧軟體與方案小幅衰退", "mark": "✓", "src": "https://ec.ltn.com.tw/article/breakingnews/5665633"}
+   ],
+   "not_found": ["2026 年的地區別占比(只有 2025 全年)", "前幾大客戶占比", "集團層級應用別占比", "網安/AI/機器人占比", "帆宣與 Kontron 各自占合併營收的比例、對帆宣的持股比例", "鴻海持股比例"],
+   "sources": [
+    {"url": "https://blog.fugle.tw/post/earnings-call-6414-2026-10-16", "date": "2026-10-16", "says": "2026Q3 法說備忘:前三季營收、三大事業群金額與占比、在手訂單、Kontron 持股", "opened": true},
+    {"url": "https://www.stockfeel.com.tw/%E6%A8%BA%E6%BC%A2-6414-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/", "date": "2026-10-21", "says": "2026Q3 法說整理:OT 資安訂閱、Kontron 持股 48.1%–49%、2025 實績。注意:這頁讀出的季營收與工業物聯網金額(606.8 億)和富果(616.8 億)不一致,以富果為準", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/8132659077", "date": "2026-11-11", "says": "2026Q3 單季事業群占比、毛利率、帆宣為智慧工廠主體、EUV/CoWoS 占廠務比重", "opened": true},
+    {"url": "https://udn.com/news/story/7253/9412376", "date": "2026-03-31", "says": "2025 全年地區比重、智慧軟體占比 12%→16%、NCRV 約 120 億元、在手訂單超過 1,900 億元", "opened": true},
+    {"url": "https://udn.com/news/story/7253/9559942", "date": "2026-06-11", "says": "公開收購 Kontron,每股 23.5 歐元", "opened": true},
+    {"url": "https://ec.ltn.com.tw/article/breakingnews/5665633", "date": "2026-12-07", "says": "11 月營收與在手訂單逾 2,800 億元", "opened": true}
+   ]
+  },
+  {
+   "code": "6166",
+   "name": "凌華",
+   "main_business": "做邊緣運算硬體的工業電腦廠:模組化電腦(COM)、顯示運算(面板整合)、邊緣運算平台、運動控制/量測(智能實體自動化)與強固電腦,美國是最大市場。",
+   "non_ipc": "無大型非工業電腦事業。有轉投資法博智能(Farobot,自主移動機器人),並與達明機器人(4585)合作機器人專案。",
+   "product_mix": [
+    {"item": "模組化電腦 COM", "pct": "29%(7,300 萬美元,年增 42%)", "period": "2026 上半年", "mark": "✓", "src": "https://poorstock.com/earningcall/6166"},
+    {"item": "顯示運算 EV", "pct": "24%(5,900 萬美元,年增 71%)", "period": "2026 上半年", "mark": "✓", "src": "https://poorstock.com/earningcall/6166"},
+    {"item": "邊緣運算平台 ECP", "pct": "15%(3,800 萬美元,年增 36%)", "period": "2026 上半年", "mark": "✓", "src": "https://poorstock.com/earningcall/6166"},
+    {"item": "智能實體自動化 IPA(運動控制、量測,毛利率較高)", "pct": "13%(3,200 萬美元,年增 54%)", "period": "2026 上半年", "mark": "✓", "src": "https://poorstock.com/earningcall/6166"},
+    {"item": "客製化強固電腦 DRC", "pct": "13%(3,200 萬美元,年減 9%)", "period": "2026 上半年", "mark": "✓", "src": "https://poorstock.com/earningcall/6166"},
+    {"item": "其餘(上列五項只加到 94%,來源沒說明剩下的 6%)", "pct": "未揭露", "period": "2026 上半年", "mark": "", "src": ""}
+   ],
+   "application_mix": [
+    {"item": "應用/產業別占比", "pct": "未揭露", "period": "", "mark": "", "src": ""}
+   ],
+   "region_mix": [
+    {"item": "美國", "pct": "34%(8,500 萬美元,年增 55%)", "period": "2026 上半年", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6166-2026-08-04"},
+    {"item": "亞太", "pct": "30%(7,600 萬美元,年增 48%)", "period": "2026 上半年", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6166-2026-08-04"},
+    {"item": "歐洲(EMEA)", "pct": "21%(5,200 萬美元,年增 53%)", "period": "2026 上半年", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6166-2026-08-04"},
+    {"item": "中國", "pct": "14%(3,500 萬美元,年增 3%)", "period": "2026 上半年", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6166-2026-08-04"},
+    {"item": "其他", "pct": "1%", "period": "2026 上半年", "mark": "✓", "src": "https://poorstock.com/earningcall/6166"},
+    {"item": "美國(單季)", "pct": "約 39%", "period": "2026Q1", "mark": "?", "src": "https://uanalyze.com.tw/articles/6843751499"}
+   ],
+   "customers": "客戶集中度與前幾大客戶未揭露。具名的是合作夥伴:達明機器人(4585)、轉投資法博智能(2026-06-03 報導,✓)。",
+   "theme_share": [
+    {"theme": "機器人", "says": "機器人相關營收約占 7%,整體仍低於 10%(2026-06-03);8 月法說說約 6–7%,約 10 個新型態機器人專案進行中,2028 年起才有較明顯貢獻", "period": "2026 年中", "mark": "✓", "src": "https://ec.ltn.com.tw/article/breakingnews/5459546"},
+    {"theme": "機器人", "says": "10 月報導:約占 7%–8%,力拚 2027 年底至 2028 年升到 10%(只看到搜尋摘要,原始網址未確認)", "period": "2026-10", "mark": "?", "src": "https://uanalyze.com.tw/articles/5966156542"},
+    {"theme": "AI邊緣", "says": "邊緣 AI 占比未給數字(公司定義很嚴:要實際用到視覺語言模型才算)。可參考:NVIDIA 平台營收占比從幾乎為零衝破 15%,Intel 平台約七成", "period": "2026-06-03 報導", "mark": "✓", "src": "https://ec.ltn.com.tw/article/breakingnews/5459546"},
+    {"theme": "AI邊緣", "says": "舊資料(2025-12 法說):2026 年邊緣 AI 比重有望翻倍到 10% 以上;Jetson 平台 2025 年約 5%、2026 年可望 10%", "period": "2025-12(舊)", "mark": "?", "src": "https://udn.com/news/story/7240/9177368"},
+    {"theme": "網安", "says": "未揭露", "period": "", "mark": "", "src": ""}
+   ],
+   "recent": [
+    {"date": "2026-08-04", "what": "第二季法說:2026Q2 營收 44.59 億元(年增 52%,單季新高),上半年 79.03 億元(年增 41%)、EPS 3.12 元;Q2 毛利率 32%(公司視為谷底);上半年接單出貨比 1.5;下半年營收估年增雙位數", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6166-2026-08-04"},
+    {"date": "2026-06-03", "what": "美國營收占比超過三成、首季年增 123%;歐洲占比由去年 17% 升到今年 20%;CPU 缺口 10%–20%、交期拉長到 12–16 週", "mark": "✓", "src": "https://ec.ltn.com.tw/article/breakingnews/5459546"},
+    {"date": "2026-12-09", "what": "11 月營收 15.69 億元,單月新高、年增逾五成;前 11 月實體自動化業務年增 74%,由半導體設備與工廠自動化帶動", "mark": "✓", "src": "https://uanalyze.com.tw/articles/2774862992"}
+   ],
+   "not_found": ["2026Q3/前三季的產品別與地區別(沒查到 2026 年 11–12 月法說資料,最新是 8 月法說的上半年數字)", "應用/產業別占比", "客戶集中度", "邊緣 AI 占比數字", "網安占比", "台灣單獨占比"],
+   "sources": [
+    {"url": "https://blog.fugle.tw/post/earnings-call-6166-2026-08-04", "date": "2026-08-04", "says": "2026Q2 法說備忘:上半年各產品線金額與年增、地區占比、機器人 6–7%、B/B 1.5、毛利率", "opened": true},
+    {"url": "https://poorstock.com/earningcall/6166", "date": "2026-08-04(法說)", "says": "AI 整理的上半年產品別與地區別占比(產品別只加到 94%)", "opened": true},
+    {"url": "https://ec.ltn.com.tw/article/breakingnews/5459546", "date": "2026-06-03", "says": "機器人約 7%、NVIDIA 平台破 15%、美國超過三成、歐洲 17%→20%、EV 占 27%(期間未寫明)", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/2774862992", "date": "2026-12-09", "says": "凌華 11 月營收 15.69 億元創新高", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/6843751499", "date": "2026-05", "says": "Q1 美國占比約 39%、B/B 超過 1.5(只看到搜尋摘要)", "opened": false},
+    {"url": "https://udn.com/news/story/7240/9177368", "date": "2025-12", "says": "2025-12 法說:攜手達明、Jetson 平台比重(只看到搜尋摘要,舊資料)", "opened": false}
+   ]
+  },
+  {
+   "code": "8234",
+   "name": "新漢",
+   "main_business": "工業電腦廠,以網通/網安硬體平台與 IoT 智動化(含機器人控制器)為兩大主力,另有車載電腦、智能監控、智慧城市。",
+   "non_ipc": "智能監控由子公司綠基經營(2026 上半年登錄興櫃),2026 前三季占 15%。其餘子公司:新漢智能(IoT 自動化與機器人)、創博(機器人控制器)、安博、椰棗(OT 資安)、物聯雲,新創單位合計約 1%。",
+   "product_mix": [
+    {"item": "網路通訊(網安及企業級網路應用硬體)", "pct": "33%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17"},
+    {"item": "IoT 智動化(含新漢智能、創博)", "pct": "31%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17"},
+    {"item": "車載電腦", "pct": "15%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17"},
+    {"item": "智能監控(綠基)", "pct": "15%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17"},
+    {"item": "智慧城市", "pct": "5%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17"},
+    {"item": "對照去年:網路通訊 / IoT 智動化 / 智能監控 / 車載電腦 / 智慧城市 / 其他", "pct": "44% / 27% / 11% / 11% / 6% / 1%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2025-11-27"}
+   ],
+   "application_mix": [
+    {"item": "應用/產業別占比(公司以事業群揭露,見產品別)", "pct": "未揭露", "period": "", "mark": "", "src": ""}
+   ],
+   "region_mix": [
+    {"item": "地區別占比", "pct": "未查到", "period": "", "mark": "", "src": ""}
+   ],
+   "customers": "未揭露(三場法說摘要都沒有客戶集中度或具名客戶;Intel、NVIDIA、Qualcomm 是晶片夥伴不是客戶)。",
+   "theme_share": [
+    {"theme": "網安", "says": "純網安占比未揭露。裝網安設備的「網路通訊」事業群占 33%(2025 前三季為 44%,占比下滑);OT 資安子公司椰棗屬新創單位,新創合計約 1%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17"},
+    {"theme": "機器人", "says": "占比未揭露,併在 IoT 智動化(31%)裡。創博做機器人控制器;Intel 平台樣品預計 2027 年 1 月、Qualcomm 產品最快 2027Q2", "period": "2026-11-17 法說", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17"},
+    {"theme": "AI邊緣", "says": "未揭露", "period": "", "mark": "", "src": ""}
+   ],
+   "recent": [
+    {"date": "2026-08-18", "what": "上半年營收 28.2 億元、年減 10%(記憶體缺料與搬廠),歸屬母公司淨損 2,300 萬元;Q2 營收 16.8 億元、季增 46%,轉盈;7 月營收 7.5 億元為近三年單月新高", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-08-18"},
+    {"date": "2026-11-17", "what": "法說:前三季營收 49.11 億元(年增 12%),毛利率 23%(去年同期 25%),EPS 0.58 元;在手訂單約 40 億元、能見度 7–8 個月;存貨 26.2 億元(年增 62%)、短期借款 24.3 億元", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17"},
+    {"date": "2026-12(11 月營收)", "what": "11 月營收 7.42 億元,月增 14.9%、年增 95.47%;前 11 月 62.98 億元、年增 20.02%", "mark": "✓", "src": "https://www.nstock.tw/%E6%96%B0%E6%BC%A2%E5%81%9A%E4%BB%80%E9%BA%BC.html"}
+   ],
+   "not_found": ["地區別占比", "客戶集中度與具名客戶", "應用別占比", "純網安占比", "機器人占比", "AI 占比"],
+   "sources": [
+    {"url": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17", "date": "2026-11-17", "says": "2026Q3 法說備忘:前三季事業群占比、財務、在手訂單約 40 億元", "opened": true},
+    {"url": "https://blog.fugle.tw/post/earnings-call-8234-2026-08-18", "date": "2026-08-19", "says": "2026Q2 法說備忘:上半年事業群占比(網通約 1/3、IoT 約 1/3、監控 15%、車載 15%、智慧城市 5%、新創 1%)、子公司分工", "opened": true},
+    {"url": "https://blog.fugle.tw/post/earnings-call-8234-2025-11-27", "date": "2025-11-27", "says": "2025 前三季事業群占比(網通 44%)", "opened": true},
+    {"url": "https://www.nstock.tw/%E6%96%B0%E6%BC%A2%E5%81%9A%E4%BB%80%E9%BA%BC.html", "date": "2026-12-15", "says": "11 月營收與累計營收;沒有產品/地區占比", "opened": true},
+    {"url": "https://www.cnyes.com/twstock/8234/company/profile", "date": "2026-12-15", "says": "營業構成欄位是空的,沒有數字", "opened": true}
+   ]
+  },
+  {
+   "code": "3022",
+   "name": "威強電",
+   "main_business": "工業電腦廠,應用分四塊:邊緣運算、醫療(生理訊號、AI 與基因定序、內視鏡主機)、網通、ODM;以交易對象看亞洲最大,但終端很大一部分在美國。",
+   "non_ipc": "持有威聯通(7805,QNAP,NAS 儲存)股權,報導寫 20%(2025-11 報導,只看到搜尋摘要,?);集團成員另有百視美。2026 前三季稅後淨利 10.18 億元明顯高於營業淨利 6.65 億元,差額的來源本次未查證。",
+   "product_mix": [
+    {"item": "產業電腦產品", "pct": "72%(2025 前三季 70%)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "產業電腦週邊產品及組件", "pct": "22%(2025 前三季 26%)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "其他", "pct": "6%(2025 前三季 4%)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"}
+   ],
+   "application_mix": [
+    {"item": "邊緣運算", "pct": "31%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "醫療", "pct": "30%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "網通", "pct": "25%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "ODM", "pct": "14%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "對照:邊緣運算 / 醫療 / 網通 / ODM", "pct": "37% / 30% / 21% / 12%(ODM 12% 只見於搜尋摘要)", "period": "2026Q1", "mark": "✓", "src": "https://uanalyze.com.tw/articles/5774355588"},
+    {"item": "對照去年:醫療 / 邊緣運算", "pct": "42% / 29%", "period": "2025 前三季", "mark": "✓", "src": "https://uanalyze.com.tw/articles/5774355588"},
+    {"item": "高階視訊會議系統(全年出貨 3–4 萬台)", "pct": "約 9%", "period": "2026 全年估(2026-09 報導)", "mark": "✓", "src": "https://uanalyze.com.tw/articles/5774355588"}
+   ],
+   "region_mix": [
+    {"item": "亞洲", "pct": "53%(2025 前三季 54%)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "美洲", "pct": "37%(2025 前三季 35%)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "歐洲", "pct": "9%(2025 前三季 10%)", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"item": "其他", "pct": "1%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"}
+   ],
+   "customers": "客戶集中度與具名客戶未揭露(2026-12-02 法說,✓)。提到的專案:中國人形機器人控制器、德國鐵路、影音串流大型專案;合作夥伴 AMD、NVIDIA、友上(AMR)。地區統計依交易對象劃分,終端很大一部分在美國。",
+   "theme_share": [
+    {"theme": "AI邊緣", "says": "邊緣運算占 31%(2026Q1 曾到 37%);純 AI 占比未揭露", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"theme": "網安", "says": "純網安占比未揭露。網通占 25%(2026Q1 為 21%);400G 資料中心防火牆預計 2027 年至 2028Q1 量產", "period": "2026 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"theme": "機器人", "says": "占比未揭露。已拿到中國人形機器人控制器專案並出貨,多數仍在樣品階段;2027 年起樣品出貨、2028 年較顯著放量", "period": "2026-12-02 法說", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"}
+   ],
+   "recent": [
+    {"date": "2026-12-02", "what": "法說:2026Q3 營收 26.97 億元(年增 78%)、毛利率 32%、EPS 2.42 元;前三季營收 67.79 億元(年增 37%)、毛利率 30%(去年同期 34%)、EPS 5.72 元;2027 年展望穩健成長;楊梅新廠 2028 年試量產", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02"},
+    {"date": "2026-12(11 月營收)", "what": "11 月營收 8.34 億元,月增 51.82%、年增 98.64%;累計 81.62 億元、年增 39.17%(去年 11 月 4.20 億元是低基期)", "mark": "?", "src": "https://winvest.tw/News/Detail/99792"},
+    {"date": "2026-09-18", "what": "2026Q1 毛利率 28.15%(2025 全年 33.46%),零組件漲價壓毛利;存貨由 2025 年底 22.03 億元升到 Q2 的 36.68 億元;德國鐵路專案預計 Q4 大量出貨", "mark": "✓", "src": "https://uanalyze.com.tw/articles/5774355588"}
+   ],
+   "not_found": ["客戶集中度與具名客戶", "純 AI、純網安、機器人占比", "威聯通持股比例的最新數字與業外貢獻金額", "2025 全年口徑的占比(只有前三季)"],
+   "sources": [
+    {"url": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02", "date": "2026-12-02", "says": "2026Q3 法說備忘:前三季產品別、應用別、地區別占比與財務", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/5774355588", "date": "2026-09-18", "says": "應用別占比變化(2025 前三季→2026Q1)、視訊會議系統約 9%、毛利率與存貨", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/2774862992", "date": "2026-12-09", "says": "威強電 11 月營收接近去年同期兩倍,來自網通、邊緣運算、醫療出貨", "opened": true},
+    {"url": "https://winvest.tw/News/Detail/99792", "date": "2026-12", "says": "11 月營收 8.34 億元(只看到搜尋摘要)", "opened": false},
+    {"url": "https://wantrich.chinatimes.com/news/20251128900284-420101", "date": "2025-11-28", "says": "持有威聯通 20% 股權、威聯通 2025-12-22 上櫃(只看到搜尋摘要)", "opened": false}
+   ]
+  },
+  {
+   "code": "3088",
+   "name": "艾訊",
+   "main_business": "工業電腦廠,賣嵌入式板卡、系統、工業平板與顯示器,外銷超過八成、美洲是最大市場;應用以自動化與交通最大,其次博弈、零售、網通、醫療。",
+   "non_ipc": "無。",
+   "product_mix": [
+    {"item": "系統/板卡/平板等產品別占比", "pct": "未查到", "period": "", "mark": "", "src": ""},
+    {"item": "組織:現行產品線分自動化、基礎建設、商業應用三類;2027 年起改為商用自動化、關鍵基礎建設、客戶設計服務、邊緣運算四大事業群(都沒給占比)", "pct": "未揭露", "period": "2026-11-17 法說", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17"}
+   ],
+   "application_mix": [
+    {"item": "自動化/交通運輸", "pct": "50%", "period": "2025Q3(另一摘要寫 2025 前三季)", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27"},
+    {"item": "博弈", "pct": "約 12–13%", "period": "2025Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27"},
+    {"item": "零售", "pct": "約 10%", "period": "2025Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27"},
+    {"item": "網通", "pct": "約 8%", "period": "2025Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27"},
+    {"item": "醫療", "pct": "約 6–7%", "period": "2025Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27"},
+    {"item": "其他", "pct": "13%", "period": "2025Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27"},
+    {"item": "2026 年更新:博弈約 10%(穩定);智慧零售 2026Q1 升到 10%;醫療比重略降(無數字)", "pct": "博弈約 10%、零售 10%", "period": "2026Q1(2026-05-20 報導)", "mark": "✓", "src": "https://ec.ltn.com.tw/article/breakingnews/5443606"}
+   ],
+   "region_mix": [
+    {"item": "美洲", "pct": "46%(2025Q3 為 50%)", "period": "截至 2026Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17"},
+    {"item": "亞洲與其他", "pct": "37%(2025Q3 為 29%)", "period": "截至 2026Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17"},
+    {"item": "歐洲", "pct": "17%(2025Q3 為 21%)", "period": "截至 2026Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17"},
+    {"item": "舊資料:美洲 46%、歐洲 36%", "pct": "46% / 36%", "period": "2023 前三季(舊)", "mark": "?", "src": "https://www.stockfeel.com.tw/%e8%89%be%e8%a8%8a/"}
+   ],
+   "customers": "客戶集中度與具名客戶未揭露(✓)。公司只說歐洲有固定的大型 Key Account(零售、博弈),亞洲成長來自總公司直接經營的關鍵客戶(工業自動化為主,也有資料中心);外銷超過 80%。",
+   "theme_share": [
+    {"theme": "AI邊緣", "says": "AI 運算中心相關業務 2025 年接近整體營收 10%,2026 年有望到近 15%(發言人說法,是預期不是實績)", "period": "2025 全年 / 2026 全年預期(2026-05-20 法說)", "mark": "✓", "src": "https://ec.ltn.com.tw/article/breakingnews/5443606"},
+    {"theme": "網安", "says": "純網安占比未揭露;網通應用約 8%", "period": "2025Q3", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27"},
+    {"theme": "機器人", "says": "未揭露;2027 年起的「邊緣運算」事業群涵蓋工廠自動化、機器人、邊緣 AI", "period": "2026-11-17 法說", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17"}
+   ],
+   "recent": [
+    {"date": "2026-11-17", "what": "法說:前三季營收 73.93 億元(年增 47.88%,已超過 2025 全年 70.19 億元),毛利率 32.32%(去年同期 34.48%),EPS 6.82 元;Q3 營收 27.79 億元創單季新高;2027 年起改四大事業群;歐洲占比下滑是因為客戶改由亞太公司下單、亞洲直客增加", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17"},
+    {"date": "2026-11-18", "what": "10 月營收 10.12 億元,單月新高;前 10 月 84.05 億元、年增 50.68%", "mark": "✓", "src": "https://uanalyze.com.tw/articles/6799259938"},
+    {"date": "2026-12(11 月營收)", "what": "11 月營收 8.09 億元(比 10 月回落),前 11 月累計 92.15 億元", "mark": "✓", "src": "https://www.nstock.tw/%E8%89%BE%E8%A8%8A%E5%81%9A%E4%BB%80%E9%BA%BC.html"}
+   ],
+   "not_found": ["產品別占比(系統/板卡/平板)", "2026 年的應用別占比(只有 2025Q3 與零星更新)", "客戶集中度與具名客戶", "純網安、機器人占比", "研華對艾訊的持股比例(未查證)"],
+   "sources": [
+    {"url": "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17", "date": "2026-11-18", "says": "2026Q3 法說備忘:前三季財務、地區占比(美洲 46/歐洲 17/亞洲與其他 37)、四大事業群", "opened": true},
+    {"url": "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27", "date": "2025-11-27", "says": "2025Q3 應用別組合與地區占比(美洲 50/歐洲 21/亞洲及其他 29)", "opened": true},
+    {"url": "https://ec.ltn.com.tw/article/breakingnews/5443606", "date": "2026-05-20", "says": "AI 運算中心相關業務 2025 近 10%、2026 上看近 15%;博弈約 10%、零售 Q1 升到 10%", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/9893959940", "date": "2026-11-18", "says": "歐洲占比下滑、亞洲上升的原因;各季營收", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/6799259938", "date": "2026-11-18", "says": "四大事業群、10 月營收 10.12 億元", "opened": true},
+    {"url": "https://www.nstock.tw/%E8%89%BE%E8%A8%8A%E5%81%9A%E4%BB%80%E9%BA%BC.html", "date": "2026-12-15", "says": "11 月營收 8.09 億元、累計 92.15 億元;沒有產品/地區占比", "opened": true},
+    {"url": "https://www.stockfeel.com.tw/%e8%89%be%e8%a8%8a/", "date": "2023(舊)", "says": "2023 前三季美洲 46%、歐洲 36%(只看到搜尋摘要)", "opened": false}
+   ]
+  }
+ ],
+ "notes": "1) 六家裡只有研華開到公司原始文件(2025 年度合併財報 PDF);其餘五家的占比都來自第三方法說整理(富果、股感、優分析、poorstock)與新聞,其中富果、poorstock 註明是 AI 依法說影音/簡報整理,數字建議再對公開資訊觀測站的法說簡報。2) 研華有兩套口徑不要混用:年報(新台幣,2025 全年 iSystem 33.9%、Embedded 36.1%)與法說(美元,2026 前三季 iSystems 42%、Embedded 32%),地區分法也不同(年報把中國、日韓併成「亞洲」)。年報百分比是我用年報金額除以合計算出來的。3) 樺漢不是純工業電腦:智慧工廠與廠務(帆宣)占四成以上,而且低毛利;股感那頁讀到的工業物聯網金額(606.8 億)與富果(616.8 億)差 10 億,三項加總對得上的是富果。4) 「網安」沒有一家給純占比,能拿到的只有「網通」事業或應用占比(新漢 33%、威強電 25%、艾訊約 8%),不能當成網安占比。5) 「機器人」只有凌華給數字(約 7%);「AI/邊緣 AI」有數字的是研華(HAI 24.5%)與艾訊(AI 運算中心相關,2025 近 10%),定義各家不同不能直接比。6) 打不開或沒資料:chinatimes wantrich(403)、MoneyDJ 財經百科(搜尋不到頁面)、鉅亨公司檔案(營業構成是空的)、nStock 公司頁(沒有占比)、研華年報 PDF 用 WebFetch 讀不出文字(改在本機看頁面影像,第 92–95 頁)。7) 凌華 2026 年第三季的法說資料沒查到,最新占比停在 2026 上半年。8) 2026 年 11 月各家年增率偏高,部分是 2025 年 11 月低基期(威強電去年 11 月 4.20 億元)。"
+}

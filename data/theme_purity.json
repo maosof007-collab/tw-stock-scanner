@@ -564,5 +564,547 @@
     "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7765&year=115&mtype=F& (2025_7765_20260528F04.pdf)"
    }
   ]
+ },
+ "PQC後量子密碼": {
+  "label": "PQC 進度",
+  "updated": "2026-12-15",
+  "source": "data/industry_trees/_src/pqc/research.json(2026-12-15 查證)",
+  "stocks": {
+   "3529": {
+    "name": "力旺",
+    "seg": "安全 IP",
+    "role": "子公司熵碼的 PUF-PQC IP(ML-KEM、ML-DSA),新聞稿稱通過 NIST CAVP",
+    "share": "已發表產品;沒查到任何授權客戶",
+    "flag": "●",
+    "main_biz": "嵌入式非揮發性記憶體矽智財(OTP/MTP,如 NeoFuse)授權金與權利金;PUF 安全 IP 由子公司熵碼經營,占比小(一般認知,本次未查營收結構)。",
+    "sources": [
+     "https://www.pufsecurity.com/pufsecurity-a-subsidiary-of-ememory-achieves-nist-cavp-certification-for-pqc-algorithms-launches-pufpqc-architecture-for-quantum-resilient-socs/",
+     "https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=19771"
+    ]
+   },
+   "5274": {
+    "name": "信驊",
+    "seg": "安全晶片",
+    "role": "AST1080 信任根晶片,新聞稿稱「PQC ready」",
+    "share": "2026-11-30 首次投片成功;沒有量產日",
+    "flag": "●",
+    "main_biz": "伺服器遠端管理晶片(BMC)全球龍頭,另有平台信任根(PRoT/PFR)晶片與 Cupola360 影像(一般認知)。",
+    "sources": [
+     "https://www.eejournal.com/industry_news/agile-analog-provides-aspeed-technology-with-robust-security-and-power-ip-for-pqc-ready-platform-root-of-trust-solution/",
+     "https://www.ithome.com.tw/pr/172884"
+    ]
+   },
+   "4919": {
+    "name": "新唐",
+    "seg": "安全晶片",
+    "role": "M2354 安全 MCU 上的 ML-KEM、ML-DSA 軟體實作",
+    "share": "已發表;沒查到認證或客戶",
+    "flag": "●",
+    "main_biz": "微控制器、音訊晶片、BMC 與 TPM 安全晶片,以及日本子公司的車用/工業半導體(一般認知)。",
+    "sources": [
+     "https://www.eeworldonline.com/secure-mcu-supports-post-quantum-cryptography-in-under-12-kb-ram/"
+    ]
+   },
+   "2344": {
+    "name": "華邦電",
+    "seg": "安全晶片",
+    "role": "W77Q 安全快閃,用的是 LMS 簽章(不是 ML-KEM/ML-DSA)",
+    "share": "2024-03 起送樣;量產與客戶沒查到",
+    "flag": "●",
+    "main_biz": "利基型 DRAM 與編碼型快閃記憶體(NOR/NAND);TrustME 安全快閃是其中一條小產品線(一般認知)。",
+    "sources": [
+     "https://www.winbond.com/hq/about-winbond/news-and-events/news/2024_0327_winbond_pqc_secure_flash_supply_chain_management.html",
+     "https://winbond.com/hq/product/code-storage-flash/trustme-secure/w77q-nw/"
+    ]
+   },
+   "6590": {
+    "name": "普鴻",
+    "seg": "HSM 與憑證軟體",
+    "role": "PQC-6000 HSM、憑證與金鑰管理、遷移盤點工具(2026-10 發表)",
+    "share": "媒體稱 4–5 家非金融客戶下單,沒有名稱、金額,未見出貨",
+    "flag": "●",
+    "main_biz": "金融支付系統(跨行通匯、ATM、行動支付、央行 RTGS 等)與硬體安全模組(HSM);2025 年營收約 6.64 億元、毛利率約 48%(理財周刊整理)。",
+    "sources": [
+     "https://uanalyze.com.tw/articles/2948657034",
+     "https://www.moneyweekly.com.tw/_Article?AID=264751"
+    ]
+   },
+   "8272": {
+    "name": "全景軟體",
+    "seg": "HSM 與憑證軟體",
+    "role": "用既有 PKI、簽章軟體做 PQC 技術驗證",
+    "share": "開發中(公司新聞稿原文沒開到)",
+    "flag": "?",
+    "main_biz": "PKI、身分認證、電子簽章與文件安全軟體(一般認知)。",
+    "sources": [
+     "https://www.ithome.com.tw/pr/177152",
+     "https://school.gugu.fund/blog/concept-stocks/5949204077"
+    ]
+   },
+   "7765": {
+    "name": "中華資安",
+    "seg": "遷移顧問",
+    "role": "PQC 遷移顧問、後量子 WAF 服務;公司明講不做晶片與軟體",
+    "share": "2026-12 啟動 POC、2027 Q1 推出;公司說目前零營收",
+    "flag": "●",
+    "main_biz": "資安服務(資安監控、檢測、顧問),中華電信子公司;2026 年研發重心在 AI 相關產品。",
+    "sources": [
+     "https://uanalyze.com.tw/articles/5544559340"
+    ]
+   }
+  },
+  "policy": [
+   {
+    "item": "美國 NSA 建議書(2026-12-02)",
+    "flag": "?",
+    "fact": "《Immediate Actions to Push Toward Post-Quantum》列六個可以馬上做的步驟(盤點、TLS 1.3 加混合金鑰交換…)。NSA 原文打不開,內容來自二手報導。",
+    "source": "https://fonearena.com/blog/497942/nsa-post-quantum-cryptography-transition.html"
+   },
+   {
+    "item": "美國政府與八家科技公司聯合聲明(2026-12-02)",
+    "flag": "●",
+    "fact": "ONCD、NSA、CISA 明講「目前不構成立即且廣泛的威脅」;Amazon、Apple、Google、Microsoft 等八家支持盡快採用 NIST 標準,沒有訂期限,也沒有點名任何供應商。",
+    "source": "https://www.aljazeera.com/news/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption"
+   },
+   {
+    "item": "美國時程(CNSA 2.0)",
+    "flag": "?",
+    "fact": "2027 起是國安系統「新採購」要符合,2030 前後汰換舊系統。不是「2027 全面強制」。(二手來源)",
+    "source": "https://www.winbond.com/hq/about-winbond/news-and-events/news/2024_0327_winbond_pqc_secure"
+   },
+   {
+    "item": "金管會金融業指引(2026-06-18)",
+    "flag": "?",
+    "fact": "2026–2027 建治理與密碼清冊、2027–2029 試辦、到 2035 完成高風險系統遷移。是參考指引,報導沒提罰則;中華資安說「還沒有法遵的驅動力」。",
+    "source": "https://udn.com/news/story/7239/9575116"
+   },
+   {
+    "item": "數發部遷移指引 1.0(2025-04)",
+    "flag": "?",
+    "fact": "給企業的參考流程(盤點加密資產、跟供應商確認),沒有訂政府機關的強制期限。(只看到摘要)",
+    "source": ""
+   }
+  ],
+  "policy_title": "政策與時程(美國、台灣)",
+  "findings": [
+   "沒有任何一家查到「PQC 產品已出貨」。七檔裡六檔是有產品或服務的發表,一檔(全景軟體)只有媒體轉述。",
+   "沒有任何一家揭露 PQC 占營收多少;這一欄寫的是進度,不是占比。",
+   "媒體名單上但查不到自家 PQC 產品的,沒有收進來:旺宏、達發、瑞祺、其陽、智邦、中磊、啟碁、智易、安碁、零壹。",
+   "立端(6245)後來查到公司自己的說法:2026-11-17 發表的 NCA-1253 可整合到 PQC 與 QKD 的抗量子架構(優分析 12-07 轉述,不是新聞稿)。是「硬體平台可以搭」,不是自家 PQC 產品,所以還是沒收;它在「工業電腦」和「資安」。",
+   "金寶(2312)12/04 漲停是量子電腦硬體(入股 SEEQC),跟後量子密碼是兩回事。",
+   "通寶(7913,興櫃)公告 PQC 主控晶片給美系客戶實測,本機沒有它的價格檔,所以沒列進成員。"
+  ]
+ },
+ "流感檢測疫苗": {
+  "label": "流感相關產品",
+  "updated": "2026-12-15",
+  "source": "data/industry_trees/_src/flu_test/research.json(2026-12-15 查證)",
+  "stocks": {
+   "1760": {
+    "name": "寶齡富錦",
+    "seg": "檢測",
+    "role": "自有品牌「飛確」:專業用流感 A+B、三合一;家用流感+新冠三合一(公司稱台灣首張,2026-05 起藥局自費賣)",
+    "share": "診斷沒有單列,推估不到 15%",
+    "flag": "●",
+    "sources": [
+     "https://finance.technews.tw/2025/01/15/three-in-one-rapid-screening/",
+     "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=eb24da6e-e05e-4fd4-af74-c38e0aada6ea",
+     "https://ec.ltn.com.tw/article/breakingnews/5267407",
+     "https://health.udn.com/health/search/流感/device",
+     "https://news.pts.org.tw/article/807562",
+     "https://udn.com/news/story/7266/9494784",
+     "https://money.udn.com/money/story/5612/9649727",
+     "https://blog.fugle.tw/post/earnings-call-1760-2025-12-17"
+    ]
+   },
+   "6598": {
+    "name": "ABC-KY",
+    "seg": "檢測",
+    "role": "瑞磁:20 項呼吸道分子檢測,2026-05 取得美國 FDA 許可;客戶是美國實驗室,吃美國流感季",
+    "share": "未揭露(面板含不含流感,原文沒列)",
+    "flag": "●",
+    "sources": [
+     "https://www.ctee.com.tw/news/20260504700625-430504",
+     "https://udn.com/news/story/7241/9479714"
+    ]
+   },
+   "4736": {
+    "name": "泰博",
+    "seg": "檢測",
+    "role": "只確認有新冠快篩許可;流感快篩許可證或產品頁都沒查到",
+    "share": "血糖機與試片占 77.5%(2026 前三季,摘要)",
+    "flag": "?",
+    "sources": [
+     "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=4&id=t623607",
+     "https://health.udn.com/health/search/流感/device",
+     "https://blog.fugle.tw/post/earnings-call-4736-2026-11-23",
+     "https://www.foracare.ch/news/foracare-announces-the-fora-iax-analyzer/"
+    ]
+   },
+   "4142": {
+    "name": "國光生",
+    "seg": "疫苗",
+    "role": "2026 公費流感疫苗最大供應商:315.8 萬劑,占 47.5%",
+    "share": "沒查占比",
+    "flag": "●",
+    "sources": []
+   },
+   "4105": {
+    "name": "東洋",
+    "seg": "疫苗",
+    "role": "2026 公費流感疫苗 60.7 萬劑(9.1%)+加強型 10.2 萬劑;是否自製沒查",
+    "share": "沒查占比",
+    "flag": "●",
+    "sources": []
+   },
+   "6547": {
+    "name": "高端疫苗",
+    "seg": "疫苗",
+    "role": "2026 公費流感疫苗 38.8 萬劑(5.8%);是否自製沒查",
+    "share": "沒查占比",
+    "flag": "●",
+    "sources": []
+   }
+  },
+  "policy": [
+   {
+    "item": "目前疫情(疾管署,2026-12-15)",
+    "flag": "●",
+    "fact": "本季 8/30 那週就進入流行期、10 月初高峰(單週約 13.9 萬人次),12/1 宣布脫離流行期。最新第 49 週 88,122 人次、週減 4.8%。現在是秋季波結束、春節波(2027 春節 2/6)還沒起來的空檔。",
+    "source": "https://www.mirrormedia.mg/story/20261215edi053"
+   },
+   {
+    "item": "家用流感快篩開放",
+    "flag": "●",
+    "fact": "第一張家用流感+新冠三合一許可證是寶齡富錦(2025-12 公告),2026-05 月底起藥局自費販售。這是唯一正面的政策變化。",
+    "source": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=eb24da6e-e05e-4fd4-af74-c38e0aada6ea"
+   },
+   {
+    "item": "快篩沒有公費,也沒有缺貨",
+    "flag": "?",
+    "fact": "沒查到流感快篩公費、健保給付或缺貨的消息;公費抗病毒藥對符合條件的人「不需快篩即可開立」,對診所快篩用量是不利的。(摘要)",
+    "source": ""
+   },
+   {
+    "item": "公費流感疫苗",
+    "flag": "●",
+    "fact": "2026 年採購 705 萬劑,首度納入加強型;2027-01-05 起加強型擴大到全國沒打過的 65 歲以上長者。",
+    "source": "https://www.mirrormedia.mg/story/20261215edi053"
+   },
+   {
+    "item": "海外",
+    "flag": "?",
+    "fact": "美國 CDC:流感活動持續上升、H1N1 為主(摘要)。疾管署說日韓已進入流感季、比往年早。瑞磁看的是美國這一邊。",
+    "source": ""
+   }
+  ],
+  "policy_title": "疫情與政策現況",
+  "findings": [
+   "上市櫃裡確認「真的有流感快篩」的只有寶齡富錦一家;診斷是它的小部門。",
+   "寶齡富錦月營收每逢 2、5、8、11 月跳到 2.3–2.5 億,其他月 1.2–1.5 億,四年都一樣。這是每季入帳一次的節奏,不是流感;流感高峰的 9–10 月、1 月沒有比較高(2023–2026 本機月營收)。",
+   "泰博被當成流感快篩股的根據很薄:只有新冠快篩許可,營收近八成是血糖機。",
+   "媒體名單多半沿用新冠時期:瑞基講的是禽流感(動物用)、亞諾法只查到 2020 年新冠抗體、長興聚和台嘉碩查不到流感產品,都沒收。",
+   "過去四次「疾管署宣布進入流行期」(2023-09、2024-12、2025-09、2026-09)前後,這六檔對 0050 的相對表現:宣布前 20 天平均輸 4.7 個百分點,宣布後 20 天平均 −0.5、只有 39% 贏 0050;寶齡富錦四次的後 20 天平均輸 6.0。樣本只有 23 筆。",
+   "台塑生醫有流感快篩、也拿到日本許可,但沒有上市櫃。"
+  ]
+ },
+ "工業電腦": {
+  "label": "營收組成(前三項)",
+  "updated": "2026-12-15",
+  "source": "data/industry_trees/_src/ipc/research_*.json(2026-12-15 查證);每檔有一份報告在 /研究文章",
+  "stocks": {
+   "2395": {
+    "name": "研華",
+    "seg": "板卡與系統",
+    "role": "全球工業電腦龍頭,賣嵌入式板卡/系統、產業電腦與工業控制、邊緣 AI 伺服器,客戶分散在半導體設備、工廠自動化、醫療、零售、網通等各產業。",
+    "share": "嵌入式事業群 Embedded 36.1%、智能系統事業群 iSystem 33.9%、綜合服務事業及其他 AS+ and Others 12.3%(2025 全年)",
+    "flag": "●",
+    "main_biz": "全球工業電腦龍頭,賣嵌入式板卡/系統、產業電腦與工業控制、邊緣 AI 伺服器,客戶分散在半導體設備、工廠自動化、醫療、零售、網通等各產業。",
+    "sources": [
+     "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf",
+     "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+     "https://finance.technews.tw/2026/12/08/intelligent-system/",
+     "https://uanalyze.com.tw/articles/2774862992",
+     "https://udn.com/news/story/7252/9359019"
+    ]
+   },
+   "6414": {
+    "name": "樺漢",
+    "seg": "板卡與系統",
+    "role": "鴻海集團旗下的工業電腦與系統整合集團,三大事業群:工業物聯網(工業電腦硬體,含 POS/ATM 等客製機台)、智慧工廠與廠務(半導體廠務工程)、智慧軟體與方案。",
+    "share": "工業物聯網 45.7%、智慧工廠與廠務 42.6%、智慧軟體與方案 11.7%(2026 前三季)",
+    "flag": "●",
+    "main_biz": "鴻海集團旗下的工業電腦與系統整合集團,三大事業群:工業物聯網(工業電腦硬體,含 POS/ATM 等客製機台)、智慧工廠與廠務(半導體廠務工程)、智慧軟體與方案。(鴻海集團關係為背景知識,本次未開頁查證)",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-6414-2026-10-16",
+     "https://www.stockfeel.com.tw/%E6%A8%BA%E6%BC%A2-6414-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+     "https://uanalyze.com.tw/articles/8132659077",
+     "https://udn.com/news/story/7253/9412376",
+     "https://udn.com/news/story/7253/9559942",
+     "https://ec.ltn.com.tw/article/breakingnews/5665633"
+    ]
+   },
+   "6166": {
+    "name": "凌華",
+    "seg": "板卡與系統",
+    "role": "做邊緣運算硬體的工業電腦廠:模組化電腦(COM)、顯示運算(面板整合)、邊緣運算平台、運動控制/量測(智能實體自動化)與強固電腦,美國是最大市場。",
+    "share": "模組化電腦 COM 29%、顯示運算 EV 24%、邊緣運算平台 ECP 15%(2026 上半年)",
+    "flag": "●",
+    "main_biz": "做邊緣運算硬體的工業電腦廠:模組化電腦(COM)、顯示運算(面板整合)、邊緣運算平台、運動控制/量測(智能實體自動化)與強固電腦,美國是最大市場。",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-6166-2026-08-04",
+     "https://poorstock.com/earningcall/6166",
+     "https://ec.ltn.com.tw/article/breakingnews/5459546",
+     "https://uanalyze.com.tw/articles/2774862992",
+     "https://uanalyze.com.tw/articles/6843751499",
+     "https://udn.com/news/story/7240/9177368"
+    ]
+   },
+   "8234": {
+    "name": "新漢",
+    "seg": "板卡與系統",
+    "role": "工業電腦廠,以網通/網安硬體平台與 IoT 智動化(含機器人控制器)為兩大主力,另有車載電腦、智能監控、智慧城市。",
+    "share": "網路通訊 33%、IoT 智動化 31%、車載電腦 15%(2026 前三季)",
+    "flag": "●",
+    "main_biz": "工業電腦廠,以網通/網安硬體平台與 IoT 智動化(含機器人控制器)為兩大主力,另有車載電腦、智能監控、智慧城市。",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17",
+     "https://blog.fugle.tw/post/earnings-call-8234-2026-08-18",
+     "https://blog.fugle.tw/post/earnings-call-8234-2025-11-27",
+     "https://www.nstock.tw/%E6%96%B0%E6%BC%A2%E5%81%9A%E4%BB%80%E9%BA%BC.html",
+     "https://www.cnyes.com/twstock/8234/company/profile"
+    ]
+   },
+   "3022": {
+    "name": "威強電",
+    "seg": "板卡與系統",
+    "role": "工業電腦廠,應用分四塊:邊緣運算、醫療(生理訊號、AI 與基因定序、內視鏡主機)、網通、ODM;以交易對象看亞洲最大,但終端很大一部分在美國。",
+    "share": "產業電腦產品 72%、產業電腦週邊產品及組件 22%、其他 6%(2026 前三季)",
+    "flag": "●",
+    "main_biz": "工業電腦廠,應用分四塊:邊緣運算、醫療(生理訊號、AI 與基因定序、內視鏡主機)、網通、ODM;以交易對象看亞洲最大,但終端很大一部分在美國。",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02",
+     "https://uanalyze.com.tw/articles/5774355588",
+     "https://uanalyze.com.tw/articles/2774862992",
+     "https://winvest.tw/News/Detail/99792",
+     "https://wantrich.chinatimes.com/news/20251128900284-420101"
+    ]
+   },
+   "3088": {
+    "name": "艾訊",
+    "seg": "板卡與系統",
+    "role": "工業電腦廠,賣嵌入式板卡、系統、工業平板與顯示器,外銷超過八成、美洲是最大市場;應用以自動化與交通最大,其次博弈、零售、網通、醫療。",
+    "share": "自動化/交通運輸 50%、博弈 約 12–13%、零售 約 10%(2025Q3)",
+    "flag": "●",
+    "main_biz": "工業電腦廠,賣嵌入式板卡、系統、工業平板與顯示器,外銷超過八成、美洲是最大市場;應用以自動化與交通最大,其次博弈、零售、網通、醫療。",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17",
+     "https://blog.fugle.tw/post/earnings-call-3088-2025-11-27",
+     "https://ec.ltn.com.tw/article/breakingnews/5443606",
+     "https://uanalyze.com.tw/articles/9893959940",
+     "https://uanalyze.com.tw/articles/6799259938",
+     "https://www.nstock.tw/%E8%89%BE%E8%A8%8A%E5%81%9A%E4%BB%80%E9%BA%BC.html"
+    ]
+   },
+   "6579": {
+    "name": "研揚",
+    "seg": "板卡與系統",
+    "role": "華碩集團旗下的工業電腦廠,賣嵌入式板卡、系統與 UP 開發板,近年主打邊緣 AI 平台。",
+    "share": "單板電腦及週邊裝置 49.54%、工業用系統產品 45.34%、其他 5.12%(2025 全年)",
+    "flag": "●",
+    "main_biz": "華碩集團旗下的工業電腦廠,賣嵌入式板卡、系統與 UP 開發板,近年主打邊緣 AI 平台。",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-6579-2026-11-17",
+     "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_6579.djhtm",
+     "https://www.nstock.tw/研揚做什麼.html",
+     "https://uanalyze.com.tw/articles/2774862992",
+     "https://blog.fugle.tw/post/earnings-call-6579-2026-05-13",
+     "https://udn.com/news/story/7240/9500343"
+    ]
+   },
+   "2397": {
+    "name": "友通",
+    "seg": "板卡與系統",
+    "role": "佳世達集團(持股 55.09%)的工業電腦廠,賣工業用板卡與系統,並靠子公司做工業自動化通路與網通安全。",
+    "share": "板卡與系統部門 59.2%、工業自動化控制部門 27.9%、設備及耗材部門 12.9%(2025 全年)",
+    "flag": "●",
+    "main_biz": "佳世達集團(持股 55.09%)的工業電腦廠,賣工業用板卡與系統,並靠子公司做工業自動化通路與網通安全。",
+    "sources": [
+     "https://www.dfi.com/Uploads/InvestorRelation/5608d580-dedf-4a91-a48e-bc63689bc481/567460_114Q4_合併_完稿財報.pdf",
+     "https://blog.fugle.tw/post/earnings-call-2397-2026-11-11",
+     "https://blog.fugle.tw/post/earnings-call-2397-2026-03-23",
+     "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_2397.djhtm",
+     "https://blog.fugle.tw/post/earnings-call-2397-2026-08-14",
+     "https://uanalyze.com.tw/articles/2810859145"
+    ]
+   },
+   "8050": {
+    "name": "廣積",
+    "seg": "板卡與系統",
+    "role": "工業用主機板與系統廠,實際營收以替網通客戶做的高階系統(ODM 專案)為主,網通占一半以上。",
+    "share": "高階系統產品 81.96%、單板電腦主機板 7.44%、其他 5.94%(2025 全年)",
+    "flag": "●",
+    "main_biz": "工業用主機板與系統廠,實際營收以替網通客戶做的高階系統(ODM 專案)為主,網通占一半以上。",
+    "sources": [
+     "https://money.udn.com/money/story/5612/9656248",
+     "https://blog.fugle.tw/post/earnings-call-8050-2026-07-28",
+     "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_8050.djhtm",
+     "https://statementdog.com/analysis/8050/income-statement",
+     "https://wantrich.chinatimes.com/tw-market/listed/stock/8050"
+    ]
+   },
+   "3479": {
+    "name": "安勤",
+    "seg": "板卡與系統",
+    "role": "仁寶轉投資的工業電腦廠,做嵌入式電腦與工業電腦系統,客戶以美洲的醫療、博弈、零售專案為主。",
+    "share": "工業電腦 46.29%、嵌入式電腦 44.08%、其他 9.63%(2025 全年)",
+    "flag": "●",
+    "main_biz": "仁寶轉投資的工業電腦廠,做嵌入式電腦與工業電腦系統,客戶以美洲的醫療、博弈、零售專案為主。",
+    "sources": [
+     "https://udn.com/news/story/7254/9390842",
+     "https://uanalyze.com.tw/articles/5487160079",
+     "https://www.ctee.com.tw/news/20260609700803-430502",
+     "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_3479.djhtm",
+     "https://uanalyze.com.tw/articles/2774862992",
+     "https://www.nstock.tw/安勤做什麼.html"
+    ]
+   },
+   "6922": {
+    "name": "宸曜",
+    "seg": "板卡與系統",
+    "role": "強固型嵌入式電腦廠(Neousys),賣無風扇寬溫工業電腦與 AI 邊緣運算電腦,客戶多在歐美亞的自駕/無人載具、智慧城市與國防專案。",
+    "share": "AI 邊緣運算電腦 41.01%、強固型無風扇寬溫工業電腦 33.86%、垂直市場應用電腦 20.25%(2025 全年)",
+    "flag": "●",
+    "main_biz": "強固型嵌入式電腦廠(Neousys),賣無風扇寬溫工業電腦與 AI 邊緣運算電腦,客戶多在歐美亞的自駕/無人載具、智慧城市與國防專案。",
+    "sources": [
+     "https://news.cnyes.com/news/id/6503473",
+     "https://udn.com/news/story/7254/9572643",
+     "https://ec.ltn.com.tw/article/breakingnews/5475301",
+     "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_6922.djhtm",
+     "https://wantrich.chinatimes.com/news/20261111900179-420101",
+     "https://wantrich.chinatimes.com/news/20261208900157-420101"
+    ]
+   },
+   "3005": {
+    "name": "神基",
+    "seg": "強固電腦與 POS",
+    "role": "聯華神通集團的控股公司,一半營收來自強固型電腦(Getac,軍警、公共安全、工業現場),另一半是機構件與航太扣件。",
+    "share": "電子件 47.93%、機構件 41.79%、航太扣件 10.28%(2025 全年)",
+    "flag": "●",
+    "main_biz": "聯華神通集團的控股公司,一半營收來自強固型電腦(Getac,軍警、公共安全、工業現場),另一半是機構件與航太扣件。",
+    "sources": [
+     "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_3005.djhtm",
+     "https://blog.fugle.tw/post/earnings-call-3005-2026-05-15",
+     "https://uanalyze.com.tw/articles/2883459501",
+     "https://uanalyze.com.tw/articles/1955660792",
+     "https://uanalyze.com.tw/articles/2365058747",
+     "https://winvest.tw/News/Detail/100282"
+    ]
+   },
+   "6245": {
+    "name": "立端",
+    "seg": "網安設備平台",
+    "role": "網路安全/網通硬體平台(x86 網路設備:防火牆、UTM、SD-WAN/uCPE、電信邊緣)的設計製造代工;財報自述為「網路通訊設備之製造、銷售」單一應報導部門",
+    "share": "Cyber Security 70%、AI 相關 15%、SD-WAN 12%(2026 前三季)",
+    "flag": "●",
+    "main_biz": "網路安全/網通硬體平台(x86 網路設備:防火牆、UTM、SD-WAN/uCPE、電信邊緣)的設計製造代工;財報自述為「網路通訊設備之製造、銷售」單一應報導部門。",
+    "sources": [
+     "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf",
+     "https://lannerinc.com/phocadownload/Investor/113Q4_cfs.pdf",
+     "https://blog.wistock.ai/?p=36885",
+     "https://poorstock.com/earningcall/6245",
+     "https://www.ctee.com.tw/news/20261204700799-430201",
+     "https://uanalyze.com.tw/articles/3293262774"
+    ]
+   },
+   "6416": {
+    "name": "瑞祺電通",
+    "seg": "網安設備平台",
+    "role": "網路安全/網通硬體平台(防火牆、SD-WAN/SASE、ADC 等設備)的設計製造代工廠(媒體稱樺漢集團旗下工業網安廠)。",
+    "share": "網路安全 66%、SD-WAN 21%、Network Box 約 6%(2026 前三季)",
+    "flag": "●",
+    "main_biz": "網路安全/網通硬體平台(防火牆、SD-WAN/SASE、ADC 等設備)的設計製造代工廠(媒體稱樺漢集團旗下工業網安廠)。",
+    "sources": [
+     "https://www.moneyweekly.com.tw/_Article?AID=266590",
+     "https://uanalyze.com.tw/articles/4442159877",
+     "https://poorstock.com/earningcall/6416",
+     "https://www.ctee.com.tw/news/20261204700799-430201",
+     "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/",
+     "https://udn.com/news/story/7253/9175213"
+    ]
+   },
+   "3564": {
+    "name": "其陽",
+    "seg": "網安設備平台",
+    "role": "網路安全硬體平台(UTM、次世代防火牆設備)的設計、製造、銷售,客戶是資安軟體商(ISV)。",
+    "share": "Cyber Security 86%、Edge & Server 12%、Network Computing 2%(2025 前三季)",
+    "flag": "●",
+    "main_biz": "網路安全硬體平台(UTM、次世代防火牆設備)的設計、製造、銷售,客戶是資安軟體商(ISV)。",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19",
+     "https://poorstock.com/earningcall/3564",
+     "https://tw.stock.yahoo.com/quote/3564.TWO/profile",
+     "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/",
+     "https://wantrich.chinatimes.com/news/20260703900260-420101",
+     "https://udn.com/news/story/7254/9150425"
+    ]
+   },
+   "3416": {
+    "name": "融程電",
+    "seg": "強固電腦與 POS",
+    "role": "強固型(rugged)行動電腦、平板與顯示器的設計製造,用在國防/地面控制站、倉儲物流、醫療、車輛診斷等場域。",
+    "share": "其他(含國防) 51%、倉儲物流 20%、醫療 15%(2026 年目標,不是實績)",
+    "flag": "●",
+    "main_biz": "強固型(rugged)行動電腦、平板與顯示器的設計製造,用在國防/地面控制站、倉儲物流、醫療、車輛診斷等場域。",
+    "sources": [
+     "https://udn.com/news/story/7253/9438852",
+     "https://poorstock.com/earningcall/3416",
+     "https://uanalyze.com.tw/articles/1067556750",
+     "https://ec.ltn.com.tw/article/breakingnews/5634984",
+     "https://wantrich.chinatimes.com/news/20261110900558-420101",
+     "https://udn.com/news/story/7240/9021908"
+    ]
+   },
+   "8114": {
+    "name": "振樺電",
+    "seg": "強固電腦與 POS",
+    "role": "POS/Kiosk 等線上線下解決方案(O2O)加上子公司瑞傳(Portwell)的產業物聯研製(Embedded Foundry:AI 半導體測試平台、醫療、",
+    "share": "Embedded Foundry 79%、O2O Solutions 21%、高毛利業務合計 82%(2025 前三季)",
+    "flag": "●",
+    "main_biz": "POS/Kiosk 等線上線下解決方案(O2O)加上子公司瑞傳(Portwell)的產業物聯研製(Embedded Foundry:AI 半導體測試平台、醫療、資料中心/網通用嵌入式系統)。",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30",
+     "https://blog.fugle.tw/post/earnings-call-8114-2026-05-15",
+     "https://poorstock.com/earningcall/8114",
+     "https://tw.stock.yahoo.com/quote/8114.TW/profile",
+     "https://www.ctee.com.tw/news/20260430702160-430201"
+    ]
+   },
+   "6206": {
+    "name": "飛捷",
+    "seg": "強固電腦與 POS",
+    "role": "POS 終端機、Box PC/迷你電腦、Panel PC、自助結帳 Kiosk 的設計製造(以代工為主),近年加入具支付功能的 Payment POS。",
+    "share": "沒有公司口徑的產品別;地區:美洲 50%、歐非 40%、亞太 10%(2025 全年)",
+    "flag": "?",
+    "main_biz": "POS 終端機、Box PC/迷你電腦、Panel PC、自助結帳 Kiosk 的設計製造(以代工為主),近年加入具支付功能的 Payment POS。",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12",
+     "https://uanalyze.com.tw/articles/9022057038",
+     "https://poorstock.com/earningcall/6206",
+     "https://tw.stock.yahoo.com/quote/6206.TW/profile",
+     "https://wantrich.chinatimes.com/news/20260306900709-420101",
+     "https://wantrich.chinatimes.com/news/20260409900270-420101"
+    ]
+   }
+  },
+  "findings": [
+   "每一檔都有一份「營收是怎麼組成的」報告,在本頁下方的文章區和 /研究文章。",
+   "網安占營收:其陽 86%(2025 前三季)、立端 70%、瑞祺電通 66%(2026 前三季)。板卡系統那幾家沒有一家給網安純占比,只有「網通」:廣積 51.6%(2026 上半年)、新漢 33%、威強電 25%、艾訊約 8%,不能當網安用。",
+   "AI 占營收(各家口徑不同,不能直接比):宸曜 AI 邊緣約 41–42%、研華高階邊緣 AI 24.5%(2026 前三季)、研揚 23%(2026 前 10 月)、立端 AI 相關 15%;艾訊的 15% 是 2026 年預期,不是實績。",
+   "名字是工業電腦、但一大半不是的:神基約一半是機構件和航太扣件;樺漢 42.6% 是智慧工廠與廠務(帆宣);振樺電 79% 是瑞傳的嵌入式代工,POS 和 Kiosk 只有 21%(2025 前三季)。",
+   "客戶集中:立端有三家客戶各超過一成、合計 37.6%(2025 年報,只有代號);研華、友通沒有單一客戶到一成。瑞祺電通、其陽的客戶集中度沒查到。",
+   "PQC:立端有公司自己的說法(2026-11-17 發表的 NCA-1253 可整合到抗量子架構,我們開的是優分析的轉述,不是新聞稿);瑞祺電通、其陽還是只有媒體推論。六家都沒有 PQC 營收。",
+   "來源限制:只有研華、友通、立端開到公司財報;其他多半是第三方整理的法說摘要(富果、優分析等),正式引用前要對公司簡報。其陽、振樺電的法說在 12/18,最新占比只到 2025 前三季。"
+  ]
  }
 }

@@ -1,0 +1,352 @@
+{
+ "asof": "2026-12-15",
+ "legend": "mark:✓=實際打開頁面/檔案讀到;?=只在搜尋摘要看到、沒打開原頁。pct 若註明「換算」=用財報金額除以合計算出,非公司直接寫的百分比。",
+ "companies": [
+  {
+   "code": "6245",
+   "name": "立端",
+   "main_business": "網路安全/網通硬體平台(x86 網路設備:防火牆、UTM、SD-WAN/uCPE、電信邊緣)的設計製造代工;財報自述為「網路通訊設備之製造、銷售」單一應報導部門。",
+   "non_ipc": "無獨立的非工業電腦部門(財報只有單一部門)。股東面:台達電為最大股東,持股 18.39%(2024 年度財報揭露)。",
+   "product_mix": [
+    {"item": "公司財報不分產品別(單一應報導部門:網路通訊設備)", "pct": "未揭露", "period": "2025 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"},
+    {"item": "網路通訊設備 (NC)", "pct": "94.3%", "period": "期間不明(股感網站,未標年度)", "mark": "?", "src": "https://www.stockfeel.com.tw/financial/?stock=6245"},
+    {"item": "IEC", "pct": "5.3%", "period": "期間不明(股感網站,未標年度)", "mark": "?", "src": "https://www.stockfeel.com.tw/financial/?stock=6245"},
+    {"item": "其他營運事業部", "pct": "0.4%", "period": "期間不明(股感網站,未標年度)", "mark": "?", "src": "https://www.stockfeel.com.tw/financial/?stock=6245"}
+   ],
+   "application_mix": [
+    {"item": "Cyber Security(網路安全)", "pct": "70%", "period": "2026 前三季(公司 2026-12-04 法說口徑;二手轉述經濟日報,另一來源為 AI 摘要)", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"item": "AI 相關(AI Grid/Edge AI/Energy)", "pct": "15%", "period": "2026 前三季(同上)", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"item": "SD-WAN", "pct": "12%", "period": "2026 前三季(同上)", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"item": "其他", "pct": "3%", "period": "2026 前三季(同上)", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"item": "網路安全(舊口徑)", "pct": "74%", "period": "文章 2025-02 發表,數字所屬期間未標明", "mark": "?", "src": "https://uanalyze.com.tw/articles/3789510486"}
+   ],
+   "region_mix": [
+    {"item": "美洲(法說口徑)", "pct": "63%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"item": "亞洲(法說口徑)", "pct": "25%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"item": "歐洲(法說口徑)", "pct": "12%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"item": "美國(財報,依客戶所在地;3,240,658 千元)", "pct": "45.1%(換算)", "period": "2025 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"},
+    {"item": "以色列(968,393 千元)", "pct": "13.5%(換算)", "period": "2025 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"},
+    {"item": "台灣(666,757 千元)", "pct": "9.3%(換算)", "period": "2025 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"},
+    {"item": "荷蘭(447,072 千元)", "pct": "6.2%(換算)", "period": "2025 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"},
+    {"item": "中國(384,634 千元)", "pct": "5.4%(換算)", "period": "2025 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"},
+    {"item": "香港(343,495 千元)", "pct": "4.8%(換算)", "period": "2025 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"},
+    {"item": "其他國家(1,136,801 千元);合計 7,187,810 千元", "pct": "15.8%(換算)", "period": "2025 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"},
+    {"item": "對照 2024 全年(合計 7,450,620 千元):美國 2,680,436、香港 1,054,533、以色列 932,699、中國 625,391、台灣 485,175、荷蘭 481,890、其他 1,190,496", "pct": "美國 36.0%、香港 14.2%、以色列 12.5%、中國 8.4%、台灣 6.5%、荷蘭 6.5%、其他 16.0%(換算)", "period": "2024 全年", "mark": "✓", "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf"}
+   ],
+   "customers": "✓ 2025 全年(財報附註十四、主要客戶資訊):三家客戶各占營收 10% 以上——A 客戶 964,319 千元(換算 13.4%)、B 客戶 897,881 千元(12.5%)、C 客戶 837,081 千元(11.6%),三家合計 2,699,281 千元(換算 37.6%)。✓ 2024 全年:只有兩家過 10%——989,147 千元(換算 13.3%,2025 年已掉到 10% 以下)與 929,679 千元(12.5%),合計 1,918,826 千元(換算 25.8%)。集中度從兩家 25.8% 升到三家 37.6%。客戶名稱財報只用代號、未揭露;媒體只寫「美國雲端大廠訂單」(✓ wistock 轉述,未點名)。以色列占 13.5%(2025)代表有以色列客戶,但名稱未揭露,不可自行對號入座。2026 年的客戶集中度未查到。",
+   "theme_share": [
+    {"theme": "網安", "says": "Cyber Security 占營收 70%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"theme": "AI", "says": "AI 相關(AI Grid/Edge AI/Energy)占 15%;公司看好 AI 帶動網安設備升級與邊緣運算需求", "period": "2026 前三季", "mark": "✓", "src": "https://poorstock.com/earningcall/6245"},
+    {"theme": "SD-WAN/uCPE", "says": "SD-WAN 占 12%", "period": "2026 前三季", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"theme": "PQC", "says": "營收占比未揭露。但立端「公司自己」有說過話,與先前『三家都沒有公司發出的 PQC 產品』的結論有出入:優分析 2026-12-07 文章寫立端 2026-11-17 推出精簡型網安設備 NCA-1253,並引述「公司表示,該產品可整合至結合 PQC 與量子金鑰分發(QKD)的抗量子網路安全架構」(我打開的是優分析文章,沒有看到公司新聞稿原文)", "period": "2026-11-17 產品發表;2026-12-07 報導", "mark": "✓", "src": "https://uanalyze.com.tw/articles/3293262774"},
+    {"theme": "PQC", "says": "立端官網另有抗量子內容(只在搜尋摘要看到,沒打開,日期不明):NCA-1252 頁面稱可作 QKD/量子亂數/PQC 平台、為某電信商的全國量子安全網路打造;與 Arqit 合作以 NCA-1515 做量子安全 VPN;還有一篇 PQC 技術部落格", "period": "日期不明", "mark": "?", "src": "https://lannerinc.com/applications/network-computing/nca-1252-enabling-quantum-safe-network-security"},
+    {"theme": "PQC", "says": "2026-12-04 法說的 AI 摘要提到「PQC 邊緣 AI 伺服器需求升溫」「PQC 資安法規落實」——這是網站 AI 生成摘要,未對過公司簡報原文", "period": "2026-12-04 法說", "mark": "✓", "src": "https://poorstock.com/earningcall/6245"},
+    {"theme": "PQC", "says": "媒體推論:TechNews 把立端、瑞祺電通、其陽列為「直接受惠(資安設備 ODM)」,寫「可望承接防火牆及 uCPE 硬體更新訂單」;全文沒有任何公司發言,是記者推論", "period": "2026-12-04", "mark": "✓", "src": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/"},
+    {"theme": "軍工", "says": "未揭露", "period": "-", "mark": "✓", "src": "https://poorstock.com/earningcall/6245"}
+   ],
+   "recent": [
+    {"date": "2026-12-04", "what": "法說會(說明 2026Q3)。前三季營收 61.24 億元、年增 18.29%,毛利率 29.41%(去年同期 31.6%),營益率 10.18%,稅後淨利 5.28 億元,EPS 3.60 元(去年同期 2.89 元)。", "mark": "✓", "src": "https://www.ctee.com.tw/news/20261204700799-430201"},
+    {"date": "2026-12-04", "what": "法說展望:BB 值超過 1.5,公司預估 2027 年營收高雙位數成長(二手轉述)。AI 摘要另列風險:存貨年增 117%、存貨週轉天數 180 天。", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"},
+    {"date": "2026-12-04", "what": "股價漲停(與瑞祺電通同日)。工商時報寫的原因是「資安需求升溫與 AI 邊緣應用擴張」,為記者敘述、未引公司說法;法人看好全年營收年增兩成以上。文中沒有公司回應或澄清。", "mark": "✓", "src": "https://www.ctee.com.tw/news/20261204700799-430201"},
+    {"date": "2026-12-07", "what": "再度漲停,收 107 元(+9.86%)、成交 19,129 張;背景是「AI 可能破解現行加密」疑慮帶動亞股資安股齊漲(力旺、全景同日漲停)。未查到公司針對股價的重大訊息澄清。", "mark": "✓", "src": "https://uanalyze.com.tw/articles/3293262774"},
+    {"date": "2026-12-07", "what": "DigiTimes:2026Q3 營收創近兩年單季新高、獲利同步改善;展望 2027 年業績雙位數成長、力拚高雙位數(頁面為截斷摘要)。", "mark": "✓", "src": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=777211"},
+    {"date": "2026-11-17", "what": "10 月營收 8.96 億元,月增 12.02%、年增 23.86%,累計年增 18.97%(wistock 轉述櫃買資料)。", "mark": "✓", "src": "https://blog.wistock.ai/?p=36885"}
+   ],
+   "not_found": [
+    "產品別(硬體類別)營收占比:公司不分產品別揭露",
+    "客戶名稱(財報只有 A/B/C 代號)",
+    "2026 年客戶集中度",
+    "PQC 相關營收占比",
+    "針對 2026 年 12 月股價異動的公司重大訊息/澄清(未查到)",
+    "NCA-1253 公司新聞稿原文(未打開)"
+   ],
+   "sources": [
+    {"url": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf", "date": "2025 年度財報(2026 年初出具)", "says": "立端 114 年度合併財報:單一部門;地區別收入(美國 3,240,658、以色列 968,393、台灣 666,757…合計 7,187,810 千元);主要客戶 A/B/C 三家各逾 10%", "opened": true},
+    {"url": "https://lannerinc.com/phocadownload/Investor/113Q4_cfs.pdf", "date": "2025-03-11", "says": "立端 113 年度合併財報:地區別收入、主要客戶兩家(989,147 與 929,679 千元)、主要股東台達電 18.39%", "opened": true},
+    {"url": "https://blog.wistock.ai/?p=36885", "date": "2026-12-08", "says": "轉述經濟日報 2026-12-04:前三季應用別 70/15/12/3、地區別 63/25/12、BB>1.5、2027 高雙位數成長。注意:此文寫前三季營收年增 24.9%,與工商時報的 18.29% 不一致,以 18.29% 為準(10 月累計年增 18.97% 也對得上)", "opened": true},
+    {"url": "https://poorstock.com/earningcall/6245", "date": "2026-12-04 法說", "says": "AI 生成的法說摘要:應用別/地區別占比、存貨年增 117%、提到 PQC 邊緣 AI 伺服器需求", "opened": true},
+    {"url": "https://www.ctee.com.tw/news/20261204700799-430201", "date": "2026-12-04", "says": "盤中焦點:立端、瑞祺電通雙漲停;立端前三季財務數字", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/3293262774", "date": "2026-12-07", "says": "資安股齊漲、立端漲停;NCA-1253 與公司對 PQC/QKD 的說法", "opened": true},
+    {"url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=777211", "date": "2026-12-07", "says": "立端攻 GPU 資安平台;Q3 創近兩年新高(截斷,僅摘要)", "opened": true},
+    {"url": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/", "date": "2026-12-04", "says": "PQC 硬體換機潮文章;點名立端/瑞祺電通/其陽為資安設備 ODM 受惠,全為記者推論", "opened": true},
+    {"url": "https://lannerinc.com/applications/network-computing/nca-1252-enabling-quantum-safe-network-security", "date": "不明", "says": "立端官網 NCA-1252 量子安全網路應用頁(僅搜尋摘要)", "opened": false},
+    {"url": "https://www.stockfeel.com.tw/financial/?stock=6245", "date": "不明", "says": "NC 94.3%、IEC 5.3%、其他 0.4%(僅搜尋摘要,未標年度)", "opened": false},
+    {"url": "https://uanalyze.com.tw/articles/3789510486", "date": "2025-02", "says": "網路安全占 74%(僅搜尋摘要)", "opened": false},
+    {"url": "https://tw.stock.yahoo.com/quote/6245.TWO/profile", "date": "2026-12-15", "says": "只有主要經營業務文字,沒有營收比重欄位", "opened": true}
+   ]
+  },
+  {
+   "code": "6416",
+   "name": "瑞祺電通",
+   "main_business": "網路安全/網通硬體平台(防火牆、SD-WAN/SASE、ADC 等設備)的設計製造代工廠(媒體稱樺漢集團旗下工業網安廠)。",
+   "non_ipc": "Network Box(資安託管/監控維運服務,MSSP):約占合併營收 6%(2026-11 文章時點),公司期望逐步提高到 10%、12%、15%(未說年份)。",
+   "product_mix": [
+    {"item": "網路安全", "pct": "66%", "period": "2026 前三季", "mark": "✓", "src": "https://www.moneyweekly.com.tw/_Article?AID=266590"},
+    {"item": "SD-WAN", "pct": "21%", "period": "2026 前三季", "mark": "✓", "src": "https://www.moneyweekly.com.tw/_Article?AID=266590"},
+    {"item": "其餘(文章未列明細)", "pct": "未揭露", "period": "2026 前三季", "mark": "✓", "src": "https://www.moneyweekly.com.tw/_Article?AID=266590"},
+    {"item": "Network Box(資安服務)", "pct": "約 6%", "period": "2026-11 文章時點(未標明對應期間)", "mark": "✓", "src": "https://uanalyze.com.tw/articles/4442159877"},
+    {"item": "網路安全產品 / 其他網路產品", "pct": "74.3% / 25.7%", "period": "期間不明(股感網站,未標年度)", "mark": "?", "src": "https://www.stockfeel.com.tw/financial/?stock=6416"},
+    {"item": "產品別年增率(非占比):網路安全 +15%、SD-WAN −61%、整合通訊系統約 −1%", "pct": "無占比", "period": "2025 前三季", "mark": "?", "src": "https://udn.com/news/story/7253/9175213"}
+   ],
+   "application_mix": [
+    {"item": "應用/產業別", "pct": "未揭露", "period": "-", "mark": "✓", "src": "https://poorstock.com/earningcall/6416"}
+   ],
+   "region_mix": [
+    {"item": "中東及亞太", "pct": "62%", "period": "2025 前三季(2025-12 法說報導)", "mark": "?", "src": "https://udn.com/news/story/7253/9175213"},
+    {"item": "美洲", "pct": "25%", "period": "2025 前三季", "mark": "?", "src": "https://udn.com/news/story/7253/9175213"},
+    {"item": "歐洲", "pct": "11%", "period": "2025 前三季", "mark": "?", "src": "https://udn.com/news/story/7253/9175213"},
+    {"item": "中國大陸", "pct": "2%", "period": "2025 前三季", "mark": "?", "src": "https://udn.com/news/story/7253/9175213"},
+    {"item": "2026 年地區別", "pct": "未查到", "period": "2026", "mark": "✓", "src": "https://poorstock.com/earningcall/6416"}
+   ],
+   "customers": "前幾大客戶占比與名稱:未查到(本次沒有拿到瑞祺的財報附註「主要客戶資訊」)。✓ 理財周刊 2026-12-01:2026 年 11 月新簽約約 9 億元、為期五年;成長動能含「美系雲網服務客戶」專案(未點名)。? 搜尋摘要對美系 CSP 合約年期說法不一(一說五年獨家新合約、一說 10–15 年長約),未能打開原文核對。? 2025Q4 有「大客戶急單」、一款 SD-WAN 產品通過該客戶認證(udn 2025-12,原頁 404)。",
+   "theme_share": [
+    {"theme": "網安", "says": "網路安全占營收 66%", "period": "2026 前三季", "mark": "✓", "src": "https://www.moneyweekly.com.tw/_Article?AID=266590"},
+    {"theme": "SD-WAN/uCPE", "says": "SD-WAN 占 21%", "period": "2026 前三季", "mark": "✓", "src": "https://www.moneyweekly.com.tw/_Article?AID=266590"},
+    {"theme": "AI", "says": "未揭露(報導只說延伸到邊緣運算/Edge AI,沒有占比)", "period": "-", "mark": "?", "src": "https://www.moneyweekly.com.tw/_Article?AID=263042"},
+    {"theme": "PQC", "says": "公司未見任何說法:2026-11-17 優分析、2026-11-27 法說 AI 摘要、2026-12-01 理財周刊、2026-12-04 工商時報漲停報導都沒有提到 PQC。只有 TechNews 2026-12-04 記者推論「可望承接防火牆及 uCPE 硬體更新訂單」", "period": "2026-11 至 2026-12", "mark": "✓", "src": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/"},
+    {"theme": "軍工", "says": "未揭露", "period": "-", "mark": "✓", "src": "https://poorstock.com/earningcall/6416"}
+   ],
+   "recent": [
+    {"date": "2026-11-27", "what": "法說會(凱基)。前三季營收 40.97 億元、年增 31%;毛利率 24.67%(年增 1.28 個百分點);營業利益 5.04 億元、年增 91%;歸母淨利 3.96 億元、年增 86%;EPS 5.40 元(去年同期 2.91 元,2025 全年 4.30 元)。公司看好 2027 年營收、毛利、獲利高成長,未給 EPS 數字。", "mark": "✓", "src": "https://uanalyze.com.tw/articles/4442159877"},
+    {"date": "2026-12-01", "what": "2026 年 11 月新簽約約 9 億元、五年期合約;風險是記憶體、SSD、PCB、CPU 成本上升與能否轉嫁。法人估 2026 年 EPS 約 7 元、2027 年約 8.65 元(法人估計,非公司承諾)。", "mark": "✓", "src": "https://www.moneyweekly.com.tw/_Article?AID=266590"},
+    {"date": "2026-12-04", "what": "股價漲停(與立端同日)。工商時報歸因「資安需求升溫與 AI 邊緣應用擴張」,記者敘述、無公司回應;BB Ratio 維持 1.36–1.45;法人估 2026 全年營收 53.0 億元、EPS 6.27 元。文中「第三季單季營收 7.07 億元」與前三季 40.97 億元對不上,疑為單月數字,不採用。", "mark": "✓", "src": "https://www.ctee.com.tw/news/20261204700799-430201"},
+    {"date": "2026-11-06", "what": "10 月營收 5.67 億元,前 10 月累計 46.65 億元、年增 37.7%。", "mark": "?", "src": "https://finance.technews.tw/2026/11/06/caswell-6416-202610-financial-report/"}
+   ],
+   "not_found": [
+    "客戶集中度(前幾大客戶占比)與客戶名稱",
+    "2026 年地區別占比(只有 2025 前三季,且是搜尋摘要)",
+    "應用/產業別占比",
+    "AI/邊緣 AI 占比",
+    "PQC:公司沒有任何說法",
+    "針對 2026 年 12 月股價異動的公司重大訊息/澄清(未查到)",
+    "2025 年報(未打開)"
+   ],
+   "sources": [
+    {"url": "https://www.moneyweekly.com.tw/_Article?AID=266590", "date": "2026-12-01", "says": "前三季網路安全 66%、SD-WAN 21%;新簽 9 億五年合約;法人 EPS 預估", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/4442159877", "date": "2026-11-17", "says": "前三季 EPS 5.40、營收 40.97 億;Network Box 約占 6%", "opened": true},
+    {"url": "https://poorstock.com/earningcall/6416", "date": "2026-11-27 法說", "says": "法說場次清單 + AI 摘要(無占比;SD-WAN/SASE/ADC 金額前後不一)", "opened": true},
+    {"url": "https://www.ctee.com.tw/news/20261204700799-430201", "date": "2026-12-04", "says": "立端、瑞祺電通雙漲停", "opened": true},
+    {"url": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/", "date": "2026-12-04", "says": "PQC 換機潮記者推論", "opened": true},
+    {"url": "https://udn.com/news/story/7253/9175213", "date": "2025-12-02", "says": "2025 前三季產品別年增率與地區別占比(打開時 404,只有搜尋摘要)", "opened": false},
+    {"url": "https://udn.com/news/story/7253/9174980", "date": "2025-12-01", "says": "2025-12 法說報導(404)", "opened": false},
+    {"url": "https://wantrich.chinatimes.com/news/20261130900192-420101", "date": "2026-11-30", "says": "時報資訊法說報導(403 打不開)", "opened": false},
+    {"url": "https://www.stockfeel.com.tw/financial/?stock=6416", "date": "不明", "says": "網路安全產品 74.3%、其他網路產品 25.7%(僅搜尋摘要)", "opened": false},
+    {"url": "https://finance.technews.tw/2026/11/06/caswell-6416-202610-financial-report/", "date": "2026-11-06", "says": "10 月營收(僅搜尋摘要)", "opened": false},
+    {"url": "https://tw.stock.yahoo.com/quote/6416.TW/profile", "date": "2026-12-15", "says": "只有主要經營業務文字,沒有營收比重欄位", "opened": true}
+   ]
+  },
+  {
+   "code": "3564",
+   "name": "其陽",
+   "main_business": "網路安全硬體平台(UTM、次世代防火牆設備)的設計、製造、銷售,客戶是資安軟體商(ISV)。",
+   "non_ipc": "無明顯非工業電腦業務;新產品線是邊緣/伺服器(含 AI 伺服器、兩相浸沒式液冷,2025-11 時仍在研發/POC)。",
+   "product_mix": [
+    {"item": "網路通訊設備 / 其他營運事業部", "pct": "94.1% / 5.9%", "period": "期間不明(股感網站,未標年度)", "mark": "?", "src": "https://www.stockfeel.com.tw/financial/?stock=3564"}
+   ],
+   "application_mix": [
+    {"item": "Cyber Security(網路安全)", "pct": "86%", "period": "2025 前三季(2025-11-19 法說)", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"item": "Edge & Server(邊緣伺服器)", "pct": "12%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"item": "Network Computing(網路運算)", "pct": "2%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"item": "對照:Cyber Security / Edge & Server / Network Computing", "pct": "85% / 9% / 6%", "period": "2024 前三季(AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/3564"},
+    {"item": "2026 年應用別", "pct": "未查到(2026Q3 法說排在 2026-12-18,尚未召開)", "period": "2026", "mark": "✓", "src": "https://poorstock.com/earningcall/3564"}
+   ],
+   "region_mix": [
+    {"item": "美洲", "pct": "48%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"item": "中國", "pct": "32%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"item": "亞太", "pct": "11%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"item": "歐洲", "pct": "9%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"item": "對照:美洲 / 中國 / 亞太 / 歐洲", "pct": "44% / 33% / 15% / 8%", "period": "2024 前三季(AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/3564"}
+   ],
+   "customers": "前幾大客戶占比與名稱:未查到(本次沒有拿到其陽的財報附註「主要客戶資訊」)。✓ 富果法說備忘錄(2025-11-19):主要客戶為獨立軟體供應商(ISV),應用在 UTM、NGFW;未列名稱與集中度。? 美洲占比上升是「核心客戶專案」帶動(搜尋摘要)。提醒:中國占 32%(2025 前三季),是三家網安平台廠裡中國比重最高的。",
+   "theme_share": [
+    {"theme": "網安", "says": "Cyber Security 占營收 86%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"theme": "AI 伺服器/邊緣", "says": "Edge & Server 占 12%(較前一年同期 +3 個百分點);AI 伺服器與液冷新品預計 2026 年陸續推出、期望取得新訂單;AI 伺服器單獨占比未揭露", "period": "2025 前三季;展望為 2025-11 法說說法", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"},
+    {"theme": "PQC", "says": "公司未見任何說法(法說摘要與備忘錄都沒有 PQC)。只有 TechNews 2026-12-04 記者推論列為資安設備 ODM 受惠;工商時報 12/4、優分析 12/7 的資安股報導都沒有提到其陽", "period": "2026-12", "mark": "✓", "src": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/"},
+    {"theme": "軍工", "says": "未揭露", "period": "-", "mark": "✓", "src": "https://poorstock.com/earningcall/3564"}
+   ],
+   "recent": [
+    {"date": "2026-12-18", "what": "排定線上法說會說明 2026Q3 營運(截至 2026-12-15 尚未召開,所以 2026 年的應用別/地區別占比還沒有)。", "mark": "✓", "src": "https://poorstock.com/earningcall/3564"},
+    {"date": "2026-07-03", "what": "6 月營收 3.26 億元;上半年營收 13.68 億元、年增 15.37%;單月、單季、上半年同創新高(時報資訊,原頁 403,僅搜尋摘要)。", "mark": "?", "src": "https://wantrich.chinatimes.com/news/20260703900260-420101"},
+    {"date": "2025-11-19", "what": "(舊,2025)法說:2025Q3 營收 5.8 億元、毛利率 23%、EPS 0.18 元;前三季營收 17.6 億元(年增 11.47%)、毛利率 24%、EPS 0.51 元;BB ratio 大於 1;對 2026 審慎樂觀。", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19"}
+   ],
+   "not_found": [
+    "2026 年應用別/地區別占比(法說 2026-12-18 才開)",
+    "2026Q3 財務數字",
+    "客戶集中度與客戶名稱",
+    "PQC:公司沒有任何說法",
+    "2026 年 12 月其陽個股的股價異動報導與公司重大訊息/澄清(未查到)",
+    "2025 年報(未打開)"
+   ],
+   "sources": [
+    {"url": "https://blog.fugle.tw/post/earnings-call-3564-2025-11-19", "date": "2025-11-19", "says": "富果法說備忘錄:2025 前三季應用別 86/12/2、地區別 48/32/11/9、財務數字", "opened": true},
+    {"url": "https://poorstock.com/earningcall/3564", "date": "2025-11-19 法說;下一場 2026-12-18", "says": "法說場次 + AI 摘要:2024 與 2025 前三季應用別、地區別對照", "opened": true},
+    {"url": "https://tw.stock.yahoo.com/quote/3564.TWO/profile", "date": "2026-12-15", "says": "主要經營業務:網路安全相關產品之設計、製造及銷售;沒有營收比重欄位", "opened": true},
+    {"url": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/", "date": "2026-12-04", "says": "PQC 換機潮記者推論,點名其陽", "opened": true},
+    {"url": "https://wantrich.chinatimes.com/news/20260703900260-420101", "date": "2026-07-03", "says": "6 月與上半年營收(403 打不開)", "opened": false},
+    {"url": "https://udn.com/news/story/7254/9150425", "date": "2025-11", "says": "其陽攻端到雲(404)", "opened": false},
+    {"url": "https://www.stockfeel.com.tw/financial/?stock=3564", "date": "不明", "says": "網路通訊設備 94.1%、其他 5.9%(僅搜尋摘要)", "opened": false}
+   ]
+  },
+  {
+   "code": "3416",
+   "name": "融程電",
+   "main_business": "強固型(rugged)行動電腦、平板與顯示器的設計製造,用在國防/地面控制站、倉儲物流、醫療、車輛診斷等場域。",
+   "non_ipc": "無。新布局:2026-04 法說提到切入低軌衛星應用(將與相關公司合資設廠)、規劃投資泰國工廠、今年仍有併購案;與 Blaize 合作邊緣 AI(首年目標 1,500 萬美元)。",
+   "product_mix": [
+    {"item": "產品別(Yahoo 股市只列品項:強固型工業用行動電腦、強固型顯示器、其他)", "pct": "未揭露", "period": "-", "mark": "✓", "src": "https://tw.stock.yahoo.com/quote/3416.TW/profile"}
+   ],
+   "application_mix": [
+    {"item": "其他(含地面控制站、國防、石油天然氣、船舶等)", "pct": "51%", "period": "2026 年目標(2026-04-13 法說,非實績)", "mark": "✓", "src": "https://udn.com/news/story/7253/9438852"},
+    {"item": "倉儲物流", "pct": "20%", "period": "2026 年目標(2026-04-13 法說)", "mark": "✓", "src": "https://udn.com/news/story/7253/9438852"},
+    {"item": "醫療保健", "pct": "15%", "period": "2026 年目標(2026-04-13 法說)", "mark": "✓", "src": "https://udn.com/news/story/7253/9438852"},
+    {"item": "車輛診斷/電動車", "pct": "14%", "period": "2026 年目標(2026-04-13 法說)", "mark": "✓", "src": "https://udn.com/news/story/7253/9438852"},
+    {"item": "另一組數字(2026-11-10 法說的 AI 摘要,標題「2026 關鍵應用市場營收佔比」,未說明是實績或目標):其他(含國防、地面控制站、現場服務、重載工程、石化、公共安全、工廠自動化)/ 倉儲物流 / 車輛診斷‧電動車 / 醫療保健", "pct": "44% / 23% / 21% / 12%", "period": "2026(口徑不明,AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/3416"}
+   ],
+   "region_mix": [
+    {"item": "歐洲", "pct": "36.1%", "period": "2026Q3(AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/3416"},
+    {"item": "美洲", "pct": "34.6%", "period": "2026Q3(AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/3416"},
+    {"item": "亞洲", "pct": "25.0%", "period": "2026Q3(AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/3416"},
+    {"item": "台灣", "pct": "3.8%", "period": "2026Q3(AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/3416"},
+    {"item": "其他", "pct": "0.5%", "period": "2026Q3(AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/3416"}
+   ],
+   "customers": "客戶集中度與名稱:未揭露/未查到(2026 年各篇報導與法說摘要都沒有)。",
+   "theme_share": [
+    {"theme": "軍工", "says": "公司沒有單獨公布軍工占比,國防併在「其他」類(2026 目標 51%,內含地面控制站、國防、石油天然氣、船舶)。董事長說軍工業績至少成長五成", "period": "2026 年目標(2026-04-13 法說)", "mark": "✓", "src": "https://udn.com/news/story/7253/9438852"},
+    {"theme": "軍工", "says": "優分析文章:國防軍工占比 2024 年約 7%、2025 年近 20%、2026 年預估約 50%。這是文章作者的整理與推估,未標明出自公司,不可當公司數字", "period": "2024、2025 為文章所稱歷史值;2026 為預估", "mark": "✓", "src": "https://uanalyze.com.tw/articles/1067556750"},
+    {"theme": "軍工", "says": "(2025 舊聞)經濟日報標題:今年軍工業務比重將突破兩成", "period": "2025 全年預期", "mark": "?", "src": "https://udn.com/news/story/7240/9021908"},
+    {"theme": "軍工+邊緣 AI", "says": "公司預估今年邊緣 AI 及國防軍工應用成長幅度達五成以上", "period": "2026 全年預估(2026-11-09 報導)", "mark": "✓", "src": "https://ec.ltn.com.tw/article/breakingnews/5634984"},
+    {"theme": "AI", "says": "Edge AI 營收占比目前約一成(2026-11 法說報導,僅搜尋摘要);2026 年目標 18%(優分析稱為公司目標)", "period": "約一成=2026-11 時點;18%=2026 年目標", "mark": "?", "src": "https://wantrich.chinatimes.com/news/20261110900558-420101"},
+    {"theme": "半導體設備", "says": "半導體設備營收占比現約 4–5%,公司目標 2027 年提高到 10%", "period": "2026-10 文章時點;2027 目標", "mark": "✓", "src": "https://uanalyze.com.tw/articles/1067556750"},
+    {"theme": "PQC", "says": "無關;未見任何說法,TechNews PQC 文章也沒有點名融程電", "period": "2026-12", "mark": "✓", "src": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/"}
+   ],
+   "recent": [
+    {"date": "2026-11-10", "what": "法說會(國票):明年營運目標成長兩成,軍工國防仍是主要成長引擎(僅搜尋摘要,時報原頁 403)。", "mark": "?", "src": "https://wantrich.chinatimes.com/news/20261110900558-420101"},
+    {"date": "2026-11-09", "what": "10 月營收 3.52 億元(月減 34.2%、年增 17.4%);前 10 月 38.88 億元、年增 32.5%;管理層預估明年整體營運再創新高;10 月受惠國防軍工、半導體、邊緣 AI 需求。", "mark": "✓", "src": "https://ec.ltn.com.tw/article/breakingnews/5634984"},
+    {"date": "2026-10-08", "what": "9 月營收 5.35 億元(年增 95.9%,單月新高);在手訂單突破 40 億元(高於 2025 全年營收 36.41 億元);2026Q1 毛利率 36.52%、Q2 40.18%;EPS Q1 1.59 元、Q2 2.26 元;與大型供應商簽約採購約 2,500 萬美元、價格鎖到 2028 年。", "mark": "✓", "src": "https://uanalyze.com.tw/articles/1067556750"},
+    {"date": "2026-04-13", "what": "法說:2025 年毛利率 39.9%;2026Q1 營收 9.47 億元(年增 18.2%);庫存較去年 9 月增加四到五成、今年八成訂單零組件已備齊;全年營收目標兩位數成長。", "mark": "✓", "src": "https://udn.com/news/story/7253/9438852"}
+   ],
+   "not_found": [
+    "軍工/國防占營收的公司正式數字(只有併在「其他」的目標值與第三方推估)",
+    "客戶集中度與客戶名稱",
+    "產品別(平板/筆電/顯示器)占比",
+    "2025 全年地區別與應用別實績",
+    "2026-11-10 法說原始報導(403 打不開)",
+    "2025 年報(未打開)"
+   ],
+   "sources": [
+    {"url": "https://udn.com/news/story/7253/9438852", "date": "2026-04-13", "says": "法說:2026 目標應用別 51/20/15/14;軍工至少成長五成;毛利率、Q1 營收;泰國廠、低軌衛星", "opened": true},
+    {"url": "https://poorstock.com/earningcall/3416", "date": "2026-11-10 法說", "says": "AI 摘要:應用別 44/23/21/12、2026Q3 地區別(歐 36.1、美 34.6、亞 25.0、台 3.8)", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/1067556750", "date": "2026-10-08", "says": "在手訂單破 40 億;軍工占比 7%→近 20%→約 50%(作者推估);Edge AI 目標 18%;半導體設備 4–5%", "opened": true},
+    {"url": "https://ec.ltn.com.tw/article/breakingnews/5634984", "date": "2026-11-09", "says": "10 月營收與前 10 月累計;邊緣 AI 與國防軍工成長五成以上", "opened": true},
+    {"url": "https://wantrich.chinatimes.com/news/20261110900558-420101", "date": "2026-11-10", "says": "法說報導:明年目標成長兩成、Edge AI 約一成(403 打不開)", "opened": false},
+    {"url": "https://udn.com/news/story/7240/9021908", "date": "2025", "says": "今年軍工業務比重將突破兩成(僅標題)", "opened": false},
+    {"url": "https://tw.stock.yahoo.com/quote/3416.TW/profile", "date": "2026-12-15", "says": "主要經營業務:強固型工業用行動電腦、強固型顯示器、其他;沒有營收比重欄位", "opened": true}
+   ]
+  },
+  {
+   "code": "8114",
+   "name": "振樺電",
+   "main_business": "POS/Kiosk 等線上線下解決方案(O2O)加上子公司瑞傳(Portwell)的產業物聯研製(Embedded Foundry:AI 半導體測試平台、醫療、資料中心/網通用嵌入式系統)。",
+   "non_ipc": "都在工業電腦範疇內,但重心已不是 POS:Embedded Foundry(瑞傳)占 79%(2025 前三季),POS/Kiosk 所在的 O2O 只占 21%。",
+   "product_mix": [
+    {"item": "Embedded Foundry(產業物聯研製中心,瑞傳)", "pct": "79%", "period": "2025 前三季(年增 107%)", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"item": "O2O Solutions(線上線下解決方案,含 POS/Kiosk)", "pct": "21%", "period": "2025 前三季(約持平)", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"item": "高毛利業務(品牌、SDA 場景定義、醫療相關)合計", "pct": "82%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"item": "品牌、SDA 及醫療相關業務合計", "pct": "76%", "period": "2026Q1", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2026-05-15"},
+    {"item": "事業群年增率(非占比):2026Q1 Embedded −42%、O2O −32%;2026Q2 Embedded −17%、O2O +17%", "pct": "無占比", "period": "2026Q1、2026Q2(Q2 為 AI 摘要)", "mark": "✓", "src": "https://poorstock.com/earningcall/8114"},
+    {"item": "POS 與 Kiosk 個別占比", "pct": "未揭露", "period": "-", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"}
+   ],
+   "application_mix": [
+    {"item": "富果備忘錄列的應用市場(原文照抄):Digital Healthcare 50%、Retail & Hospitality 26%、Edge AI & DMS 10%、SDN Cloud & Infrastructure 6%、Smart City & Entertainment 55%、Fintech & Logistics 3%", "pct": "六項加總 150%,口徑不明,不可當全公司占比", "period": "未標示(文中位置在 2025 前三季段落)", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"}
+   ],
+   "region_mix": [
+    {"item": "美國", "pct": "79%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"item": "亞洲", "pct": "14%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"item": "歐洲", "pct": "6%", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"item": "美洲營收年減 48%(非占比;去年專案墊高基期)", "pct": "無占比", "period": "2026Q1", "mark": "?", "src": "https://www.ctee.com.tw/news/20260430702160-430201"}
+   ],
+   "customers": "客戶集中度與名稱:未揭露。✓ 富果備忘錄(2025-12-30):2025 上半年客戶(AI 半導體檢測平台)提早拉貨遠超預期,公司表示透過測試設備客製化來分散客戶組成——代表 Embedded Foundry 有大客戶集中的情形,但沒有數字與名稱。",
+   "theme_share": [
+    {"theme": "AI", "says": "AI 晶片模組/半導體測試平台是 2025 年高成長主因(Embedded Foundry 年增 107%);占比未單獨揭露。備忘錄列「Edge AI & DMS 10%」但口徑不明", "period": "2025 前三季", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"theme": "醫療", "says": "智慧醫療客戶庫存去化、需求復甦;占比未單獨揭露(併在品牌+SDA+醫療 82%/76%)", "period": "2025 前三季 / 2026Q1", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"theme": "政府/基建 Kiosk", "says": "洛杉磯閘門系統專案逐季貢獻;美國機場安檢與聯邦機構智能服務需求預計 2026Q1 起貢獻;無占比", "period": "2025-12 法說說法", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"},
+    {"theme": "網安/PQC/軍工", "says": "無關;未見任何說法,TechNews PQC 文章沒有點名振樺電", "period": "2026-12", "mark": "✓", "src": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/"}
+   ],
+   "recent": [
+    {"date": "2026-12-18", "what": "排定 Webex 線上法說會說明 2026Q3(截至 2026-12-15 尚未召開)。", "mark": "✓", "src": "https://poorstock.com/earningcall/8114"},
+    {"date": "2026-09-02", "what": "法說(2026Q2,AI 摘要):營收約 51.83 億元,季增 46.5%、年減 11.2%;毛利率 39.4%、年減 12.3 個百分點(記憶體與 CPU 漲價);EPS 4.34 元。", "mark": "✓", "src": "https://poorstock.com/earningcall/8114"},
+    {"date": "2026-05-15", "what": "法說(2026Q1):營收 35.39 億元、毛利率 47%、EPS 2.75 元;2026 年營收目標是高於 2024 與 2025 兩年平均;Q4 能見度有限;美國丹佛新廠預計 2026Q4 啟用;CPU/記憶體庫存可支應 Q2–Q3 約 70–80% 出貨。", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2026-05-15"},
+    {"date": "2025-12-30", "what": "(2025)法說:2025 前三季營收 152.52 億元(年增 69.5%)、毛利率 49.3%、EPS 15.84 元;預期 2026 年上下半年營收約 4:6;瑞傳 IPO 仍在討論、無時間表。", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30"}
+   ],
+   "not_found": [
+    "POS 與 Kiosk 個別營收占比",
+    "可信的應用/產業別占比(唯一一組數字加總 150%)",
+    "2026 年地區別占比、2025 全年占比",
+    "客戶集中度與客戶名稱",
+    "2026Q3 數字(法說 2026-12-18 才開)",
+    "2025 年報、原始法說簡報(未打開)"
+   ],
+   "sources": [
+    {"url": "https://blog.fugle.tw/post/earnings-call-8114-2025-12-30", "date": "2025-12-30", "says": "富果法說備忘錄:2025 前三季事業群 79/21、地區 79/14/6、高毛利業務 82%、應用市場(加總 150%)", "opened": true},
+    {"url": "https://blog.fugle.tw/post/earnings-call-8114-2026-05-15", "date": "2026-05-15", "says": "富果法說備忘錄:2026Q1 營收 35.39 億、毛利率 47%、EPS 2.75、品牌+SDA+醫療 76%", "opened": true},
+    {"url": "https://poorstock.com/earningcall/8114", "date": "2026-09-02 法說;下一場 2026-12-18", "says": "法說場次 + 2026Q2 AI 摘要", "opened": true},
+    {"url": "https://tw.stock.yahoo.com/quote/8114.TW/profile", "date": "2026-12-15", "says": "主要經營業務:POS 及週邊設備和服務、資訊服務系統整體解決方案;沒有營收比重欄位", "opened": true},
+    {"url": "https://www.ctee.com.tw/news/20260430702160-430201", "date": "2026-04-30", "says": "2026Q1 營收年減 40%、美洲年減 48%(僅搜尋摘要)", "opened": false}
+   ]
+  },
+  {
+   "code": "6206",
+   "name": "飛捷",
+   "main_business": "POS 終端機、Box PC/迷你電腦、Panel PC、自助結帳 Kiosk 的設計製造(以代工為主),近年加入具支付功能的 Payment POS。",
+   "non_ipc": "軟體子公司三家(Berry AI、Angible 等):Berry AI 2025 年營收破億、2026 年預計成長 2–3 倍;三家合計軟體營收占比目標 2027 年達 10%。",
+   "product_mix": [
+    {"item": "工業電腦 / 週邊 / 其他營運事業部", "pct": "88.8% / 10.9% / 0.4%", "period": "期間不明(股感網站,未標年度)", "mark": "?", "src": "https://www.stockfeel.com.tw/financial/?stock=6206"},
+    {"item": "Payment POS(銷量占比,不是營收占比)", "pct": "突破 5%", "period": "2026 上半年", "mark": "✓", "src": "https://uanalyze.com.tw/articles/9022057038"},
+    {"item": "具支付功能產品在 POS 產品線的覆蓋率", "pct": "超過 10%;全年目標 10–20%", "period": "2026 上半年;全年為目標(2026-08-12 法說,與上一列口徑不同)", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12"},
+    {"item": "Payment POS 全年占比", "pct": "20%(法人預估)", "period": "2026 全年預估", "mark": "✓", "src": "https://uanalyze.com.tw/articles/9022057038"},
+    {"item": "Box PC:上半年銷售量居各產品線之首(無占比)", "pct": "未揭露", "period": "2026 上半年", "mark": "?", "src": "https://wantrich.chinatimes.com/news/20260709900220-420101"},
+    {"item": "軟體營收占比", "pct": "目標 10%", "period": "2027 年目標", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12"}
+   ],
+   "application_mix": [
+    {"item": "應用/產業別", "pct": "未揭露", "period": "-", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12"}
+   ],
+   "region_mix": [
+    {"item": "美洲", "pct": "50%", "period": "2025 全年(2026-03 報導)", "mark": "?", "src": "https://wantrich.chinatimes.com/news/20260306900709-420101"},
+    {"item": "歐非", "pct": "40%", "period": "2025 全年(2026-03 報導)", "mark": "?", "src": "https://wantrich.chinatimes.com/news/20260306900709-420101"},
+    {"item": "亞太", "pct": "10%", "period": "2025 全年(2026-03 報導)", "mark": "?", "src": "https://wantrich.chinatimes.com/news/20260306900709-420101"},
+    {"item": "公司預估 2026 全年與去年持平:美洲五成、歐洲四成、亞太一成", "pct": "約 5 成 / 4 成 / 1 成", "period": "2026 全年預估(2026-04 法說)", "mark": "?", "src": "https://wantrich.chinatimes.com/news/20260409900270-420101"},
+    {"item": "美洲營收年增逾三成(非占比)", "pct": "無占比", "period": "2026 前三季", "mark": "✓", "src": "https://uanalyze.com.tw/articles/9022057038"}
+   ],
+   "customers": "客戶集中度與名稱:未揭露。✓ 優分析 2026-10-14:Payment POS 單一客戶 2026 前三季累計貢獻突破 5 億元(同期公司營收 51.36 億元),未點名。? 報導稱拉貨來自「美系一線客戶」(搜尋摘要)。? 歐洲子公司以英國零售為動能、拓展體育用品及連鎖超市新客;亞太成長來自東北亞客戶(搜尋摘要)。",
+   "theme_share": [
+    {"theme": "AI", "says": "AI 軟體子公司 Berry AI:2025 年營收破億、2026 上半年營收為去年同期 3 倍、導入家數由 750 家上修至 1,000 家、預期 2027 年單季轉盈;軟體合計占比目標 2027 年 10%。目前 AI/軟體占營收的實際比重未揭露", "period": "2025 實績、2026 上半年、2027 目標", "mark": "✓", "src": "https://uanalyze.com.tw/articles/9022057038"},
+    {"theme": "支付", "says": "Payment POS 是 2026 年主要成長引擎,占比見 product_mix", "period": "2026", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12"},
+    {"theme": "網安/PQC/軍工", "says": "無關;未見任何說法,TechNews PQC 文章沒有點名飛捷", "period": "2026-12", "mark": "✓", "src": "https://technews.tw/2026/12/04/pqc-quantum-defense-opportunities-to-trigger-hardware-replacement-wave-by-2027/"}
+   ],
+   "recent": [
+    {"date": "2026-10-14", "what": "前三季營收 51.36 億元、年增 30%,已超過 2025 全年 50.33 億元;毛利率站穩 45%;6 月底存貨 15.1 億元為歷史高點。", "mark": "✓", "src": "https://uanalyze.com.tw/articles/9022057038"},
+    {"date": "2026-08-12", "what": "法說(凱基):2026Q2 營收 18.82 億元(季增 25%、年增 38%)、毛利率 45.4%、營益率 30.9%、EPS 3.42 元;上半年 EPS 5.93 元;1–7 月營收 39.6 億元、年增 26.4%;成長主要來自出貨量而非漲價;全年目標上下半年約 50:50。", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12"},
+    {"date": "2026-08-12", "what": "Angible 與泰國一家上市連鎖超市簽約,預計 2026 年底前導入數百台自助結帳機;三家軟體子公司 2026 上半年營收都已超過 2025 全年。", "mark": "✓", "src": "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12"}
+   ],
+   "not_found": [
+    "產品別營收占比(公司口徑的 POS/Box PC/Kiosk/週邊)",
+    "2026 年地區別實績占比(只有 2025 全年與 2026 預估,且都是搜尋摘要)",
+    "客戶集中度與客戶名稱",
+    "應用/產業別占比",
+    "2026Q3 單季財報與 11 月之後的法說(未查到)",
+    "2025 年報(未打開)"
+   ],
+   "sources": [
+    {"url": "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12", "date": "2026-08-12", "says": "富果法說備忘錄:2026Q2/上半年財務、Payment POS 覆蓋率、軟體子公司、2027 軟體占比目標", "opened": true},
+    {"url": "https://uanalyze.com.tw/articles/9022057038", "date": "2026-10-14", "says": "前三季營收 51.36 億;Payment POS 銷量占比與單一客戶 5 億;Berry AI", "opened": true},
+    {"url": "https://poorstock.com/earningcall/6206", "date": "2026-08-12 法說", "says": "法說場次清單 + AI 摘要(沒有任何占比)", "opened": true},
+    {"url": "https://tw.stock.yahoo.com/quote/6206.TW/profile", "date": "2026-12-15", "says": "主要經營業務:POS SYSTEM、PANEL PC、KIOSK;沒有營收比重欄位", "opened": true},
+    {"url": "https://wantrich.chinatimes.com/news/20260306900709-420101", "date": "2026-03-06", "says": "2025 年區域比重 美洲 50%、歐非 40%、亞太 10%(僅搜尋摘要;此站 403)", "opened": false},
+    {"url": "https://wantrich.chinatimes.com/news/20260409900270-420101", "date": "2026-04-09", "says": "4 月法說:2026 區域占比預估與去年持平(僅搜尋摘要;此站 403)", "opened": false},
+    {"url": "https://wantrich.chinatimes.com/news/20260709900220-420101", "date": "2026-07-09", "says": "Box PC 上半年銷量居首、Payment POS 銷量占比破 5%(僅搜尋摘要)", "opened": false},
+    {"url": "https://www.stockfeel.com.tw/financial/?stock=6206", "date": "不明", "says": "工業電腦 88.8%、週邊 10.9%、其他 0.4%(僅搜尋摘要,未標年度)", "opened": false}
+   ]
+  }
+ ],
+ "notes": "1) PQC:六家都沒有任何「PQC 占營收多少」的數字。瑞祺電通、其陽沒查到公司自己的 PQC 說法,只有 TechNews 2026-12-04 的記者推論。立端不同:優分析 2026-12-07 引述公司說 NCA-1253(2026-11-17 發表)可整合進 PQC+QKD 架構,官網搜尋結果也有 NCA-1252 量子安全、Arqit 合作等頁面——這與先前『三家都沒有公司發出的 PQC 產品』的結論有出入,但我沒打開立端官網原頁,建議直接到 lannerinc.com 核對後再定論。 2) 12 月股價:立端、瑞祺電通 2026-12-04 同日漲停,立端 12-07 再漲停;媒體歸因資安需求與『AI 可能破解現行加密』疑慮。六家都沒查到公司針對股價的重大訊息澄清(沒有直接查公開資訊觀測站)。其陽沒查到個股報導。 3) 客戶集中度:只有立端拿到(官網財報 PDF 的附註十四「主要客戶資訊」,2025 年三家客戶合計 37.6%、名稱為代號)。瑞祺電通、其陽的同一個附註應該也有,但本次沒抓到,是最值得補的一塊。 4) 口徑差異:立端法說的「美洲 63%」(2026 前三季)與財報的「美國 45.1%」(2025 全年,依客戶所在地)期間與分類都不同,不要並排比較。立端財報的百分比是我用金額除以合計換算的。 5) 資料品質:poorstock 的內容是 AI 生成的法說摘要、富果是法說備忘錄,都不是公司簡報原文。已發現的不一致:立端前三季營收年增 18.29%(工商)對 24.9%(wistock);瑞祺『第三季單季營收 7.07 億』與前三季 40.97 億對不上;振樺電應用市場六項加總 150%;融程電應用別有 51/20/15/14(4 月目標)與 44/23/21/12(11 月 AI 摘要)兩組。 6) 時效:其陽、振樺電的 2026Q3 法說都排在 2026-12-18,所以這兩家最新的占比只到 2025 前三季。 7) 打不開的來源:wantrich.chinatimes.com 全部 403;udn.com 三篇舊文 404;Yahoo 股市 profile 沒有營收比重欄位;DigiTimes 只有截斷摘要;六家的 2025 年報(公開資訊觀測站)都沒有打開,只有立端的年度合併財報是公司官網 PDF 讀到的。"
+}

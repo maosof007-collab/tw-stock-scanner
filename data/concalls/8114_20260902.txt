@@ -1,0 +1,441 @@
+=== 頁1 ===
+1 1
+1 1
+1 11 11 11 1
+
+
+=== 頁2 ===
+2 2
+2 2
+2 22 22 22 2
+SAFE HARBOR
+This presentation may contain forward-looking statements including Posiflex’s current goals and
+expectations of its industries, future financial condition, performance and results, products, share
+positions, growth and profitability, business outlook, and other statements that are not historical
+facts. By their nature, all forward looking statements involve risk and uncertainty because they
+relate to future events and circumstances which are beyond Posiflex's control including, amongst
+other things, domestic and global economic and business conditions, market related risks such as
+fluctuations in interest rates and exchange rates, the policies and actions of regulatory authorities,
+the impact of competition, inflation, deflation, the timing and impact of other uncertainties of future
+acquisitions or combinations within relevant industries, as well as the impact of tax and other
+legislation and other regulations in the jurisdictions in which Posiflex and its affiliates operate. As a
+result, Posiflex's actual future financial condition, performance and results may differ materially from
+the plans, goals and expectations set forth in Posiflex's forward looking statements. Posiflex
+undertakes no obligation to update the information and forward looking statements contained in or
+any other forward looking statements we may make.
+
+=== 頁3 ===
+3 3
+3 3
+3 33 33 33 3
+振樺集團品牌及事業佈局
+Since 1993 
+Innovation Leader in 
+Embedded Technology
+OTC listed in 2001/ Delisted in 2017  
+Since 1993
+WW TOP Kiosk 
+ WW POS Brand
+TWSE listed since 2012: TWSE 8114  
+Since 1984 
+振樺集團為全球商用智能物聯網(Commercial AIoT)之領導者，致力於線上線下整合解決方案(O2O Solutions)與場景定義之智能物聯
+邊緣運算平台(Scenario-defined Embedded Appliance Solutions)。集團包含三大事業，振樺電子為銷售終端系統(POS)及週邊設備之
+全球前五大品牌、瑞傳科技專精於產業物聯研製服務(Embedded Foundry)、KIOSK Information Systems(KIS)則提供軟硬整合自助服
+務解決方案，並完整涵蓋遠端監控及場域維運。振樺集團以賦能生產力優化及提升客戶體驗為核心宗旨。
+POSIFLEX Group
+an ACER Group Company 
+
+
+=== 頁4 ===
+4 4
+4 4
+4 44 44 44 4
+成長歷程及發展
+1984 - 2016 2016 - 2017 2018 - 2021 and beyond
+Major 
+Strategic 
+Moves
+Commercial AIoT Platform
+商用智能物聯網平台
+Global top 5 brand 
+leader in POS 
+WW top 3 in 
+O2O Solutions
+O2O Solutions 
+線上線下解決方案
++
+Embedded Foundry
+產業物聯研製中心
+Business 
+Segments
+POS + Peripheral
+(Full Portfolio)   
+POS + Peripheral
++ 
+KIOSK
+KA Embedded Design-In
+Edge HW Brand & Channel
+RMS & Field Managed Service
+Business 
+Model
+Brand & 
+Channel
+Vertically Integrated
+End-to-end
+Solution
+(HW + SW + MS) 
+
+=== 頁5 ===
+5 5
+5 5
+5 55 55 55 5
+全球佈局 – 台灣製造
+Oxford, UK
+Netherlands 
+Fremont & Hayward, CA 
+Louisville, CO 
+Nieuw Vennep,
+Munich, Edling, Düsseldorf
+Bangalore, 
+Beijing & Shanghai,  
+Tokyo & Osaka, JP
+Gyeonggi-do, Korea
+New Taipei City, TW
+Petaling Jaya, Malaysia 
+Singapore 
+w/ Assembly Line
+Sales Office Headquarters & Factory Global Distributor
+1,652+ employees across 19 cities around the globe
+HQ & RD Center/Manufacturing base in Taipei w/ 4 overseas assembly hubs
+Embedded 
+technology 
+mastered in 
+Taiwan
+Market Access 
+Local Fabrication, 
+Assembly, Certification, 
+Deployment  & RMA  
+across
+US, EU, JP 
+Milan, Italy  
+Consolidated Fabrication & 
+Managed Service Site In Greater 
+Denver Area Under Construction     
+
+=== 頁6 ===
+6 6
+6 6
+6 66 66 66 6
+場景定義智能設備
+SDA(“Scenario-Defined Appliance”) –場景定義智能設備為振樺集團近年來在品牌及專案基礎上進化之
+商業模式，提供軟硬整合場景解決方案。此商業模式與一般系統代工及板卡開發應用定位不同 ，除品
+牌通路外，核心夥伴及直接客戶是場域運營商的核心軟體部門及第三方智能軟體開發商(AIoT ISV)。一
+般來說由核心夥伴下單、出貨由我方以整體解決方案形式直接佈署於最終應用場域 。SDA除了協同設
+計整合之外、負責所有的供應鏈、生產、物流以及後續的維運服務。客戶如是終端運營商，維運服務
+相關管銷費用已包含在售價及毛利當中；客戶如是AIoT ISV則以一次性硬體銷售搭配訂閱制成就經常性
+的服務收入。就振樺集團而言，其品牌系統及週邊可整合新舊世代軟韌體，旗下KIOSK以逆向物流與
+AIoT ISV夥伴共同服務全球電商龍頭以及智慧醫療、旅遊娛樂相關自助服務解決方案為主 ;而瑞傳方面
+則以AI半導體測試平台及資料中心管理伺服器佈署為代表。SDA商業模式之關鍵詞為 (1) 軟硬及週邊整
+合之終端解決方案、(2) 以應用場景為核心、(3) 賦能運營科技軟體夥伴、(4) 客製化程度高，一般為中
+長期獨家合作、(5)貼近跨國場域的服務能量與研發設計同等重要。
+商業模式進化
+
+=== 頁7 ===
+7 7
+7 7
+7 77 77 77 7
+振樺集團為商用智能物聯網之領導者，
+以場景解決方案有效提升生產力及優化客戶體驗為核心宗旨
+全球POS&KIOSK
+前五大品牌
+產業物聯研製服務
+(Embedded Foundry)
+軟硬整合自助服務
+解決方案
+場景定義智能設備 – Scenario-Defined Appliance (SDA)
+全球O2O領導品牌
+賦能全生命週期管理
+區域化經營策略
+佈局全球智能應用市場
+創業精神
+重塑、進化、創生
+軟韌體整合監控系統
+• KIX - Kiosk Integration 
+Exchange 方案集成
+• K-Nect IoT 中介平台
+場域維運服務
+• 進階保固
+• 24/7 遠端監控
+• 統整全球服務網絡
+全球生態系夥伴
+• 智能軟體商、集成商及終端運
+營科技部門
+• 賦能智慧零售服務、醫療與製
+造數位轉型
+價值體現
+• 訂閱制裝置即服務
+DaaS 
+(Device-as-a 
+Service)
+強化基石
+賦能核心
+整合運用宏碁全球
+客服體系&服務能量
+商用智能物聯網之領導者
+
+=== 頁8 ===
+8 8
+8 8
+8 88 88 88 8
+軟硬整合解決方案
+Focused 
+Vertical Market 
+& 
+Growth Stage
+Products 
+&
+Solutions
+Retail & 
+Hospitality
+Fintech & 
+Logistics 
+Revenue
+ 18%
+ 4%
+ 10%
+2%
+ 60%
+6%
+Edge AI
+& DMS
+Smart City & 
+Entertainment
+Digital
+Healthcare
+SDN Cloud & 
+Infrastructure
+O2O Solutions 
+線上線下解決方案
+Embedded Foundry
+產業物聯研製中心
+(Open Network Solution)
+
+
+=== 頁9 ===
+9 9
+9 9
+9 99 99 99 9
+振樺電子連續四年榮獲「台灣全球品牌潛力之星」殊榮
+Posiflex is the only POS brand in Taiwan to be
+recognized as a Potential Star of Best Taiwan
+Global Brands, achieving this distinction for
+four consecutive years.
+Interbrand, a globally recognized authority on brand valuation, as
+part of the annual Taiwan International Brand ranking commissioned
+by the Industrial Development Bureau (IDB) of the Ministry of
+Economic Affairs.
+
+=== 頁10 ===
+1010
+1010
+1010101010101010
+POS Terminal with Ultra-Narrow Bezel
+The GT Series POS terminal 
+combines sleek design with powerful 
+performance. Its ultra-slim, fan-free 
+design features a vibrant multi-touch 
+display with a 4mm ultra-narrow bezel*, 
+maximizing screen space in a compact 
+15/15.6-inch frame. 
+GT Series POS Terminal
+
+=== 頁11 ===
+1111
+1111
+1111111111111111
+Powerful, Efficient Kitchen Display System
+The KDS Series is a powerful and 
+efficient kitchen display system 
+designed to meet the demands of 
+modern businesses. Its durable 
+aluminum die-cast frame with a sealed 
+design provides an IP-54 rating to 
+ensure resilience in fast-paced kitchens.
+KDS Series 
+
+=== 頁12 ===
+1212
+1212
+1212121212121212
+Compact, Energy-Efficient POS Box
+Designed for modern retail spaces, the 
+TX-2300/2300E-G3 POS box delivers 
+reliable, energy-efficient performance in 
+a compact, fan-free design. Powered by 
+Intel®  Twin Lake and supporting both 
+DDR4 and DDR5 memory, it delivers 
+stable and energy-efficient performance 
+for daily operations.
+TX-2300/2300E-G3  
+
+=== 頁13 ===
+1313
+1313
+1313131313131313
+2Q2026 - 營運概況
+(新台幣)
+營業毛利
+營業利益
+稅前息前折舊攤銷前獲利
+(EBITDA = OP + D&A)
+普通股每股基本盈餘
+業外收益/費用
+合併營收
+營業費用
+淨利歸屬於母公司
+淨利歸屬於非控制權益
+GM
+-12.3 pp
+-39.9%
+-37.5%
+-
+-
+-11.2%
+-23.5%
+YoY
+-18.2%
+-
+47.0%
+17.8%
+20.1%
+-
+1.4%
+100.0%
+(29.2%)
+8.3%
+(6.3%)
+1Q2026
+1,663M
+629M
+711M
+2.75
+50M
+3,539M
+(1,034M)
+295M
+(223M)
+營運槓桿效益帶動獲利季增53%，營業利益率及
+EBITDA 率分別為 18.6% 及 20.2%。
+Remark
+單季營收年減11%、季增46%。
+1. O2O解決方案受惠市場因漲價預期帶動提前拉貨需
+求及多項專案出貨挹注，營收年增17%、季增69%。
+2. 產業物聯研製中心雖受去年 AI 半導體檢測平台高
+基期影響年減 17%，但受惠軟體定義資料中心、數位
+醫療與網通需求回溫，帶動營收季增 41%。
+自3Q2022起，華碩持有瑞傳45%股份。
+歸屬於本公司業主之淨利為467百萬元，EPS為
+NT$4.34。
+2Q2026
+2,045M
+964M
+1,047M
+4.34
+11M
+5,183M
+(1,081M)
+467M
+(294M)
+39.4%
+18.6%
+20.2%
+-
+0.2%
+100.0%
+(20.9%)
+9.0%
+(5.7%)
+GM
+-7.6 pp
+53.3%
+47.2%
+-
+-
+46.5%
+4.5%
+QoQ
+58.3%
+-
+51.7%
+27.5%
+28.7%
+-
+(3.3%)
+100.0%
+(24.2%)
+9.8%
+(8.3%)
+2Q2025
+3,015M
+1,603M
+1,675M
+5.67
+(193M)
+5,834M
+(1,413M)
+571M
+(486M)
+營業費用年減 23.5%、季增 4.5%，在持續投入中
+長期研發與業務佈局的同時，仍有效落實費用管控。
+主要係記憶體與 CPU 等關鍵零組件價格自年初以
+來持續顯著調漲，公司雖已將成本上漲反映至客戶
+售價，惟屬成本轉嫁性質未能帶來額外利潤空間。
+第二季認列匯兌損失8百萬元。
+
+=== 頁14 ===
+1414
+1414
+1414141414141414
+2026/6/30 - 資產負債表
+現金與約當現金 4,273M
+資產 (NT$) 負債&權益 (NT$)
+其他流動資產 8,721M
+流動資產總額 12,994M
+短期 + 一年內到期長期 借款
+其他流動負債
+流動負債總額
+長期借款
+1,137M
+6,715M
+7,852M
+38M
+非流動資產總額 9,540M
+資產總額 22,534M
+負債總額
+負債 & 權益總額 22,534M
+其他非流動負債
+非流動負債總額
+8,571M
+權益總額 13,963M
+681M
+719M
+土地廠房及設備 3,954M
+其他非流動資產 5,586M
+重要財務
+比率
+2026
+(6/30)
+2025
+(6/30)
+淨現金部位【註1】: 3,098M  6,308M
+流動比率 165%  206%
+負債比率 38%    57%
+【註1】: 淨現金部位=現金與約當現金-短/中長期借款
+
+=== 頁15 ===
+1515
+1515
+1515151515151515
+www.posiflex.com 15
+Leading Commercial AIoT Platform 
+powered by Embedded O2O Solutions
