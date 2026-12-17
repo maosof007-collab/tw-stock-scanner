@@ -1,0 +1,438 @@
+=== 頁1 ===
+Spirox Confidential
+蔚華科技
+半導體設備專業品牌
+Professional Semiconductor Equipment Provider
+（股票代碼：3055）
+
+=== 頁2 ===
+Spirox Confidential
+⚫本簡報及同時發佈之相關訊息內含有從公司內部與外部來源所取得的預
+測資訊。本公司未來實際所可能發生的營運結果、財務狀況以及業務展
+望，可能與這些預測性資訊所明示或暗示的預估有所差異，其原因可能
+來自於各種本公司無法掌控之風險因素。
+⚫本簡報中對未來的展望，反應本公司截至目前為止對於未來的看法。對
+於這些看法，未來若有任何變更或調整時，本公司並不負責隨時提醒或
+更新。
+⚫本公司並未作任何明示或暗示聲明或保證，請勿仰賴本資料中所呈現或
+所包含之資訊之正確性、公正性或完整性。本資料不構成證券發行邀約。
+2
+聲明
+
+=== 頁3 ===
+Spirox Confidential
+議程
+3
+01 公司簡介與產業趨勢 
+02 核心技術與應用
+03 專利與認證
+04 財務數據
+05 問與答
+
+=== 頁4 ===
+Spirox Confidential
+議程
+4
+01 公司簡介與產業趨勢 
+02 核心技術與應用
+03 專利與認證
+04 財務數據
+05 問與答
+
+=== 頁5 ===
+Spirox Confidential
+(2002年上市)
+(2026/09/30)
+蔚華集團
+成立時間
+股票代碼
+資本額
+市值
+員工人數
+1987年
+3055
+USD 38.5M
+USD 735M
+130 人 (2026/09/30)
+Overview
+5
+核心技術團隊
+Spirox Confidential
+蔚華科技自有品牌設備
+• SP8000G
+非破壞性TGV雷射改質檢測系統
+• SP8000A
+雷射掃描共焦量測開發平台
+• SP7000G
+TGV微裂紋快速掃描系統
+• SP8000S 
+非破壞性TSV檢測系統
+新竹, 台灣 │ 集團總部
+上海 │ 蔚華電子
+ 2024 
+2025 
+成立光學技術研發中心
+成立功率半導體動態可靠度驗證實驗室
+2026 成立自動化技術開發中心
+全球半導體封測領導品牌設備經銷及板卡維修
+25%
+研發人員占比
+58%
+研發團隊碩士以上占比
+14
+專利項數
+6
+專利布局涵蓋國家
+60
+專利申請件數
+(2026/11/30)
+2023 併購南方科技
+
+=== 頁6 ===
+Spirox Confidential
+為何使用玻璃基板？
+6
+Compared with conventional organic substrates, glass offers better structural, thermal, 
+and electrical performance.
+But for glass substrates to enter mass production, the TGV process needs to be mature 
+and reliable.
+Manufacturers need to control defects, especially cracks inside the glass. So, inspection 
+is very important.
+With conventional AOI, it is very difficult to see cracks inside the glass.
+TGV挑戰
+量產關鍵：
+TGV製程精準度
+防止微裂：
+確保導電可靠性
+效能突破
+結構穩定性提升16% 
+翹曲改善16% 
+VS.
+傳統有機基板 玻璃基板
+VS.
+更薄、更可靠
+消除分層與翹曲
+提升可靠度
+過厚有機基板
+易造成失效
+傳統有機基板 玻璃基板
+CMP後 ABF壓合增層後
+如何檢測並預防玻璃
+內部裂痕 ?
+優化散熱與電氣效能
+有機核心層
+傳統有機基板
+(CoWoS)
+先進玻璃基板
+(CoPos)
+42%
+降低電源傳輸電感
+AI 晶片
+記憶體(HBM)
+記憶體(HBM)
+19% CTE 
+降低膨脹系數
+
+=== 頁7 ===
+Spirox Confidential
+先進封裝技術發展藍圖：以光通縮短電路距離
+7
+既有現況
+ 現階段
+ 未來研發重點
+可插拔光學
+Pluggable Optics
+位於前面板的可插拔光模組
+近封裝光學
+Near-Packaged Optics 
+(NPO)
+位於更靠近運算單元機箱內
+部的光學模組
+共同封裝光學
+Co-Packaged Optics 
+(CPO)
+整合光學引擎與運算晶片封裝
+整合型光學I/O
+Integrated Optical I/O
+光學功能整合在光電基板中
+
+
+=== 頁8 ===
+Spirox Confidential
+議程
+8
+01 公司簡介與產業趨勢 
+02 核心技術與應用
+03 專利與認證
+04 財務數據
+05 問與答
+
+=== 頁9 ===
+Spirox Confidential
+蔚華雷射斷層掃描
+9
+以非線性光學技術，不破壞檢測物，檢測出材質內部的折射率
+(RI)
+變化介面
+A材料與B材料介面
+折射率變化
+線性光
+Linear Optics
+非線性光
+Non-linear Optics
+A材料 (RI = X) B材料 (RI = Y)
+入射光
+反射光
+激發光雷射
+非線性光學訊號(K1)
+斷層掃描
+
+
+=== 頁10 ===
+Spirox Confidential
+TGV Process 
+Coverage
+雷射改質
+Laser Modification
+蝕刻成孔
+Etching
+金屬化
+Metallization
+增層 / 封裝
+Build-up / Packaging
+產品組合：從研發到量產的檢測方案
+10
+SP8000G
+SP7000G
+雷射改質、蝕刻穿孔 、金屬化 、增層 / 封裝
+適用於 研發／品管 全製程檢測
+金屬化 增層 / 封裝
+量產
+*CPO Right Picture Source: Journal of Lightwave Technology P5223-5230, Vol.42, No.15, August 1, 2024 
+(Psaila, Nicholas, et al. Passively Aligned Glass Micro-Optic)
+*CPO Left Picture Source: Fiber Mall (Intel’s Pluggable Optical Connectors by Catherine, 2023)
+SP8000S
+研發／量產
+TSV
+矽穿孔
+SP8000G 研發／量產
+CPO
+共同封裝光學
+SP6000P
+
+
+=== 頁11 ===
+Spirox Confidential
+TGV應用：立體雷射改質斷層圖觀測均勻度與連貫性
+11
+完整均勻
+底部改質形貌
+差異小
+局部不連貫
+上寬下窄
+底部改質形貌
+差異大
+
+
+=== 頁12 ===
+Spirox Confidential
+TGV應用：斷層動態圖
+12
+It’s able to observe Laser modification variations along the vertical depth changes.
+
+
+=== 頁13 ===
+Spirox Confidential
+TGV應用：蝕刻成孔後形貌量測
+13
+非破壞性垂直剖面圖3D成像觀測TGV形貌
+沿著垂直深度觀察孔徑變化
+定位腰身深度位置
+TCD
+BCD
+Waist CD
+
+
+=== 頁14 ===
+Spirox Confidential
+TGV應用：金屬化及CMP後玻璃裂痕檢驗
+14
+Abnormal
+Crack on OM
+Cu
+Glass
+Voids
+
+=== 頁15 ===
+Spirox Confidential
+TGV應用：金屬化後裂痕檢驗
+15
+全板
+Size: 100mm x 70mm
+Copper
+100 μm 
+Crack
+CrackCopper
+50 μm 
+Crack
+Crack Hot Zone
+K2斷層圖 K2 斷層圖 K1 動態斷層圖
+50 μm 
+Cu
+Crack
+飛拍掃描模式進行全板裂痕檢測
+
+=== 頁16 ===
+Spirox Confidential
+TGV應用：ABF壓合增層後之裂紋檢測
+16
+ABF
+ABF
+910 μm Crack Glass
+Crack 1 Crack 2
+
+=== 頁17 ===
+Spirox Confidential
+ 17
+• 目前的分割／切割方法：機械切割、雷射切割、隱形切割及電漿切割。
+• 對量測的影響：表面處理方式會直接影響內部裂紋的量測準確度。
+• 製程造成的缺陷：切割及表面處理製程可能產生崩邊、微裂紋及側壁粗糙等缺陷。
+邊緣崩缺（崩邊） 微裂紋 側壁形貌異常
+TGV應用：玻璃切割缺陷分析
+
+=== 頁18 ===
+Spirox Confidential
+TSV應用：孔深量測及孔底殘留檢測
+18
+SiO2層殘留覆蓋
+SiO2
+Metal
+
+
+=== 頁19 ===
+Spirox Confidential
+CPO應用：玻璃耦合／玻璃橋接器量測
+19
+玻璃材質的光纖連接器（Glass Bridge/Glass Coupler）：在
+玻璃內部加工光波導，以連接晶片與光纖，實現CPO技術
+Source: Fiber Mall (Intel’s Pluggable 
+Optical Connectors by Catherine, 2023)
+Planar Waveguide
+30μm
+300μm
+Channel 
+Waveguide
+345μm
+30μm
+Source: Corning
+傳統CPO (FAU)
+玻璃橋 CPO (Glass Bridge)
+
+
+=== 頁20 ===
+Spirox Confidential
+CPO應用：Glass Coupler/Bridge
+20
+Source: Journal of Lightwave Technology P5223-5230, Vol.42, No.15, August 1, 2024 
+(Psaila, Nicholas, et al. Passively Aligned Glass Micro-Optic)
+Source: Fiber Mall 
+(Intel’s Pluggable Optical Connectors by Catherine, 2023)
+SP8000G可量測玻璃波導與微鏡(Micromirrors)的實際位置
+
+=== 頁21 ===
+Spirox Confidential
+CPO應用：光纖連接器：可量產產品
+21
+Source: Journal of Lightwave Technology P5223-5230, Vol.42, No.15, 
+August 1, 2024 
+(Psaila, Nicholas, et al. Passively Aligned Glass Micro-Optic)
+超快脈衝雷射直寫技術已經發展成一種成熟且穩健
+的工業製造方法，能夠進行大規模量產。這種製程
+在產能和成本效益上都具備市場競爭力，且未來有
+明確的方法與空間可以進一步提高生產速度。
+P5225, Journal of Lightwave Technology
+
+=== 頁22 ===
+Spirox Confidential
+議程
+22
+01 公司簡介與產業趨勢 
+02 核心技術與應用
+03 專利與認證
+04 財務數據
+05 問與答
+
+=== 頁23 ===
+Spirox Confidential
+專利與認證
+• 涵蓋美國、歐洲、日本、韓國、台灣、中國等60張專利申請中
+• 已取得台灣、美國、歐洲SpiroxLTS®商標註冊
+• SP8000G已取得歐盟CE認證及SEMI / S2認證
+23
+
+
+=== 頁24 ===
+Spirox Confidential
+60張專利申請 | 涵蓋 6 國 | 14項專利 
+24
+項次 類型 已領證 申請中 申請案數
+1 發明專利 台灣、日本、中國 3
+2 發明專利 台灣 1
+3 發明專利 台灣、日本 美國、中國 4
+4 發明專利 日本 台灣、美國、中國 4
+5 發明專利 台灣 日本、美國、中國 4
+6 & 8 發明專利 台灣 (#6 & #8) 日本、韓國、美國、德國、中國 12
+7 & 9 發明專利 台灣 (#7 & #9), 日本(#7) 日本(#9)、韓國、美國、中國 11
+10
+發明專利 台灣、日本、韓國 3
+新型專利 台灣、日本 2
+11 發明專利 台灣、日本、韓國、美國 4
+12 新型專利 台灣、日本 2
+13
+發明專利 台灣、日本、韓國、美國 4
+新型專利 台灣 1
+14
+發明專利 台灣、日本、韓國、美國 4
+新型專利 台灣 1
+
+=== 頁25 ===
+Spirox Confidential
+議程
+25
+01 公司簡介與產業趨勢 
+02 核心技術與應用
+03 專利與認證
+04 財務數據
+05 問與答
+
+=== 頁26 ===
+Spirox Confidential
+合併財務資訊摘要(YoY)
+26
+• 115年度前三季毛利率33.53%高於去年同期 
+接近17.5個百分點，主係4月份營業收入包
+括以獨家專利的SpiroxLTS®雷射斷層掃描
+技術設計的SP8000S非破壞性TSV檢測系統。
+• 115年度前三季營業外淨收入高於去年同期，
+主係透過損益按公允價值衡量之金融資產利 
+益51百萬元(年增29百萬元)、外幣兌換淨利
+益14百萬元(年增46百萬元)及預期信用減損
+損失提列損失回轉利益4.6百萬元(年增39百
+萬元)。
+• 115年第三季負債比13%及流動比726%，
+公司財務結構尚屬穏健。
+
+
+=== 頁27 ===
+Spirox Confidential
+議程
+27
+01 公司簡介與產業趨勢 
+02 核心技術與應用
+03 專利與認證
+04 財務數據
+05 問與答
+
+=== 頁28 ===
+Spirox Confidential
+Thank you.

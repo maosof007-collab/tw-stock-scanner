@@ -1,0 +1,234 @@
+=== 頁1 ===
+1
+光環科技法說會
+(3234)
+115年12月17日
+
+=== 頁2 ===
+TrueLight’s proprietary 2
+免責聲明 
+本簡報所載之財務及業務展望 ，係基於現有資訊所作之預估 ，未來實際營
+運成果可能因市場競爭 、總體經濟、匯率波動及不可抗力因素而有所差異
+。本公司不承擔任何主動更新或修正之責任 ，使用者應自行判斷與承擔投
+資風險 。
+
+=== 頁3 ===
+TrueLight’s proprietary 3
+大綱
+1. 公司簡介
+2. 115年前三季營運成果
+3. 產業趨勢與營運展望
+4. Q&A時間
+
+=== 頁4 ===
+TrueLight’s proprietary
+公司簡介
+4
+
+=== 頁5 ===
+TrueLight’s proprietary 5
+公司簡介
+創立時間
+1997年9月1日
+實收資本額
+新台幣12.72億元
+營運總部與製造基地
+新竹科學園區 (展業一路21號)
+團隊規模
+約380人研發與製造團隊
+設計 Design 磊晶片 Epiwafer 晶片 Wafer 晶粒 Chip 封裝 Package 光學組件 OSA
+自主光電晶片與架
+構設計
+研發設計
+GaAs / InP / GaN
+化合物磊晶技術
+富昱晶
+Epiwafer 材料製造
+化合物晶圓微影蝕
+刻製造
+鎵聯通
+Wafer Foundry 
+VCSEL, LD, PD,
+APD 切割測試
+光環科技
+Chip 精密分選測試
+TO-CAN, COB,
+AOC 封裝,與光機
+整合
+光環科技
+量產封裝
+光學次模組OSA
+組裝
+普瑞光電
+次模組專業製造
+光環科技
+集團垂直整合與分工
+全製程自主化技術壁壘
+具備從光電晶片設計、化合物磊晶驗證、晶圓製程代工，到次模組 OSA 與高速模組整合之全流程自主化
+製造技術。
+
+
+=== 頁6 ===
+TrueLight’s proprietary
+產品組合
+• SiPh
+• Datacenter 
+• 4G/5G 無線通訊基地台互聯
+• PON
+• 工業控制與自動化
+VCSEL, DFB, PD, APD
+• 智慧型手機用光感測光源
+• 移動裝置光感測光源
+• 智慧影像光源
+• 生物感測/光動力療法
+660 / 850 / 940 / 1060 / 1130 nm 
+VCSEL
+• SiPh
+• Lidar
+• Datacenter
+• 感測
+CW Laser, SOA
+VCSEL, PD array 
+• Datacenter
+光通訊 智慧感測
+晶圓製程代工 模組ODM
+100G/400G/800G AOC
+
+=== 頁7 ===
+TrueLight’s proprietary
+115年前三季營運成果
+7
+
+=== 頁8 ===
+TrueLight’s proprietary 8
+合併營收及毛利率趨勢
+2026年前三季營收
+704,831 +38% YoY
+2026年前三季毛利率
+22% (+6pp YoY)
+2026Q3單季毛利率
+30% (+10pp QoQ)
+2026Q3單季 EPS
+0.32元 單季轉盈
+630,266 
+573,752 
+510,218 
+704,831 
+4% 4%
+15%
+22%
+0%
+5%
+10%
+15%
+20%
+25%
+ -
+ 100,000
+ 200,000
+ 300,000
+ 400,000
+ 500,000
+ 600,000
+ 700,000
+ 800,000
+2023年 2024年 2025年 2026前三季
+近三年度與前三季合併營收及毛利率走勢
+營業收入 毛利率
+
+=== 頁9 ===
+TrueLight’s proprietary 9
+項目 / Item 2026年前三季 2025年前三季 增減金額/YOY Change ratio%
+營業收入 / Operating revenue 704,831 510,218 +194,613 +38%
+營業毛利 / Gross profit from 
+operations 153,872 77,829 +76,043 +98%
+毛利率 / Gross margin 21.8% 15.3% +6.5 pp +43%
+營業費用 / Total operating expenses (174,944) (174,611) +333 持平穩健 0% 
+營業淨損 / Net operating loss (21,356) (96,837) +75,481 大幅減少 -78%
+營業外收入及支出 / Non-operating 
+items 3,146 (11,743) +14,889 轉正  +127%
+稅前淨損 / Profit (loss) before tax (18,210) (108,580) +90,370 大幅減少 -83%
+本期淨損 / Net loss (18,210) (108,580) +90,370 大幅減少 -83%
+歸屬母公司淨損 / Net loss to parent (16,619) (104,307) +87,688 大幅減少 -84%
+每股虧損 / EPS (NT$) (0.15) (0.94) +0.79 虧損收斂 -84%
+綜合損益表
+Currency: K NTD
+
+=== 頁10 ===
+TrueLight’s proprietary
+產業趨勢與營運展望
+10
+
+=== 頁11 ===
+TrueLight’s proprietary
+AI 算力擴張引領光通訊跳躍式成長
+11
+Source: TrendForce Report 2026,  and Synergy Research Group 2026 Source: Yole Report 2026 and 訊石 Report 2026   
+2027
+◼ Datacenter強勁資本支出帶動光通訊需求倍增
+
+
+=== 頁12 ===
+TrueLight’s proprietary
+邁向NPO/CPO 帶動雷射光源指數級成長
+12
+◼ 架構升級與NPO/CPO市場爆發
+◼ VCSEL NPO提升整體效能
+Source: TrendForce Report 2026
+Source: TrendForce Report 2026
+低耗損、高效能與高傳輸密度優勢
+3.2T/6.4T 重要架構
+產業巨頭加速導入
+
+
+=== 頁13 ===
+TrueLight’s proprietary 13
+次世代光源 PCSEL
+PCSEL（Photonic Crystal Surface Emitting Laser，光子晶體面射型雷射）
+◼ 利用調整主動層與光子晶體設計, 容易製作成不同波長雷射
+◼ 適合在SiPh CW Laser, Lidar, 自由空間光通信應用
+SiPh CW Laser AGV 車用Lidar
+ 自由空間光通信
+◼ 結合 DFB 與 VCSEL 雙重優勢，利用光子晶體調控突破材料與結構瓶頸，
+展現三大突出性能
+
+=== 頁14 ===
+TrueLight’s proprietary
+營運展望與策略佈局
+聚焦雷射關鍵光源: CW Laser, VCSEL, PCSEL (次世代光源)
+高功率 CW Laser 
+Foundry Roadmap
+ 積極擴充產能
+滿足客戶需求
+70mW/100mW
+持續量產
+400mW高功率技術
+• 已進入NRE階段
+• 預計2027年進入量產
+三大核心產品與開發重點
+• 1060nm VCSEL, PCSEL 開發
+• 100G 850nm VCSEL/PD 推廣
+• 車用980nm VCSEL 推廣
+• 多波長VCSEL光源, PCSEL
+• 自主移動機器人與工業檢測 
+• GaAs、InP客製化晶片代工平台
+• 高速通訊與固態 LiDAR 模組之光機
+電整合服務
+
+=== 頁15 ===
+TrueLight’s proprietary
+總結
+1515
+物理AI
+光通訊 代工服務
+智慧感測
+
+=== 頁16 ===
+TrueLight’s proprietary
+Thank you
+16
+
+=== 頁17 ===
+TrueLight’s proprietary
+Q&A 時間
+17
