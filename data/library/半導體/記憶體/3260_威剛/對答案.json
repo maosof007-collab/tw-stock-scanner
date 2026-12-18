@@ -1,0 +1,52 @@
+{
+ "code": "3260",
+ "name": "威剛",
+ "data_month": "2026-11",
+ "data_quarter": "2026-09-30",
+ "results": [
+  {
+   "id": "mom_12",
+   "due": "2027-01-10",
+   "what": "12 月營收月增",
+   "ok_text": "止跌(11 月是 −8%)",
+   "bad_text": "月減超過一成",
+   "value": null,
+   "unit": "",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "gm_q4",
+   "due": "2027-03-31",
+   "what": "第四季毛利率",
+   "ok_text": "止穩,不低於第三季的 35.9%",
+   "bad_text": "跌回 2025 年第三季的 22.8% 以下",
+   "value": null,
+   "unit": "",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "inv_q4",
+   "due": "2027-03-31",
+   "what": "第四季存貨天數",
+   "ok_text": "低於 147 天(有在消化)",
+   "bad_text": "天數再升(賣不掉)",
+   "value": null,
+   "unit": "天",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "writedown",
+   "due": "2027-03-31",
+   "what": "第四季有沒有認列存貨跌價損失",
+   "ok_text": "沒有大額跌價損失",
+   "bad_text": "認列存貨跌價損失",
+   "value": null,
+   "unit": "",
+   "status": "待人工",
+   "note": ""
+  }
+ ],
+ "rewrite": false,
+ "changed": [],
+ "checked": "2026-12-17"
+}

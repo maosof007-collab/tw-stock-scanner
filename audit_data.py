@@ -152,7 +152,8 @@ def run_audit() -> pd.DataFrame:
             add(name, "🔴", "-", str(e)[:40])
 
     # ⑩ 今日產出(晨報/日檢)
-    arts = os.listdir(D / "research_articles")
+    import report_store
+    arts = [p.name for p in report_store.articles()]
     ymd = today.replace("-", "")
     add("晨報", "✅" if any(ymd in a and "MKT" in a for a in arts) else "⚠️", today,
         "今日已產生" if any(ymd in a and "MKT" in a for a in arts) else "今日未見(假日/排程未跑)")

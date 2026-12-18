@@ -92,17 +92,26 @@ def _meta(p: Path) -> dict:
                 title=g(r"<h1>(.*?)</h1>"), sub=g(r'class="sub">(.*?)</div>'))
 
 
+def _href(p: Path) -> str:
+    """總覽到那一份的相對連結。平放時是 ./檔名;三層資料夾時是 ./大類/族群/…/檔名(總覽放在 data/library 根)。"""
+    import os
+    import report_store
+    base = report_store.paper_dir("總覽_x")
+    return "./" + Path(os.path.relpath(p, base)).as_posix()
+
+
 def scan() -> list[dict]:
     """data/papers 裡除了總覽以外的每一份(海報+報紙),最新在前。"""
-    out = [_meta(p) for p in PAPERS.glob("*.html") if not p.name.startswith("總覽")]
+    import report_store
+    out = [_meta(p) for p in report_store.papers() if not p.name.startswith("總覽")]
     out.sort(key=lambda m: (m["date"], m["is_poster"], m["key"]), reverse=True)
     return out
 
 
 def _row(m: dict, name: str, paper: Path | None) -> str:
-    pl = f' <a href="./{paper.name}" style="color:#1b5fa8">📰 報紙版</a>' if paper else ""
+    pl = f' <a href="{_href(paper)}" style="color:#1b5fa8">📰 報紙版</a>' if paper else ""
     return (f'<div class="kv" style="border-bottom:1px solid #e4ebf4;padding:7px 0;margin:0">'
-            f'<div class="k" style="font-size:15px"><a href="./{m["path"].name}" {_LINK}>{name}</a>{pl}</div>'
+            f'<div class="k" style="font-size:15px"><a href="{_href(m["path"])}" {_LINK}>{name}</a>{pl}</div>'
             f'<div class="v" style="font-weight:700;margin:2px 0">{m["sub"] or m["title"]}</div>'
             f'<div class="v" style="font-size:12.5px;color:#567">海報 {m["date"][4:6]}/{m["date"][6:]}</div></div>')
 
@@ -142,7 +151,7 @@ def build() -> Path:
     for m in items:
         label = f"{names[m['key']]} {m['key']}" if m["key"] in names else m["key"]
         lib += (f'<tr><td class="n">{m["date"][4:6]}/{m["date"][6:]}</td><td>{"🖼 海報" if m["is_poster"] else "📰 報紙"}</td>'
-                f'<td><a href="./{m["path"].name}" {_LINK}>{label}</a></td></tr>')
+                f'<td><a href="{_href(m["path"])}" {_LINK}>{label}</a></td></tr>')
     n_post = sum(m["is_poster"] for m in items)
     c_lib = card(f"📚 全部刊物:海報 {n_post} 張+報紙 {len(items) - n_post} 份(最新在上)",
                  f'<table><tr><th>日期</th><th>類型</th><th>名稱</th></tr>{lib}</table>')
@@ -161,7 +170,8 @@ def build() -> Path:
         cols=[col1 + c_note, col2, c_lib],
         footer=f"{date[:4]}/{date[4:6]}/{date[6:]} · 本頁為導航目錄 · 各海報為研究筆記非投資建議")
     p = save_issue("總覽", date, html)
-    for old in PAPERS.glob("總覽_*.html"):            # 總覽只留最新一份,免得選單裡出現兩個
+    import report_store
+    for old in report_store.papers("總覽_*.html"):     # 總覽只留最新一份,免得選單裡出現兩個
         if old != p:
             old.unlink()
     return p

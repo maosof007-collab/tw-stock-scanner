@@ -148,9 +148,9 @@ def generate_article() -> str:
 def already_done_today() -> bool:
     """只認「16:00 後產生」的正式件——白天的手動測試件不佔當日名額,
     否則傍晚排程會誤以為做過而跳過(2026-08-18 實際踩過)。"""
-    from analyst_report import ART_DIR
+    import report_store
     tag = now_tw().strftime("%Y%m%d")
-    for p in ART_DIR.glob(f"art_{tag}_*_FLOW.md"):
+    for p in report_store.articles(f"art_{tag}_*_FLOW.md"):
         try:
             hhmm = p.stem.split("_")[2]
             if hhmm >= "1600":

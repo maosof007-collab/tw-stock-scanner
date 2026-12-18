@@ -536,7 +536,8 @@ with t_ov:
         plain("設質=把股票押給銀行借錢,逐筆公告。董監每月增減在上面那張圖。")
     with c6, st.container(border=True):
         head("研究與海報", "這檔已經做過的", "財經報", "財經報")
-        ps = sorted(D.glob(f"papers/{code}*.html"), reverse=True)
+        import report_store as _rst
+        ps = sorted(_rst.papers(f"{code}*.html"), key=lambda x: x.name, reverse=True)
         if ps:
             st.markdown(grid(["類型", "日期"], [["海報" if "海報" in p.stem else "報紙期刊", p.stem.split("_")[-1]] for p in ps[:6]]), unsafe_allow_html=True)
         else:
@@ -705,7 +706,8 @@ with t_chip:
 
 # ══════════ 研究與海報 ══════════
 with t_res:
-    ps = sorted(D.glob(f"papers/{code}海報_*.html"), reverse=True)
+    import report_store as _rst
+    ps = sorted(_rst.papers(f"{code}海報_*.html"), key=lambda x: x.name, reverse=True)
     if not ps:
         st.info(f"{code} {meta['name']} 還沒有做過海報。")
     else:

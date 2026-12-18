@@ -83,7 +83,8 @@ def shell(masthead: str, stamp: str, subtitle: str, nav: list[str],
 
 
 def save_issue(code: str, date: str, html: str) -> Path:
-    p = PAPERS / f"{code}_{date}.html"
+    import report_store
+    p = report_store.paper_dir(f"{code}_{date}") / f"{code}_{date}.html"   # 搬進三層資料夾後照 大類/族群/個股 放
     p.write_text(html, encoding="utf-8")
     if code != "總覽":                       # 每存一份海報/報紙就重產總覽(掃資料夾,不靠手寫清單)
         try:
@@ -96,7 +97,8 @@ def save_issue(code: str, date: str, html: str) -> Path:
 
 def list_issues() -> list[dict]:
     out = []
-    for p in sorted(PAPERS.glob("*.html"), reverse=True):
+    import report_store
+    for p in sorted(report_store.papers(), key=lambda x: x.name, reverse=True):
         code, _, date = p.stem.partition("_")
         out.append({"file": p.name, "code": code, "date": date, "path": str(p)})
     # 檔名排序會讓中文刊名永遠排在數字代號前;最新一期才該是預設

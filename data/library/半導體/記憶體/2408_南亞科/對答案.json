@@ -1,0 +1,74 @@
+{
+ "code": "2408",
+ "name": "南亞科",
+ "data_month": "2026-11",
+ "data_quarter": "2026-09-30",
+ "results": [
+  {
+   "id": "mom_12",
+   "due": "2027-01-10",
+   "what": "12 月營收月增",
+   "ok_text": "月增仍是正的(10、11 月是 +3.1%、+1.8%)",
+   "bad_text": "月減(合約價開始跌)",
+   "value": null,
+   "unit": "",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "gm_q4",
+   "due": "2027-03-31",
+   "what": "第四季毛利率",
+   "ok_text": "不低於第三季的 85.7%",
+   "bad_text": "毛利率季減",
+   "value": null,
+   "unit": "",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "inv_q4",
+   "due": "2027-03-31",
+   "what": "第四季存貨天數",
+   "ok_text": "維持 99 天以下",
+   "bad_text": "從 99 天回升(貨不再被搶)",
+   "value": null,
+   "unit": "天",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "tf_q1",
+   "due": "2027-01-10",
+   "what": "TrendForce 2027 第一季合約價",
+   "ok_text": "一般型 DRAM 仍季增;NAND 落在 −0〜5%",
+   "bad_text": "DRAM 持平或轉跌;NAND 跌幅超過 5%",
+   "value": null,
+   "unit": "",
+   "status": "待人工",
+   "note": ""
+  },
+  {
+   "id": "call_q4",
+   "due": "2027-01-20",
+   "what": "南亞科第四季法說",
+   "ok_text": "均價仍季增",
+   "bad_text": "開始講客戶庫存或延後拉貨;2027 資本支出再上修",
+   "value": null,
+   "unit": "",
+   "status": "待人工",
+   "note": ""
+  },
+  {
+   "id": "cxmt",
+   "due": "2027-06-30",
+   "what": "長鑫的產品配置、HBM 議價",
+   "ok_text": "長鑫新產能放 DDR5 和 HBM;HBM 價格持穩",
+   "bad_text": "長鑫放量做 DDR4;HBM 降價",
+   "value": null,
+   "unit": "",
+   "status": "待人工",
+   "note": ""
+  }
+ ],
+ "rewrite": false,
+ "changed": [],
+ "checked": "2026-12-17"
+}

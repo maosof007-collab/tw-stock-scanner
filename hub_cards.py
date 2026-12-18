@@ -24,7 +24,8 @@ def _todo_list() -> list[str]:
     todo = []
     # ① 晨報
     try:
-        arts = list((D / "research_articles").glob(f"art_{today.replace('-','')}*_MKT.md"))
+        import report_store
+        arts = report_store.articles(f"art_{today.replace('-','')}*_MKT.md")
         if arts:
             todo.append("📰 讀今日晨報(題材攻防段先看)")
         elif now_tw().weekday() < 5 and now_tw().hour >= 8:

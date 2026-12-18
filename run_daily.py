@@ -558,6 +558,15 @@ def main():
     except Exception as e:
         log.warning(f"  ⚠️ 轉盈掃描: {e}")
 
+    # ── Step 5.8623:論點卡對答案(讀剛更新的月營收/季報;純本機、不連網、不推播;數字沒變不寫檔)──
+    # 2026-12-17 使用者:寫過論點的個股每月更新數字、對答案即可,不改文字
+    try:
+        import thesis_monthly
+        _tm = thesis_monthly.run(log=log.info)
+        log.info(f"  🧾 論點卡:{len(_tm)} 張已對答案")
+    except Exception as e:
+        log.warning(f"  ⚠️ 論點卡: {e}")
+
     # ── Step 5.8635:追蹤股法說簡報增量(finmoconf索引,已有跳過)──
     try:
         from concall import refresh_tracked

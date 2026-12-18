@@ -298,9 +298,9 @@ def build_brief() -> str:
 
 def already_done_today() -> bool:
     """數據版(引擎故障退化件)不佔當日名額——之後的重試槍要能換成正式版。"""
-    from analyst_report import ART_DIR
+    import report_store
     tag = now_tw().strftime("%Y%m%d")
-    for p in ART_DIR.glob(f"art_{tag}_*_MKT.md"):
+    for p in report_store.articles(f"art_{tag}_*_MKT.md"):
         try:
             if "數據版" not in p.read_text(encoding="utf-8")[:300]:
                 return True

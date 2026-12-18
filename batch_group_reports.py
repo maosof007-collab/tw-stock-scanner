@@ -94,10 +94,10 @@ def _stock_names() -> dict:
 
 def _done_today(code: str, mode: str) -> bool:
     """今天已產生過同股同模式的文章 → 跳過(批次被中斷後可無腦重跑續完)。"""
-    from analyst_report import ART_DIR
+    import report_store
     from twtime import now_tw
     tag = now_tw().strftime("%Y%m%d")
-    for p in ART_DIR.glob(f"art_{tag}_*_{code}.md"):
+    for p in report_store.articles(f"art_{tag}_*_{code}.md"):
         try:
             if f"mode: {mode}" in p.read_text(encoding="utf-8")[:300]:
                 return True

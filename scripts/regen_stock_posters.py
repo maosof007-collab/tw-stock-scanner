@@ -37,17 +37,19 @@ def main() -> int:
         print("有腳本失敗,舊版不刪。")
         return 1
     by = collections.defaultdict(list)
-    for p in (ROOT / "data" / "papers").glob("*海報_*.html"):
+    sys.path.insert(0, str(ROOT))
+    import report_store
+    for p in report_store.papers("*海報_*.html"):
         m = re.match(r"(\d{4})海報_(\d{8})\.html", p.name)
         if m:
             by[m.group(1)].append((m.group(2), p))
-    tracked = set(subprocess.run(["git", "-c", "core.quotepath=false", "ls-files", "data/papers"], cwd=ROOT, capture_output=True,
+    tracked = set(subprocess.run(["git", "-c", "core.quotepath=false", "ls-files", "data/papers", "data/library"], cwd=ROOT, capture_output=True,
                                  text=True, encoding="utf-8").stdout.splitlines())
     removed = 0
     for code, v in by.items():
         v.sort()
         for _, p in v[:-1]:
-            if f"data/papers/{p.name}" in tracked:
+            if report_store.rel_to_repo(p) in tracked:
                 p.unlink()
                 removed += 1
     sys.path.insert(0, str(ROOT))

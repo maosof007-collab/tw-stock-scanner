@@ -22,7 +22,8 @@ def text_of(html: str) -> str:
 
 def main(dry: bool = False) -> None:
     done = skip = same = 0
-    for f in sorted((ROOT / "data" / "papers").glob("*海報_*.html")):
+    import report_store
+    for f in sorted(report_store.papers("*海報_*.html"), key=lambda x: x.name):
         old = f.read_text(encoding="utf-8")
         m = STYLE.search(old)
         if not m or ".bignums" not in m.group(0) or ".card .ct" not in m.group(0):

@@ -82,6 +82,7 @@
 | `/大戶籌碼週報` | 大戶籌碼週報 | big_holder；`data/_bigholder_panel.csv` |
 | `/集團股K線` | 集團股K線 | `data/groups.json` |
 | `/研究文章` | 研究文章 | analyst_report（save_article） |
+| `/報告庫` | 報告庫(2026-12-17):分頁「🧾 論點追蹤」=每檔寫過論點的股票一張卡,列出事前寫下的答案與結果(過/沒過/中間/資料還沒到/待人工)、每月數字;「🗂 資料夾」=三層資料夾(大類→族群→個股),還沒搬移時顯示搬移對照表。只讀檔:對答案由 run_daily Step 5.8623 呼叫 `thesis_monthly.run()`(只更新數字、不改文字)。驗證點:論點追蹤表有 4 列(南亞科、威剛、群聯、禾伸堂),每張卡的結果欄不是空的 | report_store(唯一入口:`place_article`/`place_paper` 決定資料夾、`articles()`/`papers()`/`find_*` 用檔名找檔)、thesis_monthly;卡片在 `data/library/<大類>/<族群>/<代號>_<名稱>/論點卡.json`;搬舊檔用 `scripts/migrate_reports.py`(不帶參數只列表,`--apply` 才搬) |
 | `/研究報告瀏覽器` | 券商報告庫 | report_db |
 | `/影片筆記` | 影片筆記 | yt_notes |
 

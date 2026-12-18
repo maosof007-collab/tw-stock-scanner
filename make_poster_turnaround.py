@@ -403,7 +403,8 @@ def main(quiet: bool = False) -> str:
         footer=f"{now_tw():%Y/%m/%d} · 資料:系統季報(到 {qlab(qs[L])})、月營收(到 {ym})、日線(到 {last:%m/%d}) · 完整數字 data/_turnaround_scan.csv、_turnaround_groups.csv · 每日排程自動重產 · 研究筆記,非投資建議",
         kind="scan")
     date = f"{now_tw():%Y%m%d}"
-    for old in (D / "papers").glob("轉虧為盈海報_*.html"):       # 每日重產,只留最新一份;先刪再存,總覽才不會連到被刪的檔
+    import report_store
+    for old in report_store.papers("轉虧為盈海報_*.html"):       # 每日重產,只留最新一份;先刪再存,總覽才不會連到被刪的檔
         if old.name != f"轉虧為盈海報_{date}.html":
             old.unlink()
     out = str(save_poster("轉虧為盈", date, html))

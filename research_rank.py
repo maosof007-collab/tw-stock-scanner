@@ -26,7 +26,8 @@ EXTRAS = ["6141", "6202", "4919", "1569", "6609", "3287", "6505", "1314",
 
 
 def universe() -> list[str]:
-    codes = {p.name.split("_")[0] for p in (D / "papers").glob("*.html")}
+    import report_store
+    codes = {p.name.split("_")[0] for p in report_store.papers()}
     codes |= set(EXTRAS)
     return sorted(c for c in codes if c.isdigit() and len(c) == 4)
 

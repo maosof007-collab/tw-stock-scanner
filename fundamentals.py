@@ -96,7 +96,8 @@ def tracked_codes() -> list[str]:
         pass
     try:
         import re as _re
-        for p in (DATA / "research_articles").glob("art_*_[0-9]*.md"):
+        import report_store
+        for p in report_store.articles("art_*_[0-9]*.md"):
             m = _re.search(r"_(\d{4,6})\.md$", p.name)
             if m:
                 out.add(m.group(1))

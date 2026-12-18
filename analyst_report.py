@@ -550,16 +550,17 @@ def _conf_extra(codes) -> str:
 
 def save_article(code: str, name: str, mode: str, content: str) -> str:
     """存成文章;回傳檔名。標題取內文第一行。"""
-    ART_DIR.mkdir(parents=True, exist_ok=True)
+    import report_store
     ts = now_tw().strftime("%Y%m%d_%H%M")
+    adir = report_store.article_dir(code, name, mode, ts[:8])    # 搬進三層資料夾後照 大類/族群/個股 放;之前是平放
     first = next((ln.strip().lstrip("#* ").rstrip("*")
                   for ln in content.splitlines() if ln.strip()), f"{code} 研究")
     header = (f"<!--meta\ntitle: {first[:80]}\ncode: {code}\nname: {name}\n"
               f"mode: {mode}\ndate: {now_tw():%Y-%m-%d %H:%M}\n-->\n\n")
-    p = ART_DIR / f"art_{ts}_{code}.md"
+    p = adir / f"art_{ts}_{code}.md"
     n = 2
-    while p.exists():                      # 同分鐘同代號防覆蓋
-        p = ART_DIR / f"art_{ts}_{code}_{n}.md"
+    while p.exists() or report_store.find_article(p.name):   # 同分鐘同代號防覆蓋;檔名在整個報告庫裡不能重複(讀/刪/commit 都用檔名找檔)
+        p = adir / f"art_{ts}_{code}_{n}.md"
         n += 1
     p.write_text(header + content, encoding="utf-8")
     return p.name
@@ -574,7 +575,9 @@ def git_publish(fname: str) -> str:
         return subprocess.run(["git", *args], cwd=root, capture_output=True,
                               text=True, timeout=90, encoding="utf-8", errors="replace")
     try:
-        rel = f"data/research_articles/{fname}"
+        import report_store
+        fp = report_store.find_article(fname)
+        rel = report_store.rel_to_repo(fp) if fp else f"data/research_articles/{fname}"
         if run("add", rel).returncode != 0:
             return "git add 失敗(略過)"
         r = run("commit", "-m", f"docs: 研究文章 {fname}")
@@ -592,10 +595,9 @@ def git_publish(fname: str) -> str:
 
 def list_articles() -> list[dict]:
     """文章清單(新到舊):{file,title,code,name,mode,date}"""
+    import report_store
     out = []
-    if not ART_DIR.exists():
-        return out
-    for p in sorted(ART_DIR.glob("art_*.md"), reverse=True):
+    for p in sorted(report_store.articles(), key=lambda x: x.name, reverse=True):   # 檔名帶時間,照檔名排=新到舊
         meta = {"file": p.name, "title": p.stem, "code": "", "name": "",
                 "mode": "", "date": ""}
         try:
@@ -613,7 +615,8 @@ def list_articles() -> list[dict]:
 
 
 def read_article(fname: str) -> str:
-    p = ART_DIR / fname
+    import report_store
+    p = report_store.find_article(fname) or (ART_DIR / fname)
     txt = p.read_text(encoding="utf-8")
     return txt.split("-->", 1)[1].strip() if txt.startswith("<!--meta") else txt
 

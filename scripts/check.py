@@ -203,25 +203,43 @@ def check_no_secrets_tracked():
 def check_poster_index():
     """總覽要跟 data/papers 同步:資料夾裡每一份海報/報紙都要在最新的總覽裡有連結。
     (2026-11-16:總覽靠手寫清單,新海報沒列進去,使用者以為東西不見了。)"""
-    papers = ROOT / "data" / "papers"
-    idx = sorted(papers.glob("總覽_*.html"))
+    sys.path.insert(0, str(ROOT))
+    import report_store
+    allp = report_store.papers()                       # 平放資料夾+三層資料夾 data/library
+    idx = sorted((p for p in allp if p.name.startswith("總覽_")), key=lambda p: p.name)
     if not idx:
         return
     if len(idx) > 1:
         errors.append(f"[海報總覽] 有 {len(idx)} 份總覽,只能留最新一份")
+    from urllib.parse import unquote
     links = set(re.findall(r'href="\./([^"]+)"', idx[-1].read_text(encoding="utf-8", errors="ignore")))
-    miss = [f.name for f in papers.glob("*.html") if not f.name.startswith("總覽") and f.name not in links]
+    linked = {unquote(h).split("/")[-1] for h in links}
+    miss = [f.name for f in allp if not f.name.startswith("總覽") and f.name not in linked]
     if miss:
         errors.append(f"[海報總覽] {len(miss)} 份不在總覽裡(例:{miss[0]})— 跑 python -X utf8 make_poster_index.py")
     # 連結要點得開(2026-11-16:總覽的連結在 app 裡點下去是 Page not found,我只看了「有畫出來」沒去點)
-    from urllib.parse import unquote
-    dead = sorted({unquote(h) for h in links if not (papers / unquote(h)).exists()})
+    dead = sorted({unquote(h) for h in links if not (idx[-1].parent / unquote(h)).exists()})
     if dead:
         errors.append(f"[海報總覽] {len(dead)} 個連結指到不存在的檔案(例:{dead[0]})")
     page = (ROOT / "pages" / "33_財經報.py").read_text(encoding="utf-8")
     if "_with_links(" not in page or "_pv_back" not in page:
         errors.append("[海報總覽] pages/33_財經報.py 沒有把相對連結接起來(_with_links)——"
                       "srcdoc iframe 裡的 ./xxx.html 會被當成 app 網址,點了是 Page not found")
+
+
+def check_report_sectors():
+    """報告庫:theme_groups 的每個族群都要列進 report_store.SECTORS(哪個大類)。
+    沒列的會被悄悄歸到「傳產與內需」,報告寫進錯的資料夾、當晚就被 git add -A data 帶上去。"""
+    try:
+        sys.path.insert(0, str(ROOT))
+        import report_store
+        import theme_groups
+        listed = {g for gs in report_store.SECTORS.values() for g in gs}
+        miss = [g for g in theme_groups.THEME_GROUPS if g not in listed]
+        if miss:
+            errors.append(f"[報告庫] {len(miss)} 個族群沒列進 report_store.SECTORS(會被歸到傳產與內需):{'、'.join(miss)}")
+    except Exception as e:
+        errors.append(f"[報告庫] 大類檢查跑不起來:{e!r}")
 
 
 def check_trailing_stop():
@@ -269,6 +287,7 @@ def main():
     check_tree_codes()
     check_no_secrets_tracked()
     check_poster_index()
+    check_report_sectors()
     check_trailing_stop()
     for n in notes:
         print("  · " + n)

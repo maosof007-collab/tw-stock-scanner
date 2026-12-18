@@ -123,7 +123,8 @@ def main(res: dict | None = None) -> str:
         brand="族群雷達",
         cols=[c_num + c_alert + c_concl, c_strong + c_both, c_weak_t + c_weak_o + c_read],
         footer=f"素材:系統 {date[:4]}/{date[4:6]}/{date[6:]} 日線即時計算(sector_cluster.py) · 本海報為研究筆記非投資建議")
-    for old in PAPERS.glob("族群強弱海報_*.html"):          # 每日重產,只留最新一份;先刪再存,總覽才不會連到被刪的檔
+    import report_store
+    for old in report_store.papers("族群強弱海報_*.html"):          # 每日重產,只留最新一份;先刪再存,總覽才不會連到被刪的檔
         if old.name != f"族群強弱海報_{date}.html":
             old.unlink()
     return str(save_poster("族群強弱", date, html))

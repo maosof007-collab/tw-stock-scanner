@@ -96,8 +96,8 @@ def _with_links(doc: str) -> str:
     components.html 是 srcdoc iframe,相對連結會被瀏覽器當成 app 自己的網址 → 「Page not found」(2026-11-16 使用者截圖)。
     做法:把 data/papers 每一份的內容一起塞進去,點連結時在同一格裡換成那一份,上方給「回總覽」。"""
     import json as _json
-    docs = {f.name: f.read_text(encoding="utf-8", errors="ignore")
-            for f in p.parent.glob("*.html") if f.name != p.name}
+    docs = {Path(i["path"]).name: Path(i["path"]).read_text(encoding="utf-8", errors="ignore")
+            for i in _np.list_issues() if i["file"] != p.name}          # 用檔名當鍵:三層資料夾裡連結帶路徑,檔名不變
     blob = _json.dumps(docs, ensure_ascii=False).replace("</", "<\\/")
     return ('<div id="_pv_bar" style="display:none;position:sticky;top:0;z-index:9;background:#0d2b52;color:#fff;'
             'padding:9px 14px;font:15px sans-serif"><a href="#" id="_pv_back" style="color:#ffd35c;font-weight:700;'
@@ -111,7 +111,7 @@ def _with_links(doc: str) -> str:
             '$("_pv_bar").style.display="none";$("_pv_home").style.display="block";});'
             'document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a");'
             'if(!a||a.id==="_pv_back")return;const h=a.getAttribute("href")||"";if(!h.startsWith("./"))return;'
-            'e.preventDefault();const n=decodeURIComponent(h.slice(2));'
+            'e.preventDefault();const n=decodeURIComponent(h.slice(2)).split("/").pop();'
             'if(DOCS[n])pvShow(n);else alert("找不到 "+n);});</script>')
 
 

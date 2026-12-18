@@ -1,0 +1,84 @@
+{
+ "code": "3026",
+ "name": "禾伸堂",
+ "data_month": "2026-11",
+ "data_quarter": "2026-09-30",
+ "results": [
+  {
+   "id": "rev_12",
+   "due": "2027-01-10",
+   "what": "12 月營收",
+   "ok_text": "回到 15 億以上",
+   "bad_text": "低於 14 億",
+   "value": null,
+   "unit": "",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "yageo_12",
+   "due": "2027-01-10",
+   "what": "國巨 12 月營收月增",
+   "ok_text": "續創高",
+   "bad_text": "月減超過一成(2018 年是月減 38%)",
+   "value": null,
+   "unit": "",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "gm_q4",
+   "due": "2027-03-31",
+   "what": "第四季毛利率",
+   "ok_text": "不低於第三季的 29.8%",
+   "bad_text": "毛利率季減(2018 年就是第四季開始掉)",
+   "value": null,
+   "unit": "",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "inv_q4",
+   "due": "2027-03-31",
+   "what": "第四季存貨天數",
+   "ok_text": "停在 77 天上下",
+   "bad_text": "超過 86 天(2024 年底的水準)",
+   "value": null,
+   "unit": "天",
+   "status": "資料還沒到"
+  },
+  {
+   "id": "yageo_call",
+   "due": "2027-02-28",
+   "what": "國巨法說:訂單出貨比、稼動率",
+   "ok_text": "訂單出貨比仍明顯大於 1、稼動率維持 95%",
+   "bad_text": "掉回 1 附近;開始講庫存調整",
+   "value": null,
+   "unit": "",
+   "status": "待人工",
+   "note": ""
+  },
+  {
+   "id": "price_q1",
+   "due": "2027-03-31",
+   "what": "2027 第一季合約價",
+   "ok_text": "日廠跟進調漲;AI 特規漲 25–30%",
+   "bad_text": "特規漲幅縮到個位數;消費級再跌",
+   "value": null,
+   "unit": "",
+   "status": "待人工",
+   "note": ""
+  },
+  {
+   "id": "hvdc",
+   "due": "2027-06-30",
+   "what": "800V 機櫃時程",
+   "ok_text": "照 2027 年導入",
+   "bad_text": "延後",
+   "value": null,
+   "unit": "",
+   "status": "待人工",
+   "note": ""
+  }
+ ],
+ "rewrite": false,
+ "changed": [],
+ "checked": "2026-12-17"
+}

@@ -143,9 +143,9 @@ def generate() -> str:
 
 
 def already_done_today() -> bool:
-    from analyst_report import ART_DIR
+    import report_store
     tag = now_tw().strftime("%Y%m%d")
-    return any(ART_DIR.glob(f"art_{tag}_*_IDX.md"))
+    return any(report_store.articles(f"art_{tag}_*_IDX.md"))
 
 
 def run(force: bool = False) -> str:

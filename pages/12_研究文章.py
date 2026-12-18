@@ -177,7 +177,8 @@ with b1:
 with b2:
     if st.button("🗑 刪除這篇", key="lib_del"):
         try:
-            (_ar.ART_DIR / meta["file"]).unlink()
+            import report_store as _rs_del
+            (_rs_del.find_article(meta["file"]) or (_ar.ART_DIR / meta["file"])).unlink()
             st.session_state.pop("lib_file", None)
             st.rerun()
         except Exception:
