@@ -1,0 +1,3070 @@
+{
+ "updated": "2026-12-20",
+ "demand": {
+  "title": "出貨一年變四倍,是真的有人要用嗎?",
+  "big": {
+   "num": "69%",
+   "label": "2026 上半年賣出去的人形機器人,用在科研教育、表演展示、政府資料收集的比例(IDC)。2025 全年是 83.8%"
+  },
+  "items": [
+   {
+    "text": "2026 上半年全球人形機器人出貨近 2.5 萬台,年增 432.1%,市場規模超過 7.4 億美元。中國廠商占全球出貨 95% 以上。中國市場自己就買走超過 1.9 萬台,約占全球 77.9%。",
+    "by": "研究機構",
+    "who": "IDC",
+    "date": "2026-09-29",
+    "src": "https://www.idc.com/?p=121156",
+    "flag": "✓",
+    "note": "IDC 這頁沒有列廠商排名。",
+    "group": "① 賣了多少台(三家算法不同,不能放一起比)"
+   },
+   {
+    "text": "2026 第 3 季全球出貨超過 1.6 萬台,前三季累計超過 3.8 萬台。第 3 季市占:智元 28.8%、宇樹 26.1%、優必選 19.8%,前五家合計 85%。新增的量主要來自服務與導覽,不是工廠。",
+    "by": "研究機構",
+    "who": "Counterpoint Research",
+    "date": "2026-12-03",
+    "src": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+    "flag": "✓",
+    "note": "這篇沒有給全年預估。",
+    "group": "① 賣了多少台(三家算法不同,不能放一起比)"
+   },
+   {
+    "text": "中國工信部科技司司長魏巍在國新辦記者會說:2026 上半年中國人形機器人整機產品超過 400 款,產量超過 4 萬台,估全年超過 10 萬台。",
+    "by": "官方",
+    "who": "中國工信部科技司司長魏巍(新京報報導)",
+    "date": "2026-10-19",
+    "src": "https://www.bjnews.com.cn/detail/1792402526129647.html",
+    "flag": "✓",
+    "note": "這是「產量」不是出貨;光中國產量就比 IDC 的全球出貨 2.5 萬台還多,兩個數字不能直接比。我看的是媒體報導,不是工信部原始統計。",
+    "group": "① 賣了多少台(三家算法不同,不能放一起比)"
+   },
+   {
+    "text": "科研教育、表演展示、政府(資料收集中心)三種用途合計,從 2025 全年的 83.8% 降到 2026 上半年的 69%。也就是約七成還不是買去真正上工。",
+    "by": "研究機構",
+    "who": "IDC",
+    "date": "2026-09-29",
+    "src": "https://www.idc.com/?p=121156",
+    "flag": "✓",
+    "note": "簡報寫「研究/教學/展演/收集資料」。IDC 原文是三類合計 69%,沒有各自的比例。",
+    "group": "② 買去做什麼"
+   },
+   {
+    "text": "Counterpoint 8 月的說法:上半年出貨超過 2.2 萬台,年增近 300%,估 2026 全年超過 5 萬台。上半年用途:表演娛樂加資料與研究合計仍超過六成,製造只占 13%,倉儲物流 5%。",
+    "by": "研究機構",
+    "who": "Counterpoint Research",
+    "date": "2026-08-20",
+    "src": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+    "flag": "✓",
+    "note": "同樣是 2026 上半年,Counterpoint 算 2.2 萬台、IDC 算 2.5 萬台、Frost & Sullivan 算 3.6 萬台。三家算法不同,不能放一起比。",
+    "group": "② 買去做什麼"
+   },
+   {
+    "text": "Frost & Sullivan 算 2026 上半年全球人形機器人賣出 3.6 萬台、營收 5.4 億美元,已超過 2025 全年(3.5 萬台、5 億美元)。其中真的做「生產作業」的只有 1,200 台、7,800 萬美元。",
+    "by": "研究機構",
+    "who": "Frost & Sullivan(深藍財經轉述,新浪財經刊出)",
+    "date": "2026-09-29",
+    "src": "https://cj.sina.com.cn/articles/view/1961718870/74ed745602001j02m",
+    "flag": "✓",
+    "note": "簡報說是第一財經報導,我沒找到第一財經那篇;看到的是深藍財經與財經網的轉述,沒看到報告原文。報告分類叫「生產作業」。3.6 萬台比 IDC 的 2.5 萬多很多,算法不同不能放一起比。",
+    "group": "② 買去做什麼"
+   },
+   {
+    "text": "同一份報告:身高 100 公分以下的小型機器人賣了 1.97 萬台,超過總量一半,但營收只有 1,900 萬美元,不到 4%。全尺寸具身智能機型 5,800 台,卻占營收約六成(3.24 億美元)。",
+    "by": "研究機構",
+    "who": "Frost & Sullivan(深藍財經轉述,新浪財經刊出)",
+    "date": "2026-09-29",
+    "src": "https://cj.sina.com.cn/articles/view/1961718870/74ed745602001j02m",
+    "flag": "✓",
+    "note": "簡報沒有這一段,是查證時多看到的。說明「台數多」不等於「錢多」。",
+    "group": "② 買去做什麼"
+   },
+   {
+    "text": "高盛把 2026 年全球出貨預估從 5.1 萬台調高到 7.5 萬台。2030 年從 25.6 萬調到 89 萬台,2035 年從 140 萬調到 650 萬台。",
+    "by": "法人",
+    "who": "高盛(華爾街見聞轉述報告內容)",
+    "date": "2026-09-01",
+    "src": "https://wallstreetcn.com/articles/3780779",
+    "flag": "✓",
+    "note": "簡報寫 9 月。報告其實是 8 月底出的(財聯社 8/31 已報導,這點只看到搜尋摘要);華爾街見聞這篇頁面只顯示 09/01、沒有年份。我沒看到高盛報告原文,只看到媒體轉述。",
+    "group": "③ 明年的預估"
+   },
+   {
+    "text": "TrendForce 估 2027 年全球人形機器人出貨「最多」15 萬台。理由是整機廠擴大產量,加上工業與商用服務場景增加。它另外說 2027 年的重點會是 AI 推論。",
+    "by": "研究機構",
+    "who": "TrendForce",
+    "date": "2026-12-08",
+    "src": "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+    "flag": "✓",
+    "note": "15 萬是上限的說法,不是確定數字。",
+    "group": "③ 明年的預估"
+   },
+   {
+    "text": "12 月中媒體轉述高盛產業調研:受訪專家估 2027 年約 20 萬台,高於高盛自己約 15 萬台的預估。",
+    "by": "法人",
+    "who": "高盛(新浪財經轉述)",
+    "date": "2026-12-14",
+    "src": "https://finance.sina.cn/stock/jdts/2026-12-14/detail-inkecisc2896408.d.html",
+    "flag": "?",
+    "note": "只看到搜尋摘要,沒有打開頁面確認。",
+    "group": "③ 明年的預估"
+   },
+   {
+    "text": "TrendForce 估 2026 年中國人形機器人產量年增 94%,宇樹加智元兩家合計拿下近八成出貨。",
+    "by": "研究機構",
+    "who": "TrendForce",
+    "date": "2026-04-09",
+    "src": "https://www.trendforce.com/presscenter/news/20260409-13007.html",
+    "flag": "✓",
+    "note": "這是全年預估,不是已發生的數字。",
+    "group": "③ 明年的預估"
+   }
+  ],
+  "note": "三家研究機構對同一個上半年算出 2.2 萬、2.5 萬、3.6 萬台,差在算不算小型機。看趨勢可以,不要拿不同機構的數字互相加減。"
+ },
+ "extra": [
+  {
+   "tab": "卡在哪裡",
+   "title": "大腦晶片、電池、速度、安全標準、資料、手",
+   "items": [
+    {
+     "text": "NVIDIA Jetson Thor 在 2025/08/25 開賣。開發套件 3,499 美元起,AI 算力最高 2,070 FP4 TFLOPS,記憶體 128GB,功耗上限 130 瓦。",
+     "by": "公司",
+     "who": "NVIDIA 新聞稿",
+     "date": "2025-08-25",
+     "src": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+     "flag": "✓",
+     "note": "新聞稿沒寫 T5000 量產模組的價格。",
+     "group": "① 大腦:NVIDIA Jetson Thor"
+    },
+    {
+     "text": "開賣時 NVIDIA 點名的早期採用者:Agility Robotics、Amazon Robotics、Boston Dynamics、Caterpillar、Figure、Hexagon、Medtronic、Meta。還在評估的:1X、John Deere、OpenAI、Physical Intelligence。",
+     "by": "公司",
+     "who": "NVIDIA 新聞稿",
+     "date": "2025-08-25",
+     "src": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+     "flag": "✓",
+     "note": "名單裡沒有 Tesla(Tesla 用自家晶片)。",
+     "group": "① 大腦:NVIDIA Jetson Thor"
+    },
+    {
+     "text": "2026/07 NVIDIA 的新名單:1X、Agile Robots、Amazon Robotics、Boston Dynamics、FANUC、Hitachi、Techman Robot(達明,台灣的協作機器人廠)。",
+     "by": "公司",
+     "who": "NVIDIA 官方部落格",
+     "date": "2026-07-15",
+     "src": "https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai/",
+     "flag": "✓",
+     "note": "達明做的是協作手臂,不是人形機器人。「達明是台灣廠商」是我補的背景,這頁沒寫。",
+     "group": "① 大腦:NVIDIA Jetson Thor"
+    },
+    {
+     "text": "2026/07 Jetson 全線漲價。Thor 開發套件從 3,499 漲到 5,499 美元(+57%);T5000 模組 2,999 漲到 4,999 美元(+67%);T4000 模組 1,999 漲到 2,999 美元(+50%)。",
+     "by": "媒體",
+     "who": "CNX Software",
+     "date": "2026-07-22",
+     "src": "https://cnx-software.com/2026/07/22/nvidia-increases-the-price-of-jetson-modules-and-devkits-by-up-to-101",
+     "flag": "✓",
+     "note": "簡報的「最多 67%」是 Thor 系列裡最高的(T5000 模組)。整個 Jetson 產品線最高漲 101%(Jetson Nano)。模組價格是一次買 1,000 顆以上的價。",
+     "group": "① 大腦:NVIDIA Jetson Thor"
+    },
+    {
+     "text": "NVIDIA 發表較小的 T3000(865 FP4 TFLOPS、32GB)與 T2000(400 FP4 TFLOPS、16GB),預定 2027 年第 1 季供貨。T3000 的體積與功耗約是 T5000 的一半。",
+     "by": "公司",
+     "who": "NVIDIA 官方部落格",
+     "date": "2026-07-15",
+     "src": "https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai/",
+     "flag": "✓",
+     "note": "簡報說「較便宜」。NVIDIA 沒公布這兩顆的價格,只說改用 T3000 有助在記憶體漲價時降低成本。",
+     "group": "① 大腦:NVIDIA Jetson Thor"
+    },
+    {
+     "text": "NVIDIA 自己的教學:π0.5 在 Jetson AGX Thor 上,未優化每次推論約 132 毫秒,用 TensorRT 優化後約 49 毫秒。換算約每秒 8 次到 20 次。",
+     "by": "公司",
+     "who": "NVIDIA Jetson AI Lab 教學",
+     "date": "",
+     "src": "https://www.jetson-ai-lab.com/tutorials/openpi_on_thor",
+     "flag": "✓",
+     "note": "頁面只給毫秒,「每秒幾次」是我用 1000 除出來的。頁面沒標日期(頁尾 2026)。測的是 pi05_libero、一次輸出 10 步動作、最高功率模式,換條件數字會變。",
+     "group": "② 模型在機器人身上跑多快"
+    },
+    {
+     "text": "一位獨立開發者在 NVIDIA 論壇貼的實測:Thor 上 π0.5 約 44 毫秒(每秒 23 次),GR00T N1.6 約 41 到 45 毫秒(每秒 22 到 24 次)。同樣模型在桌機顯卡 RTX 5090 上是每秒 57 到 80 次。",
+     "by": "媒體",
+     "who": "NVIDIA 開發者論壇使用者 7thuniversels(獨立開發者)",
+     "date": "2026-05-02",
+     "src": "https://forums.developer.nvidia.com/t/real-time-inference-on-thor-rtx-pi0-5-gr00t-n1-6-1-7-thor-23-hz-rtx-5090-50-80hz/368788",
+     "flag": "✓",
+     "note": "這是社群貼文,不是 NVIDIA 官方數字,也沒有第三方複驗。簡報的「每秒 20 多次」跟這篇對得上。by 欄沒有合適的分類,暫放「媒體」。",
+     "group": "② 模型在機器人身上跑多快"
+    },
+    {
+     "text": "NVIDIA 官方說明:最新的 GR00T N1.7 在 Jetson AGX Thor 上約每秒 28 次,在伺服器級 RTX PRO 6000 上約每秒 40 次(都用 TensorRT 優化)。",
+     "by": "公司",
+     "who": "NVIDIA Isaac GR00T 官方 GitHub",
+     "date": "",
+     "src": "https://github.com/NVIDIA/Isaac-GR00T",
+     "flag": "✓",
+     "note": "簡報寫 N1.6。官方頁面現在給的是 N1.7 的數字,沒有 N1.6。頁面沒標日期。",
+     "group": "② 模型在機器人身上跑多快"
+    },
+    {
+     "text": "Figure 的 Helix 分兩層:上層看懂場景與語言,每秒只跑 7 到 9 次;底層把指令變成連續動作,每秒 200 次。",
+     "by": "公司",
+     "who": "Figure 官網",
+     "date": "2025-02-20",
+     "src": "https://www.figure.ai/news/helix",
+     "flag": "✓",
+     "note": "這是 2025 年 2 月第一版 Helix 的數字,之後的 Helix 02 沒有重查。",
+     "group": "② 模型在機器人身上跑多快"
+    },
+    {
+     "text": "Tesla 的 AI5 晶片 2026 年 4 月才設計定案。Musk 2024 年 6 月原本說 2025 下半年就會裝上車。被問到新車何時用 AI5,Musk 回答:給 Optimus,車子維持 AI4。",
+     "by": "媒體",
+     "who": "Electrek(部分內容引工商時報)",
+     "date": "2026-11-27",
+     "src": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+     "flag": "✓",
+     "note": "同篇說 AI5 用台積電 3 奈米,設計服務夥伴是創意電子,2027 年 3 奈米產能有限;三星在德州做 2 奈米版本,估 2027 下半年量產;車子大量用 AI5 要等 2028 年。這些是媒體報導,不是 Tesla 公告。",
+     "group": "③ 自己做晶片的 Tesla"
+    },
+    {
+     "text": "Musk 在 12/3 股東會說:AI5「希望」明年第 2 季量產,Optimus 先用。10 月法說則說 AI5 裝進 Optimus 約在 2027 年 4 月。",
+     "by": "公司",
+     "who": "Tesla 執行長 Musk(Tikr 轉述 12/3 股東會)",
+     "date": "2026-12-03",
+     "src": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+     "flag": "✓",
+     "note": "簡報寫 11 月說的。「先給 Optimus」是 11 月的回答(見上一筆),「第 2 季量產」是 12/3 股東會說的。原話有「希望」兩個字。我沒看到逐字稿。",
+     "group": "③ 自己做晶片的 Tesla"
+    },
+    {
+     "text": "中國地瓜機器人說:旭日 S600 已與 20 多家頭部客戶合作,並有 100 多家產業鏈夥伴完成適配。點名的有它石智航、北京人形、加速進化、優必選、傅利葉、上海人形、星動紀元。",
+     "by": "公司",
+     "who": "地瓜機器人(華夏時報報導,新浪財經轉載)",
+     "date": "2026-07-16",
+     "src": "https://cj.sina.com.cn/articles/view/1838672663/6d97eb1702001n4nk",
+     "flag": "✓",
+     "note": "「合作」不等於已量產出貨。報導說多款機型還在實測、適配、量產驗證;北京人形的天工 3.0 計畫 2026 下半年才開始量產交付。數字是廠商自己說的,沒有第三方核實。",
+     "group": "④ 中國的替代晶片"
+    },
+    {
+     "text": "Agility 新款 Digit 5 一次充電可工作 90 分鐘,充電 9 分鐘。公司說這樣一天大約能做 20 小時。",
+     "by": "公司",
+     "who": "Agility Robotics(gcn 報導)",
+     "date": "2026-09-26",
+     "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+     "flag": "✓",
+     "note": "90 分鐘「一天 20 小時」的前提是機器人能常常回充電座(這句來自搜尋摘要)。",
+     "group": "⑤ 電池撐多久"
+    },
+    {
+     "text": "Figure 03 的電池 2.3 度電,滿載可跑約 5 小時,靠腳底線圈無線充電(2 千瓦)。",
+     "by": "媒體",
+     "who": "The Gadgeteer(轉述 Figure 的規格)",
+     "date": "2026-11-03",
+     "src": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
+     "flag": "✓",
+     "note": "5 小時Figure 官網的 Figure 03 介紹頁只寫無線充電 2 千瓦,沒寫續航;寫續航的電池專頁我沒開到。",
+     "group": "⑤ 電池撐多久"
+    },
+    {
+     "text": "媒體整理:人形機器人做包裹分揀,最好的展示約一小時 1,000 件,而且是在受控環境。專用分揀機器人依用途一小時 1,300 到近 3,000 件。",
+     "by": "媒體",
+     "who": "The Robot Report",
+     "date": "",
+     "src": "https://www.therobotreport.com/humanoids-wont-scale-on-factory-floors-until-costs-drop/",
+     "flag": "?",
+     "note": "網站擋自動讀取(403),只看到搜尋摘要,摘要說是 2026 年 8 月的文章。沒找到同一種工作、同一班次的對照實測。",
+     "group": "⑥ 做事有多快"
+    },
+    {
+     "text": "另一個數字:中國郵政廣州江高場的星動紀元人形機器人,試驗期間最高約一小時 1,200 件,早期測試只有 500 到 600 件。",
+     "by": "媒體",
+     "who": "eWeek",
+     "date": "",
+     "src": "https://www.eweek.com/news/apac-china-post-robot-sorters/",
+     "flag": "?",
+     "note": "只看到搜尋摘要。是試驗期間的數字,不是整班平均。",
+     "group": "⑥ 做事有多快"
+    },
+    {
+     "text": "人形(靠主動控制保持平衡)工業機器人的安全標準 ISO 25785-1 還是「委員會草案」(CD)。目前階段代碼 30.60,意見期在 2026/07/08 結束。",
+     "by": "官方",
+     "who": "塞爾維亞標準協會(ISS)的 ISO 專案頁",
+     "date": "2026-07-08",
+     "src": "https://iss.rs/en/project/show/iso:proj:91469",
+     "flag": "✓",
+     "note": "ISO 官網擋自動讀取(403),所以看的是國家標準機構的同步頁。委員會草案之後還要走詢問草案(DIS)、最終草案(FDIS)才會正式發布;下一階段的日期沒查到。",
+     "group": "⑦ 安全標準"
+    },
+    {
+     "text": "北京第一個人形機器人資料訓練中心已正式停止營運。提供設備的睿爾曼智能說,這是主動把資料收集從 1.0 升級到 2.0,重心移到常州,改在工廠、倉庫等真實場景收集。",
+     "by": "媒體",
+     "who": "同花順(轉金十數據快訊)",
+     "date": "2026-08-28",
+     "src": "https://news.10jqka.com.cn/20260828/c679407292.shtml",
+     "flag": "✓",
+     "note": "「關門」這部分對得上,但公司的說法是升級不是倒閉。「運行不到 18 個月」只在搜尋摘要看到。",
+     "group": "⑧ 訓練資料"
+    },
+    {
+     "text": "到 2026 年 8 月,中國集中式的具身資料收集中心有 106 家(含在建),84 家已投入營運,但還沒有穩定賺錢的模式。常見做法是地方國資買機器人、機器人公司再把資料買回去。",
+     "by": "媒體",
+     "who": "科創板日報(財聯社,東方財富網轉載)",
+     "date": "2026-09-29",
+     "src": "https://finance.eastmoney.com/a/202609293886757836.html",
+     "flag": "✓",
+     "note": "這篇沒有提到關門,也沒有價格腰斬的數字。",
+     "group": "⑧ 訓練資料"
+    },
+    {
+     "text": "21 世紀經濟報道:資料收集從 2025 上半年熱到 2026 上半年,下半年熱度降了不少。真機資料目前每小時數百到上千元人民幣,不帶機器人本體的簡單資料每小時約百元。",
+     "by": "媒體",
+     "who": "21 世紀經濟報道(東方財富網轉載)",
+     "date": "2026-10-28",
+     "src": "https://finance.eastmoney.com/a/202610283912719990.html",
+     "flag": "✓",
+     "note": "只有現在的價格區間,沒有之前的價格可比,所以「報價砍半」無法證實。",
+     "group": "⑧ 訓練資料"
+    },
+    {
+     "text": "Boston Dynamics 的 Atlas 新手是 3 根手指加 1 根拇指,共 4 指、13 個自由度,上一代是 7 個。小指被拿掉,團隊把自己的小指跟無名指貼在一起過一天,認為不需要。",
+     "by": "公司",
+     "who": "Boston Dynamics 機器人行為總監 Alberto Rodriguez(IEEE Spectrum 訪問)",
+     "date": "2026-10-01",
+     "src": "https://spectrum.ieee.org/robust-robot-hand",
+     "flag": "✓",
+     "note": "公司說這隻手是為了量產設計的。",
+     "group": "⑨ 手"
+    }
+   ],
+   "note": "分揀速度那兩筆只看到搜尋摘要(原站擋自動讀取),而且沒有同一種工作、同一班次的對照實測。"
+  }
+ ],
+ "players": [
+  {
+   "name": "Tesla Optimus",
+   "camp": "美國",
+   "stage": "一再延期",
+   "headline": "Fremont 產線 2026/10 才進入「早期生產」,沒公布產量;V3 到 12/3 股東會仍沒發表、沒給日期;對外交貨說約 2027 年底。",
+   "slip": "對外交貨:2024/04 說 2025 年交給外部公司 → 2024/07 改成 2026 年 → 2026/10 改成約 2027 年底。產量:2025/01 說當年做約 1 萬台,沒做到;2026/01 承認工廠裡沒有一台在做有用的事。V3 發表:原定 2026 年第 1 季 → 4 月改口「大概年中」→ 到 12/3 股東會沒發表,媒體算已晚 8 個月。Fremont 開工:4 月說 7 月底或 8 月 → 10/21 才說進入早期生產。AI5 晶片:2024/06 說 2025 下半年上車 → 2026/04 才設計定案 → 量產「希望」2027 年第 2 季。",
+   "tw": "Tesla 沒有公開點名任何 Optimus 的台廠供應商。只有 AI5 晶片這條線:媒體報導用台積電 3 奈米、設計服務找創意電子(Electrek 引工商時報),不是 Tesla 公告。",
+   "facts": [
+    {
+     "text": "Tesla 第 3 季財報說 Optimus 已在 Fremont 開始生產,下線的是第一批「生產等級」的機器人。Musk 稱這是「早期生產」,爬坡會顛簸。他說 2027 年底能做到每週 2 萬台。",
+     "by": "公司",
+     "who": "Tesla 第 3 季股東信與 Musk(TechCrunch 報導)",
+     "date": "2026-10-21",
+     "src": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+     "flag": "✓",
+     "note": "沒有公布每週產量、台數、價格。"
+    },
+    {
+     "text": "同一場法說:Musk 說每週 2 萬台「至少要一年,也許更久」;設計、可靠度、壽命問題估 2027 年底解決,屆時才供貨給外部公司;AI5 裝進 Optimus 約 2027 年 4 月。",
+     "by": "公司",
+     "who": "Tesla 執行長 Musk(Drive Tesla Canada 報導第 3 季法說)",
+     "date": "2026-10-21",
+     "src": "https://driveteslacanada.ca/news/tesla-optimus-production-fremont-20000-week/",
+     "flag": "✓",
+     "note": "「對外交貨約 2027 年底」Shacknews 的法說筆記也記到同一句(AI、機電設計、可靠度與壽命問題明年底解決)。"
+    },
+    {
+     "text": "12/3 股東會沒有展示 Optimus V3,也沒給發表日期。V3 原定 2026 年第 1 季發表,媒體算已晚 8 個月。Tesla 在 X 說 Fremont 產線「已安裝並完成試車(年產能 100 萬台)」,那是產能不是產量。10 月答應的無腳本影片也還沒放。",
+     "by": "媒體",
+     "who": "Tikr",
+     "date": "2026-12-07",
+     "src": "https://www.tikr.com/blog/musk-says-optimus-will-have-a-great-hand-no-demo-robot-has-optimus-v3-is-already-8-months-late",
+     "flag": "✓",
+     "note": ""
+    },
+    {
+     "text": "媒體轉述 12/3 股東會:Musk 預期「有用、能大量做」的機器人約在 2027 年第 4 季。他說把 Optimus 量產比設計它至少難 10 倍。",
+     "by": "公司",
+     "who": "Tesla 執行長 Musk(Tikr 轉述)",
+     "date": "2026-12-03",
+     "src": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+     "flag": "✓",
+     "note": "「2027Q4」只有這一家媒體這樣寫,我沒看到逐字稿。"
+    },
+    {
+     "text": "Musk 在 11/6 的 Baron 投資會議被問 Optimus 要賣還是租,回答「大概會用租的」。沒有租金、沒有合約。他同意製造成本一開始約 3 萬美元,之後往 2 萬美元降。",
+     "by": "公司",
+     "who": "Tesla 執行長 Musk(Not a Tesla App 報導)",
+     "date": "2026-11-06",
+     "src": "https://www.notateslaapp.com/news/4959/musk-tesla-will-rent-optimus-robots-instead-of-selling-them",
+     "flag": "✓",
+     "note": "與簡報「可能用租的」一致。這是訪談中的傾向,不是公司決定。3 萬、2 萬是製造成本,不是售價。"
+    },
+    {
+     "text": "Tesla 向德國聯邦卡特爾署申報收購工具機廠 EMAG 的案子,已出現在主管機關的審查清單。Tesla 另在 EMAG 總部地址登記了新公司 Tesla Machining Technologies Management SE。EMAG 的機器可做致動器裡的柔輪、波產生器、行星齒輪。",
+     "by": "媒體",
+     "who": "Drive Tesla Canada(引 Handelsblatt 與卡特爾署清單)",
+     "date": "2026-11-27",
+     "src": "https://driveteslacanada.ca/news/tesla-emag-acquisition-regulatory-approval-germany",
+     "flag": "✓",
+     "note": "還在審查,沒有核准。兩家公司都沒有公開證實,也沒說跟 Optimus 有關,關聯是媒體推論。約 220 名員工轉到 Tesla 是德國地方媒體說的,未證實。案號 B5-132/26、11/23 申報、「只買部分資產」只在搜尋摘要看到。"
+    },
+    {
+     "text": "Electrek 查到的登記資料:新公司 8/26 以空殼登記,11 月初改名,資本額 12 萬歐元,負責人包括 Tesla 德國銷售主管。Tesla 從 7 月起在德國 Reutlingen 招人做 Optimus 的齒輪箱與致動器。",
+     "by": "媒體",
+     "who": "Electrek(引 Business Insider、Stuttgarter Nachrichten)",
+     "date": "2026-11-25",
+     "src": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
+     "flag": "✓",
+     "note": "Tesla 與 EMAG 都沒回應媒體詢問。"
+    },
+    {
+     "text": "延期紀錄之一:2026/04 法說 Musk 說 Fremont 7 月底或 8 月開始生產、初期會很慢;V3 發表從第 1 季推到「大概年中」;德州第二座 Optimus 工廠約 2027 年夏天開始生產。2025/01 說當年做約 1 萬台,沒做到。",
+     "by": "媒體",
+     "who": "Electrek",
+     "date": "2026-04-22",
+     "src": "https://electrek.co/2026/04/22/tesla-optimus-production-fremont-model-sx-line/",
+     "flag": "✓",
+     "note": ""
+    },
+    {
+     "text": "延期紀錄之二:2024/04 Musk 說 2024 年底 Optimus 進自家工廠、2025 年交給其他公司。2024/07 改成 2025 年少量自用、「希望」2026 年大量供應其他公司。",
+     "by": "媒體",
+     "who": "Fortune",
+     "date": "2024-07-23",
+     "src": "https://fortune.com/2024/07/23/tesla-humanoid-robots-delayed-optimus-elon-musk/",
+     "flag": "✓",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Figure",
+   "camp": "美國",
+   "stage": "客戶試用",
+   "headline": "工廠已能一小時做 1 台 Figure 03,機器人 2026/06 進 BMW Spartanburg 廠;但交到客戶手上幾台沒有公布。",
+   "slip": "",
+   "tw": "這次查到的頁面沒有 Figure 公開點名台廠供應商的資料。",
+   "facts": [
+    {
+     "text": "Figure 說 120 天內把產速從一天 1 台拉到一小時 1 台,已交出超過 350 台 Figure 03。下線一次通過率超過 80%。自製致動器超過 9,000 顆、10 多種規格;電池線一次通過率 99.3%。",
+     "by": "公司",
+     "who": "Figure 官網",
+     "date": "2026-04-29",
+     "src": "https://figure.ai/news/ramping-figure-03-production",
+     "flag": "✓",
+     "note": "原文用 delivering,但有媒體指出 350 台是工廠累計產出,不是交到客戶手上的數量(這句來自搜尋摘要)。"
+    },
+    {
+     "text": "Figure 03 在 2026 年 6 月進 BMW Spartanburg 廠,在 52 號廠房把薄壁零件按順序撿好,並拉重的零件車。第 1,000 台在 7/23 下線。5 月另簽了 Catalyst Brands(JCPenney 母公司),從內華達州 Reno 物流中心開始。",
+     "by": "媒體",
+     "who": "The Gadgeteer",
+     "date": "2026-11-03",
+     "src": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
+     "flag": "✓",
+     "note": "BMW 與 Catalyst 都沒說幾台。媒體自己算:350 台之後 12 週只多做不到 650 台,一天不到 8 台,遠低於「一小時 1 台」。Figure 官網新聞列表有「F.03 Arrives at BMW」(2026/06/30)這個標題,內文我沒開到。"
+    },
+    {
+     "text": "Figure 與 Nscale 簽算力合約:先承諾 35 億美元,打算擴大到 60 億以上;最多 10 萬顆 NVIDIA Vera Rubin GPU,放在德州 Barstow,2027 下半年開始部署。Nscale 同時入股 Figure,金額沒公布。",
+     "by": "公司",
+     "who": "Figure 官網",
+     "date": "2026-09-03",
+     "src": "https://figure.ai/news/figure-and-nscale-sign-strategic-partnership",
+     "flag": "✓",
+     "note": "這篇沒有提估值。"
+    },
+    {
+     "text": "Figure 最近一次公開的估值是 2025/09 的 C 輪:募資超過 10 億美元,投後估值 390 億美元。",
+     "by": "公司",
+     "who": "Figure 官網新聞列表",
+     "date": "2025-09-16",
+     "src": "https://figure.ai/news",
+     "flag": "✓",
+     "note": "我看到的是官網列表上的標題。2025/09 之後沒查到新的估值。"
+    }
+   ]
+  },
+  {
+   "name": "Agility Robotics",
+   "camp": "美國",
+   "stage": "客戶試用",
+   "headline": "2026/11/05 在 Nasdaq 掛牌(代號 AGLT);新款 Digit 5 還沒出貨,2027 上半年先給早期客戶、年底正式供貨。",
+   "slip": "",
+   "tw": "鴻海領投 2.01 億美元的私募,是公開的台廠股東。有沒有代工或供應關係,這次沒查到。",
+   "facts": [
+    {
+     "text": "Digit 5 在 2026/09/15 發表:可重複搬 50 磅,設計上能在人旁邊工作、不需要傳統自動化的實體安全圍欄。2027 上半年開放早期客戶使用,年底前後對製造、倉儲、配送業者正式供貨。",
+     "by": "公司",
+     "who": "Agility Robotics(gcn 報導)",
+     "date": "2026-09-26",
+     "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+     "flag": "✓",
+     "note": "簡報的「客戶試用」原文是 early access。「不用安全柵欄」是設計目標;安全認證還在進行(這句來自搜尋摘要)。"
+    },
+    {
+     "text": "Agility 說到 2026/05 已有超過 3 億美元的多年期 Digit 5 訂單,但要達到合約里程碑才算數。",
+     "by": "公司",
+     "who": "Agility Robotics(gcn 報導)",
+     "date": "2026-09-26",
+     "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+     "flag": "✓",
+     "note": "搜尋摘要提到申報文件顯示這些訂單來自同一個客戶、3 年 1,000 台;這點我沒打開文件確認。"
+    },
+    {
+     "text": "Agility 透過與 Churchill Capital Corp XI 合併在 Nasdaq 掛牌,代號 AGLT,交易估值約 25 億美元。總共拿到約 4.65 億美元:信託帳戶約 1.64 億、鴻海領投的私募 2.01 億、另一輪 1 億。開盤價 11.26 美元。",
+     "by": "媒體",
+     "who": "gcn",
+     "date": "2026-11-07",
+     "src": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/",
+     "flag": "✓",
+     "note": "文章只寫「週四」掛牌,推算是 11/05。這是借殼合併(SPAC),不是一般的首次公開發行。"
+    }
+   ]
+  },
+  {
+   "name": "Boston Dynamics",
+   "camp": "美國",
+   "stage": "客戶試用",
+   "headline": "2026/01 宣布立刻開始生產電動 Atlas,2026 年的產出全給母公司 Hyundai 與 Google DeepMind;外部客戶 2027 年初才加,進 Hyundai 美國廠上工是 2028 年。",
+   "slip": "",
+   "tw": "這次查到的頁面沒有點名台廠供應商。Hyundai 說供應鏈靠自家的 Hyundai Mobis 與 Hyundai Glovis(只看到搜尋摘要)。",
+   "facts": [
+    {
+     "text": "Boston Dynamics 在 CES 說:新 Atlas 立刻在波士頓總部開始生產。2026 年的機器人已全部被訂走,接下來幾個月送到 Hyundai 的機器人應用中心(RMAC)與 Google DeepMind。2027 年初再加其他客戶。",
+     "by": "公司",
+     "who": "Boston Dynamics 官網",
+     "date": "2026-01-05",
+     "src": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+     "flag": "✓",
+     "note": "這是 1 月的計畫;實際交了幾台,這次沒查到。Atlas 可搬 50 公斤、56 個自由度,能自己換電池。"
+    },
+    {
+     "text": "同一篇:Hyundai 在美國 260 億美元的投資裡,包含一座規劃年產能 3 萬台的機器人工廠。",
+     "by": "公司",
+     "who": "Boston Dynamics 官網",
+     "date": "2026-01-05",
+     "src": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+     "flag": "✓",
+     "note": "官網這篇沒寫工廠何時完工或開工。"
+    },
+    {
+     "text": "媒體報導 Hyundai 的時程:2028 年前建立一年 3 萬台的機器人量產體系。Atlas 2028 年起進喬治亞州 Metaplant 廠,先做零件排序這類低風險工作,2030 年起才做組裝與重負載工作。",
+     "by": "公司",
+     "who": "Hyundai Motor Group(Korea Herald 報導 CES 發表)",
+     "date": "2026-01-06",
+     "src": "https://www.koreaherald.com/article/10649929",
+     "flag": "✓",
+     "note": "簡報寫「年產 3 萬台、2028 年開始生產」。我看到的說法是「2028 年前達到年 3 萬台的產能」與「2028 年起 Atlas 進廠工作」,不是 2028 年工廠才開始生產。Interesting Engineering 同日報導也寫 2028 年前、一年 3 萬台。工廠地點有媒體說未公布(搜尋摘要)。"
+    }
+   ]
+  },
+  {
+   "name": "1X NEO",
+   "camp": "美國",
+   "stage": "已生產未交貨",
+   "headline": "加州工廠 2026/04 已開,做出來的先給內部測試;到 2026/12/19 查不到第三方證實有消費者收到貨。",
+   "slip": "沒查到正式的延期公告。2025/10 開預購時說 2026 年交貨;2026/07 公司的說法變成「有些人今年拿到,有些人更晚」(媒體轉述)。",
+   "tw": "這次查到的頁面沒有點名台廠供應商。",
+   "facts": [
+    {
+     "text": "NEO 買斷 2 萬美元(早期方案,2026 年優先交貨),或月租 499 美元。Hayward 工廠第一年產能 1 萬台,目標 2027 年底年產超過 10 萬台。",
+     "by": "媒體",
+     "who": "The Next Web",
+     "date": "2026-05-01",
+     "src": "https://thenextweb.com/news/1x-neo-humanoid-factory-hayward-10000-home-robots",
+     "flag": "✓",
+     "note": "價格"
+    },
+    {
+     "text": "1X 官網:Hayward 工廠年產能最多 1 萬台,打算靠自動化在 2027 年底拉到一年 10 萬台以上。目前做出來的機器人優先給內部團隊,在家庭環境裡測試。公司說第一批 NEO 會在 2026 年出貨。",
+     "by": "公司",
+     "who": "1X 官網",
+     "date": "2026-04-30",
+     "src": "https://www.1x.tech/discover/neo-factory",
+     "flag": "✓",
+     "note": "簡報寫「第一年產能約 1 萬台」,原文是「年產能最多 1 萬台」。"
+    },
+    {
+     "text": "到 2026/07/16,沒有任何一筆 NEO 客戶交貨被第三方證實。1X 的說法是「有些人今年拿到,有些人更晚」。另外有一筆 EQT 的企業合作,到 2030 年最多 1 萬台,會跟消費者搶同一條產線。",
+     "by": "媒體",
+     "who": "AI2Work(引 RoboZaps 查核)",
+     "date": "2026-07-25",
+     "src": "https://ai2.work/blog/1x-neo-ships-into-homes-with-a-human-teleoperator-still-inside",
+     "flag": "✓",
+     "note": "這家媒體的份量較輕。7 月之後的交貨狀況,這次查不到任何報導。"
+    },
+    {
+     "text": "1X 官網的消息頁,最新一篇停在 2026/07/09(講新的手),之後沒有任何交貨公告。",
+     "by": "公司",
+     "who": "1X 官網",
+     "date": "2026-07-09",
+     "src": "https://www.1x.tech/discover",
+     "flag": "✓",
+     "note": "我是 2026/12/19 打開這一頁看的。沒有公告不等於沒有交貨,只能說查不到證據。"
+    }
+   ]
+  },
+  {
+   "name": "Apptronik Apollo",
+   "camp": "美國",
+   "stage": "客戶試用",
+   "headline": "錢募到了(A 輪累計超過 9.35 億美元),但還在試用:GXO 的意向書不是訂單,第一批 2027 年底才在北美上線。",
+   "slip": "",
+   "tw": "這次查到的頁面沒有點名台廠供應商。代工夥伴是美商 Jabil。",
+   "facts": [
+    {
+     "text": "Apptronik 宣布 5.2 億美元的 A 輪延伸,A 輪累計超過 9.35 億美元,總募資近 10 億美元。這次的價格是原 A 輪估值的 3 倍。新投資人有 AT&T Ventures、John Deere、卡達投資局;原有的有 Google、B Capital、Mercedes-Benz。",
+     "by": "公司",
+     "who": "Apptronik(Robotics 24/7 報導)",
+     "date": "2026-02-11",
+     "src": "http://www.robotics247.com/article/apptronik-closes-over-935m-series-a-with-new-520m-extension-round",
+     "flag": "✓",
+     "note": "9.35 億"
+    },
+    {
+     "text": "估值公司沒有公布。TechCrunch 報導投後估值約 53 億美元。",
+     "by": "媒體",
+     "who": "TechCrunch",
+     "date": "2026-02-11",
+     "src": "https://techcrunch.com/2026/02/11/humanoid-robot-startup-apptronik-has-now-raised-935m-at-a-5b-valuation/",
+     "flag": "✓",
+     "note": "簡報寫「超過 50 億」。各家報的數字從 50 億到 55 億都有(55 億只在搜尋摘要看到),都不是公司證實的。"
+    },
+    {
+     "text": "GXO 與 Apptronik 簽意向書:未來 4 年最多 1,000 台 Apollo,第一批 2027 年底在北美上線。能不能繼續,要看部署成果以及績效、安全、營運指標有沒有達標。預計用「機器人即服務」(按使用付費)的方式。",
+     "by": "公司",
+     "who": "GXO Logistics(Robotics 24/7 報導)",
+     "date": "2026-11-13",
+     "src": "https://www.robotics247.com/article/gxo-apptronik-scale-humanoid-robot-deployments-as-partnership-expands",
+     "flag": "✓",
+     "note": "簡報寫「2027 試用」,來源寫的是 2027 年底第一次部署。意向書不是採購訂單。搜尋摘要說簽署日是 11/12。"
+    },
+    {
+     "text": "Apptronik 與 Jabil 2025/02 結盟:Jabil 先在自家產線用 Apollo 做分類、配料、組裝這類重複工作,同時幫 Apptronik 把製造規模做大。",
+     "by": "媒體",
+     "who": "Modern Materials Handling",
+     "date": "2025-02-25",
+     "src": "https://www.mmh.com/article/apptronik-jabil-partnership-apollo-humanoid-robots/Jabil",
+     "flag": "✓",
+     "note": "簡報寫「交給 Jabil 代工」。我看到的說法比較保守:等 Apollo 確定商業上可行,Jabil 才會在自己的工廠生產(這句來自搜尋摘要)。目前量產了沒有,沒查到。"
+    }
+   ]
+  },
+  {
+   "name": "宇樹 Unitree",
+   "camp": "中國",
+   "stage": "已交貨",
+   "headline": "2025 年人形出貨 5,511 台、營收 16.99 億人民幣;2026/8/19 科創板掛牌。前三季營收增 56%,但扣掉一次性項目的淨利少了 19%。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2026/8/19 在上海科創板掛牌,代號 688836,發行價每股 150.80 元人民幣。",
+     "by": "媒體",
+     "who": "經濟日報",
+     "date": "2026-08-19",
+     "src": "https://money.udn.com/money/story/5604/9700280",
+     "flag": "✓",
+     "note": "掛牌日與板塊在這頁看到;代號與發行價另在維基百科條目 https://zh.wikipedia.org/wiki/宇树科技 看到。"
+    },
+    {
+     "text": "招股書原本計畫募 42.02 億人民幣。用發行價 150.80 元乘上招股書寫的新股「不低於 4,044.6 萬股」,算出來約 61 億。",
+     "by": "公司",
+     "who": "宇樹科技招股說明書(上會稿)",
+     "date": "2026-05-25",
+     "src": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+     "flag": "?",
+     "note": "計畫募資 42.02 億與發行股數有在招股書看到;實際募資 61 億是自己推算,沒有打開寫明實際募資總額的頁面。"
+    },
+    {
+     "text": "2025 年人形機器人出貨 5,511 台、認列銷量 5,215 台。2024 年出貨 537 台,2023 年只有 9 台。",
+     "by": "公司",
+     "who": "宇樹科技招股說明書(上會稿)",
+     "date": "2026-05-25",
+     "src": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+     "flag": "✓",
+     "note": "出貨比銷量多,是因為部分已發貨但客戶還沒簽收驗收。"
+    },
+    {
+     "text": "2025 年營收 16.99 億人民幣,2024 年是 3.93 億,等於一年變成 4.3 倍(年增約 333%)。海外占主營收入 43.65%。",
+     "by": "公司",
+     "who": "宇樹科技招股說明書(上會稿)",
+     "date": "2026-05-25",
+     "src": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+     "flag": "✓",
+     "note": "簡報寫年增 335%,那是 3 月申報稿營收 17.08 億的口徑;上會稿改成 16.99 億,自己算是年增約 333%。"
+    },
+    {
+     "text": "人形機器人平均售價:2023 年 59.34 萬元一台,2024 年 26.04 萬,2025 年 16.64 萬,兩年掉 72%。原因是較便宜的中型機 G1 賣得多,加上公司主動降價。",
+     "by": "公司",
+     "who": "宇樹科技招股說明書(上會稿)",
+     "date": "2026-05-25",
+     "src": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+     "flag": "✓",
+     "note": "2023 年只賣 5 台全尺寸 H1,所以起點均價特別高。"
+    },
+    {
+     "text": "2026 年前三季營收 18.17 億人民幣,年增 55.71%。扣掉一次性項目的淨利 3.49 億,年減 18.78%。第三季單季營收 6.65 億、年增 69.93%。",
+     "by": "公司",
+     "who": "宇樹科技 2026 年三季報(華爾街見聞報導)",
+     "date": "2026-10-28",
+     "src": "https://wallstreetcn.com/articles/3784681",
+     "flag": "✓",
+     "note": "簡報寫 −19%,頁面是 −18.78%。帳面淨利 3.87 億、年增 270.54%(北京商報 https://news.bjd.com.cn/2026/10/29/12010855.shtml),是因為去年同期有大筆股份支付費用。"
+    },
+    {
+     "text": "官網 G1 標價 1.35 萬美元(不含稅和運費),教育版要洽業務。招股書寫 G1 基礎版中國起售價 8.5 萬人民幣,更小的 R1 Air 起售價 2.99 萬。",
+     "by": "公司",
+     "who": "宇樹官網 G1 產品頁",
+     "date": "2026-12-19",
+     "src": "https://www.unitree.com/g1",
+     "flag": "✓",
+     "note": "日期是查看官網的日子。人民幣起售價出自招股書上會稿。"
+    }
+   ]
+  },
+  {
+   "name": "智元 Agibot",
+   "camp": "中國",
+   "stage": "已交貨",
+   "headline": "2026/3 第 1 萬台下線、9/24 第 2 萬台下線;2025 年營收破 10 億人民幣,7 月啟動赴港上市流程。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "第 1 萬台通用機器人(遠征 A3)在 2026/3/28 下線。",
+     "by": "公司",
+     "who": "智元機器人(中國日報網刊登)",
+     "date": "2026-03-31",
+     "src": "https://cn.chinadaily.com.cn/a/202603/31/WS69cb3cc2a310942cc49a5b7c.html",
+     "flag": "✓",
+     "note": ""
+    },
+    {
+     "text": "第 2 萬台(遠征 A3 Ultra)在 2026/9/24 於橫琴長隆飛船樂園下線,交給長隆集團。從 1 萬到 2 萬台花了約半年。",
+     "by": "媒體",
+     "who": "鳳凰網科技",
+     "date": "2026-09-24",
+     "src": "https://tech.ifeng.com/c/8wg9CmgR8Y2",
+     "flag": "✓",
+     "note": "下線是產量,不等於已賣出並認列營收。"
+    },
+    {
+     "text": "董事長鄧泰華 2026 年 4 月在合作夥伴大會說,2025 年營收突破 10 億人民幣。",
+     "by": "公司",
+     "who": "智元董事長鄧泰華(21 世紀經濟報道引述)",
+     "date": "2026-07-27",
+     "src": "https://finance.eastmoney.com/a/202607263821274890.html",
+     "flag": "✓",
+     "note": "簡報寫 10.5 億;打開的頁面只寫「突破十億元」,10.5 億只在搜尋摘要看到。公司還沒有招股書,數字未經審計。"
+    },
+    {
+     "text": "2026/7/24 傳出智元已啟動赴港上市流程,還沒公布保薦機構、遞件時間、募資規模。",
+     "by": "媒體",
+     "who": "21 世紀經濟報道",
+     "date": "2026-07-27",
+     "src": "https://finance.eastmoney.com/a/202607263821274890.html",
+     "flag": "✓",
+     "note": ""
+    },
+    {
+     "text": "Omdia 統計,2025 年智元通用人形出貨超過 5,100 台,約占全球 39%。",
+     "by": "研究機構",
+     "who": "Omdia(21 世紀經濟報道引述)",
+     "date": "2026-07-27",
+     "src": "https://finance.eastmoney.com/a/202607263821274890.html",
+     "flag": "✓",
+     "note": "宇樹招股書寫自己 2025 年出貨 5,511 台;兩家各說各的第一,統計口徑不同。"
+    },
+    {
+     "text": "共同創辦人彭志輝 2026/10/29 說,2026 上半年出貨 9,700 台、收入接近 20 億人民幣。",
+     "by": "公司",
+     "who": "智元共同創辦人彭志輝",
+     "date": "2026-10-29",
+     "src": "",
+     "flag": "?",
+     "note": "只在搜尋摘要看到,沒打開原始頁面,所以沒有網址。"
+    }
+   ]
+  },
+  {
+   "name": "優必選 UBTech",
+   "camp": "中國",
+   "stage": "已交貨",
+   "headline": "2026 上半年營收 12.69 億人民幣、仍虧 3.39 億;全尺寸人形半年賣 921 台,家用 U1 累計訂單 13,361 台。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2026 上半年營收 12.69 億人民幣,虧損 3.39 億。全尺寸人形機器人賣 921 台。家用 U1 系列全通路訂單累計 13,361 台。",
+     "by": "公司",
+     "who": "優必選 2026 年中期業績(網通社/鳳凰網報導)",
+     "date": "2026-08-31",
+     "src": "https://auto.ifeng.com/c/8w2NCN1I7wh",
+     "flag": "✓",
+     "note": "頁面寫的是「訂單累計」,沒說全是預購。「今年只能交 1,500–2,000 台」沒查到。"
+    },
+    {
+     "text": "上半年人形機器人總銷量 16,123 台,其中 15,202 台是小型、非全尺寸機種,全尺寸只有 921 台。",
+     "by": "公司",
+     "who": "優必選 2026 年中期業績(鳳凰網科技報導)",
+     "date": "2026-08-28",
+     "src": "https://tech.ifeng.com/c/8vxxh3CAqFz",
+     "flag": "✓",
+     "note": "公司定義的全尺寸:身高 160 公分以上、非遙控非玩具。"
+    }
+   ]
+  },
+  {
+   "name": "小鵬 IRON",
+   "camp": "中國",
+   "stage": "只有原型",
+   "headline": "量產從「2026 年底」改成「2027 年 1 月」;先進自家門市當導購,2027 下半年才全球上市。",
+   "slip": "2026/2/24 何小鵬開工信說年底啟動量產;11/27 廣州車展改口 2027 年 1 月進入硬體量產,晚約一個月。",
+   "tw": "",
+   "facts": [
+    {
+     "text": "董事長何小鵬在開工信說,新一代 IRON 會在 2026 年底啟動量產。",
+     "by": "公司",
+     "who": "小鵬董事長何小鵬(聯合報報導)",
+     "date": "2026-02-24",
+     "src": "https://udn.com/news/story/7333/9342086",
+     "flag": "✓",
+     "note": ""
+    },
+    {
+     "text": "廣州車展公布時間表:2027 年 1 月進入硬體量產,第一季先到部分小鵬門市當導購實習,第二季對商業客戶發布,下半年全球上市。",
+     "by": "公司",
+     "who": "小鵬汽車(網通社/鳳凰網報導)",
+     "date": "2026-11-27",
+     "src": "https://auto.ifeng.com/c/8yOL0JBmHlT",
+     "flag": "✓",
+     "note": "新浪科技 2026-11-30 報導同一份時間表。公司沒有用「延後」兩個字,是對照 2 月說法得出。"
+    }
+   ]
+  },
+  {
+   "name": "小米",
+   "camp": "中國",
+   "stage": "只有原型",
+   "headline": "2026/8 亮相第二代人形,全身 66 個自由度;在自家車廠同一個工站成功率從 90.2% 練到 98%,仍是樣機沒開賣。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "第二代人形機器人身高 1.70 公尺、重 66 公斤,全身 66 個自由度(第一代 21 個),其中雙手占 33 個。目前仍是樣機。",
+     "by": "媒體",
+     "who": "unwire.hk",
+     "date": "2026-08-21",
+     "src": "https://unwire.hk/2026/08/21/xiaomi-humanoid-robot-gen2/life-tech/auto/",
+     "flag": "✓",
+     "note": ""
+    },
+    {
+     "text": "雷軍說,機器人在車廠「自攻螺母上件」工站的雙側作業成功率,從最初 90.2% 升到 98%;人工是 99%。",
+     "by": "公司",
+     "who": "小米創辦人雷軍(社群貼文,媒體轉述)",
+     "date": "2026-07-14",
+     "src": "https://www.sfccn.com/2026/7-14/0NMDE1MjJfMjE4MjE0NA.html",
+     "flag": "✓",
+     "note": "98% 只是單一工站的數字,不是整體作業成功率。"
+    }
+   ]
+  }
+ ],
+ "prices": [
+  {
+   "item": "整機均價(宇樹人形)",
+   "from": "2023 年 59.34 萬人民幣",
+   "to": "2025 年 16.64 萬(兩年 −72%)",
+   "text": "人形機器人平均售價:2023 年 59.34 萬元一台,2024 年 26.04 萬,2025 年 16.64 萬,兩年掉 72%。原因是較便宜的中型機 G1 賣得多,加上公司主動降價。",
+   "by": "公司",
+   "who": "宇樹科技招股說明書(上會稿)",
+   "date": "2026-05-25",
+   "src": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "flag": "✓",
+   "note": "2023 年只賣 5 台全尺寸 H1,所以起點均價特別高。"
+  },
+  {
+   "item": "諧波減速機(來福諧波)",
+   "from": "2023 年 802 元/台",
+   "to": "2025 年 573 元/台(2024 年 724 元)",
+   "text": "兩年便宜 28.5%。同期銷量從 11.53 萬台變 29.15 萬台。招股書說主因是人形機器人用的小規格產品變多,小顆的本來就便宜。",
+   "by": "公司",
+   "who": "來福諧波港股招股書(每日經濟新聞引述)",
+   "date": "2026-06-01",
+   "src": "https://www.nbd.com.cn/articles/2026-06-01/4414101.html",
+   "flag": "✓",
+   "note": "6 月較新版本的招股書數字是 795/722/571 元,只在搜尋摘要看到。單位人民幣。"
+  },
+  {
+   "item": "諧波減速機(綠的諧波)",
+   "from": "2024 年均價(基期,沒有公布金額)",
+   "to": "2025 年均價年減約 14.6%;同性能產品市場報價約 1,320 元",
+   "text": "綠的 2026 前三季毛利率 32.71%,是 2021 年以來最低。年產 100 萬台諧波減速機的擴產案,達產日從 2026 年 12 月延到 2028 年 12 月,到 6 月底只投了 8.39%。",
+   "by": "媒體",
+   "who": "鳳凰網財經(均價降幅為媒體用銷量與營收推算;報價引自 GGII)",
+   "date": "2026-11-22",
+   "src": "https://finance.ifeng.com/c/8yGjCqEXNPs",
+   "flag": "✓",
+   "note": "簡報的 Bernstein 數字(2017 年約 1,900 元→2024 年約 1,100 元)沒查到。毛利率與延期另見中國經營報 2026-11-03 https://finance.eastmoney.com/a/202611033920449443.html。"
+  },
+  {
+   "item": "行星滾柱螺桿",
+   "from": "沒查到可靠的起點價格(線索說一支上萬元)",
+   "to": "2026 年 1 月雙林報 499 元/根(C3 精度量產價)",
+   "text": "雙林股份報出 C3 精度行星滾柱螺桿量產價 499 元一根,還說這個價已含足夠利潤。但產品還沒拿到客戶正式定點,對業績影響很小。",
+   "by": "媒體",
+   "who": "財聯社(東方財富財富號轉載)",
+   "date": "2026-01-07",
+   "src": "https://caifuhao.eastmoney.com/news/20260107103422197664030",
+   "flag": "✓",
+   "note": "只確認到 499 元這個終點;「從上萬元降到幾千元」沒有找到來源。這是報價,不是成交均價。單位人民幣。"
+  },
+  {
+   "item": "靈巧手",
+   "from": "降價前一隻約 5 萬元",
+   "to": "2025 年降到 1 萬元以下;6 自由度款 6,000–8,000 元",
+   "text": "霞光智庫說 2025 年是價格拐點,單隻成本從 5 萬降到萬元以下,一年掉八成。2025 年全年銷量 1.92 萬隻。",
+   "by": "研究機構",
+   "who": "霞光智庫《中國靈巧手產業研究及出海趨勢報告》(界面新聞刊登)",
+   "date": "2026-09-16",
+   "src": "https://m.jiemian.com/article/15102794.html",
+   "flag": "✓",
+   "note": "日期是從頁面圖片路徑推測。報告寫的是「成本」。同一組數字更早出自財聯社 2026-08-18 引述一家深圳企業負責人:「前年平均一隻 5 萬,今年 1 萬以下,我們六自由度 6,000 到 8,000」https://www.cls.cn/detail/2457472,所以是業者說法,不是全行業統計。單位人民幣。"
+  },
+  {
+   "item": "諧波減速機接單(日本 Harmonic Drive Systems)",
+   "from": "2025 年 7–9 月接單 140.18 億日圓",
+   "to": "2026 年 7–9 月接單 262.58 億日圓(年增 87%)",
+   "text": "接單大增靠的是半導體設備、醫療、工業機器人。AI 與人形機器人這一季只接到 2.22 億日圓,4–9 月合計約 15 億。公司說人形大量產案預設 2028–2030 年才正式量產。",
+   "by": "公司",
+   "who": "Harmonic Drive Systems 2027 年 3 月期第 2 季法說簡報",
+   "date": "2026-11-19",
+   "src": "https://contents.xj-storage.jp/xcontents/AS06879/72ea9203/5839/4596/a735/21a7aa1f8a6b/140120261118582977.pdf",
+   "flag": "✓",
+   "note": "跟簡報不同:簡報寫 AI 機器人約 20 億日圓;簡報的季度表是 7–9 月 2.22 億、4–6 月 12.52 億,上半年合計約 15 億(年增 31%)。這一筆是接單金額不是價格,放這裡是因為簡報歸在零件這一段。"
+  },
+  {
+   "item": "大腦模組(NVIDIA Jetson T5000)",
+   "from": "2,999 美元",
+   "to": "4,999 美元(+67%)",
+   "text": "2026/07 Jetson 全線漲價。Thor 開發套件從 3,499 漲到 5,499 美元(+57%);T5000 模組 2,999 漲到 4,999 美元(+67%);T4000 模組 1,999 漲到 2,999 美元(+50%)。",
+   "by": "媒體",
+   "who": "CNX Software",
+   "date": "2026-07-22",
+   "src": "https://cnx-software.com/2026/07/22/nvidia-increases-the-price-of-jetson-modules-and-devkits-by-up-to-101",
+   "flag": "✓",
+   "note": "簡報的「最多 67%」是 Thor 系列裡最高的(T5000 模組)。整個 Jetson 產品線最高漲 101%(Jetson Nano)。模組價格是一次買 1,000 顆以上的價。"
+  }
+ ],
+ "walls": [
+  {
+   "side": "美國",
+   "date": "2026-07-28",
+   "title": "FCC 擋外國製機器人",
+   "text": "FCC 把外國生產的「先進機器人裝置」(人形、四足等移動機器人)列入管制清單,新機型原則上拿不到 FCC 認證,也就不能進口或上市。",
+   "by": "官方",
+   "who": "美國聯邦通訊委員會 FCC 說明文件",
+   "src": "https://docs.fcc.gov/public/attachments/DOC-423682A1.txt",
+   "flag": "✓",
+   "note": "FCC 這份文件沒寫比例門檻,門檻見下一筆。"
+  },
+  {
+   "side": "美國",
+   "date": "2026-07-28",
+   "title": "美國製門檻 65% 升 75%",
+   "text": "要算美國製:在美國製造,且美國零件成本占全部零件成本超過 65%;2029 年起升到 75%。涵蓋人形、四足、自主移動機器人。已拿到認證的舊機型不追溯,軟體更新豁免到 2029/1/1。",
+   "by": "研究機構",
+   "who": "Sidley Austin 律師事務所客戶通告",
+   "src": "https://www.sidley.com/en/insights/newsupdates/2026/08/fcc-adds-all-foreign-produced-advanced-robotic-devices-to-the-covered-list",
+   "flag": "✓",
+   "note": "來源是律師事務所的解讀,不是 FCC 原文;by 欄沒有更貼切的選項所以填研究機構。固定式工業機器人不在範圍內。"
+  },
+  {
+   "side": "美國",
+   "date": "2026-10-28",
+   "title": "232 調查先談不加稅",
+   "text": "總統公告認定機器人與工業機械進口太多,對國安有風險,但先不加關稅,改由商務部長和貿易代表去跟各國談,180 天內回報進度。之後仍可能加稅。",
+   "by": "媒體",
+   "who": "Manufacturing Dive",
+   "src": "https://www.manufacturingdive.com/news/trump-opts-trade-talks-over-tariffs-robotics-industrial-machinery/873201/",
+   "flag": "✓",
+   "note": "沒有打開白宮公告原文。180 天算起來約到 2027/4/26。"
+  },
+  {
+   "side": "中國",
+   "date": "2026-12-29",
+   "title": "腿式機器人出口管制",
+   "text": "商務部、海關總署 2026 年第 63 號公告(11/30 發布、12/29 實施):高性能腿式機器人、專用一體化關節、相關軟體與技術出口要許可。關節要同時符合最大扭矩超過 200 牛頓米、扭矩密度超過每公斤 100 牛頓米。靈巧手管的是技術,不是硬體。",
+   "by": "官方",
+   "who": "中國商務部、海關總署(新華網刊登公告全文)",
+   "src": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+   "flag": "✓",
+   "note": "比簡報多一個條件:關節要「專門設計用於受管制的腿式機器人」而且兩個門檻同時成立才算。整機門檻例如總重 80 公斤以上或時速 20 公里以上,符合任一項就列管。"
+  },
+  {
+   "side": "中國",
+   "date": "2025-04-04",
+   "title": "中重稀土出口許可",
+   "text": "商務部、海關總署 2025 年第 18 號公告:釤、釓、鋱、鏑、鎦、鈧、釔七種中重稀土的金屬、氧化物、化合物出口要許可,發布當天生效。",
+   "by": "官方",
+   "who": "中國商務部、海關總署",
+   "src": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_9c2108ccaf754f22a34abab2fedaa944.html",
+   "flag": "✓",
+   "note": "跟簡報不同:簡報寫 2026/04 起,實際查到的公告是 2025/4/4。2026 年 4 月有沒有新措施沒查到。"
+  },
+  {
+   "side": "泰國",
+   "date": "2026-02-23",
+   "title": "核准五陸企設廠",
+   "text": "泰國投資促進委員會核准五家中國公司設人形機器人零件廠:杭州新劍、貝特、三花、拓普、旭升,合計超過 100 億泰銖。做行星滾柱螺桿、執行器、機身與關節件,廠在春武里、北柳、羅勇。",
+   "by": "媒體",
+   "who": "The Nation(泰國)",
+   "src": "https://www.nationthailand.com/business/investment/40062862",
+   "flag": "✓",
+   "note": "日期是報導日,頁面沒寫委員會核准當天是哪一天。泰媒 Thairath 寫的金額是 92.2 億泰銖(只看到搜尋摘要)。沒打開泰國官方新聞稿。"
+  }
+ ],
+ "positions": {
+  "title": "台廠站在哪一邊",
+  "axis": "美國的牆擋中國整機,中國的牆擋關節和稀土出口。照這次查到的公司說法,把有講話的台廠分成四群。",
+  "groups": [
+   {
+    "name": "接美系訂單",
+    "text": "美國擋中國整機,美系整機廠要找非中國的零件。這一群等的是美系量產,而美系量產一直在延。",
+    "codes": [
+     "2049",
+     "2464",
+     "2233",
+     "3023"
+    ]
+   },
+   {
+    "name": "賣給中國廠、或主要在中國生產",
+    "text": "中國量大、價格掉得快。這一群看得到出貨,但要看毛利撐不撐得住。",
+    "codes": [
+     "4540",
+     "4566",
+     "1597"
+    ]
+   },
+   {
+    "name": "自己做關節或平台,沒有具名客戶或數量",
+    "text": "多數講的是產品和方向。和大 7 月法說說諧波與行星減速器已開始供貨給數家客戶,但客戶保密、沒有數量。",
+    "codes": [
+     "2308",
+     "1504",
+     "1536",
+     "2359"
+    ]
+   },
+   {
+    "name": "做大腦主機(工業電腦)",
+    "text": "七家台廠都發表了 Jetson Thor 主機,沒有一家說已出貨給機器人客戶。細節在工業電腦那棵樹。",
+    "codes": [
+     "2395",
+     "6166"
+    ]
+   }
+  ],
+  "note": "分法是我訂的,依據只有公司自己講的客戶與產地;沒有公司公布過「中國占機器人營收多少」。全球傳動、直得的中國占比是整家公司的,不是機器人那一塊。"
+ },
+ "follow": {
+  "title": "講了機器人的公司,營收有沒有跟上",
+  "rows": [
+   {
+    "code": "2049",
+    "share": "約 12%(2026 年;2025 年約 10%,更早約 7%)",
+    "driver": "董事長卓文恒在 11/10 法說說,已拿到美系人形機器人大廠上萬支小型線性滑軌訂單,2027 年初開始分批出貨。11 月營收 29.02 億元,年增 33%。",
+    "prog": "滑軌 2027 年初開始分批出貨(要對);給矽谷客戶的雙臂物流機器人已延過一次,鉅亨寫年底小批量出貨、民報寫數量與交期都沒定",
+    "by": "公司",
+    "who": "上銀董事長卓文恒(鉅亨網報導,優分析轉載)",
+    "date": "2026-11-10",
+    "src": "https://uanalyze.com.tw/articles/6801158871",
+    "flag": "✓"
+   },
+   {
+    "code": "2395",
+    "share": "",
+    "driver": "11/4 法說:機器人相關業務今年成長約 200% 到 300%,但目前營收貢獻仍小。",
+    "prog": "機器人占營收多少沒公布;Jetson Thor 主機已發表,沒說出貨給誰",
+    "by": "公司",
+    "who": "研華法說會(自由時報報導)",
+    "date": "2026-11-04",
+    "src": "https://ec.ltn.com.tw/article/breakingnews/5629442",
+    "flag": "✓"
+   },
+   {
+    "code": "2464",
+    "share": "",
+    "driver": "子公司盟英的美系客戶預計 2026 年底前下單 5 萬顆諧波減速機(2025 年約 1 萬顆),年底年產能目標 10 萬顆。盟英自己估,年銷量要過 30 萬顆才損益兩平。",
+    "prog": "12/10 法說(第三方整理):北美人形客戶已正式量產供貨,沒給出貨量;年底前有沒有真的下到 5 萬顆要對,公司自己估要賣到 30 萬顆才損益兩平",
+    "by": "媒體",
+    "who": "優分析產業數據中心",
+    "date": "2026-10-02",
+    "src": "https://uanalyze.com.tw/articles/3805056353",
+    "flag": "✓"
+   },
+   {
+    "code": "4540",
+    "share": "機器人加 CPO 合計約 5%",
+    "driver": "優分析 10/30 原文寫有出貨的是 CPO 設備用的螺桿(兩家台系客戶);機器人只寫「已切入供應鏈」。機器人加 CPO 合計約占營收 5%。蘇州新廠規劃 2026 年底完工、2027 年第一季開始營運。",
+    "prog": "蘇州新廠 2027 年第一季開始營運;中國市場占營收超過八成",
+    "by": "媒體",
+    "who": "優分析產業數據中心",
+    "date": "2026-10-30",
+    "src": "https://uanalyze.com.tw/articles/4539058005",
+    "flag": "✓"
+   },
+   {
+    "code": "1536",
+    "share": "",
+    "driver": "2026 年前三季每股虧 1.96 元(第一季 −0.52、第二季 −0.59、第三季 −0.85),一季比一季虧得多。",
+    "prog": "7/22 法說公司說諧波與行星減速器已開始供貨數家客戶(保密、沒數量);「明年 10 萬套」是記者寫的;前三季一季比一季虧得多",
+    "by": "公司",
+    "who": "和大 2026 年第三季財報(Yahoo 股市整理)",
+    "date": "2026-12-18",
+    "src": "https://tw.stock.yahoo.com/quote/1536.TW/eps",
+    "flag": "✓"
+   },
+   {
+    "code": "1597",
+    "share": "",
+    "driver": "11/5 法說:2026 前三季中國占營收 17%,2025 年是 10%。半導體無塵室用的人形機器人規劃年底出貨,但逐字稿的說法是年底完成原型。",
+    "prog": "「年底出貨」和「年底完成原型」同一頁兩種說法,要對",
+    "by": "公司",
+    "who": "直得 2026/11/05 法說會(股感整理)",
+    "date": "2026-11-05",
+    "src": "https://www.stockfeel.com.tw/%E7%9B%B4%E5%BE%97-1597-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "flag": "✓"
+   },
+   {
+    "code": "2233",
+    "share": "",
+    "driver": "公司說,跟信邦合作的北美人形機器人案,已通過多家客戶認證並拿到供應商編碼。7/3 又說會配合客戶要求去美國設廠,但金額大,要等董事會通過。",
+    "prog": "10 月以後沒有新說法;赴美設廠要等董事會通過",
+    "by": "公司",
+    "who": "宇隆科技(經濟日報報導)",
+    "date": "2026-06-29",
+    "src": "https://udn.com/news/story/7240/9595812",
+    "flag": "✓"
+   },
+   {
+    "code": "3023",
+    "share": "",
+    "driver": "董事長王紹新與經營團隊說,全球十多家主要人形機器人廠裡,信邦已打進八到九家,供應線束;2028 年是市場起飛的關鍵年。",
+    "prog": "12/09 法說:2027 年整體營收雙位數成長,人形列為聚焦領域但沒給數字;公司說 2028 年是起飛的關鍵年",
+    "by": "公司",
+    "who": "信邦董事長王紹新(工商時報專訪)",
+    "date": "2026-08-24",
+    "src": "https://www.ctee.com.tw/news/20260824700074-430502",
+    "flag": "✓"
+   },
+   {
+    "code": "2308",
+    "share": "",
+    "driver": "品牌長郭珊珊在自動化展說,台達不會做人形機器人整機,要研發關節模組等關鍵零件,賣給做整機的廠商。靈巧手做不做還在評估。",
+    "prog": "10 月以後沒有新說法;公司說不做整機,只做關節模組等零件",
+    "by": "公司",
+    "who": "台達電品牌長郭珊珊(經濟日報報導)",
+    "date": "2026-08-20",
+    "src": "https://money.udn.com/money/story/5612/9702487",
+    "flag": "✓"
+   },
+   {
+    "code": "1504",
+    "share": "",
+    "driver": "TJM 系列關節模組有五種尺寸,額定扭矩 17 到 361 牛頓米,最輕 0.7 公斤。8/6 公司說關節模組已用在四足機器狗,正跟科技公司合作開發人形機器人。",
+    "prog": "10 月以後沒有新說法;認證進度沒查到",
+    "by": "公司",
+    "who": "東元電機(科技新報報導)",
+    "date": "2026-07-15",
+    "src": "https://technews.tw/2026/07/15/tjm-series/",
+    "flag": "✓"
+   },
+   {
+    "code": "6166",
+    "share": "約 7%–8%",
+    "driver": "總經理黃怡暾說,機器人約占營收 7%–8%,今年以研發和展示為主,2027 年開始試量產、2028 年才較大規模放量,目標占比一成。手上有 10 個機器人專案。",
+    "prog": "公司 7 月說 2027 年試量產、2028 年才較大規模放量",
+    "by": "公司",
+    "who": "凌華總經理黃怡暾(鉅亨網報導,優分析轉載)",
+    "date": "2026-07-28",
+    "src": "https://uanalyze.com.tw/articles/4191652331",
+    "flag": "✓"
+   },
+   {
+    "code": "4566",
+    "share": "",
+    "driver": "公司說人形機器人關節零件拿到陸系客戶訂單,速度比預期快;無錫廠產能滿載,正評估再擴一倍。9 月報導說已打進中國人形關節零件大廠。「明年占營收兩成」是法人預期(散熱加人形合計),不是公司說的。",
+    "prog": "「明年占營收兩成」是法人預期,而且是散熱加人形合計,不是公司給的機器人目標",
+    "by": "公司",
+    "who": "時碩工業(工商時報報導)",
+    "date": "2026-07-31",
+    "src": "https://www.ctee.com.tw/news/20260731700250-430503",
+    "flag": "✓"
+   },
+   {
+    "code": "2359",
+    "share": "",
+    "driver": "董事長陳政隆說,機器狗分中國和歐美兩大陣營,中國產品受政治因素排擠,是台廠機會。所羅門參加工研院主導的國產四足機器人平台,這個平台主打非紅供應鏈。",
+    "prog": "講的是四足機器狗,不是人形",
+    "by": "公司",
+    "who": "所羅門董事長陳政隆(經濟日報報導)",
+    "date": "2026-07-13",
+    "src": "https://udn.com/news/story/7240/9623432",
+    "flag": "✓"
+   }
+  ],
+  "note": "累計營收是整家公司的,不是機器人那一塊。占比沒公布的,營收成長不能算在機器人頭上。12/20 再查一輪:11–12 月有新說法的只有上銀、直得、研華、信邦、盟立五家,其餘最新停在 7–10 月。"
+ },
+ "timeline": [
+  {
+   "when": "2026-12-31",
+   "what": "1X 說第一批 NEO 在 2026 年內交到客戶手上。要對:有沒有第三方證實消費者收到貨。",
+   "who": "1X",
+   "by": "公司",
+   "src": "https://www.1x.tech/discover/neo-factory",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2026-12-31",
+   "what": "中國工信部估 2026 全年人形機器人產量超過 10 萬台。要對:全年實際數字。",
+   "who": "中國工信部科技司司長魏巍",
+   "by": "官方",
+   "src": "https://www.bjnews.com.cn/detail/1792402526129647.html",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-01",
+   "what": "Tesla 公布第 4 季財報。要對:有沒有第一次講出 Optimus 每週產量。",
+   "who": "Tikr(媒體整理的觀察點)",
+   "by": "媒體",
+   "src": "https://www.tikr.com/blog/musk-says-optimus-will-have-a-great-hand-no-demo-robot-has-optimus-v3-is-already-8-months-late",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q1",
+   "what": "NVIDIA Jetson T3000、T2000 開始供貨。要對:有沒有準時、價格多少。",
+   "who": "NVIDIA",
+   "by": "公司",
+   "src": "https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q1",
+   "what": "Boston Dynamics 說 2027 年初開始增加 Hyundai、Google DeepMind 以外的 Atlas 客戶。",
+   "who": "Boston Dynamics",
+   "by": "公司",
+   "src": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-04",
+   "what": "Tesla 的 AI5 晶片裝進 Optimus(Musk 說約 4 月)。",
+   "who": "Tesla 執行長 Musk",
+   "by": "公司",
+   "src": "https://driveteslacanada.ca/news/tesla-optimus-production-fremont-20000-week/",
+   "flag": "✓",
+   "slipped": "至少 1 次(AI5 原本說 2025 下半年上車)"
+  },
+  {
+   "when": "2027-06-30",
+   "what": "Tesla AI5 晶片量產(Musk 說「希望」第 2 季)。",
+   "who": "Tesla 執行長 Musk",
+   "by": "公司",
+   "src": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+   "flag": "✓",
+   "slipped": "至少 1 次(2026/04 才設計定案)"
+  },
+  {
+   "when": "2027-06-30",
+   "what": "Agility Digit 5 在 2027 上半年開放早期客戶使用。",
+   "who": "Agility Robotics",
+   "by": "公司",
+   "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-06-30",
+   "what": "Counterpoint 說物流、消費電子、汽車供應鏈的人形機器人用量,2027 上半年會有比較明顯的成長。",
+   "who": "Counterpoint Research",
+   "by": "研究機構",
+   "src": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q3",
+   "what": "Tesla 德州第二座 Optimus 工廠開始生產(說法是 2027 年夏天左右)。",
+   "who": "Tesla(Electrek 報導)",
+   "by": "媒體",
+   "src": "https://electrek.co/2026/04/22/tesla-optimus-production-fremont-model-sx-line/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q4",
+   "what": "Tesla Optimus「有用、能大量做」的時間點(Musk 12/3 股東會,媒體轉述約第 4 季)。",
+   "who": "Tesla 執行長 Musk(Tikr 轉述)",
+   "by": "公司",
+   "src": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+   "flag": "✓",
+   "slipped": "多次(2025 年做 1 萬台的目標沒達成)"
+  },
+  {
+   "when": "2027-12-31",
+   "what": "Tesla Optimus 開始交給外部公司(約 2027 年底),可能用租的。",
+   "who": "Tesla 執行長 Musk",
+   "by": "公司",
+   "src": "https://driveteslacanada.ca/news/tesla-optimus-production-fremont-20000-week/",
+   "flag": "✓",
+   "slipped": "2 次(2025 年 → 2026 年 → 2027 年底)"
+  },
+  {
+   "when": "2027-12-31",
+   "what": "Tesla Optimus 每週 2 萬台(Musk 一說 2027 年底,一說至少一年、也許更久)。",
+   "who": "Tesla 執行長 Musk",
+   "by": "公司",
+   "src": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "三星德州廠的 2 奈米版 AI5 量產(媒體報導 2027 下半年)。",
+   "who": "Electrek(引工商時報)",
+   "by": "媒體",
+   "src": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "Figure 與 Nscale 的算力開始部署(2027 下半年,德州 Barstow)。",
+   "who": "Figure",
+   "by": "公司",
+   "src": "https://figure.ai/news/figure-and-nscale-sign-strategic-partnership",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "Agility Digit 5 正式對製造、倉儲、配送業者供貨(2027 年底前後)。",
+   "who": "Agility Robotics",
+   "by": "公司",
+   "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "GXO 第一批 Apptronik Apollo 在北美上線(2027 年底)。",
+   "who": "GXO Logistics",
+   "by": "公司",
+   "src": "https://www.robotics247.com/article/gxo-apptronik-scale-humanoid-robot-deployments-as-partnership-expands",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "1X 年產能拉到 10 萬台以上。",
+   "who": "1X",
+   "by": "公司",
+   "src": "https://www.1x.tech/discover/neo-factory",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "TrendForce 估 2027 全年全球人形機器人出貨最多 15 萬台。",
+   "who": "TrendForce",
+   "by": "研究機構",
+   "src": "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "高盛估 2027 年約 15 萬台(受訪專家估約 20 萬台)。",
+   "who": "高盛(新浪財經轉述)",
+   "by": "法人",
+   "src": "https://finance.sina.cn/stock/jdts/2026-12-14/detail-inkecisc2896408.d.html",
+   "flag": "?",
+   "slipped": ""
+  },
+  {
+   "when": "2028-12-31",
+   "what": "Atlas 進 Hyundai 喬治亞州 Metaplant 廠,先做零件排序(2028 年起)。",
+   "who": "Hyundai Motor Group(Korea Herald 報導)",
+   "by": "公司",
+   "src": "https://www.koreaherald.com/article/10649929",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2028-12-31",
+   "what": "Hyundai 建立一年 3 萬台機器人的量產體系(2028 年前)。",
+   "who": "Hyundai Motor Group(Interesting Engineering 報導)",
+   "by": "公司",
+   "src": "https://www.interestingengineering.com/ces-2026/hyundai-plans-30000-humanoid-robot-co-workers-to-support-humans-in-high-risk-work",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2028-12-31",
+   "what": "Tesla 車子大量改用 AI5(媒體說要等 2028 年 3 奈米產能擴大)。",
+   "who": "Electrek(引工商時報)",
+   "by": "媒體",
+   "src": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+   "flag": "✓",
+   "slipped": "至少 1 次(原說 2025 下半年)"
+  },
+  {
+   "when": "2026-12-29",
+   "what": "中國腿式機器人、專用一體化關節與相關技術的出口管制開始實施,看關節和整機出口有沒有卡關。",
+   "who": "中國商務部、海關總署 2026 年第 63 號公告",
+   "by": "官方",
+   "src": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2026-12-31",
+   "what": "盟英的美系客戶年底前下單 5 萬顆諧波減速機、年產能到 10 萬顆。",
+   "who": "優分析產業數據中心",
+   "by": "媒體",
+   "src": "https://uanalyze.com.tw/articles/3805056353",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2026-12-31",
+   "what": "上銀給矽谷客戶的 8 軸雙臂物流機器人年底小批量出貨。",
+   "who": "上銀董事長卓文恒",
+   "by": "公司",
+   "src": "https://uanalyze.com.tw/articles/6801158871",
+   "flag": "✓",
+   "slipped": "1 次(原定 2026 年初,因規格修正延後)"
+  },
+  {
+   "when": "2026-12-31",
+   "what": "直得半導體無塵室用人形機器人年底出貨(逐字稿說是完成原型)。",
+   "who": "直得 2026/11/05 法說會",
+   "by": "公司",
+   "src": "https://www.stockfeel.com.tw/%E7%9B%B4%E5%BE%97-1597-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-01",
+   "what": "小鵬 IRON 進入硬體量產。",
+   "who": "小鵬汽車(廣州車展)",
+   "by": "公司",
+   "src": "https://auto.ifeng.com/c/8yOL0JBmHlT",
+   "flag": "✓",
+   "slipped": "1 次(2 月說 2026 年底量產)"
+  },
+  {
+   "when": "2027-Q1",
+   "what": "小鵬 IRON 進部分門市當導購實習。",
+   "who": "小鵬汽車(廣州車展)",
+   "by": "公司",
+   "src": "https://auto.ifeng.com/c/8yOL0JBmHlT",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q1",
+   "what": "上銀給美系人形大廠的上萬支小型線性滑軌開始分批出貨。",
+   "who": "上銀董事長卓文恒",
+   "by": "公司",
+   "src": "https://uanalyze.com.tw/articles/6801158871",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q1",
+   "what": "全球傳動蘇州新廠開始營運。",
+   "who": "優分析產業數據中心",
+   "by": "媒體",
+   "src": "https://uanalyze.com.tw/articles/4539058005",
+   "flag": "✓",
+   "slipped": "舊報導寫 2026 年完工投產(只看到搜尋摘要,未確認)"
+  },
+  {
+   "when": "2027-Q2",
+   "what": "小鵬 IRON 正式對商業客戶發布。",
+   "who": "小鵬汽車(廣州車展)",
+   "by": "公司",
+   "src": "https://auto.ifeng.com/c/8yOL0JBmHlT",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-04-26",
+   "what": "美國 232 機器人調查:商務部長與貿易代表要回報談判進度(公告後 180 天),之後可能改採關稅。",
+   "who": "Manufacturing Dive",
+   "by": "媒體",
+   "src": "https://www.manufacturingdive.com/news/trump-opts-trade-talks-over-tariffs-robotics-industrial-machinery/873201/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "小鵬 IRON 全球上市(公司說 2027 下半年)。",
+   "who": "小鵬汽車(廣州車展)",
+   "by": "公司",
+   "src": "https://auto.ifeng.com/c/8yOL0JBmHlT",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-31",
+   "what": "凌華機器人業務 2027 年進入試量產(2028 年才較大規模放量)。",
+   "who": "凌華總經理黃怡暾",
+   "by": "公司",
+   "src": "https://uanalyze.com.tw/articles/4191652331",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2028-01",
+   "what": "日本 Harmonic Drive 預設人形機器人大量產案在 2028–2030 年才正式量產。",
+   "who": "Harmonic Drive Systems 法說簡報",
+   "by": "公司",
+   "src": "https://contents.xj-storage.jp/xcontents/AS06879/72ea9203/5839/4596/a735/21a7aa1f8a6b/140120261118582977.pdf",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2028-12-31",
+   "what": "綠的諧波年產 100 萬台諧波減速機的擴產案達產。",
+   "who": "中國經營報",
+   "by": "媒體",
+   "src": "https://finance.eastmoney.com/a/202611033920449443.html",
+   "flag": "✓",
+   "slipped": "1 次(原定 2026 年底,延兩年)"
+  },
+  {
+   "when": "2029-01-01",
+   "what": "美國 FCC 的「美國製」零件成本門檻從 65% 升到 75%;舊機型軟體更新的豁免也到這天為止。",
+   "who": "Sidley Austin 律師事務所",
+   "by": "研究機構",
+   "src": "https://www.sidley.com/en/insights/newsupdates/2026/08/fcc-adds-all-foreign-produced-advanced-robotic-devices-to-the-covered-list",
+   "flag": "✓",
+   "slipped": ""
+  }
+ ],
+ "view": [
+  "台數在長是真的,但約七成還是買去研究、表演、收資料。真的在工廠做生產作業的,Frost & Sullivan 算上半年只有 1,200 台。現在的需求是「有人買」,還不是「有人靠它賺錢」。",
+  "美國這邊還沒有一家把機器大量交到外部客戶手上:Tesla 對外交貨延到約 2027 年底;Figure 說交了 350 台,但有媒體指出那是工廠產出;Agility、Apptronik 都是 2027 年才給客戶。台廠接的美系訂單(上銀的滑軌、盟英的減速機)時間也都落在 2027 年。2027 年是對答案的一年。",
+  "中國那邊量大,但價格掉得很快:宇樹人形均價兩年掉 72%,靈巧手成本一年掉八成,綠的諧波把擴產案延兩年、毛利率是 2021 年以來最低。零件價格這樣掉,賣零件給中國廠的生意要看毛利,不能只看出貨量。",
+  "兩道牆把市場切成兩半:美國 FCC 擋外國製整機,中國管制關節、技術和稀土出口。台廠站哪一邊,比做哪一種零件更重要;站美系這邊的要等美系量產。",
+  "大腦在漲價(Jetson T5000 模組漲 67%)、關節在跌價。整機成本往哪走,要看兩邊誰快。",
+  "日本 Harmonic Drive 的接單是最直接的溫度計:整體接單年增 87%,但人形機器人那一季只有 2.22 億日圓,公司自己說人形的大量產案要等 2028 到 2030 年。"
+ ],
+ "cards": {
+  "title": "公司卡:核心技術、護城河、市場題材、未來風險、明年要盯",
+  "rows": [
+   {
+    "code": "2049",
+    "seg": "接美系訂單",
+    "role": "賣小型線性滑軌、螺桿、減速機給機器人廠;已拿到一家美系人形大廠的滑軌訂單",
+    "mix": "機器人占營收:約 12%(2026 年;2025 年約 10%,更早約 7%)",
+    "fin": "2026 前三季營收 220.0 億元(+23.9%);毛利率 34.3%(去年同期 29.4%);營益率 14.1%(去年同期 7.5%);費用率 20.2%(去年同期 21.9%)",
+    "tech": [
+     {
+      "text": "線性滑軌、滾珠螺桿、自研減速機、交叉滾柱軸承都自己做。人形下肢要用的行星式滾柱螺桿,價格約一般滾珠螺桿的 10 倍、承載約 2–3 倍,公司說 2026 年底開始具備量產能力(沒給產能數字)。",
+      "by": "公司",
+      "who": "董事長卓文恒,2026/11/10 第三季法說(民報報導)",
+      "date": "2026-11-11",
+      "src": "https://www.peoplenews.tw/?p=66887",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "和美國矽谷新創合作的 8 軸雙臂物流機器人:展臂 2.5 米、單手負重 30 公斤,可辨識並堆疊不同大小的包裹。",
+      "by": "公司",
+      "who": "董事長卓文恒,2026/11/10 法說(鉅亨網報導,優分析轉載)",
+      "date": "2026-11-10",
+      "src": "https://uanalyze.com.tw/articles/6801158871",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "moat": [
+     {
+      "text": "送樣通過後,拿到一家美系人形機器人大廠「五位數」支數的小型線性滑軌訂單。客戶沒具名。",
+      "by": "公司",
+      "who": "董事長卓文恒,2026/11/10 法說(鉅亨網報導,優分析轉載)",
+      "date": "2026-11-10",
+      "src": "https://uanalyze.com.tw/articles/6801158871",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "行星式螺桿的加工設備主要在日本、歐洲、美國大廠手上,設備交期超過一年,進廠前還要測試,後進者不容易很快追上。",
+      "by": "法人",
+      "who": "中央社引述法人分析",
+      "date": "2024-12-25",
+      "src": "https://www.cna.com.tw/news/afe/202412250089.aspx",
+      "flag": "✓",
+      "note": "這是 2024 年底、整個產業的門檻,不是上銀獨有;2026 年的設備交期沒查到。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "2026 年第三季機器人相關產品營收 9.72 億元,占整體 12%(去年同期 7%)。這個數字包含工業機器人、晶圓機器人,不是只有人形。人形單獨占多少沒公布。",
+      "by": "公司",
+      "who": "上銀第三季法說(民報報導)",
+      "date": "2026-11-11",
+      "src": "https://www.peoplenews.tw/?p=66887",
+      "flag": "✓",
+      "note": "鉅亨同場法說寫的是全年口徑:過往約 7%、2025 年 10%、2026 年全年超過 12%。一個是單季、一個是全年。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "同一批送樣,只有線性滑軌拿到訂單,滾珠螺桿沒被採用。",
+      "by": "公司",
+      "who": "上銀第三季法說(民報報導)",
+      "date": "2026-11-11",
+      "src": "https://www.peoplenews.tw/?p=66887",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "矽谷客戶的物流機器人已延過一次(原定 2026 年初)。鉅亨寫年底小批量出貨;民報寫客戶改規格、還要再測試,批量訂單的數量與交期都沒定。",
+      "by": "公司",
+      "who": "上銀第三季法說(民報報導)",
+      "date": "2026-11-11",
+      "src": "https://www.peoplenews.tw/?p=66887",
+      "flag": "✓",
+      "note": "兩家媒體對同一場法說寫法不同。"
+     },
+     {
+      "text": "卓文恒點出人形量產三個難題:零件成本降不下來、開放環境下的安全與可靠度、商業用途還不明。",
+      "by": "公司",
+      "who": "董事長卓文恒(民報報導)",
+      "date": "2026-11-11",
+      "src": "https://www.peoplenews.tw/?p=66887",
+      "flag": "✓",
+      "note": "同文「供應商有量產能力,不代表終端已有相應需求」是記者敘述,不是卓文恒原話。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "2027 年初:給美系人形大廠的小型線性滑軌開始分批出貨。",
+      "by": "公司",
+      "who": "董事長卓文恒,2026/11/10 法說",
+      "date": "2026-11-10",
+      "src": "https://uanalyze.com.tw/articles/6801158871",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "行星式滾柱螺桿 2026 年底量產後,有沒有客戶採用。",
+      "by": "公司",
+      "who": "上銀第三季法說(民報報導)",
+      "date": "2026-11-11",
+      "src": "https://www.peoplenews.tw/?p=66887",
+      "flag": "✓",
+      "note": "這次沒查到行星式滾柱螺桿的訂單。"
+     },
+     {
+      "text": "公司說 2027 年機器人占營收會比 12% 再高。",
+      "by": "公司",
+      "who": "上銀第三季法說(鉅亨網報導,優分析轉載)",
+      "date": "2026-11-10",
+      "src": "https://uanalyze.com.tw/articles/6801158871",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "2464",
+    "seg": "接美系訂單",
+    "role": "透過轉投資盟英賣諧波減速機、關節模組給北美人形客戶(沒具名),自己也做整機",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 68.2 億元(+36.7%);毛利率 21.4%(去年同期 19.0%);營益率 4.9%(去年同期 −0.4%);費用率 16.5%(去年同期 19.5%)",
+    "tech": [
+     {
+      "text": "自有人形「盟立一號」:關節用盟英的減速機模組,加上盟立自己的工業電腦、控制與視覺。",
+      "by": "公司",
+      "who": "盟立(經濟日報報導)",
+      "date": "2026-03-16",
+      "src": "https://udn.com/news/story/7240/9381859",
+      "flag": "✓",
+      "note": "沿用樹檔,這次沒重開。"
+     },
+     {
+      "text": "盟英諧波減速機:規劃 2026 年底年產能 10 萬顆、2027 年第四季上看 1,000 萬顆。",
+      "by": "媒體",
+      "who": "優分析產業數據中心(文中沒標來源)",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/3805056353",
+      "flag": "✓",
+      "note": "沿用樹檔。12/10 法說整理只寫 2027 年諧波減速機產能會提升,沒有給顆數。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "12/10 法說:北美人形機器人客戶經過設計與品質驗證後,已「正式進入量產供貨」;盟英已通過目標客戶驗證,進入產能爬坡。客戶沒具名、沒給出貨量。",
+      "by": "公司",
+      "who": "盟立 2026/12/10 法說(wistock 整理法說影片)",
+      "date": "2026-12-10",
+      "src": "https://blog.wistock.ai/investor-conference/2464-investor-conference-2026-q3/",
+      "flag": "✓",
+      "note": "第三方整理文,沒有對過公開資訊觀測站的簡報。"
+     },
+     {
+      "text": "與科達利、盟英合資約 16.67 億元設科盟(泰國),持股科達利 51%、盟立 39%、盟英 10%,在中國以外生產機器人關鍵元件。",
+      "by": "公司",
+      "who": "盟立、科達利公告(經濟日報報導)",
+      "date": "2026-06-22",
+      "src": "https://udn.com/news/story/7240/9579766",
+      "flag": "✓",
+      "note": "沿用樹檔。12/10 法說整理沒提泰國廠進度。"
+     },
+     {
+      "text": "盟英是台達電機械手臂諧波減速機的台灣獨家供應商。",
+      "by": "公司",
+      "who": "盟英總經理陳士端(鏡週刊專訪)",
+      "date": "2025-03-14",
+      "src": "https://www.mirrormedia.mg/story/20250305ind002",
+      "flag": "✓",
+      "note": "沿用樹檔。盟英未上市,盟立與和大是股東。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "市場講它是特斯拉 Optimus 的減速機供應商。這些都是媒體「傳出」「據了解」和法人看法,公司的回應是「無法置評」。",
+      "by": "媒體",
+      "who": "經濟日報",
+      "date": "2026-06-21",
+      "src": "https://udn.com/news/story/7240/9579629",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "機器人占營收多少沒公布。2026 年前三季合併營收 68.23 億元,營收主力是半導體廠的搬運設備;11 月底接單出貨比(新接訂單除以出貨)在 2.5 以上。",
+      "by": "公司",
+      "who": "盟立 2026/12/10 法說(wistock 整理)",
+      "date": "2026-12-10",
+      "src": "https://blog.wistock.ai/investor-conference/2464-investor-conference-2026-q3/",
+      "flag": "✓",
+      "note": "樹檔另記:半導體占 2025 年前三季營收 57%(富果整理 2025/12 法說)。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "盟英自己估年銷量要超過 30 萬顆才損益兩平;媒體報的美系客戶 2026 年下單量是 5 萬顆(2025 年約 1 萬顆)。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/3805056353",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "2025 年全年每股虧 0.84 元,2026 年前三季才轉盈(每股賺 3.57 元、毛利率 21.5%)。公司把毛利率提升歸因於產品組合,機器人貢獻多少沒說。",
+      "by": "公司",
+      "who": "盟立 2026/12/10 法說(wistock 整理)",
+      "date": "2026-12-10",
+      "src": "https://blog.wistock.ai/investor-conference/2464-investor-conference-2026-q3/",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "整理者提醒:機器人還在量產導入與產能爬坡,出貨節奏要再確認;營收與訂單集中在少數半導體客戶。",
+      "by": "媒體",
+      "who": "wistock 法說整理文作者",
+      "date": "2026-12-10",
+      "src": "https://blog.wistock.ai/investor-conference/2464-investor-conference-2026-q3/",
+      "flag": "✓",
+      "note": "這是整理者的評論,不是公司說的。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "2027 年:整機機器人與機器狗開始進到客戶的智慧工廠與智慧建築;盟英繼續擴產,爭取台、日、韓指標客戶。",
+      "by": "公司",
+      "who": "盟立 2026/12/10 法說(wistock 整理)",
+      "date": "2026-12-10",
+      "src": "https://blog.wistock.ai/investor-conference/2464-investor-conference-2026-q3/",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "盟英美系客戶 2026 年底前有沒有真的下到 5 萬顆、年產能有沒有到 10 萬顆。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/3805056353",
+      "flag": "✓",
+      "note": "沿用故事檔。12/10 法說整理沒有這兩個數字。"
+     },
+     {
+      "text": "科盟泰國廠原訂 2026 下半年出貨機器人關鍵元件,要對有沒有出。",
+      "by": "公司",
+      "who": "盟立、科達利公告(經濟日報報導)",
+      "date": "2026-06-22",
+      "src": "https://udn.com/news/story/7240/9579766",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "2233",
+    "seg": "接美系訂單",
+    "role": "賣 TUF ONE 行星與諧波減速機給北美人形機器人客戶(沒具名),與信邦合作",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 25.6 億元(+1.9%);毛利率 28.2%(去年同期 31.1%);營益率 10.7%(去年同期 13.2%);費用率 17.6%(去年同期 17.9%)",
+    "tech": [
+     {
+      "text": "TUF ONE 減速機:行星式、諧波式與機電一體模組。概念機 TUF-X 全身用近 20 顆(腰用行星、主關節用諧波、手指用微型行星)。公司不做整機。",
+      "by": "公司",
+      "who": "宇隆新品發表(工商時報報導)",
+      "date": "2026-02-03",
+      "src": "https://www.ctee.com.tw/news/20260203701538-430201",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "諧波減速機有 26 件新產品在開發;樣品交期現在 14 天,目標縮到 8–10 天。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": "富果的文是 AI 整理的摘要。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "公司說人形機器人產品已拿到北美多家知名客戶的樣品認證與供應商編碼。家數沒講、客戶沒具名。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": "故事檔另有經濟日報 6/29 同樣的說法。"
+     },
+     {
+      "text": "與信邦簽策略合作備忘錄,靠信邦的客戶關係進美國市場。",
+      "by": "公司",
+      "who": "宇隆 2025/11 法說(經濟日報報導)",
+      "date": "2025-11-13",
+      "src": "https://money.udn.com/money/story/5612/9137793",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "市場講的是「跟著信邦打進北美人形機器人」。減速機與人形占營收多少沒公布;2026 年第一季營收是汽車 77%、自行車 14%、工業及其他 9%。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "公司說客戶給的預示量落在 2027–2029 年,並說目標是新事業營收超過汽車本業(沒給時間)。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "risk": [
+     {
+      "text": "有樣品認證和供應商編碼,但公司沒公布任何訂單量或出貨數字;客戶的預示量是 2027–2029 年的事。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "配合客戶改去美國設廠(原本規劃墨西哥),金額大、要等董事會通過,沒有確定時程。初期先在台灣生產。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "2026 年上半年有高層人事異動,7/2 法說說明已解決(總經理回任董事、經營團隊獲大股東授權)。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "watch": [
+     {
+      "text": "董事會有沒有通過美國設廠與重大資本支出案。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "2027–2029 年的客戶預示量有沒有變成訂單。",
+      "by": "公司",
+      "who": "宇隆 2026/07/02 法說(富果整理)",
+      "date": "2026-07-02",
+      "src": "https://blog.fugle.tw/post/earnings-call-2233-2026-07-02",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "2025 年 11 月法說講過減速機 2026 年占營收要到雙位數,年報出來時對。",
+      "by": "公司",
+      "who": "宇隆 2025/11 法說(優分析報導)",
+      "date": "2025-11-13",
+      "src": "https://uanalyze.com.tw/articles/3089138683",
+      "flag": "?",
+      "note": "只看到搜尋摘要,原頁沒開。"
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "3023",
+    "seg": "接美系訂單",
+    "role": "賣人形機器人線束與連接器給歐美人形機器人廠(沒具名),小量到中量出貨",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 270.1 億元(+15.2%);毛利率 24.3%(去年同期 24.1%);營益率 10.5%(去年同期 10.9%);費用率 13.7%(去年同期 13.2%)",
+    "tech": [
+     {
+      "text": "一台人形機器人約要 50–150 條線束(看整合程度),價值大約數千美元;關節線束要通過數百萬次彎折測試。信邦從線材設計、配方到連接器客製整套做。",
+      "by": "公司",
+      "who": "董事長王紹新(工商時報專訪)",
+      "date": "2026-08-24",
+      "src": "https://www.ctee.com.tw/news/20260824700074-439901",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "每家客戶的認證約要 3–4 年。董事長說全球十多家主要人形機器人廠已打進八到九家(沒具名);台灣與中國的人形業務完全分開。",
+      "by": "公司",
+      "who": "董事長王紹新(工商時報專訪)",
+      "date": "2026-08-24",
+      "src": "https://www.ctee.com.tw/news/20260824700074-439901",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "法人說信邦與五家美國人形機器人新創深度合作,並取得唯一供應商資格。",
+      "by": "法人",
+      "who": "科技新報引述法人",
+      "date": "2026-06-10",
+      "src": "https://technews.tw/2026/06/10/physical-ai-robot-sibon-line/",
+      "flag": "✓",
+      "note": "不是公司說的;同文公司只說產品進入「客戶開發階段」。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "人形機器人占營收多少公司沒公布。12/9 法說把人形列為四個聚焦領域之一(另三個是半導體設備、智慧醫療、能源基礎設施),沒給人形的數字;2026 年前 11 個月工業類營收年增 43%。",
+      "by": "公司",
+      "who": "信邦 2026/12/09 法說(自由時報報導)",
+      "date": "2026-12-10",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5668552",
+      "flag": "✓",
+      "note": "報導只寫「昨日法說會」,法說日期是推算的。"
+     },
+     {
+      "text": "媒體報導:手上 3–4 家歐美人形客戶、已小量出貨,估 2026 年人形營收超過 5 億元、2028 年占比 10% 以上。",
+      "by": "媒體",
+      "who": "旺得富理財網",
+      "date": "2026-03-27",
+      "src": "https://wantrich.chinatimes.com/news/20260327900310-420101",
+      "flag": "?",
+      "note": "原頁打不開,只看到搜尋摘要。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "12/9 法說管理層自己說:大規模投資的效益不會馬上反映在業績上。太陽能需求還沒復甦,2025 年就是因為它中斷了多年的營收成長。",
+      "by": "公司",
+      "who": "信邦 2026/12/09 法說(自由時報報導)",
+      "date": "2026-12-10",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5668552",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "人形現在只是小量到中量出貨,專案剛從開發驗證轉向試量產;董事長說 2028 年才是起飛的關鍵年。",
+      "by": "公司",
+      "who": "信邦管理層(自由時報報導)",
+      "date": "2026-07-02",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5491509",
+      "flag": "✓",
+      "note": "沿用樹檔;「2028 關鍵年」出自 8/24 工商時報專訪。"
+     },
+     {
+      "text": "客戶全部沒具名;點名 Figure、特斯拉的都是媒體敘述,沒有公司或客戶證實。",
+      "by": "媒體",
+      "who": "優分析",
+      "date": "2026-09-14",
+      "src": "https://uanalyze.com.tw/articles/3674455261",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "台中梧棲新廠 2027 年下半年投產。",
+      "by": "公司",
+      "who": "信邦(科技新報報導)",
+      "date": "2026-06-10",
+      "src": "https://technews.tw/2026/06/10/physical-ai-robot-sibon-line/",
+      "flag": "✓",
+      "note": "購廠金額文中沒寫。"
+     },
+     {
+      "text": "公司預估 2028 年出貨量可望到約 20 萬台。",
+      "by": "公司",
+      "who": "信邦(科技新報報導)",
+      "date": "2026-06-10",
+      "src": "https://technews.tw/2026/06/10/physical-ai-robot-sibon-line/",
+      "flag": "✓",
+      "note": "原文沒寫清楚是信邦客戶合計還是整個市場的台數。"
+     },
+     {
+      "text": "公司說 2027 年整體營收要雙位數成長;看人形會不會被單獨講出數字。",
+      "by": "公司",
+      "who": "信邦 2026/12/09 法說(自由時報報導)",
+      "date": "2026-12-10",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5668552",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "4540",
+    "seg": "賣給中國廠、或主要在中國生產",
+    "role": "賣滾珠螺桿、線性滑軌;人形用的線性執行器與行星滾柱螺桿,公司具名說法只到送樣報價",
+    "mix": "機器人占營收:機器人加 CPO 合計約 5%",
+    "fin": "2026 前三季營收 25.6 億元(+43.4%);毛利率 19.7%(去年同期 6.6%);營益率 3.5%(去年同期 −16.2%);費用率 16.3%(去年同期 22.8%)",
+    "tech": [
+     {
+      "text": "人形機器人上臂、下肢用「滾柱螺桿加馬達」的高負載線性執行器,靈巧手用微型執行器。2025 年 8 月底小批量送樣給台灣一家跨足人形的電子大廠,對方已要求報價。",
+      "by": "公司",
+      "who": "副總賴文信(工商時報間接引述)",
+      "date": "2025-08-22",
+      "src": "https://www.ctee.com.tw/news/20250822700270-439901",
+      "flag": "✓",
+      "note": "沿用樹檔。送樣與報價,還不是訂單。"
+     },
+     {
+      "text": "已開發模組化的線性致動器,用來縮短客戶驗證與量產時間;切入下肢與雙臂線性致動器、靈巧手微型螺桿。文中沒有出貨量或營收占比。",
+      "by": "媒體",
+      "who": "理財周刊分析師袁中麟",
+      "date": "2026-12-18",
+      "src": "https://www.moneyweekly.com.tw/_Article?AID=271538",
+      "flag": "✓",
+      "note": "文章沒標這段的出處。"
+     }
+    ],
+    "moat": [],
+    "theme": [
+     {
+      "text": "機器人加 CPO(共同封裝光學,把光通訊元件封在晶片旁的技術)合計只占營收約 5%,機器人單獨占多少沒公布。文中有寫出貨的是 CPO 設備用的微小型螺桿(兩家台系客戶);機器人只寫「已切入供應鏈」。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-30",
+      "src": "https://uanalyze.com.tw/articles/4539058005",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "2026 年前三季營收 25.64 億元、年增 43%;滾珠螺桿訂單能見度到 2027 年第二季,產品漲價約 10%。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-30",
+      "src": "https://uanalyze.com.tw/articles/4539058005",
+      "flag": "✓",
+      "note": "機器人加 CPO 只占約 5%,這個成長不能算在機器人頭上。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "中國市場占營收超過八成(優分析 10/30);理財周刊 12/18 寫約七到八成。中國需求一變就直接影響營運。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-30",
+      "src": "https://uanalyze.com.tw/articles/4539058005",
+      "flag": "✓",
+      "note": "兩個數字都是媒體敘述,不是公司具名的口徑。"
+     },
+     {
+      "text": "公司 2026 年 6 月說明:中國市場產能過剩、價格競爭,獲利空間被壓縮的情況還沒完全緩解。",
+      "by": "公司",
+      "who": "全球傳動(旺得富報導)",
+      "date": "2026-06-29",
+      "src": "https://wantrich.chinatimes.com/news/20260629900337-420101",
+      "flag": "?",
+      "note": "只看到搜尋摘要,原頁沒開。"
+     },
+     {
+      "text": "人形機器人「已出貨」「已取得多家客戶訂單」都只有記者敘述(2025 年 9 月首批小量給中國機電廠);公司具名的說法停在送樣與報價。",
+      "by": "媒體",
+      "who": "工商時報",
+      "date": "2025-08-22",
+      "src": "https://www.ctee.com.tw/news/20250822700270-439901",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "2026/12/22 法說會:看公司自己怎麼講機器人與 CPO 的出貨和占比。",
+      "by": "媒體",
+      "who": "理財周刊分析師袁中麟",
+      "date": "2026-12-18",
+      "src": "https://www.moneyweekly.com.tw/_Article?AID=271538",
+      "flag": "✓",
+      "note": "法說日期只有這一篇提到,沒有對過公開資訊觀測站。"
+     },
+     {
+      "text": "蘇州新廠 2026 年底完工、2027 年第一季開始營運;完成後中國產能占比從 15% 拉到 38%–40%。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-30",
+      "src": "https://uanalyze.com.tw/articles/4539058005",
+      "flag": "✓",
+      "note": "文中沒標來源,語氣像公司規劃。"
+     }
+    ],
+    "missing": [
+     "moat"
+    ]
+   },
+   {
+    "code": "1597",
+    "seg": "賣給中國廠、或主要在中國生產",
+    "role": "賣微型線性滑軌;自己開發六軸手臂與無塵室用人形機器人,還沒看到接單量",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 11.8 億元(+47.0%);毛利率 41.3%(去年同期 41.9%);營益率 16.3%(去年同期 9.3%);費用率 25.1%(去年同期 32.6%)",
+    "tech": [
+     {
+      "text": "微型線性滑軌;自己研發 S0 六軸機械手臂,不用外掛感測器就能偵測碰撞,可以用手拉著教它動作。",
+      "by": "公司",
+      "who": "特助許文璞(工商時報報導)",
+      "date": "2026-07-27",
+      "src": "https://www.ctee.com.tw/news/20260727700288-439901",
+      "flag": "✓",
+      "note": "沿用樹檔。「全球前三大微型線性滑軌廠」是鉅亨的說法,不是公司數字。"
+     },
+     {
+      "text": "半導體無塵室用的人形機器人:簡報寫 2026 年底出貨,逐字稿說的是年底完成原型。",
+      "by": "公司",
+      "who": "直得 2026/11/05 法說(股感整理)",
+      "date": "2026-11-05",
+      "src": "https://www.stockfeel.com.tw/%E7%9B%B4%E5%BE%97-1597-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "moat": [
+     {
+      "text": "公司在德國 Geisingen 蓋新廠,簡報自己列的利基是「德國品質、台灣彈性、有競爭力的價格、快速交期」。",
+      "by": "公司",
+      "who": "直得 2026/11/05 法說(股感整理)",
+      "date": "2026-11-05",
+      "src": "https://www.stockfeel.com.tw/%E7%9B%B4%E5%BE%97-1597-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "flag": "✓",
+      "note": "這是公司的自我描述。法說整理裡沒有市占、專利、客戶數可以對,機器人這塊的護城河等於沒查到。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "機器人占營收多少沒公布。法說講的訂單是再生醫療、產線自動化、國防相關;微型滑軌主要用在光電與醫療設備。",
+      "by": "公司",
+      "who": "直得 2026/11/05 法說(股感整理)",
+      "date": "2026-11-05",
+      "src": "https://www.stockfeel.com.tw/%E7%9B%B4%E5%BE%97-1597-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "S0 六軸手臂公司說「獲得諸多大廠青睞」,沒有接單量;「切入人形關節模組」只有媒體敘述。",
+      "by": "公司",
+      "who": "特助許文璞(工商時報報導)",
+      "date": "2026-07-27",
+      "src": "https://www.ctee.com.tw/news/20260727700288-439901",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "人形機器人「年底出貨」和「年底完成原型」是同一場法說的兩種說法,還不能當成已出貨。",
+      "by": "公司",
+      "who": "直得 2026/11/05 法說(股感整理)",
+      "date": "2026-11-05",
+      "src": "https://www.stockfeel.com.tw/%E7%9B%B4%E5%BE%97-1597-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "中國占營收從 2025 年的 10% 升到 2026 年前三季的 17%,歐洲從 34% 降到 25%。前三季毛利率 41.33%、年減 0.6 個百分點。",
+      "by": "公司",
+      "who": "直得 2026/11/05 法說(股感整理)",
+      "date": "2026-11-05",
+      "src": "https://www.stockfeel.com.tw/%E7%9B%B4%E5%BE%97-1597-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "flag": "✓",
+      "note": "這是整家公司的數字。法說沒有提問環節,也沒給財測。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "無塵室人形機器人 2026 年底到底是出貨,還是只完成原型。",
+      "by": "公司",
+      "who": "直得 2026/11/05 法說(股感整理)",
+      "date": "2026-11-05",
+      "src": "https://www.stockfeel.com.tw/%E7%9B%B4%E5%BE%97-1597-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "4566",
+    "seg": "賣給中國廠、或主要在中國生產",
+    "role": "賣人形機器人關節用的精密加工零件給中國的關節零件廠(二階供應,沒具名)",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 46.4 億元(+23.4%);毛利率 23.2%(去年同期 22.0%);營益率 5.4%(去年同期 4.7%);費用率 17.8%(去年同期 17.3%)",
+    "tech": [
+     {
+      "text": "做關節模組裡的精密加工零件,已切入旋轉關節與手指關節零件。",
+      "by": "媒體",
+      "who": "經濟日報記者宋健生",
+      "date": "2026-11-12",
+      "src": "https://money.udn.com/money/story/124921/9874027",
+      "flag": "✓",
+      "note": "記者敘述,不是公司具名。公司 7/20 的說法是「卡位關鍵關節零組件」。"
+     },
+     {
+      "text": "總裁黃亞興說:用諧波減速器的關節模組零件已用在人形機器人,第三季起放量、第四季訂單已確認;另新增行星減速器關節模組,用在機器狗。",
+      "by": "公司",
+      "who": "總裁黃亞興(2026/07 法說後媒體報導)",
+      "date": "2026-07-21",
+      "src": "https://wantrich.chinatimes.com/news/20260721900201-420101",
+      "flag": "?",
+      "note": "只看到搜尋摘要,而且摘要沒標是哪一篇;網址是同一批搜尋結果裡日期最接近的一篇,沒開過。"
+     }
+    ],
+    "moat": [],
+    "theme": [
+     {
+      "text": "公司說人形機器人關節零組件拿到陸系客戶訂單、速度比預期快,無錫廠滿載,正評估再擴一倍。",
+      "by": "公司",
+      "who": "時碩工業(工商時報報導)",
+      "date": "2026-07-31",
+      "src": "https://www.ctee.com.tw/news/20260731700250-430503",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "人形占營收多少沒公布。「2027 年占 20%」是人工智慧散熱加人形機器人合計的目標,中央社稿裡寫的是法人預期。",
+      "by": "法人",
+      "who": "中央社引述法人(經濟日報轉載)",
+      "date": "2026-07-20",
+      "src": "https://udn.com/news/story/7240/9639355",
+      "flag": "✓",
+      "note": "另有搜尋摘要寫黃亞興自己說「希望新領域明年至少占 20%」,那一頁沒開。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "客戶是中國的人形關節零件廠,時碩是二階供應,不直接對整機廠;客戶沒具名。",
+      "by": "媒體",
+      "who": "經濟日報",
+      "date": "2026-09-15",
+      "src": "https://udn.com/news/story/6656/9754233",
+      "flag": "✓",
+      "note": "沿用樹檔,記者敘述。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "無錫廠擴產一倍有沒有定案(公司說在評估)。",
+      "by": "公司",
+      "who": "時碩工業(工商時報報導)",
+      "date": "2026-07-31",
+      "src": "https://www.ctee.com.tw/news/20260731700250-430503",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "2027 年散熱加人形合計占營收 20% 的目標;看公司會不會把人形單獨拆出來。",
+      "by": "法人",
+      "who": "中央社引述法人(經濟日報轉載)",
+      "date": "2026-07-20",
+      "src": "https://udn.com/news/story/7240/9639355",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "missing": [
+     "moat"
+    ]
+   },
+   {
+    "code": "2308",
+    "seg": "自己做關節或平台,沒有具名客戶或數量",
+    "role": "做關節模組、驅動器等零件要賣給整機廠;雙臂方案先在自家產線試,還沒對外賣",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 5396.7 億元(+37.2%);毛利率 35.5%(去年同期 34.1%);營益率 17.0%(去年同期 14.6%);費用率 18.5%(去年同期 19.5%)",
+    "tech": [
+     {
+      "text": "關節模組把驅動器、馬達、減速機、力量感測器、編碼器裝進同一顆,核心零件都自己開發。力量感測器直接放進關節,碰到東西能感知並停下。沒公布扭矩等規格。",
+      "by": "公司",
+      "who": "台達電自動化展(數位時代報導)",
+      "date": "2026-08-19",
+      "src": "https://www.bnext.com.tw/article/91923/2026-delta-automationtaipei",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "具身智能雙臂協作方案:運算用輝達 Jetson AGX Orin 模組,搭輝達的即時 3D 建模與避障軟體。",
+      "by": "公司",
+      "who": "台達電自動化展(數位時代報導)",
+      "date": "2026-08-19",
+      "src": "https://www.bnext.com.tw/article/91923/2026-delta-automationtaipei",
+      "flag": "✓",
+      "note": "用輝達平台是技術採用,不是輝達跟它買東西。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "關節裡的馬達、驅動器、減速機、感測器全部自製;2025 年成立機器人研究院。",
+      "by": "公司",
+      "who": "台達電自動化展(數位時代報導)",
+      "date": "2026-08-19",
+      "src": "https://www.bnext.com.tw/article/91923/2026-delta-automationtaipei",
+      "flag": "✓",
+      "note": "這是技術自主的事實。還沒有外部客戶,所以沒有「客戶換不掉」的證據。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "市場講它是人形機器人的關節供應商。公司明講現階段不做自有品牌人形整機,要當核心零件與子系統供應商。機器人占營收多少沒公布。",
+      "by": "公司",
+      "who": "機電事業群總經理高璐華(數位時代報導)",
+      "date": "2026-08-19",
+      "src": "https://www.bnext.com.tw/article/91923/2026-delta-automationtaipei",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "2024 年 12 月投資德國人形新創 NEURA 約 1,000 萬歐元,公告寫的目的是「策略考量」,沒有提供貨。",
+      "by": "公司",
+      "who": "台達電重大訊息(科技新報報導)",
+      "date": "2024-12-22",
+      "src": "https://finance.technews.tw/2024/12/23/delta-and-neura-robotics/",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "雙臂方案還在台灣自家產線做概念驗證(POC),要確認符合製造需求後才逐步對外推廣。沒有時間表、沒有外部客戶。",
+      "by": "公司",
+      "who": "台達電自動化展(數位時代報導)",
+      "date": "2026-08-19",
+      "src": "https://www.bnext.com.tw/article/91923/2026-delta-automationtaipei",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "watch": [
+     {
+      "text": "雙臂方案什麼時候對外賣、關節模組有沒有第一個外部客戶。公司目前沒給時間。",
+      "by": "公司",
+      "who": "台達電自動化展(數位時代報導)",
+      "date": "2026-08-19",
+      "src": "https://www.bnext.com.tw/article/91923/2026-delta-automationtaipei",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "靈巧手做不做,公司說還在評估。",
+      "by": "公司",
+      "who": "品牌長郭珊珊(經濟日報報導)",
+      "date": "2026-08-20",
+      "src": "https://money.udn.com/money/story/5612/9702487",
+      "flag": "✓",
+      "note": "沿用故事檔。"
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "1504",
+    "seg": "自己做關節或平台,沒有具名客戶或數量",
+    "role": "賣關節模組與無框馬達給機器狗整機廠(沒具名);人形六大關節還在合作開發",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 477.8 億元(+9.2%);毛利率 23.9%(去年同期 24.0%);營益率 9.2%(去年同期 9.8%);費用率 14.6%(去年同期 14.2%)",
+    "tech": [
+     {
+      "text": "關節模組把無框電機、諧波與行星減速機、編碼器、伺服驅動器整合在一起;已推出髖關節和四足機器人用的旋轉關節。",
+      "by": "公司",
+      "who": "東元回覆中央社",
+      "date": "2026-08-06",
+      "src": "https://www.cna.com.tw/news/afe/202608060119.aspx",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "TJM 系列關節模組有五種尺寸,額定扭矩 17 到 361 牛頓米,最輕 0.7 公斤。",
+      "by": "公司",
+      "who": "東元電機(科技新報報導)",
+      "date": "2026-07-15",
+      "src": "https://technews.tw/2026/07/15/tjm-series/",
+      "flag": "✓",
+      "note": "沿用故事檔。"
+     },
+     {
+      "text": "機器狗一條腿 3 個、一隻 12 個關節模組。沒講單價。",
+      "by": "公司",
+      "who": "總經理高飛鳶(科技新報報導)",
+      "date": "2025-08-20",
+      "src": "https://technews.tw/?p=1429152",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "moat": [],
+    "theme": [
+     {
+      "text": "關節模組已用在四足機器狗的實際產品;人形是「正與科技公司合作開發」。機器人占營收多少沒公布,客戶都沒具名。",
+      "by": "公司",
+      "who": "東元回覆中央社",
+      "date": "2026-08-06",
+      "src": "https://www.cna.com.tw/news/afe/202608060119.aspx",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "risk": [
+     {
+      "text": "人形六大關節模組、與感測器/減速機/晶片廠結盟,公司用的字都是「未來目標」,沒有時程、沒有具名夥伴,出貨量也沒講。",
+      "by": "公司",
+      "who": "東元回覆中央社",
+      "date": "2026-08-06",
+      "src": "https://www.cna.com.tw/news/afe/202608060119.aspx",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "watch": [
+     {
+      "text": "人形六大關節(肩、膝、腕等)有沒有從「合作開發」變成送樣或出貨。",
+      "by": "公司",
+      "who": "東元回覆中央社",
+      "date": "2026-08-06",
+      "src": "https://www.cna.com.tw/news/afe/202608060119.aspx",
+      "flag": "✓",
+      "note": "公司沒給時間點。"
+     }
+    ],
+    "missing": [
+     "moat"
+    ]
+   },
+   {
+    "code": "2359",
+    "seg": "自己做關節或平台,沒有具名客戶或數量",
+    "role": "賣 AI 3D 視覺(機器人的眼睛)給工廠與設備商;公司自己說不做機器人",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 33.6 億元(+5.7%);毛利率 20.4%(去年同期 22.2%);營益率 −1.6%(去年同期 1.2%);費用率 22.0%(去年同期 21.0%)",
+    "tech": [
+     {
+      "text": "新一代 3D 視覺相機能處理透明、強反光、極深色的物件,取得立體資訊後直接導引機器人抓取。",
+      "by": "公司",
+      "who": "董事長陳政隆,2026 自動化展(科技新報報導)",
+      "date": "2026-08-20",
+      "src": "https://finance.technews.tw/2026/08/20/ai-system-supplier/",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "主動感知視覺可從 5 公尺外找到物體,整合輝達的 GR00T 模型與 Jetson 平台。",
+      "by": "公司",
+      "who": "所羅門(經濟日報報導)",
+      "date": "2025-12-04",
+      "src": "https://udn.com/news/story/7251/9181079",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "「主動式視覺」技術已取得美國專利。",
+      "by": "公司",
+      "who": "所羅門,2026 自動化展(科技新報報導)",
+      "date": "2026-08-20",
+      "src": "https://finance.technews.tw/2026/08/20/ai-system-supplier/",
+      "flag": "✓",
+      "note": "文中沒寫專利號。"
+     },
+     {
+      "text": "董事長說人工智慧相關客戶已到 500–600 家,重購率接近四成。",
+      "by": "公司",
+      "who": "董事長陳政隆(工商時報報導)",
+      "date": "2026-06-10",
+      "src": "https://www.ctee.com.tw/news/20260610700215-430502",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "具名客戶:美國醫療器材廠瑞思邁,已大量用它的系統抓透明的呼吸器零件。",
+      "by": "公司",
+      "who": "董事長陳政隆,2026 自動化展(科技新報報導)",
+      "date": "2026-08-20",
+      "src": "https://finance.technews.tw/2026/08/20/ai-system-supplier/",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "theme": [
+     {
+      "text": "市場講它是輝達人形機器人的視覺夥伴。輝達是技術合作,不是買方;公司說人形機器人還沒有客戶,估 2028 年才商用。",
+      "by": "公司",
+      "who": "所羅門(Taipei Times 報導)",
+      "date": "2026-08-10",
+      "src": "https://www.taipeitimes.com/News/biz/archives/2026/08/10/2003862203",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "視覺與機器人占營收多少沒公布。2026 年 5 月營收 5.25 億元、年增 66.8%,報導歸因於能源設備受資料中心需求帶動;前五月累計 17.66 億元、年減 3.25%。",
+      "by": "媒體",
+      "who": "工商時報記者何英煒",
+      "date": "2026-06-10",
+      "src": "https://www.ctee.com.tw/news/20260610700215-430502",
+      "flag": "✓",
+      "note": "營收數字是記者敘述。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "公司自己說:軟體毛利高但單價低,只賣軟體進不了客戶產線,所以要往模組、設備做;新技術進產線要比較長的驗證時間。",
+      "by": "公司",
+      "who": "董事長陳政隆,2026 自動化展(科技新報報導)",
+      "date": "2026-08-20",
+      "src": "https://finance.technews.tw/2026/08/20/ai-system-supplier/",
+      "flag": "✓",
+      "note": "「軟體單價低」另見工商時報 6/10。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "從軟體商轉成「AI 系統供應商」(軟體→模組→設備),有沒有反映在營收結構上。",
+      "by": "公司",
+      "who": "董事長陳政隆,2026 自動化展(科技新報報導)",
+      "date": "2026-08-20",
+      "src": "https://finance.technews.tw/2026/08/20/ai-system-supplier/",
+      "flag": "✓",
+      "note": "公司沒給時間點或數字目標。"
+     },
+     {
+      "text": "人形機器人公司估 2028 年才商用。",
+      "by": "公司",
+      "who": "所羅門(Taipei Times 報導)",
+      "date": "2026-08-10",
+      "src": "https://www.taipeitimes.com/News/biz/archives/2026/08/10/2003862203",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "1536",
+    "seg": "自己做關節或平台,沒有具名客戶或數量",
+    "role": "做行星與諧波減速器,公司說已供貨數家機器人客戶(沒具名);本業是電動車齒輪",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 35.9 億元(+0.8%);毛利率 4.9%(去年同期 5.1%);營益率 −14.4%(去年同期 −7.8%);費用率 19.3%(去年同期 12.9%)",
+    "tech": [
+     {
+      "text": "替人形機器人開發並承製諧波減速器與行星減速器,用在脖子、肩膀、腰、髖關節。",
+      "by": "公司",
+      "who": "和大 2026/07/22 法說(富果整理)",
+      "date": "2026-07-22",
+      "src": "https://blog.fugle.tw/post/earnings-call-1536-2026-07-22",
+      "flag": "✓",
+      "note": "富果的文是 AI 整理的摘要,不是逐字稿。"
+     },
+     {
+      "text": "旗下邦泰做 PEEK(一種高強度工程塑膠)複材行星齒輪:一顆約 80 公克,金屬版約 500 公克,減重 84%;已送樣國內外機器人廠驗證。",
+      "by": "公司",
+      "who": "和大總裁暨邦泰董事長沈國榮(經濟日報報導)",
+      "date": "",
+      "src": "https://udn.com/news/story/7240/9287816",
+      "flag": "✓",
+      "note": "沿用樹檔;樹檔沒記這一則的日期。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "和大是諧波減速機廠盟英的股東,透過盟英布局諧波減速機、精密齒輪與關節模組。",
+      "by": "媒體",
+      "who": "經濟日報記者宋健生",
+      "date": "2026-11-12",
+      "src": "https://money.udn.com/money/story/124921/9874027",
+      "flag": "✓",
+      "note": "記者敘述。持股比例沒查到。"
+     },
+     {
+      "text": "汽車傳動零件客戶有特斯拉、Rivian、BorgWarner、福特,北美占營收 69%。",
+      "by": "公司",
+      "who": "和大 2026/07/22 法說(富果整理)",
+      "date": "2026-07-22",
+      "src": "https://blog.fugle.tw/post/earnings-call-1536-2026-07-22",
+      "flag": "✓",
+      "note": "這是車用本業的客戶關係,不是機器人訂單;機器人這塊的認證或供應商編碼沒查到。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "市場講「供貨特斯拉機器人」「每週出 600 套、明年上看 10 萬套」。這幾個數字是經濟日報記者敘述,文中沒有公司具名,客戶只寫「美系合作大廠」。",
+      "by": "媒體",
+      "who": "經濟日報記者宋健生",
+      "date": "2026-11-12",
+      "src": "https://money.udn.com/money/story/124921/9874027",
+      "flag": "✓",
+      "note": "沈國榮 7 月底受訪的原話是「和大轉型也要爭取特斯拉機器人的訂單」(鏡週刊)。"
+     },
+     {
+      "text": "公司 7/22 法說說減速器「已開始為數家客戶供貨」,客戶因保密協議不講。機器人占營收沒公布;汽車傳動零件占 85%。",
+      "by": "公司",
+      "who": "和大 2026/07/22 法說(富果整理)",
+      "date": "2026-07-22",
+      "src": "https://blog.fugle.tw/post/earnings-call-1536-2026-07-22",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "risk": [
+     {
+      "text": "2026 年前三季每股虧 1.96 元,一季比一季虧得多(−0.52、−0.59、−0.85)。",
+      "by": "公司",
+      "who": "和大 2026 年第三季財報(Yahoo 股市整理)",
+      "date": "2026-12-18",
+      "src": "https://tw.stock.yahoo.com/quote/1536.TW/eps",
+      "flag": "✓",
+      "note": "沿用故事檔。"
+     },
+     {
+      "text": "沈國榮說特斯拉訂單從一年 75 億元掉到 48 億元:上海廠被要求在地化生產,後來又失去柏林廠訂單,只剩美國廠。",
+      "by": "公司",
+      "who": "集團總裁沈國榮(鏡週刊專訪)",
+      "date": "2026-08-01",
+      "src": "https://www.mirrormedia.mg/story/20260728fin001",
+      "flag": "✓",
+      "note": "他同時說機器人需求目前不大。"
+     },
+     {
+      "text": "公司說最大的營運風險是缺工,產能能不能及時到位是變數。",
+      "by": "公司",
+      "who": "和大 2026/07/22 法說(富果整理)",
+      "date": "2026-07-22",
+      "src": "https://blog.fugle.tw/post/earnings-call-1536-2026-07-22",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "watch": [
+     {
+      "text": "2025 年 9 月公司說 3 個機器人減速零件設計案(2 家試樣、1 家報價)2026 年量產出貨;年報時對有沒有做到、占多少。",
+      "by": "公司",
+      "who": "和大(中央社報導)",
+      "date": "2025-09-09",
+      "src": "https://www.cna.com.tw/news/afe/202509090033.aspx",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "記者寫的「2027 年全年上看 10 萬套」會不會出現在公司自己的說法裡。",
+      "by": "媒體",
+      "who": "經濟日報記者宋健生",
+      "date": "2026-11-12",
+      "src": "https://money.udn.com/money/story/124921/9874027",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "6166",
+    "seg": "做大腦主機(工業電腦)",
+    "role": "賣機器人控制器(機器人的主機)給美、中機器人新創與達明,手上 10 個專案",
+    "mix": "機器人占營收:約 7%–8%",
+    "fin": "2026 前三季營收 123.9 億元(+42.6%);毛利率 34.3%(去年同期 35.4%);營益率 11.6%(去年同期 5.2%);費用率 22.7%(去年同期 30.2%)",
+    "tech": [
+     {
+      "text": "主要賣控制器,四個方向:四足、輪式、壁掛(協作型)、人形。",
+      "by": "公司",
+      "who": "總經理黃怡暾(自由時報報導)",
+      "date": "2026-07-28",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5520506",
+      "flag": "✓",
+      "note": "樹檔另記產品名:DLAP-711 是為人形與自主移動機器人設計,用輝達平台(經濟日報 2026/03/20)。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "手上 10 個進行中的機器人專案,部分與輝達、英特爾合作。從開發到量產通常要 1–2 年。",
+      "by": "公司",
+      "who": "總經理黃怡暾(自由時報報導)",
+      "date": "2026-07-28",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5520506",
+      "flag": "✓",
+      "note": "「1–2 年」出自優分析 10/06。客戶沒具名,樹檔記公司說中、美兩地都有領頭客戶、不少是新創。"
+     },
+     {
+      "text": "和鴻海合資法博智能移動(鴻海 51%、凌華 49%),目標把產品導入鴻海的工廠;法博已與國內最大的協作機器人廠深度合作。",
+      "by": "公司",
+      "who": "總經理黃怡暾(自由時報報導)",
+      "date": "2026-07-28",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5520506",
+      "flag": "✓",
+      "note": "文中沒點名達明;持股比例是報導引的公開資料。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "機器人約占營收 7%–8%(2026 年 7 月),2028 年拚到 10%。",
+      "by": "公司",
+      "who": "總經理黃怡暾(自由時報報導)",
+      "date": "2026-07-28",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5520506",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "含機器人在內的「智能實體自動化」產品線,2026 年上半年年增 54%、第二季占營收約 13%;機器人只是其中一部分。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-06",
+      "src": "https://uanalyze.com.tw/articles/5966156542",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "risk": [
+     {
+      "text": "2026 年以研發和展示為主,2027 年才試量產、2028 年才較大規模放量。優分析提醒:10 個專案的驗證若遞延,10% 的目標會往後挪。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-06",
+      "src": "https://uanalyze.com.tw/articles/5966156542",
+      "flag": "✓",
+      "note": "時程是公司說的,「會往後挪」是作者提醒。"
+     },
+     {
+      "text": "法博 2026 年營收約 300 萬美元,還沒獲利。",
+      "by": "公司",
+      "who": "總經理黃怡暾(自由時報報導)",
+      "date": "2026-07-28",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5520506",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "記憶體、固態硬碟、電路板、處理器漲價又拉長交期,2026 年第二季毛利率掉到 32%。",
+      "by": "媒體",
+      "who": "優分析產業數據中心(依公司說明整理)",
+      "date": "2026-10-06",
+      "src": "https://uanalyze.com.tw/articles/5966156542",
+      "flag": "✓",
+      "note": "這是整家公司的毛利率。公司說全年力拚回到上半年平均 34.55%。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "2027 年機器人業務進入試量產。",
+      "by": "公司",
+      "who": "總經理黃怡暾(自由時報報導)",
+      "date": "2026-07-28",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5520506",
+      "flag": "✓",
+      "note": "優分析 10/06 寫的是「2027 年底至 2028 年陸續量產」,兩篇寫法略有不同。"
+     },
+     {
+      "text": "與達明合作的 3–4 個專案,公司說 2026 年陸續落地,年報時對。",
+      "by": "公司",
+      "who": "凌華 2025/12 法說(經濟日報報導)",
+      "date": "2025-12-02",
+      "src": "https://udn.com/news/story/7240/9177368",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "法博 2027 年營收目標成長 50%。",
+      "by": "公司",
+      "who": "總經理黃怡暾(自由時報報導)",
+      "date": "2026-07-28",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5520506",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "2395",
+    "seg": "做大腦主機(工業電腦)",
+    "role": "賣機器人控制系統(工業電腦)給服務型機器人廠,具名客戶是 Aeolus",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 789.5 億元(+49.1%);毛利率 37.6%(去年同期 39.8%);營益率 19.8%(去年同期 16.5%);費用率 17.8%(去年同期 23.2%)",
+    "tech": [
+     {
+      "text": "AFE-R750 機器人控制系統,支援輝達 Jetson Orin NX 與 AGX Orin,搭自家 Robotic Suite(以 ROS2 這套機器人開放軟體為基礎)。",
+      "by": "公司",
+      "who": "研華官網新聞稿",
+      "date": "2026-05-26",
+      "src": "https://www.advantech.com/zh-tw/resources/news/advantech-and-aeolus-robotics",
+      "flag": "✓",
+      "note": "沿用樹檔。"
+     },
+     {
+      "text": "另推搭輝達 Jetson Thor 的 MIC-743 主機、MIC-742 機器人開發套件與控制器。",
+      "by": "媒體",
+      "who": "DIGITIMES",
+      "date": "2025-08",
+      "src": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=13&id=736883",
+      "flag": "?",
+      "note": "沿用樹檔,樹檔註明只見搜尋摘要。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "具名採用:Aeolus 的室內服務型人形機器人用 AFE-R750 當中央運算核心。",
+      "by": "公司",
+      "who": "研華官網新聞稿",
+      "date": "2026-05-26",
+      "src": "https://www.advantech.com/zh-tw/resources/news/advantech-and-aeolus-robotics",
+      "flag": "✓",
+      "note": "沿用樹檔。只有這一個具名機器人客戶。"
+     },
+     {
+      "text": "法人稱研華是輝達最高等級(Elite)的合作夥伴。",
+      "by": "法人",
+      "who": "經濟日報引述法人",
+      "date": "2026-03-01",
+      "src": "https://udn.com/news/story/7253/9352765",
+      "flag": "✓",
+      "note": "沿用樹檔;不是公司說的。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "11/4 法說:三年前成立機器人專責事業單位,2026 年相關業務成長約 200%–300%,但營收貢獻仍小。占營收多少沒公布。",
+      "by": "公司",
+      "who": "研華 2026/11/04 法說(自由時報報導)",
+      "date": "2026-11-04",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5629442",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "risk": [
+     {
+      "text": "機器人營收貢獻仍小,公司沒給占比或目標;法說報導裡沒有任何機器人客戶名稱。",
+      "by": "公司",
+      "who": "研華 2026/11/04 法說(自由時報報導)",
+      "date": "2026-11-04",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5629442",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "高階邊緣伺服器的關鍵零組件成本占比高,毛利率要看產品組合;第四季毛利率預估 36%–38%。",
+      "by": "公司",
+      "who": "研華 2026/11/04 法說(自由時報報導)",
+      "date": "2026-11-04",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5629442",
+      "flag": "✓",
+      "note": "這是整家公司的毛利率,不是機器人產品的。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "2027 年公司會不會公布機器人占營收或接單數字。目前只給成長率,並說機器人會以邊緣運算為核心繼續發展。",
+      "by": "公司",
+      "who": "研華 2026/11/04 法說(自由時報報導)",
+      "date": "2026-11-04",
+      "src": "https://ec.ltn.com.tw/article/breakingnews/5629442",
+      "flag": "✓",
+      "note": "公司沒給機器人的時間點或目標。"
+     }
+    ],
+    "missing": []
+   },
+   {
+    "code": "4585",
+    "seg": "做協作手臂與整機",
+    "role": "賣內建視覺的協作手臂給電子、半導體廠,部分經歐姆龍通路;輪式人形還在訓練",
+    "mix": "機器人占營收:公司沒公布",
+    "fin": "2026 前三季營收 15.0 億元(+11.0%);毛利率 51.8%(去年同期 51.1%);營益率 6.2%(去年同期 6.2%);費用率 45.7%(去年同期 44.9%)",
+    "tech": [
+     {
+      "text": "手臂內建 AI 視覺,相機模組、關節模組、伺服馬達、電路與軟體都自己研發。",
+      "by": "公司",
+      "who": "達明 2026/03/23 法說(富果整理)",
+      "date": "2026-03-23",
+      "src": "https://blog.fugle.tw/post/earnings-call-4585-2026-03-23",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "TM45S:單臂可搬 50 公斤、雙臂同動最高 100 公斤,鎖定 AI 伺服器與半導體搬運。人形 TM Xplore I 在 2026 年進到 2.0 版,可做簡單的包裝產線。",
+      "by": "公司",
+      "who": "達明法說簡報(優分析整理)",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/6366256342",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "moat": [
+     {
+      "text": "2026/10/01 取得 IEC 62443-4-2 SL2 認證(工業控制設備的國際資安標準),報導稱是協作機器人全球第一張。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/6366256342",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "自有通路(直接客戶加系統整合商)占營收 41%,2023 年只有 19%;歐姆龍占比降到 23%。",
+      "by": "公司",
+      "who": "達明 2026/03/23 法說(富果整理)",
+      "date": "2026-03-23",
+      "src": "https://blog.fugle.tw/post/earnings-call-4585-2026-03-23",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "公司說產品 100% 台灣製造、不用中國供應鏈;2026 年 7 月被輝達列進 Jetson Thor 合作夥伴名單。",
+      "by": "公司",
+      "who": "達明(優分析整理)",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/6366256342",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "theme": [
+     {
+      "text": "本業就是機器人(協作手臂):2025 年營收 18.22 億元、年增 23%,毛利率 51%,每股賺 1.46 元。市場現在講的是人形 TM Xplore 和輝達合作,人形還在試用與訓練階段。",
+      "by": "公司",
+      "who": "達明 2026/03/23 法說(富果整理)",
+      "date": "2026-03-23",
+      "src": "https://blog.fugle.tw/post/earnings-call-4585-2026-03-23",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "半導體應用占營收已超過三成;2026 年第二季營收年增 29.3%,獲利創上市以來新高。",
+      "by": "公司",
+      "who": "達明(優分析整理)",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/6366256342",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "risk": [
+     {
+      "text": "人形到客戶端的時間講過兩種:3 月法說是 2026 下半年在客戶端試用;10 月整理寫 2027 上半年完成技能訓練後,才交客戶做概念驗證(POC)。公司也說人形還沒有法規標準,資安與使用安全待克服。",
+      "by": "公司",
+      "who": "達明法說簡報(優分析整理)",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/6366256342",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "優分析作者把中國同業價格戰列為風險。達明 2025 年中國占營收 29%。",
+      "by": "媒體",
+      "who": "優分析產業數據中心",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/6366256342",
+      "flag": "✓",
+      "note": "「價格戰」是作者提醒,沒有附數字;29% 出自 3/23 法說(富果整理)。"
+     },
+     {
+      "text": "2025 年第二季曾因關稅、訂單遞延,營收季減約 20%;美國、墨西哥設廠要看關稅結果與客戶需求,公司說進度審慎。",
+      "by": "公司",
+      "who": "達明 2026/03/23 法說(富果整理)",
+      "date": "2026-03-23",
+      "src": "https://blog.fugle.tw/post/earnings-call-4585-2026-03-23",
+      "flag": "✓",
+      "note": "季減數字出自優分析 10/02。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "TM45S 2026 年底對外發售、2027 年正式出貨;雙臂機器人 2026 年底到 2027 年初開始導入客戶的概念驗證。",
+      "by": "公司",
+      "who": "達明法說簡報(優分析整理)",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/6366256342",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "TM Xplore I 2027 年上半年完成技能訓練,之後交客戶試運轉。",
+      "by": "公司",
+      "who": "達明法說簡報(優分析整理)",
+      "date": "2026-10-02",
+      "src": "https://uanalyze.com.tw/articles/6366256342",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "公司說毛利率要維持在 50% 左右。",
+      "by": "公司",
+      "who": "達明 2026/03/23 法說(富果整理)",
+      "date": "2026-03-23",
+      "src": "https://blog.fugle.tw/post/earnings-call-4585-2026-03-23",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "missing": []
+   }
+  ],
+  "note": "2026-12-20 查的。「本機資料」那一行是整家公司的財報,不是機器人那一塊。護城河格子空著的(全球傳動、東元、時碩工業)是機器人這塊沒查到認證、供應商編碼、專利或具名客戶,不是漏寫。"
+ }
+}

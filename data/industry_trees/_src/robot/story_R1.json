@@ -1,0 +1,873 @@
+{
+  "asof": "2026-12-19",
+  "demand": [
+    {
+      "lead": 1,
+      "text": "2026 上半年全球人形機器人出貨近 2.5 萬台,年增 432.1%,市場規模超過 7.4 億美元。中國廠商占全球出貨 95% 以上。中國市場自己就買走超過 1.9 萬台,約占全球 77.9%。",
+      "by": "研究機構",
+      "who": "IDC",
+      "date": "2026-09-29",
+      "src": "https://www.idc.com/?p=121156",
+      "flag": "✓",
+      "note": "數字與線索一致。IDC 這頁沒有列廠商排名。"
+    },
+    {
+      "lead": 1,
+      "text": "科研教育、表演展示、政府(資料收集中心)三種用途合計,從 2025 全年的 83.8% 降到 2026 上半年的 69%。也就是約七成還不是買去真正上工。",
+      "by": "研究機構",
+      "who": "IDC",
+      "date": "2026-09-29",
+      "src": "https://www.idc.com/?p=121156",
+      "flag": "✓",
+      "note": "線索寫「研究/教學/展演/收集資料」。IDC 原文是三類合計 69%,沒有各自的比例。"
+    },
+    {
+      "lead": 2,
+      "text": "2026 第 3 季全球出貨超過 1.6 萬台,前三季累計超過 3.8 萬台。第 3 季市占:智元 28.8%、宇樹 26.1%、優必選 19.8%,前五家合計 85%。新增的量主要來自服務與導覽,不是工廠。",
+      "by": "研究機構",
+      "who": "Counterpoint Research",
+      "date": "2026-12-03",
+      "src": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "flag": "✓",
+      "note": "數字與線索一致。這篇沒有給全年預估。"
+    },
+    {
+      "lead": 2,
+      "text": "Counterpoint 8 月的說法:上半年出貨超過 2.2 萬台,年增近 300%,估 2026 全年超過 5 萬台。上半年用途:表演娛樂加資料與研究合計仍超過六成,製造只占 13%,倉儲物流 5%。",
+      "by": "研究機構",
+      "who": "Counterpoint Research",
+      "date": "2026-08-20",
+      "src": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+      "flag": "✓",
+      "note": "同樣是 2026 上半年,Counterpoint 算 2.2 萬台、IDC 算 2.5 萬台、Frost & Sullivan 算 3.6 萬台。三家算法不同,不能放一起比。"
+    },
+    {
+      "lead": 3,
+      "text": "高盛把 2026 年全球出貨預估從 5.1 萬台調高到 7.5 萬台。2030 年從 25.6 萬調到 89 萬台,2035 年從 140 萬調到 650 萬台。",
+      "by": "法人",
+      "who": "高盛(華爾街見聞轉述報告內容)",
+      "date": "2026-09-01",
+      "src": "https://wallstreetcn.com/articles/3780779",
+      "flag": "✓",
+      "note": "線索寫 9 月。報告其實是 8 月底出的(財聯社 8/31 已報導,這點只看到搜尋摘要);華爾街見聞這篇頁面只顯示 09/01、沒有年份。我沒看到高盛報告原文,只看到媒體轉述。"
+    },
+    {
+      "lead": 3,
+      "text": "12 月中媒體轉述高盛產業調研:受訪專家估 2027 年約 20 萬台,高於高盛自己約 15 萬台的預估。",
+      "by": "法人",
+      "who": "高盛(新浪財經轉述)",
+      "date": "2026-12-14",
+      "src": "https://finance.sina.cn/stock/jdts/2026-12-14/detail-inkecisc2896408.d.html",
+      "flag": "?",
+      "note": "只看到搜尋摘要,沒有打開頁面確認。"
+    },
+    {
+      "lead": 4,
+      "text": "TrendForce 估 2027 年全球人形機器人出貨「最多」15 萬台。理由是整機廠擴大產量,加上工業與商用服務場景增加。它另外說 2027 年的重點會是 AI 推論。",
+      "by": "研究機構",
+      "who": "TrendForce",
+      "date": "2026-12-08",
+      "src": "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+      "flag": "✓",
+      "note": "與線索一致。15 萬是上限的說法,不是確定數字。"
+    },
+    {
+      "lead": 5,
+      "text": "Frost & Sullivan 算 2026 上半年全球人形機器人賣出 3.6 萬台、營收 5.4 億美元,已超過 2025 全年(3.5 萬台、5 億美元)。其中真的做「生產作業」的只有 1,200 台、7,800 萬美元。",
+      "by": "研究機構",
+      "who": "Frost & Sullivan(深藍財經轉述,新浪財經刊出)",
+      "date": "2026-09-29",
+      "src": "https://cj.sina.com.cn/articles/view/1961718870/74ed745602001j02m",
+      "flag": "✓",
+      "note": "線索說是第一財經報導,我沒找到第一財經那篇;看到的是深藍財經與財經網的轉述,沒看到報告原文。報告分類叫「生產作業」。3.6 萬台比 IDC 的 2.5 萬多很多,算法不同不能放一起比。"
+    },
+    {
+      "lead": 5,
+      "text": "同一份報告:身高 100 公分以下的小型機器人賣了 1.97 萬台,超過總量一半,但營收只有 1,900 萬美元,不到 4%。全尺寸具身智能機型 5,800 台,卻占營收約六成(3.24 億美元)。",
+      "by": "研究機構",
+      "who": "Frost & Sullivan(深藍財經轉述,新浪財經刊出)",
+      "date": "2026-09-29",
+      "src": "https://cj.sina.com.cn/articles/view/1961718870/74ed745602001j02m",
+      "flag": "✓",
+      "note": "線索沒有這一段,是查證時多看到的。說明「台數多」不等於「錢多」。"
+    },
+    {
+      "lead": 6,
+      "text": "中國工信部科技司司長魏巍在國新辦記者會說:2026 上半年中國人形機器人整機產品超過 400 款,產量超過 4 萬台,估全年超過 10 萬台。",
+      "by": "官方",
+      "who": "中國工信部科技司司長魏巍(新京報報導)",
+      "date": "2026-10-19",
+      "src": "https://www.bjnews.com.cn/detail/1792402526129647.html",
+      "flag": "✓",
+      "note": "與線索一致。這是「產量」不是出貨;光中國產量就比 IDC 的全球出貨 2.5 萬台還多,兩個數字不能直接比。我看的是媒體報導,不是工信部原始統計。"
+    }
+  ],
+  "chip": [
+    {
+      "lead": 7,
+      "text": "NVIDIA Jetson Thor 在 2025/08/25 開賣。開發套件 3,499 美元起,AI 算力最高 2,070 FP4 TFLOPS,記憶體 128GB,功耗上限 130 瓦。",
+      "by": "公司",
+      "who": "NVIDIA 新聞稿",
+      "date": "2025-08-25",
+      "src": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+      "flag": "✓",
+      "note": "與線索一致。新聞稿沒寫 T5000 量產模組的價格。"
+    },
+    {
+      "lead": 7,
+      "text": "開賣時 NVIDIA 點名的早期採用者:Agility Robotics、Amazon Robotics、Boston Dynamics、Caterpillar、Figure、Hexagon、Medtronic、Meta。還在評估的:1X、John Deere、OpenAI、Physical Intelligence。",
+      "by": "公司",
+      "who": "NVIDIA 新聞稿",
+      "date": "2025-08-25",
+      "src": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+      "flag": "✓",
+      "note": "名單裡沒有 Tesla(Tesla 用自家晶片)。"
+    },
+    {
+      "lead": 7,
+      "text": "2026/07 NVIDIA 的新名單:1X、Agile Robots、Amazon Robotics、Boston Dynamics、FANUC、Hitachi、Techman Robot(達明,台灣的協作機器人廠)。",
+      "by": "公司",
+      "who": "NVIDIA 官方部落格",
+      "date": "2026-07-15",
+      "src": "https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai/",
+      "flag": "✓",
+      "note": "達明做的是協作手臂,不是人形機器人。「達明是台灣廠商」是我補的背景,這頁沒寫。"
+    },
+    {
+      "lead": 8,
+      "text": "2026/07 Jetson 全線漲價。Thor 開發套件從 3,499 漲到 5,499 美元(+57%);T5000 模組 2,999 漲到 4,999 美元(+67%);T4000 模組 1,999 漲到 2,999 美元(+50%)。",
+      "by": "媒體",
+      "who": "CNX Software",
+      "date": "2026-07-22",
+      "src": "https://cnx-software.com/2026/07/22/nvidia-increases-the-price-of-jetson-modules-and-devkits-by-up-to-101",
+      "flag": "✓",
+      "note": "線索的「最多 67%」是 Thor 系列裡最高的(T5000 模組)。整個 Jetson 產品線最高漲 101%(Jetson Nano)。模組價格是一次買 1,000 顆以上的價。"
+    },
+    {
+      "lead": 8,
+      "text": "NVIDIA 發表較小的 T3000(865 FP4 TFLOPS、32GB)與 T2000(400 FP4 TFLOPS、16GB),預定 2027 年第 1 季供貨。T3000 的體積與功耗約是 T5000 的一半。",
+      "by": "公司",
+      "who": "NVIDIA 官方部落格",
+      "date": "2026-07-15",
+      "src": "https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai/",
+      "flag": "✓",
+      "note": "線索說「較便宜」。NVIDIA 沒公布這兩顆的價格,只說改用 T3000 有助在記憶體漲價時降低成本。"
+    },
+    {
+      "lead": 9,
+      "text": "NVIDIA 自己的教學:π0.5 在 Jetson AGX Thor 上,未優化每次推論約 132 毫秒,用 TensorRT 優化後約 49 毫秒。換算約每秒 8 次到 20 次。",
+      "by": "公司",
+      "who": "NVIDIA Jetson AI Lab 教學",
+      "date": "",
+      "src": "https://www.jetson-ai-lab.com/tutorials/openpi_on_thor",
+      "flag": "✓",
+      "note": "頁面只給毫秒,「每秒幾次」是我用 1000 除出來的。頁面沒標日期(頁尾 2026)。測的是 pi05_libero、一次輸出 10 步動作、最高功率模式,換條件數字會變。"
+    },
+    {
+      "lead": 9,
+      "text": "一位獨立開發者在 NVIDIA 論壇貼的實測:Thor 上 π0.5 約 44 毫秒(每秒 23 次),GR00T N1.6 約 41 到 45 毫秒(每秒 22 到 24 次)。同樣模型在桌機顯卡 RTX 5090 上是每秒 57 到 80 次。",
+      "by": "媒體",
+      "who": "NVIDIA 開發者論壇使用者 7thuniversels(獨立開發者)",
+      "date": "2026-05-02",
+      "src": "https://forums.developer.nvidia.com/t/real-time-inference-on-thor-rtx-pi0-5-gr00t-n1-6-1-7-thor-23-hz-rtx-5090-50-80hz/368788",
+      "flag": "✓",
+      "note": "這是社群貼文,不是 NVIDIA 官方數字,也沒有第三方複驗。線索的「每秒 20 多次」跟這篇對得上。by 欄沒有合適的分類,暫放「媒體」。"
+    },
+    {
+      "lead": 9,
+      "text": "NVIDIA 官方說明:最新的 GR00T N1.7 在 Jetson AGX Thor 上約每秒 28 次,在伺服器級 RTX PRO 6000 上約每秒 40 次(都用 TensorRT 優化)。",
+      "by": "公司",
+      "who": "NVIDIA Isaac GR00T 官方 GitHub",
+      "date": "",
+      "src": "https://github.com/NVIDIA/Isaac-GR00T",
+      "flag": "✓",
+      "note": "線索寫 N1.6。官方頁面現在給的是 N1.7 的數字,沒有 N1.6。頁面沒標日期。"
+    },
+    {
+      "lead": 9,
+      "text": "Figure 的 Helix 分兩層:上層看懂場景與語言,每秒只跑 7 到 9 次;底層把指令變成連續動作,每秒 200 次。",
+      "by": "公司",
+      "who": "Figure 官網",
+      "date": "2025-02-20",
+      "src": "https://www.figure.ai/news/helix",
+      "flag": "✓",
+      "note": "與線索一致。這是 2025 年 2 月第一版 Helix 的數字,之後的 Helix 02 沒有重查。"
+    },
+    {
+      "lead": 10,
+      "text": "Tesla 的 AI5 晶片 2026 年 4 月才設計定案。Musk 2024 年 6 月原本說 2025 下半年就會裝上車。被問到新車何時用 AI5,Musk 回答:給 Optimus,車子維持 AI4。",
+      "by": "媒體",
+      "who": "Electrek(部分內容引工商時報)",
+      "date": "2026-11-27",
+      "src": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+      "flag": "✓",
+      "note": "與線索一致。同篇說 AI5 用台積電 3 奈米,設計服務夥伴是創意電子,2027 年 3 奈米產能有限;三星在德州做 2 奈米版本,估 2027 下半年量產;車子大量用 AI5 要等 2028 年。這些是媒體報導,不是 Tesla 公告。"
+    },
+    {
+      "lead": 10,
+      "text": "Musk 在 12/3 股東會說:AI5「希望」明年第 2 季量產,Optimus 先用。10 月法說則說 AI5 裝進 Optimus 約在 2027 年 4 月。",
+      "by": "公司",
+      "who": "Tesla 執行長 Musk(Tikr 轉述 12/3 股東會)",
+      "date": "2026-12-03",
+      "src": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+      "flag": "✓",
+      "note": "線索寫 11 月說的。「先給 Optimus」是 11 月的回答(見上一筆),「第 2 季量產」是 12/3 股東會說的。原話有「希望」兩個字。我沒看到逐字稿。"
+    },
+    {
+      "lead": 10,
+      "text": "中國地瓜機器人說:旭日 S600 已與 20 多家頭部客戶合作,並有 100 多家產業鏈夥伴完成適配。點名的有它石智航、北京人形、加速進化、優必選、傅利葉、上海人形、星動紀元。",
+      "by": "公司",
+      "who": "地瓜機器人(華夏時報報導,新浪財經轉載)",
+      "date": "2026-07-16",
+      "src": "https://cj.sina.com.cn/articles/view/1838672663/6d97eb1702001n4nk",
+      "flag": "✓",
+      "note": "「合作」不等於已量產出貨。報導說多款機型還在實測、適配、量產驗證;北京人形的天工 3.0 計畫 2026 下半年才開始量產交付。數字是廠商自己說的,沒有第三方核實。"
+    }
+  ],
+  "gates": [
+    {
+      "lead": 11,
+      "text": "Agility 新款 Digit 5 一次充電可工作 90 分鐘,充電 9 分鐘。公司說這樣一天大約能做 20 小時。",
+      "by": "公司",
+      "who": "Agility Robotics(gcn 報導)",
+      "date": "2026-09-26",
+      "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+      "flag": "✓",
+      "note": "90 分鐘與線索一致。「一天 20 小時」的前提是機器人能常常回充電座(這句來自搜尋摘要)。"
+    },
+    {
+      "lead": 11,
+      "text": "Figure 03 的電池 2.3 度電,滿載可跑約 5 小時,靠腳底線圈無線充電(2 千瓦)。",
+      "by": "媒體",
+      "who": "The Gadgeteer(轉述 Figure 的規格)",
+      "date": "2026-11-03",
+      "src": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
+      "flag": "✓",
+      "note": "5 小時與線索一致。Figure 官網的 Figure 03 介紹頁只寫無線充電 2 千瓦,沒寫續航;寫續航的電池專頁我沒開到。"
+    },
+    {
+      "lead": 12,
+      "text": "媒體整理:人形機器人做包裹分揀,最好的展示約一小時 1,000 件,而且是在受控環境。專用分揀機器人依用途一小時 1,300 到近 3,000 件。",
+      "by": "媒體",
+      "who": "The Robot Report",
+      "date": "",
+      "src": "https://www.therobotreport.com/humanoids-wont-scale-on-factory-floors-until-costs-drop/",
+      "flag": "?",
+      "note": "網站擋自動讀取(403),只看到搜尋摘要,摘要說是 2026 年 8 月的文章。沒找到同一種工作、同一班次的對照實測。"
+    },
+    {
+      "lead": 12,
+      "text": "另一個數字:中國郵政廣州江高場的星動紀元人形機器人,試驗期間最高約一小時 1,200 件,早期測試只有 500 到 600 件。",
+      "by": "媒體",
+      "who": "eWeek",
+      "date": "",
+      "src": "https://www.eweek.com/news/apac-china-post-robot-sorters/",
+      "flag": "?",
+      "note": "只看到搜尋摘要。是試驗期間的數字,不是整班平均。"
+    },
+    {
+      "lead": 13,
+      "text": "人形(靠主動控制保持平衡)工業機器人的安全標準 ISO 25785-1 還是「委員會草案」(CD)。目前階段代碼 30.60,意見期在 2026/07/08 結束。",
+      "by": "官方",
+      "who": "塞爾維亞標準協會(ISS)的 ISO 專案頁",
+      "date": "2026-07-08",
+      "src": "https://iss.rs/en/project/show/iso:proj:91469",
+      "flag": "✓",
+      "note": "與線索一致。ISO 官網擋自動讀取(403),所以看的是國家標準機構的同步頁。委員會草案之後還要走詢問草案(DIS)、最終草案(FDIS)才會正式發布;下一階段的日期沒查到。"
+    },
+    {
+      "lead": 14,
+      "text": "北京第一個人形機器人資料訓練中心已正式停止營運。提供設備的睿爾曼智能說,這是主動把資料收集從 1.0 升級到 2.0,重心移到常州,改在工廠、倉庫等真實場景收集。",
+      "by": "媒體",
+      "who": "同花順(轉金十數據快訊)",
+      "date": "2026-08-28",
+      "src": "https://news.10jqka.com.cn/20260828/c679407292.shtml",
+      "flag": "✓",
+      "note": "「關門」這部分對得上,但公司的說法是升級不是倒閉。「運行不到 18 個月」只在搜尋摘要看到。"
+    },
+    {
+      "lead": 14,
+      "text": "到 2026 年 8 月,中國集中式的具身資料收集中心有 106 家(含在建),84 家已投入營運,但還沒有穩定賺錢的模式。常見做法是地方國資買機器人、機器人公司再把資料買回去。",
+      "by": "媒體",
+      "who": "科創板日報(財聯社,東方財富網轉載)",
+      "date": "2026-09-29",
+      "src": "https://finance.eastmoney.com/a/202609293886757836.html",
+      "flag": "✓",
+      "note": "這篇沒有提到關門,也沒有價格腰斬的數字。"
+    },
+    {
+      "lead": 14,
+      "text": "21 世紀經濟報道:資料收集從 2025 上半年熱到 2026 上半年,下半年熱度降了不少。真機資料目前每小時數百到上千元人民幣,不帶機器人本體的簡單資料每小時約百元。",
+      "by": "媒體",
+      "who": "21 世紀經濟報道(東方財富網轉載)",
+      "date": "2026-10-28",
+      "src": "https://finance.eastmoney.com/a/202610283912719990.html",
+      "flag": "✓",
+      "note": "只有現在的價格區間,沒有之前的價格可比,所以「報價砍半」無法證實。"
+    },
+    {
+      "lead": 15,
+      "text": "Boston Dynamics 的 Atlas 新手是 3 根手指加 1 根拇指,共 4 指、13 個自由度,上一代是 7 個。小指被拿掉,團隊把自己的小指跟無名指貼在一起過一天,認為不需要。",
+      "by": "公司",
+      "who": "Boston Dynamics 機器人行為總監 Alberto Rodriguez(IEEE Spectrum 訪問)",
+      "date": "2026-10-01",
+      "src": "https://spectrum.ieee.org/robust-robot-hand",
+      "flag": "✓",
+      "note": "與線索一致。公司說這隻手是為了量產設計的。"
+    }
+  ],
+  "players": [
+    {
+      "name": "Tesla Optimus",
+      "camp": "美國",
+      "stage": "一再延期",
+      "headline": "Fremont 產線 2026/10 才進入「早期生產」,沒公布產量;V3 到 12/3 股東會仍沒發表、沒給日期;對外交貨說約 2027 年底。",
+      "slip": "對外交貨:2024/04 說 2025 年交給外部公司 → 2024/07 改成 2026 年 → 2026/10 改成約 2027 年底。產量:2025/01 說當年做約 1 萬台,沒做到;2026/01 承認工廠裡沒有一台在做有用的事。V3 發表:原定 2026 年第 1 季 → 4 月改口「大概年中」→ 到 12/3 股東會沒發表,媒體算已晚 8 個月。Fremont 開工:4 月說 7 月底或 8 月 → 10/21 才說進入早期生產。AI5 晶片:2024/06 說 2025 下半年上車 → 2026/04 才設計定案 → 量產「希望」2027 年第 2 季。",
+      "tw": "Tesla 沒有公開點名任何 Optimus 的台廠供應商。只有 AI5 晶片這條線:媒體報導用台積電 3 奈米、設計服務找創意電子(Electrek 引工商時報),不是 Tesla 公告。",
+      "facts": [
+        {
+          "lead": 16,
+          "text": "Tesla 第 3 季財報說 Optimus 已在 Fremont 開始生產,下線的是第一批「生產等級」的機器人。Musk 稱這是「早期生產」,爬坡會顛簸。他說 2027 年底能做到每週 2 萬台。",
+          "by": "公司",
+          "who": "Tesla 第 3 季股東信與 Musk(TechCrunch 報導)",
+          "date": "2026-10-21",
+          "src": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+          "flag": "✓",
+          "note": "與線索一致。沒有公布每週產量、台數、價格。"
+        },
+        {
+          "lead": 16,
+          "text": "同一場法說:Musk 說每週 2 萬台「至少要一年,也許更久」;設計、可靠度、壽命問題估 2027 年底解決,屆時才供貨給外部公司;AI5 裝進 Optimus 約 2027 年 4 月。",
+          "by": "公司",
+          "who": "Tesla 執行長 Musk(Drive Tesla Canada 報導第 3 季法說)",
+          "date": "2026-10-21",
+          "src": "https://driveteslacanada.ca/news/tesla-optimus-production-fremont-20000-week/",
+          "flag": "✓",
+          "note": "「對外交貨約 2027 年底」與線索一致。Shacknews 的法說筆記也記到同一句(AI、機電設計、可靠度與壽命問題明年底解決)。"
+        },
+        {
+          "lead": 16,
+          "text": "12/3 股東會沒有展示 Optimus V3,也沒給發表日期。V3 原定 2026 年第 1 季發表,媒體算已晚 8 個月。Tesla 在 X 說 Fremont 產線「已安裝並完成試車(年產能 100 萬台)」,那是產能不是產量。10 月答應的無腳本影片也還沒放。",
+          "by": "媒體",
+          "who": "Tikr",
+          "date": "2026-12-07",
+          "src": "https://www.tikr.com/blog/musk-says-optimus-will-have-a-great-hand-no-demo-robot-has-optimus-v3-is-already-8-months-late",
+          "flag": "✓",
+          "note": "與線索一致。"
+        },
+        {
+          "lead": 16,
+          "text": "媒體轉述 12/3 股東會:Musk 預期「有用、能大量做」的機器人約在 2027 年第 4 季。他說把 Optimus 量產比設計它至少難 10 倍。",
+          "by": "公司",
+          "who": "Tesla 執行長 Musk(Tikr 轉述)",
+          "date": "2026-12-03",
+          "src": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+          "flag": "✓",
+          "note": "「2027Q4」只有這一家媒體這樣寫,我沒看到逐字稿。"
+        },
+        {
+          "lead": 16,
+          "text": "Musk 在 11/6 的 Baron 投資會議被問 Optimus 要賣還是租,回答「大概會用租的」。沒有租金、沒有合約。他同意製造成本一開始約 3 萬美元,之後往 2 萬美元降。",
+          "by": "公司",
+          "who": "Tesla 執行長 Musk(Not a Tesla App 報導)",
+          "date": "2026-11-06",
+          "src": "https://www.notateslaapp.com/news/4959/musk-tesla-will-rent-optimus-robots-instead-of-selling-them",
+          "flag": "✓",
+          "note": "與線索「可能用租的」一致。這是訪談中的傾向,不是公司決定。3 萬、2 萬是製造成本,不是售價。"
+        },
+        {
+          "lead": 16,
+          "text": "Tesla 向德國聯邦卡特爾署申報收購工具機廠 EMAG 的案子,已出現在主管機關的審查清單。Tesla 另在 EMAG 總部地址登記了新公司 Tesla Machining Technologies Management SE。EMAG 的機器可做致動器裡的柔輪、波產生器、行星齒輪。",
+          "by": "媒體",
+          "who": "Drive Tesla Canada(引 Handelsblatt 與卡特爾署清單)",
+          "date": "2026-11-27",
+          "src": "https://driveteslacanada.ca/news/tesla-emag-acquisition-regulatory-approval-germany",
+          "flag": "✓",
+          "note": "還在審查,沒有核准。兩家公司都沒有公開證實,也沒說跟 Optimus 有關,關聯是媒體推論。約 220 名員工轉到 Tesla 是德國地方媒體說的,未證實。案號 B5-132/26、11/23 申報、「只買部分資產」只在搜尋摘要看到。"
+        },
+        {
+          "lead": 16,
+          "text": "Electrek 查到的登記資料:新公司 8/26 以空殼登記,11 月初改名,資本額 12 萬歐元,負責人包括 Tesla 德國銷售主管。Tesla 從 7 月起在德國 Reutlingen 招人做 Optimus 的齒輪箱與致動器。",
+          "by": "媒體",
+          "who": "Electrek(引 Business Insider、Stuttgarter Nachrichten)",
+          "date": "2026-11-25",
+          "src": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
+          "flag": "✓",
+          "note": "Tesla 與 EMAG 都沒回應媒體詢問。"
+        },
+        {
+          "lead": 16,
+          "text": "延期紀錄之一:2026/04 法說 Musk 說 Fremont 7 月底或 8 月開始生產、初期會很慢;V3 發表從第 1 季推到「大概年中」;德州第二座 Optimus 工廠約 2027 年夏天開始生產。2025/01 說當年做約 1 萬台,沒做到。",
+          "by": "媒體",
+          "who": "Electrek",
+          "date": "2026-04-22",
+          "src": "https://electrek.co/2026/04/22/tesla-optimus-production-fremont-model-sx-line/",
+          "flag": "✓",
+          "note": ""
+        },
+        {
+          "lead": 16,
+          "text": "延期紀錄之二:2024/04 Musk 說 2024 年底 Optimus 進自家工廠、2025 年交給其他公司。2024/07 改成 2025 年少量自用、「希望」2026 年大量供應其他公司。",
+          "by": "媒體",
+          "who": "Fortune",
+          "date": "2024-07-23",
+          "src": "https://fortune.com/2024/07/23/tesla-humanoid-robots-delayed-optimus-elon-musk/",
+          "flag": "✓",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "camp": "美國",
+      "stage": "客戶試用",
+      "headline": "工廠已能一小時做 1 台 Figure 03,機器人 2026/06 進 BMW Spartanburg 廠;但交到客戶手上幾台沒有公布。",
+      "slip": "",
+      "tw": "這次查到的頁面沒有 Figure 公開點名台廠供應商的資料。",
+      "facts": [
+        {
+          "lead": 17,
+          "text": "Figure 說 120 天內把產速從一天 1 台拉到一小時 1 台,已交出超過 350 台 Figure 03。下線一次通過率超過 80%。自製致動器超過 9,000 顆、10 多種規格;電池線一次通過率 99.3%。",
+          "by": "公司",
+          "who": "Figure 官網",
+          "date": "2026-04-29",
+          "src": "https://figure.ai/news/ramping-figure-03-production",
+          "flag": "✓",
+          "note": "數字與線索一致。原文用 delivering,但有媒體指出 350 台是工廠累計產出,不是交到客戶手上的數量(這句來自搜尋摘要)。"
+        },
+        {
+          "lead": 17,
+          "text": "Figure 03 在 2026 年 6 月進 BMW Spartanburg 廠,在 52 號廠房把薄壁零件按順序撿好,並拉重的零件車。第 1,000 台在 7/23 下線。5 月另簽了 Catalyst Brands(JCPenney 母公司),從內華達州 Reno 物流中心開始。",
+          "by": "媒體",
+          "who": "The Gadgeteer",
+          "date": "2026-11-03",
+          "src": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
+          "flag": "✓",
+          "note": "BMW 與 Catalyst 都沒說幾台。媒體自己算:350 台之後 12 週只多做不到 650 台,一天不到 8 台,遠低於「一小時 1 台」。Figure 官網新聞列表有「F.03 Arrives at BMW」(2026/06/30)這個標題,內文我沒開到。"
+        },
+        {
+          "lead": 17,
+          "text": "Figure 與 Nscale 簽算力合約:先承諾 35 億美元,打算擴大到 60 億以上;最多 10 萬顆 NVIDIA Vera Rubin GPU,放在德州 Barstow,2027 下半年開始部署。Nscale 同時入股 Figure,金額沒公布。",
+          "by": "公司",
+          "who": "Figure 官網",
+          "date": "2026-09-03",
+          "src": "https://figure.ai/news/figure-and-nscale-sign-strategic-partnership",
+          "flag": "✓",
+          "note": "這篇沒有提估值。"
+        },
+        {
+          "lead": 17,
+          "text": "Figure 最近一次公開的估值是 2025/09 的 C 輪:募資超過 10 億美元,投後估值 390 億美元。",
+          "by": "公司",
+          "who": "Figure 官網新聞列表",
+          "date": "2025-09-16",
+          "src": "https://figure.ai/news",
+          "flag": "✓",
+          "note": "我看到的是官網列表上的標題。2025/09 之後沒查到新的估值。"
+        }
+      ]
+    },
+    {
+      "name": "Agility Robotics",
+      "camp": "美國",
+      "stage": "客戶試用",
+      "headline": "2026/11/05 在 Nasdaq 掛牌(代號 AGLT);新款 Digit 5 還沒出貨,2027 上半年先給早期客戶、年底正式供貨。",
+      "slip": "",
+      "tw": "鴻海領投 2.01 億美元的私募,是公開的台廠股東。有沒有代工或供應關係,這次沒查到。",
+      "facts": [
+        {
+          "lead": 18,
+          "text": "Digit 5 在 2026/09/15 發表:可重複搬 50 磅,設計上能在人旁邊工作、不需要傳統自動化的實體安全圍欄。2027 上半年開放早期客戶使用,年底前後對製造、倉儲、配送業者正式供貨。",
+          "by": "公司",
+          "who": "Agility Robotics(gcn 報導)",
+          "date": "2026-09-26",
+          "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+          "flag": "✓",
+          "note": "線索的「客戶試用」原文是 early access。「不用安全柵欄」是設計目標;安全認證還在進行(這句來自搜尋摘要)。"
+        },
+        {
+          "lead": 18,
+          "text": "Agility 說到 2026/05 已有超過 3 億美元的多年期 Digit 5 訂單,但要達到合約里程碑才算數。",
+          "by": "公司",
+          "who": "Agility Robotics(gcn 報導)",
+          "date": "2026-09-26",
+          "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+          "flag": "✓",
+          "note": "搜尋摘要提到申報文件顯示這些訂單來自同一個客戶、3 年 1,000 台;這點我沒打開文件確認。"
+        },
+        {
+          "lead": 18,
+          "text": "Agility 透過與 Churchill Capital Corp XI 合併在 Nasdaq 掛牌,代號 AGLT,交易估值約 25 億美元。總共拿到約 4.65 億美元:信託帳戶約 1.64 億、鴻海領投的私募 2.01 億、另一輪 1 億。開盤價 11.26 美元。",
+          "by": "媒體",
+          "who": "gcn",
+          "date": "2026-11-07",
+          "src": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/",
+          "flag": "✓",
+          "note": "與線索一致。文章只寫「週四」掛牌,推算是 11/05。這是借殼合併(SPAC),不是一般的首次公開發行。"
+        }
+      ]
+    },
+    {
+      "name": "Boston Dynamics",
+      "camp": "美國",
+      "stage": "客戶試用",
+      "headline": "2026/01 宣布立刻開始生產電動 Atlas,2026 年的產出全給母公司 Hyundai 與 Google DeepMind;外部客戶 2027 年初才加,進 Hyundai 美國廠上工是 2028 年。",
+      "slip": "",
+      "tw": "這次查到的頁面沒有點名台廠供應商。Hyundai 說供應鏈靠自家的 Hyundai Mobis 與 Hyundai Glovis(只看到搜尋摘要)。",
+      "facts": [
+        {
+          "lead": 19,
+          "text": "Boston Dynamics 在 CES 說:新 Atlas 立刻在波士頓總部開始生產。2026 年的機器人已全部被訂走,接下來幾個月送到 Hyundai 的機器人應用中心(RMAC)與 Google DeepMind。2027 年初再加其他客戶。",
+          "by": "公司",
+          "who": "Boston Dynamics 官網",
+          "date": "2026-01-05",
+          "src": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+          "flag": "✓",
+          "note": "與線索一致。這是 1 月的計畫;實際交了幾台,這次沒查到。Atlas 可搬 50 公斤、56 個自由度,能自己換電池。"
+        },
+        {
+          "lead": 19,
+          "text": "同一篇:Hyundai 在美國 260 億美元的投資裡,包含一座規劃年產能 3 萬台的機器人工廠。",
+          "by": "公司",
+          "who": "Boston Dynamics 官網",
+          "date": "2026-01-05",
+          "src": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+          "flag": "✓",
+          "note": "官網這篇沒寫工廠何時完工或開工。"
+        },
+        {
+          "lead": 19,
+          "text": "媒體報導 Hyundai 的時程:2028 年前建立一年 3 萬台的機器人量產體系。Atlas 2028 年起進喬治亞州 Metaplant 廠,先做零件排序這類低風險工作,2030 年起才做組裝與重負載工作。",
+          "by": "公司",
+          "who": "Hyundai Motor Group(Korea Herald 報導 CES 發表)",
+          "date": "2026-01-06",
+          "src": "https://www.koreaherald.com/article/10649929",
+          "flag": "✓",
+          "note": "線索寫「年產 3 萬台、2028 年開始生產」。我看到的說法是「2028 年前達到年 3 萬台的產能」與「2028 年起 Atlas 進廠工作」,不是 2028 年工廠才開始生產。Interesting Engineering 同日報導也寫 2028 年前、一年 3 萬台。工廠地點有媒體說未公布(搜尋摘要)。"
+        }
+      ]
+    },
+    {
+      "name": "1X NEO",
+      "camp": "美國",
+      "stage": "只有原型",
+      "headline": "加州工廠 2026/04 已開,做出來的先給內部測試;到 2026/12/19 查不到第三方證實有消費者收到貨。",
+      "slip": "沒查到正式的延期公告。2025/10 開預購時說 2026 年交貨;2026/07 公司的說法變成「有些人今年拿到,有些人更晚」(媒體轉述)。",
+      "tw": "這次查到的頁面沒有點名台廠供應商。",
+      "facts": [
+        {
+          "lead": 20,
+          "text": "NEO 買斷 2 萬美元(早期方案,2026 年優先交貨),或月租 499 美元。Hayward 工廠第一年產能 1 萬台,目標 2027 年底年產超過 10 萬台。",
+          "by": "媒體",
+          "who": "The Next Web",
+          "date": "2026-05-01",
+          "src": "https://thenextweb.com/news/1x-neo-humanoid-factory-hayward-10000-home-robots",
+          "flag": "✓",
+          "note": "價格與線索一致。"
+        },
+        {
+          "lead": 20,
+          "text": "1X 官網:Hayward 工廠年產能最多 1 萬台,打算靠自動化在 2027 年底拉到一年 10 萬台以上。目前做出來的機器人優先給內部團隊,在家庭環境裡測試。公司說第一批 NEO 會在 2026 年出貨。",
+          "by": "公司",
+          "who": "1X 官網",
+          "date": "2026-04-30",
+          "src": "https://www.1x.tech/discover/neo-factory",
+          "flag": "✓",
+          "note": "線索寫「第一年產能約 1 萬台」,原文是「年產能最多 1 萬台」。"
+        },
+        {
+          "lead": 20,
+          "text": "到 2026/07/16,沒有任何一筆 NEO 客戶交貨被第三方證實。1X 的說法是「有些人今年拿到,有些人更晚」。另外有一筆 EQT 的企業合作,到 2030 年最多 1 萬台,會跟消費者搶同一條產線。",
+          "by": "媒體",
+          "who": "AI2Work(引 RoboZaps 查核)",
+          "date": "2026-07-25",
+          "src": "https://ai2.work/blog/1x-neo-ships-into-homes-with-a-human-teleoperator-still-inside",
+          "flag": "✓",
+          "note": "這家媒體的份量較輕。7 月之後的交貨狀況,這次查不到任何報導。"
+        },
+        {
+          "lead": 20,
+          "text": "1X 官網的消息頁,最新一篇停在 2026/07/09(講新的手),之後沒有任何交貨公告。",
+          "by": "公司",
+          "who": "1X 官網",
+          "date": "2026-07-09",
+          "src": "https://www.1x.tech/discover",
+          "flag": "✓",
+          "note": "我是 2026/12/19 打開這一頁看的。沒有公告不等於沒有交貨,只能說查不到證據。"
+        }
+      ]
+    },
+    {
+      "name": "Apptronik Apollo",
+      "camp": "美國",
+      "stage": "客戶試用",
+      "headline": "錢募到了(A 輪累計超過 9.35 億美元),但還在試用:GXO 的意向書不是訂單,第一批 2027 年底才在北美上線。",
+      "slip": "",
+      "tw": "這次查到的頁面沒有點名台廠供應商。代工夥伴是美商 Jabil。",
+      "facts": [
+        {
+          "lead": 21,
+          "text": "Apptronik 宣布 5.2 億美元的 A 輪延伸,A 輪累計超過 9.35 億美元,總募資近 10 億美元。這次的價格是原 A 輪估值的 3 倍。新投資人有 AT&T Ventures、John Deere、卡達投資局;原有的有 Google、B Capital、Mercedes-Benz。",
+          "by": "公司",
+          "who": "Apptronik(Robotics 24/7 報導)",
+          "date": "2026-02-11",
+          "src": "http://www.robotics247.com/article/apptronik-closes-over-935m-series-a-with-new-520m-extension-round",
+          "flag": "✓",
+          "note": "9.35 億與線索一致。"
+        },
+        {
+          "lead": 21,
+          "text": "估值公司沒有公布。TechCrunch 報導投後估值約 53 億美元。",
+          "by": "媒體",
+          "who": "TechCrunch",
+          "date": "2026-02-11",
+          "src": "https://techcrunch.com/2026/02/11/humanoid-robot-startup-apptronik-has-now-raised-935m-at-a-5b-valuation/",
+          "flag": "✓",
+          "note": "線索寫「超過 50 億」。各家報的數字從 50 億到 55 億都有(55 億只在搜尋摘要看到),都不是公司證實的。"
+        },
+        {
+          "lead": 21,
+          "text": "GXO 與 Apptronik 簽意向書:未來 4 年最多 1,000 台 Apollo,第一批 2027 年底在北美上線。能不能繼續,要看部署成果以及績效、安全、營運指標有沒有達標。預計用「機器人即服務」(按使用付費)的方式。",
+          "by": "公司",
+          "who": "GXO Logistics(Robotics 24/7 報導)",
+          "date": "2026-11-13",
+          "src": "https://www.robotics247.com/article/gxo-apptronik-scale-humanoid-robot-deployments-as-partnership-expands",
+          "flag": "✓",
+          "note": "線索寫「2027 試用」,來源寫的是 2027 年底第一次部署。意向書不是採購訂單。搜尋摘要說簽署日是 11/12。"
+        },
+        {
+          "lead": 21,
+          "text": "Apptronik 與 Jabil 2025/02 結盟:Jabil 先在自家產線用 Apollo 做分類、配料、組裝這類重複工作,同時幫 Apptronik 把製造規模做大。",
+          "by": "媒體",
+          "who": "Modern Materials Handling",
+          "date": "2025-02-25",
+          "src": "https://www.mmh.com/article/apptronik-jabil-partnership-apollo-humanoid-robots/Jabil",
+          "flag": "✓",
+          "note": "線索寫「交給 Jabil 代工」。我看到的說法比較保守:等 Apollo 確定商業上可行,Jabil 才會在自己的工廠生產(這句來自搜尋摘要)。目前量產了沒有,沒查到。"
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "when": "2026-12-31",
+      "what": "1X 說第一批 NEO 在 2026 年內交到客戶手上。要對:有沒有第三方證實消費者收到貨。",
+      "who": "1X",
+      "by": "公司",
+      "src": "https://www.1x.tech/discover/neo-factory",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2026-12-31",
+      "what": "中國工信部估 2026 全年人形機器人產量超過 10 萬台。要對:全年實際數字。",
+      "who": "中國工信部科技司司長魏巍",
+      "by": "官方",
+      "src": "https://www.bjnews.com.cn/detail/1792402526129647.html",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-01",
+      "what": "Tesla 公布第 4 季財報。要對:有沒有第一次講出 Optimus 每週產量。",
+      "who": "Tikr(媒體整理的觀察點)",
+      "by": "媒體",
+      "src": "https://www.tikr.com/blog/musk-says-optimus-will-have-a-great-hand-no-demo-robot-has-optimus-v3-is-already-8-months-late",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-Q1",
+      "what": "NVIDIA Jetson T3000、T2000 開始供貨。要對:有沒有準時、價格多少。",
+      "who": "NVIDIA",
+      "by": "公司",
+      "src": "https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-Q1",
+      "what": "Boston Dynamics 說 2027 年初開始增加 Hyundai、Google DeepMind 以外的 Atlas 客戶。",
+      "who": "Boston Dynamics",
+      "by": "公司",
+      "src": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-04",
+      "what": "Tesla 的 AI5 晶片裝進 Optimus(Musk 說約 4 月)。",
+      "who": "Tesla 執行長 Musk",
+      "by": "公司",
+      "src": "https://driveteslacanada.ca/news/tesla-optimus-production-fremont-20000-week/",
+      "flag": "✓",
+      "slipped": "至少 1 次(AI5 原本說 2025 下半年上車)"
+    },
+    {
+      "when": "2027-06-30",
+      "what": "Tesla AI5 晶片量產(Musk 說「希望」第 2 季)。",
+      "who": "Tesla 執行長 Musk",
+      "by": "公司",
+      "src": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+      "flag": "✓",
+      "slipped": "至少 1 次(2026/04 才設計定案)"
+    },
+    {
+      "when": "2027-06-30",
+      "what": "Agility Digit 5 在 2027 上半年開放早期客戶使用。",
+      "who": "Agility Robotics",
+      "by": "公司",
+      "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-06-30",
+      "what": "Counterpoint 說物流、消費電子、汽車供應鏈的人形機器人用量,2027 上半年會有比較明顯的成長。",
+      "who": "Counterpoint Research",
+      "by": "研究機構",
+      "src": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-Q3",
+      "what": "Tesla 德州第二座 Optimus 工廠開始生產(說法是 2027 年夏天左右)。",
+      "who": "Tesla(Electrek 報導)",
+      "by": "媒體",
+      "src": "https://electrek.co/2026/04/22/tesla-optimus-production-fremont-model-sx-line/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-Q4",
+      "what": "Tesla Optimus「有用、能大量做」的時間點(Musk 12/3 股東會,媒體轉述約第 4 季)。",
+      "who": "Tesla 執行長 Musk(Tikr 轉述)",
+      "by": "公司",
+      "src": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+      "flag": "✓",
+      "slipped": "多次(2025 年做 1 萬台的目標沒達成)"
+    },
+    {
+      "when": "2027-12-31",
+      "what": "Tesla Optimus 開始交給外部公司(約 2027 年底),可能用租的。",
+      "who": "Tesla 執行長 Musk",
+      "by": "公司",
+      "src": "https://driveteslacanada.ca/news/tesla-optimus-production-fremont-20000-week/",
+      "flag": "✓",
+      "slipped": "2 次(2025 年 → 2026 年 → 2027 年底)"
+    },
+    {
+      "when": "2027-12-31",
+      "what": "Tesla Optimus 每週 2 萬台(Musk 一說 2027 年底,一說至少一年、也許更久)。",
+      "who": "Tesla 執行長 Musk",
+      "by": "公司",
+      "src": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-12-31",
+      "what": "三星德州廠的 2 奈米版 AI5 量產(媒體報導 2027 下半年)。",
+      "who": "Electrek(引工商時報)",
+      "by": "媒體",
+      "src": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-12-31",
+      "what": "Figure 與 Nscale 的算力開始部署(2027 下半年,德州 Barstow)。",
+      "who": "Figure",
+      "by": "公司",
+      "src": "https://figure.ai/news/figure-and-nscale-sign-strategic-partnership",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-12-31",
+      "what": "Agility Digit 5 正式對製造、倉儲、配送業者供貨(2027 年底前後)。",
+      "who": "Agility Robotics",
+      "by": "公司",
+      "src": "https://gcn.com/digit-5-agility-robotics-unveils-humanoid/21950/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-12-31",
+      "what": "GXO 第一批 Apptronik Apollo 在北美上線(2027 年底)。",
+      "who": "GXO Logistics",
+      "by": "公司",
+      "src": "https://www.robotics247.com/article/gxo-apptronik-scale-humanoid-robot-deployments-as-partnership-expands",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-12-31",
+      "what": "1X 年產能拉到 10 萬台以上。",
+      "who": "1X",
+      "by": "公司",
+      "src": "https://www.1x.tech/discover/neo-factory",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-12-31",
+      "what": "TrendForce 估 2027 全年全球人形機器人出貨最多 15 萬台。",
+      "who": "TrendForce",
+      "by": "研究機構",
+      "src": "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-12-31",
+      "what": "高盛估 2027 年約 15 萬台(受訪專家估約 20 萬台)。",
+      "who": "高盛(新浪財經轉述)",
+      "by": "法人",
+      "src": "https://finance.sina.cn/stock/jdts/2026-12-14/detail-inkecisc2896408.d.html",
+      "flag": "?",
+      "slipped": ""
+    },
+    {
+      "when": "2028-12-31",
+      "what": "Atlas 進 Hyundai 喬治亞州 Metaplant 廠,先做零件排序(2028 年起)。",
+      "who": "Hyundai Motor Group(Korea Herald 報導)",
+      "by": "公司",
+      "src": "https://www.koreaherald.com/article/10649929",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2028-12-31",
+      "what": "Hyundai 建立一年 3 萬台機器人的量產體系(2028 年前)。",
+      "who": "Hyundai Motor Group(Interesting Engineering 報導)",
+      "by": "公司",
+      "src": "https://www.interestingengineering.com/ces-2026/hyundai-plans-30000-humanoid-robot-co-workers-to-support-humans-in-high-risk-work",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2028-12-31",
+      "what": "Tesla 車子大量改用 AI5(媒體說要等 2028 年 3 奈米產能擴大)。",
+      "who": "Electrek(引工商時報)",
+      "by": "媒體",
+      "src": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+      "flag": "✓",
+      "slipped": "至少 1 次(原說 2025 下半年)"
+    }
+  ],
+  "not_found": [
+    "線索 3:高盛報告原文沒看到,只有媒體轉述;高盛 2027 年約 15 萬台的說法只看到搜尋摘要。",
+    "線索 5:第一財經 2026/09/29 那篇沒找到;數字是從深藍財經(新浪財經)與財經網的轉述確認的,沒看到 Frost & Sullivan 報告原文。",
+    "線索 9:π0.5 在 Thor 上「每秒幾次」沒有官方數字。NVIDIA 教學只給毫秒;每秒 23 次與 GR00T N1.6 每秒 22 到 24 次來自一篇社群貼文。Physical Intelligence 自己的數字沒查到。",
+    "線索 12:The Robot Report 原文打不開(403),一小時 1,000 件對 1,300 到近 3,000 件只有搜尋摘要;沒找到同工作、同班次的對照實測。",
+    "線索 13:ISO 25785-1 下一階段(DIS)什麼時候開始,沒查到;ISO 官網擋自動讀取。",
+    "線索 14:「報價砍半」查不到任何來源;L.E.K. 2026/10/14 那份也沒找到。只確認北京一座中心停運,以及下半年熱度下降。",
+    "線索 16:Tesla 沒有公開點名任何 Optimus 台廠供應商。Fremont 每週實際產量沒公布(搜尋摘要有「8 月每週數百台」的說法,沒打開確認)。EMAG 案號、11/23 申報日、「只買部分資產」只在搜尋摘要看到;審查何時有結果沒查到。Musk「2027 第 4 季」沒看到逐字稿。",
+    "線索 17:Figure 實際交到客戶手上幾台查不到;BMW Spartanburg 廠用了幾台查不到;2025/09 之後沒有新估值;Figure 官網 BMW 那篇內文沒開到。",
+    "線索 19:Hyundai 美國機器人工廠的地點、動工與投產日期,沒查到官方說法;Atlas 2026 年實際交了幾台沒查到。",
+    "線索 20:到 2026/12/19 查不到第三方證實有消費者收到 NEO。三次搜尋都沒有 7 月之後的交貨報導,1X 官網也沒有公告。",
+    "線索 21:Apptronik 估值公司沒公布;Jabil 是否已開始量產 Apollo 沒查到。"
+  ]
+}

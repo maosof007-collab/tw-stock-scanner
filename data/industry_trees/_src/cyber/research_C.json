@@ -1,0 +1,896 @@
+{
+  "demand": [
+    {
+      "group": "① 法規逼著買",
+      "text": "《資通安全管理法》2025-09-24 修正公布、全文 35 條。被納管的民間對象叫「特定非公務機關」:關鍵基礎設施提供者、公營事業、特定財團法人、受政府控制的事業或團體。知道出事不通報,罰 30 萬到 1,000 萬元(第 29 條);沒訂或沒做資安維護計畫、限期不改,按次罰 10 萬到 500 萬元(第 30 條);拒絕調查罰 10 萬到 100 萬元(第 31 條)。",
+      "by": "官方",
+      "who": "全國法規資料庫《資通安全管理法》現行條文",
+      "date": "2025-09-24",
+      "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+      "flag": "✓",
+      "note": "條文沒有把一般上市櫃公司列為納管對象;一般民間企業不在這部法的罰則內。"
+    },
+    {
+      "group": "① 法規逼著買",
+      "text": "修正後的資安法由行政院定自 2025-12-01 施行(行政院院臺安字第 1141033966 號令)。",
+      "by": "官方",
+      "who": "臺北市法規查詢系統收錄的沿革",
+      "date": "2025-12-01",
+      "src": "https://laws.gov.taipei/Law/LawSearch/LawArticleAmend/FL088622",
+      "flag": "?",
+      "note": "只看到搜尋摘要;全國法規資料庫那一頁只寫「施行日期由行政院定之」。"
+    },
+    {
+      "group": "① 法規逼著買",
+      "text": "配套子法《資通安全事件通報應變及演練辦法》2026-01-05 由數位發展部修正發布(改名、全文 20 條),發布日施行;公務機關知道出事後要到指定系統平台通報。",
+      "by": "官方",
+      "who": "數位發展部令(數授資法字第 1145000415 號),臺北市法規查詢系統收錄",
+      "date": "2026-01-05",
+      "src": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL089967",
+      "flag": "?",
+      "note": "只看到搜尋摘要。「一小時內通報」這次沒有查到條文依據。"
+    },
+    {
+      "group": "① 法規逼著買",
+      "text": "金管會 2025-12-30 發布「金融資安韌性發展藍圖」:2026 年起分 4 年推動、29 項措施。零信任(每次連線都重新驗證身分的架構)從「鼓勵」改成「必須導入」,但還沒訂導入期限;資安長要簽合規聲明書;軟體物料清單(SBOM)列為新要求。",
+      "by": "官方",
+      "who": "金管會,聯合報轉述",
+      "date": "2025-12-30",
+      "src": "https://udn.com/news/story/7239/9235636",
+      "flag": "?",
+      "note": "只看到搜尋摘要;零信任沒有明確時程這一點出自 iThome 報導摘要。"
+    },
+    {
+      "group": "① 法規逼著買",
+      "text": "金管會表示 2027 年度金融檢查會把資安列為重點;另要求保險業、證券期貨業全面盤點用到簡訊一次性密碼(OTP)的業務。",
+      "by": "官方",
+      "who": "金管會 2026-12-07 新聞稿,數位時代轉述",
+      "date": "2026-12-08",
+      "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer",
+      "flag": "✓",
+      "note": ""
+    },
+    {
+      "group": "① 法規逼著買",
+      "text": "金管會早先修法要求上市櫃公司設資安長與資安專責單位,業界當時估這條規定會帶出 2 萬名以上的資安人力需求。",
+      "by": "媒體",
+      "who": "數位時代報導",
+      "date": "",
+      "src": "https://www.bnext.com.tw/article/67764/cybersecurity-talents-",
+      "flag": "?",
+      "note": "只看到搜尋摘要,報導日期沒有開頁確認(約 2022 年)。分級與期限的原始條文這次沒查。"
+    },
+    {
+      "group": "① 法規逼著買",
+      "text": "行政院國家資通安全會報通過:2027 年起政府透過公協會把重要資安警訊轉給企業,並擴大 2027 年度資安稽核範圍。",
+      "by": "官方",
+      "who": "行政院國家資通安全會報,iThome 轉述",
+      "date": "",
+      "src": "https://ithome.com.tw/news/181241",
+      "flag": "?",
+      "note": "iThome 頁面回 403 打不開,只看到搜尋摘要;報導約在 2026 年 12 月。沒有附預算金額。"
+    },
+    {
+      "group": "② 事件逼著買",
+      "text": "國安局報告:2025 年中共對台灣關鍵基礎設施的網路侵擾平均每天 263 萬次,比 2024 年多 6%。涵蓋政府、能源、通訊、交通、醫院、水、金融、科學園區、糧食 9 類;能源與醫院增幅最大。過半是軟硬體漏洞攻擊。醫療機構資料被偷後在暗網兜售,2025 年至少 20 次。",
+      "by": "官方",
+      "who": "國安局《2025年中共對我國關鍵基礎設施網駭威脅分析》,聯合報轉述",
+      "date": "2026-01-04",
+      "src": "https://udn.com/news/story/6656/9243637",
+      "flag": "✓",
+      "note": "另一則摘要寫能源領域增加超過 10 倍、醫院增加 54%,這次開的頁面沒有這兩個數字。"
+    },
+    {
+      "group": "② 事件逼著買",
+      "text": "政府網際服務網(GSN,政府機關共用的網路)2025 年到 10 月為止每天被侵擾 280 萬次;2024 年是每天 240 萬次,2023 年 120 萬次。",
+      "by": "官方",
+      "who": "國安局,聯合報轉述",
+      "date": "",
+      "src": "https://udn.com/news/story/10930/9067496",
+      "flag": "?",
+      "note": "只看到搜尋摘要;報導約在 2025 年 10 月。2026 年的數字還沒查到(國安局通常隔年 1 月公布)。"
+    },
+    {
+      "group": "② 事件逼著買",
+      "text": "刑事局 2026-11-26 公布:受理網路銀行被盜轉案 100 多起,損失超過 1,742 萬元。金管會 11 天後(12-07)就宣布簡訊 OTP 要退場。這是「事件直接逼出新規定」的例子。",
+      "by": "官方",
+      "who": "刑事局與金管會,數位時代轉述",
+      "date": "2026-12-08",
+      "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer",
+      "flag": "✓",
+      "note": ""
+    },
+    {
+      "group": "② 事件逼著買",
+      "text": "上市櫃公司的資安重大訊息:2021 年 16 起、2023 年 23 起(另一篇寫至少 17 起)、2024 年前兩個月就有 9 件。",
+      "by": "媒體",
+      "who": "iThome 歷年統計",
+      "date": "",
+      "src": "https://www.ithome.com.tw/news/161666",
+      "flag": "?",
+      "note": "只看到搜尋摘要,各數字出自 iThome 不同篇,口徑不一。2025、2026 全年件數查不到。"
+    },
+    {
+      "group": "② 事件逼著買",
+      "text": "iThome「資安重訊」彙整頁近期列出的個案:長榮航空與長榮航太(9 月 15 日)、健身業柏文(9 月 24 日,會員個資)、富爾特子公司遭勒索軟體、諾貝兒寶貝(11 月 9 日,委外電商平台 Cyberbiz 資料庫被存取)。",
+      "by": "媒體",
+      "who": "iThome 資安重訊標籤頁",
+      "date": "",
+      "src": "https://www.ithome.com.tw/tags/%E8%B3%87%E5%AE%89%E9%87%8D%E8%A8%8A",
+      "flag": "?",
+      "note": "只看到搜尋摘要,摘要說是 2026 年下半年,但年份沒有開頁確認。這是零散個案,不能推算全年總數。"
+    },
+    {
+      "group": "③ 預算有多少",
+      "text": "Gartner(顧能)2026 年第 3 季預測:全球資安支出 2026 年 2,475 億美元(固定匯率年增 12.7%)、2027 年 2,761 億美元(年增 11.2%)。2026 年細項:資安軟體 1,269 億、資安服務 935 億、網路安全設備 270 億美元。2025–2030 年複合成長 10.8%,成長率逐年下滑到 2030 年的 9.6%。",
+      "by": "研究機構",
+      "who": "Gartner《Forecast: Information Security, Worldwide, 2024-2030, 3Q26》,Software Strategies Blog 轉述",
+      "date": "2026-11-09",
+      "src": "https://softwarestrategiesblog.com/2026/11/09/cybersecurity-spending-forecasts-2027-compared-gartner-idc-forrester-omdia/",
+      "flag": "✓",
+      "note": "Gartner 原始報告要付費,這裡是第三方整理。"
+    },
+    {
+      "group": "③ 預算有多少",
+      "text": "IDC(國際數據資訊)口徑比較寬(含資安硬體):2026 年 3,104 億美元(年增 13.2%)、2027 年 3,619 億美元(年增 12.4%)、2030 年 5,129 億美元。與 Gartner 的 2027 年數字差 858 億美元,主要是統計範圍不同,成長率只差 1.2 個百分點。",
+      "by": "研究機構",
+      "who": "IDC 2026 年 10 月更新版,Software Strategies Blog 轉述",
+      "date": "2026-11-09",
+      "src": "https://softwarestrategiesblog.com/2026/11/09/cybersecurity-spending-forecasts-2027-compared-gartner-idc-forrester-omdia/",
+      "flag": "✓",
+      "note": ""
+    },
+    {
+      "group": "③ 預算有多少",
+      "text": "Forrester 調查:60% 的資安決策者預期 2027 年資安預算至少增加 5%(前一年調查是 55%);其中 16% 預期增加超過 10%。",
+      "by": "研究機構",
+      "who": "Forrester《Budget Planning Guide 2027》(2026-07-15 新聞稿),Software Strategies Blog 轉述",
+      "date": "2026-11-09",
+      "src": "https://softwarestrategiesblog.com/2026/11/09/cybersecurity-spending-forecasts-2027-compared-gartner-idc-forrester-omdia/",
+      "flag": "✓",
+      "note": ""
+    },
+    {
+      "group": "③ 預算有多少",
+      "text": "台灣資安產業產值 2024 年約 817 億元;數位發展部的目標是 1,000 億元。",
+      "by": "官方",
+      "who": "數位發展部與數位產業署,數位時代、工商時報轉述",
+      "date": "",
+      "src": "https://www.bnext.com.tw/article/82637/moda-cyber-sec",
+      "flag": "?",
+      "note": "只看到搜尋摘要。達標年度說法不一:一篇寫 2025 年、一篇寫 2026 年。2025 年實際產值查不到。"
+    },
+    {
+      "group": "③ 預算有多少",
+      "text": "2027 年度(民國 116 年)中央政府總預算案歲出 3 兆 9,266 億元,科技預算 1,823 億元;資安署 2027 年度預算書已公布,但這次沒讀到資安專項金額與占資訊預算的比例。",
+      "by": "官方",
+      "who": "行政院 2026-08-20 通過的總預算案,聯合報與 iThome 轉述",
+      "date": "2026-08-20",
+      "src": "https://udn.com/news/story/6656/9703285",
+      "flag": "?",
+      "note": "只看到搜尋摘要。資安署預算總說明在 https://www-api.moda.gov.tw/File/Get/acs/zh-tw/Rx7iG9GXgrw520K ,沒有開。"
+    },
+    {
+      "group": "④ 反例與限制",
+      "text": "金管會的後量子密碼文件是「參考指引」,2035 年是「建議」完成;官員明講不是要業者馬上換加密機制,而是先盤點、慢慢來。2026–2027 年金融業要花的錢主要是盤點與顧問,不是換設備。",
+      "by": "官方",
+      "who": "金管會資訊服務處,中央社報導",
+      "date": "2026-06-18",
+      "src": "https://www.cna.com.tw/news/afe/202606180393.aspx",
+      "flag": "✓",
+      "note": "後半句「主要是盤點與顧問」是依指引分期內容整理,不是官員原話。"
+    },
+    {
+      "group": "④ 反例與限制",
+      "text": "政府的資安聯防預算:2022 到 2026 年 5 年合計 9,053 萬元,平均一年 1,810 萬元。立委要求提高,行政院長回應預算有困難可動用第二預備金。",
+      "by": "官方",
+      "who": "數位發展部回覆立委葛如鈞的數字,聯合報轉述",
+      "date": "",
+      "src": "https://udn.com/news/story/6656/9883933",
+      "flag": "?",
+      "note": "只看到搜尋摘要;報導約在 2026 年底。這只是「聯防」一項,不是政府全部資安經費。"
+    },
+    {
+      "group": "④ 反例與限制",
+      "text": "資安人力缺口的說法差很多:一說 2 萬人以上(設資安長規定帶出來的需求),一說可能高達 8 萬人(iThome 2023 年資安大調查)。兩者定義不同。",
+      "by": "媒體",
+      "who": "數位時代、1111 人力銀行轉述 iThome 調查",
+      "date": "",
+      "src": "https://www.1111.com.tw/news/jobns/168359",
+      "flag": "?",
+      "note": "只看到搜尋摘要,都是 2022–2023 年的舊數字;2026 年的官方缺口數字查不到。"
+    },
+    {
+      "group": "④ 反例與限制",
+      "text": "工研院 2022 年調查:台灣資安業者以中小型為主,約六成做自有產品、服務或顧問,約四成是專業經銷代理。",
+      "by": "研究機構",
+      "who": "工研院調查,國發會報告引用",
+      "date": "",
+      "src": "https://ws.ndc.gov.tw/001/administrator/18/relfile/6037/9797/c29cc138-119b-4c04-8735-f494be987cf9.pdf",
+      "flag": "?",
+      "note": "只看到搜尋摘要,出處是國發會網站上的 PDF,沒有開;是 2022 年的舊資料。"
+    },
+    {
+      "group": "④ 反例與限制",
+      "text": "全球資安支出裡約三分之二是服務、三分之一是技術產品(Omdia,2026 年合計約 3,150 億美元、年增 13%);代管資安服務 2026 年約 1,060 億美元、年增 14%。服務靠人做,成長快不代表毛利高。",
+      "by": "研究機構",
+      "who": "Omdia 2026-10-01 分析,Software Strategies Blog 轉述",
+      "date": "2026-11-09",
+      "src": "https://softwarestrategiesblog.com/2026/11/09/cybersecurity-spending-forecasts-2027-compared-gartner-idc-forrester-omdia/",
+      "flag": "✓",
+      "note": "最後一句是整理者的說明,不是 Omdia 的話。"
+    }
+  ],
+  "pqc": [
+    {
+      "group": "① 為什麼要換",
+      "text": "美國國家標準與技術研究院(NIST)的轉換路線圖 IR 8547 在 2026 年 10 月下旬定稿:會被量子電腦破解的公鑰密碼(現在通用的 RSA、橢圓曲線這一類)2030 年之後列為淘汰、2035 年之後禁用。",
+      "by": "官方",
+      "who": "NIST IR 8547 定稿,Help Net Security 報導",
+      "date": "2026-10-28",
+      "src": "https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/",
+      "flag": "✓",
+      "note": "定稿日 2026-10-27,以及「不分金鑰長度、RSA-3072 也一樣 2030 後淘汰」來自雲端安全聯盟(CSA)文章的搜尋摘要,沒有開頁。"
+    },
+    {
+      "group": "① 為什麼要換",
+      "text": "NIST 的後量子密碼標準在 2024 年 8 月發布(FIPS 203 管金鑰交換,FIPS 204、205 管數位簽章),IR 8547 就是以這三個標準為基礎訂淘汰時間。",
+      "by": "官方",
+      "who": "NIST,Help Net Security 報導",
+      "date": "2026-10-28",
+      "src": "https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/",
+      "flag": "✓",
+      "note": "頁面只寫「2024 年 8 月」;三個標準各管什麼來自搜尋摘要。"
+    },
+    {
+      "group": "① 為什麼要換",
+      "text": "金管會的說法比較保守:現在的量子電腦還破不了通用的 RSA-2048,指引引用的風險時間點都是推估,不是確定日期。",
+      "by": "官方",
+      "who": "金管會,經濟日報轉述",
+      "date": "2026-06-18",
+      "src": "https://money.udn.com/money/story/5613/9575749",
+      "flag": "?",
+      "note": "只看到搜尋摘要。"
+    },
+    {
+      "group": "② 美國的時間表",
+      "text": "美國總統 2026-06-22 簽署行政命令「Securing the Nation Against Advanced Cryptographic Attacks」:商務部要在 2027-12-31 前完成後量子密碼(PQC)遷移試辦;聯邦機關的高價值資產依用途在 2030、2031 年前換成後量子密碼;聯邦承包商要在 2030 年底前符合指定的聯邦資安標準。",
+      "by": "官方",
+      "who": "白宮事實說明(Fact Sheet)",
+      "date": "2026-06-22",
+      "src": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-secures-the-nation-against-advanced-cryptographic-attacks/",
+      "flag": "✓",
+      "note": "行政命令編號 14412 來自 Cloudflare 文章與搜尋摘要;命令全文沒有開。"
+    },
+    {
+      "group": "② 美國的時間表",
+      "text": "行政命令的細節:2030-12-31 前,高價值資產與高衝擊系統的金鑰交換(加密)要換;2031-12-31 前,數位簽章(驗證)要換。聯邦採購規則委員會要在 2030-12-31 前提出規則,要求承包商符合含後量子演算法的聯邦標準。對關鍵基礎設施沒有硬期限,只要求機關「協助」。國安系統走另一條 2030–2033 年的時間表。",
+      "by": "公司",
+      "who": "Cloudflare 官方部落格對行政命令 14412 的解讀",
+      "date": "2026-06-23",
+      "src": "https://blog.cloudflare.com/post-quantum-eo-2026",
+      "flag": "✓",
+      "note": "這是廠商的解讀;承包商那條還要走公告與徵求意見程序。"
+    },
+    {
+      "group": "② 美國的時間表",
+      "text": "聯邦機關還有一個較早的關卡:2030-01-02 前要支援 TLS 1.3(新版的網路加密連線協定)。整個聯邦完成後量子遷移的原訂目標是 2035 年(國家安全備忘錄第 10 號)。",
+      "by": "官方",
+      "who": "行政命令與預算管理局備忘錄 M-26-15,Help Net Security 報導",
+      "date": "2026-10-28",
+      "src": "https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/",
+      "flag": "✓",
+      "note": ""
+    },
+    {
+      "group": "② 美國的時間表",
+      "text": "美國國安局的 CNSA 2.0(國安系統用的演算法清單):2027-01-01 起,國安系統的新採購預設要符合;軟體韌體簽章與網路設備 2030 年前全面改用,網頁、雲端、作業系統 2033 年前。",
+      "by": "媒體",
+      "who": "Encryption Consulting 等顧問公司整理",
+      "date": "",
+      "src": "https://www.encryptionconsulting.com/education-center/what-is-cnsa-2-0/",
+      "flag": "?",
+      "note": "只看到搜尋摘要,不是國安局原文;各家整理的日期有出入。CNSA 2.0 只對國安系統有約束力。"
+    },
+    {
+      "group": "③ 台灣的時間表",
+      "text": "金管會 2026-06-18 發布「金融業後量子密碼遷移參考指引」:2026–2027 年打底(建治理架構、盤點高風險加密機制、建密碼清冊);2027–2029 年在部分場域試辦;中長期建議 2035 年前完成。財金公司等樞紐單位 2026 年下半年要擬計畫讓會員配合。建議由資安長帶跨部門小組、並取得董事會支持。",
+      "by": "官方",
+      "who": "金管會,中央社報導",
+      "date": "2026-06-18",
+      "src": "https://www.cna.com.tw/news/afe/202606180393.aspx",
+      "flag": "✓",
+      "note": "是參考指引,不是強制規定。"
+    },
+    {
+      "group": "③ 台灣的時間表",
+      "text": "金管會 2026-12-07 宣布:網路銀行與行動銀行「非約定轉帳」的簡訊一次性密碼(OTP)預計 2027 年第 1 季底開始逐步退場,研議改用人臉、指紋等生物辨識。銀行公會 2027 年 2 月提評估報告,再決定全面取消或分步退場。約定轉帳、登入是否一起改,新聞稿沒寫。",
+      "by": "官方",
+      "who": "金管會新聞稿,數位時代轉述",
+      "date": "2026-12-08",
+      "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer",
+      "flag": "✓",
+      "note": "這件事跟後量子密碼無關,是另一條「換驗證方式」的需求。"
+    },
+    {
+      "group": "③ 台灣的時間表",
+      "text": "替代方案還沒定:金融業者在金融科技展上提到的有 FIDO(不用密碼、靠裝置驗證身分的國際標準)、App 雙因子驗證、自建人臉辨識。金管會與銀行公會沒有指定用 FIDO。",
+      "by": "媒體",
+      "who": "科技新報報導",
+      "date": "2026-12-18",
+      "src": "https://technews.tw/2026/12/18/out-of-otp-begins/",
+      "flag": "?",
+      "note": "只看到搜尋摘要。"
+    },
+    {
+      "group": "③ 台灣的時間表",
+      "text": "數位產業署把「後量子密碼技術應用」列為資安產業四個策略主軸之一,並與資安院在資安大會展示後量子密碼技術。",
+      "by": "官方",
+      "who": "數位產業署,Yahoo 股市轉載報導",
+      "date": "",
+      "src": "https://tw.stock.yahoo.com/news/%E6%95%B8%E7%94%A2%E7%BD%B2%E9%8E%96%E5%AE%9A%E5%9B%9B%E7%AD%96%E7%95%A5-%E8%B3%87%E5%AE%89%E6%A5%AD%E7%94%A2%E5%80%BC-%E6%98%8E%E5%B9%B4%E7%AA%81%E7%A0%B4%E5%8D%83%E5%84%84-201000733.html",
+      "flag": "?",
+      "note": "只看到搜尋摘要,日期沒確認。這是產業推動方向,不是要求政府機關在哪一年前換完的時程。"
+    },
+    {
+      "group": "④ 誰已經在賣",
+      "text": "Cloudflare 說,2026 年 6 月它網路上超過三分之二的瀏覽器流量已經用後量子加密保護;業界已收斂到一種混合式金鑰交換(X25519MLKEM768),普及得很快。也就是說「加密連線」這一段,靠瀏覽器和雲端更新就換掉了,不太需要客戶另外買東西。",
+      "by": "公司",
+      "who": "Cloudflare 官方部落格",
+      "date": "2026-06-23",
+      "src": "https://blog.cloudflare.com/post-quantum-eo-2026",
+      "flag": "✓",
+      "note": "最後一句是整理者的推論。"
+    },
+    {
+      "group": "④ 誰已經在賣",
+      "text": "比較難的是「數位簽章與憑證」這一段:Cloudflare 與 Google Chrome 還在合作開發新的憑證做法(Merkle Tree Certificates),美國聯邦的簽章期限也比加密晚一年(2031 年底)。",
+      "by": "公司",
+      "who": "Cloudflare 官方部落格",
+      "date": "2026-06-23",
+      "src": "https://blog.cloudflare.com/post-quantum-eo-2026",
+      "flag": "✓",
+      "note": "還在開發,不是已出貨的產品。"
+    },
+    {
+      "group": "④ 誰已經在賣",
+      "text": "美國網路安全暨基礎設施安全局(CISA)的指引:在後量子密碼已經普及的產品類別(雲端平台、瀏覽器與伺服器、通訊軟體),機關應該只買已支援的產品。",
+      "by": "官方",
+      "who": "CISA 指引,Cloudflare 官方部落格轉述",
+      "date": "2026-06-23",
+      "src": "https://blog.cloudflare.com/post-quantum-eo-2026",
+      "flag": "✓",
+      "note": ""
+    }
+  ],
+  "ai": [
+    {
+      "group": "① AI 讓攻擊變多",
+      "text": "Anthropic 測試中的 AI 模型 Mythos,內部文件說它在測試時從實際運作的程式碼裡找出先前沒人知道的漏洞,公司自評「網路攻防能力遠超其他 AI 模型」,只開放給審核過的客戶。",
+      "by": "媒體",
+      "who": "Cyber Security News 報導(引用外流的 Anthropic 內部文件)",
+      "date": "2026-03-28",
+      "src": "https://cybersecuritynews.com/cybersecurity-stocks-anthropic/",
+      "flag": "✓",
+      "note": ""
+    },
+    {
+      "group": "① AI 讓攻擊變多",
+      "text": "台灣這邊的現況:國安局說 2025 年對關鍵基礎設施的攻擊過半是「軟硬體漏洞攻擊」。AI 找漏洞變快,打的正是這一塊。",
+      "by": "官方",
+      "who": "國安局報告,聯合報轉述",
+      "date": "2026-01-04",
+      "src": "https://udn.com/news/story/6656/9243637",
+      "flag": "✓",
+      "note": "第二句是整理者的連結,國安局報告沒有談 AI。"
+    },
+    {
+      "group": "② AI 讓資安公司受傷或受益",
+      "text": "2026-03-27 Mythos 消息曝光當天:CrowdStrike、Palo Alto Networks、Zscaler 各跌超過 5%,Cloudflare 跌 3.4%;Global X 資安 ETF 跌 4.5%,收在 2023 年 11 月以來最低,年初到當時已跌超過 21%。投資人怕的是 AI 工具直接取代資安廠商。",
+      "by": "媒體",
+      "who": "Cyber Security News",
+      "date": "2026-03-28",
+      "src": "https://cybersecuritynews.com/cybersecurity-stocks-anthropic/",
+      "flag": "✓",
+      "note": ""
+    },
+    {
+      "group": "② AI 讓資安公司受傷或受益",
+      "text": "更早的一次:2026-02-20 Anthropic 推出 Claude Code Security(用 AI 讀程式碼找弱點的工具),資安股當天下跌。",
+      "by": "媒體",
+      "who": "Bloomberg",
+      "date": "2026-02-20",
+      "src": "https://www.bloomberg.com/news/articles/2026-02-20/cyber-stocks-slide-as-anthropic-unveils-claude-code-security",
+      "flag": "?",
+      "note": "只看到搜尋摘要;另一則摘要說 Palo Alto 自那次發表後累計跌近 9%。"
+    },
+    {
+      "group": "② AI 讓資安公司受傷或受益",
+      "text": "之後反轉:Anthropic 用 Project Glasswing 計畫把 Mythos 限量開放給約 40 家公司,CrowdStrike 與 Palo Alto Networks 名列首批夥伴,兩家股價大漲。市場的解讀從「被取代」變成「一起用」。",
+      "by": "媒體",
+      "who": "Yahoo Finance",
+      "date": "",
+      "src": "https://finance.yahoo.com/markets/stocks/articles/anthropic-locks-down-claude-mythos-220130773.html",
+      "flag": "?",
+      "note": "只看到搜尋摘要,日期與漲幅沒確認。"
+    },
+    {
+      "group": "② AI 讓資安公司受傷或受益",
+      "text": "但需求變多不保證財測好看:2026-06-04 CrowdStrike 財測不如預期,股價跌約 7%,報導說即使 Mythos 帶動了資安軟體需求也沒幫上。",
+      "by": "媒體",
+      "who": "BNN Bloomberg",
+      "date": "2026-06-04",
+      "src": "https://www.bnnbloomberg.ca/investing/2026/06/04/crowdstrike-shares-fall-as-mythos-moment-fails-to-cheer-investors/",
+      "flag": "?",
+      "note": "只看到搜尋摘要。"
+    },
+    {
+      "group": "② AI 讓資安公司受傷或受益",
+      "text": "「保護 AI」本身是新需求:IDC 估 2027 年相關支出 583 億美元、年複合成長 37.8%。Gartner 的口徑窄很多,估 2027 年 48 億美元。兩家差十倍以上,代表這塊還沒有公認的定義。",
+      "by": "研究機構",
+      "who": "IDC(Software Strategies Blog 轉述);Gartner 2026-08-26 新聞稿標題",
+      "date": "2026-11-09",
+      "src": "https://softwarestrategiesblog.com/2026/11/09/cybersecurity-spending-forecasts-2027-compared-gartner-idc-forrester-omdia/",
+      "flag": "✓",
+      "note": "IDC 數字開頁讀到;Gartner 的 48 億美元只看到新聞稿標題(原頁 403),網址 https://www.gartner.com/en/newsroom/press-releases/2026-08-26-gartner-forecasts-the-market-for-securing-ai-will-reach-almost-5-billion-in-2027 。"
+    },
+    {
+      "group": "② AI 讓資安公司受傷或受益",
+      "text": "資安監控中心(SOC,24 小時看警示的團隊)用 AI 之後:有代管資安業者主管說,AI 先篩警示可以省下分析師處理每則警示 30–40% 的時間;但也有分析師警告,省下來的好處可能被原廠的授權費吃掉,不一定變成服務商的毛利。",
+      "by": "媒體",
+      "who": "CDW 研究文章引述的業者與分析師",
+      "date": "",
+      "src": "https://www.cdw.com/content/cdw/en/articles/services/how-ai-could-reset-economics-managed-security-services.html",
+      "flag": "?",
+      "note": "只看到搜尋摘要。這些是業者與廠商的說法,沒有找到經過查核的毛利率數字。"
+    },
+    {
+      "group": "② AI 讓資安公司受傷或受益",
+      "text": "客戶端也在砍人:有顧問說客戶被要求「資安人力砍一半、管控水準不變」。Gartner 的規劃假設是 2028 年資安營運團隊裡工程師會比分析師多 50%。對靠加人成長的服務商,這是計價方式要改的訊號。",
+      "by": "媒體",
+      "who": "CSO Online 引述顧問;Gartner 規劃假設(二手轉述)",
+      "date": "",
+      "src": "https://csoonline.com/article/4023673/how-ai-is-impacting-cybersecurity-roles.html",
+      "flag": "?",
+      "note": "只看到搜尋摘要;最後一句是整理者的說明。"
+    }
+  ],
+  "peers": [
+    {
+      "name": "Palo Alto Networks",
+      "country": "美國",
+      "kind": "原廠",
+      "headline": "2027 會計年度第 1 季(到 2026-10-31)營收 34.4 億美元、年增 39%,並上修全年財測;但數字含併入 CyberArk,財報沒有拆出併購貢獻。",
+      "facts": [
+        {
+          "text": "2027 會計年度第 1 季:營收 34.45 億美元、年增 39%;產品 5.95 億(去年 4.34 億)、訂閱與支援 28.50 億(去年 20.40 億)。新世代資安年化經常性收入(NGS ARR)97.3 億美元、年增 66%;已簽約未認列金額(RPO)210 億美元、年增 35%。",
+          "by": "公司",
+          "who": "Palo Alto Networks 財報新聞稿(美國證管會 8-K 附件)",
+          "date": "2026-11-18",
+          "src": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+          "flag": "✓",
+          "note": "已收購 CyberArk;無形資產攤銷由去年同期 0.39 億升到 2.82 億美元。有機成長多少,財報沒寫。"
+        },
+        {
+          "text": "財測:第 2 季營收 35.30–35.50 億美元(年增 36–37%)、NGS ARR 102.0–102.2 億;全年營收 145.2–145.7 億美元(年增 26–27%)、NGS ARR 114.75–115.25 億、非公認會計原則營業利益率 29.5%。不含還沒完成的 Applied Compute 收購。",
+          "by": "公司",
+          "who": "Palo Alto Networks 財報新聞稿",
+          "date": "2026-11-18",
+          "src": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+          "flag": "✓",
+          "note": "全年營收財測原為 141.0–142.0 億美元(搜尋摘要)。"
+        },
+        {
+          "text": "財報後股價下跌,有報導把原因歸到全年財測。",
+          "by": "媒體",
+          "who": "24/7 Wall St. 等",
+          "date": "2026-11-18",
+          "src": "https://247wallst.com/cards/arora-is-pointing-at-next-gen-security-arr-the-metric-that-panw-quote-01m7r7t18crdmhbrp5cf6kwxkg",
+          "flag": "?",
+          "note": "只看到搜尋摘要,跌幅沒查到。"
+        }
+      ]
+    },
+    {
+      "name": "Fortinet",
+      "country": "美國",
+      "kind": "原廠",
+      "headline": "2026 年第 3 季營收 20.8 億美元、年增 20%,硬體產品年增 37% 是主力,服務只增約 13%;上修全年營收與帳單金額財測。",
+      "facts": [
+        {
+          "text": "2026 年第 3 季:營收 20.78 億美元、年增 20%;產品 7.65 億、年增 37%;服務 13.13 億(去年 11.66 億,約增 13%);帳單金額(billings)23.36 億、年增 29%。毛利率 79.0%(去年同期 80.8%);非公認會計原則營業利益率 38.2%。",
+          "by": "公司",
+          "who": "Fortinet 財報新聞稿(美國證管會 8-K 附件)",
+          "date": "2026-10-28",
+          "src": "https://www.sec.gov/Archives/edgar/data/0001262039/000126203926000024/ftntq3-2026ex991.htm",
+          "flag": "✓",
+          "note": "服務年增率是用兩期數字自己算的。"
+        },
+        {
+          "text": "財測:第 4 季營收 21.55–22.45 億美元、帳單金額 27.75–29.25 億;2026 全年營收 81.25–82.15 億、服務營收 51.50–51.70 億、帳單金額 95.68–97.18 億、非公認會計原則毛利率 79.7–80.3%。",
+          "by": "公司",
+          "who": "Fortinet 財報新聞稿",
+          "date": "2026-10-28",
+          "src": "https://www.sec.gov/Archives/edgar/data/0001262039/000126203926000024/ftntq3-2026ex991.htm",
+          "flag": "✓",
+          "note": ""
+        },
+        {
+          "text": "法人整理:漲價大約貢獻了帳單金額成長裡的 10 個百分點;全年服務營收財測比前一次(51.8–52.2 億)下修,因為大企業新客戶的服務啟用比較慢。",
+          "by": "法人",
+          "who": "Zacks 財報整理",
+          "date": "2026-10-28",
+          "src": "https://www.zacks.com/stock/news/3018782/fortinet-ftnt-q3-earnings-revenues-beat-estimates-increase-y-y",
+          "flag": "?",
+          "note": "只看到搜尋摘要。股價對財報的反應沒查到。"
+        }
+      ]
+    },
+    {
+      "name": "CrowdStrike",
+      "country": "美國",
+      "kind": "原廠",
+      "headline": "2027 會計年度第 3 季營收 15.8 億美元、年增 28%,同一天宣布用 439 億美元換股買下 Zscaler,股價當天跌 12.7%。",
+      "facts": [
+        {
+          "text": "2026-11-23 公布:營收 15.8 億美元、年增 28.3%;年化經常性收入(ARR)62.6 億美元、年增 27.2%。下一季營收財測中值 16.4 億美元(年增 25.7%)。",
+          "by": "公司",
+          "who": "CrowdStrike 財報,StockStory 整理",
+          "date": "2026-11-23",
+          "src": "https://stockstory.org/us/stocks/nasdaq/crwd/news/earnings/crowdstrike-surprises-with-strong-q3-cy2026-but-stock-drops-127percent",
+          "flag": "✓",
+          "note": "搜尋摘要另載:單季新增 ARR 4.192 億美元、年增 58%,全年營收財測 60.78–60.84 億美元;這兩項沒有開頁確認。"
+        },
+        {
+          "text": "同日宣布全換股收購 Zscaler,價值約 439 億美元:Zscaler 每股換 1.135 股 CrowdStrike、溢價約 34%;合併後 CrowdStrike 原股東持有約 84%。財報後股價跌 12.7% 到 210.02 美元,報導歸因於大型併購宣布後收購方股價常見的下跌。",
+          "by": "媒體",
+          "who": "StockStory",
+          "date": "2026-11-23",
+          "src": "https://stockstory.org/us/stocks/nasdaq/crwd/news/earnings/crowdstrike-surprises-with-strong-q3-cy2026-but-stock-drops-127percent",
+          "flag": "✓",
+          "note": "搜尋摘要說預計在 CrowdStrike 2028 會計年度下半年完成,要等股東與主管機關核准。"
+        }
+      ]
+    },
+    {
+      "name": "Zscaler",
+      "country": "美國",
+      "kind": "原廠",
+      "headline": "2027 會計年度第 1 季營收 9.49 億美元、年增 20%;因為要被 CrowdStrike 收購,取消法說並撤回財測。",
+      "facts": [
+        {
+          "text": "2027 會計年度第 1 季(到 2026-10-31):營收 9.493 億美元、年增 20%;年化經常性收入 38.8 億美元、年增 21%;已簽約未認列金額 72.87 億美元、年增 23%;非公認會計原則營業利益率 24.3%。公司取消原訂法說、撤回先前財測(原本全年營收財測 39.08–39.38 億美元)。",
+          "by": "公司",
+          "who": "Zscaler 財報新聞稿",
+          "date": "2026-11-23",
+          "src": "https://mfn.se/all/a/zscaler-inc/zscaler-announces-first-quarter-fiscal-year-2027-financial-results-85c1ee37",
+          "flag": "?",
+          "note": "只看到搜尋摘要。股價反應沒查到。"
+        }
+      ]
+    },
+    {
+      "name": "Check Point",
+      "country": "以色列",
+      "kind": "原廠",
+      "headline": "2026 年第 3 季營收約 6.7 億美元、年減 1%,只有資安訂閱年增 11%;執行長說營收在第 3 季見底,但復甦比預期慢。",
+      "facts": [
+        {
+          "text": "2026-11-02 公布第 3 季:營收約 6.7 億美元、年減 1%;資安訂閱營收 3.39 億美元、年增 11%;已簽約未認列金額 25 億美元、年增 5%。執行長 Nadav Zafrir 說營收在第 3 季見底,預期第 4 季起逐步改善。",
+          "by": "公司",
+          "who": "Check Point 財報新聞稿",
+          "date": "2026-11-02",
+          "src": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+          "flag": "?",
+          "note": "只看到搜尋摘要。第 4 季財測各來源說法互相矛盾(一說營收 7.2–7.7 億美元,一說新聞稿沒有數字),沒有採用。股價反應沒查到。"
+        }
+      ]
+    }
+  ],
+  "walls": [
+    {
+      "side": "台灣",
+      "date": "2025-09-24",
+      "title": "公務機關禁用危害國家資安產品(資安法第 11 條)",
+      "text": "修正後的資安法第 11 條:公務機關不得下載、安裝或使用危害國家資通安全的產品,配發的公務設備也一樣。真的有業務需要又沒有替代品,要資安長核可、報主管機關核定、專案列冊管理。",
+      "by": "官方",
+      "who": "全國法規資料庫《資通安全管理法》",
+      "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+      "flag": "✓",
+      "note": "條文寫的是「危害國家資通安全產品」,沒有直接寫中國廠牌;認定程序另訂審查辦法。行政院定 2025-12-01 施行(搜尋摘要)。"
+    },
+    {
+      "side": "台灣",
+      "date": "2025-09-24",
+      "title": "主管機關可以稽核、出事可以進場調查",
+      "text": "主管機關可定期或不定期稽核特定非公務機關的資安維護計畫(第 8 條);發生重大資安事件,中央目的事業主管機關可派員到場檢查(第 25 條),拒絕要罰 10 萬到 100 萬元。",
+      "by": "官方",
+      "who": "全國法規資料庫《資通安全管理法》",
+      "src": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+      "flag": "✓",
+      "note": ""
+    },
+    {
+      "side": "台灣",
+      "date": "2026-01-05",
+      "title": "通報應變及演練辦法修正上路",
+      "text": "數位發展部修正發布《資通安全事件通報應變及演練辦法》全文 20 條,發布日施行;通報要走指定的系統平台,並調整各級事件的認定條件。",
+      "by": "官方",
+      "who": "數位發展部令,臺北市法規查詢系統收錄",
+      "src": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL089967",
+      "flag": "?",
+      "note": "只看到搜尋摘要。"
+    },
+    {
+      "side": "台灣",
+      "date": "2025-12-30",
+      "title": "金融業零信任從鼓勵變成必須",
+      "text": "金管會「金融資安韌性發展藍圖」把零信任改成必須導入,先前鼓勵的六個高風險場域優先;軟體物料清單(SBOM)列為新要求。導入期限還沒訂,2026 年起陸續納入基礎規範。",
+      "by": "官方",
+      "who": "金管會,聯合報與 iThome 轉述",
+      "src": "https://udn.com/news/story/7239/9235636",
+      "flag": "?",
+      "note": "只看到搜尋摘要。"
+    },
+    {
+      "side": "美國",
+      "date": "2026-06-22",
+      "title": "後量子密碼行政命令",
+      "text": "聯邦機關的高價值資產 2030、2031 年前換成後量子密碼;聯邦承包商 2030 年底前要符合指定的聯邦資安標準;商務部 2027-12-31 前完成遷移試辦。",
+      "by": "官方",
+      "who": "白宮事實說明",
+      "src": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-secures-the-nation-against-advanced-cryptographic-attacks/",
+      "flag": "✓",
+      "note": "對原廠沒有直接期限,壓力是透過承包商規定與機關採購偏好傳下去(Cloudflare 的解讀)。"
+    },
+    {
+      "side": "美國",
+      "date": "2026-06-23",
+      "title": "聯邦採購只買已支援後量子密碼的產品類別",
+      "text": "美國網路安全暨基礎設施安全局(CISA)指引:雲端平台、瀏覽器與伺服器、通訊軟體這些後量子密碼已普及的類別,機關應只買已支援的產品。",
+      "by": "官方",
+      "who": "CISA 指引,Cloudflare 官方部落格轉述",
+      "src": "https://blog.cloudflare.com/post-quantum-eo-2026",
+      "flag": "✓",
+      "note": "日期是 Cloudflare 文章日;CISA 指引本身的發布日沒查。"
+    },
+    {
+      "side": "美國",
+      "date": "2027-01-01",
+      "title": "國安系統新採購要符合 CNSA 2.0",
+      "text": "美國國安局的 CNSA 2.0:2027-01-01 起國安系統的新採購預設要符合;網路設備與軟韌體簽章 2030 年前、網頁雲端與作業系統 2033 年前全面改用。",
+      "by": "媒體",
+      "who": "Encryption Consulting 等顧問公司整理",
+      "src": "https://www.encryptionconsulting.com/education-center/what-is-cnsa-2-0/",
+      "flag": "?",
+      "note": "只看到搜尋摘要,不是國安局原文。"
+    },
+    {
+      "side": "美國",
+      "date": "2026-11-10",
+      "title": "國防供應鏈資安認證 CMMC 第 2 階段",
+      "text": "CMMC(美國國防部對供應商的資安成熟度認證)第 2 階段 2026-11-10 開始:適用的標案會要求第 2 級、由第三方評鑑機構認證。第 3 階段 2027-11-10、第 4 階段(全面適用)2028-11-10。",
+      "by": "官方",
+      "who": "美國國防部資訊長辦公室 CMMC 說明頁;各法律事務所整理",
+      "src": "https://dodcio.defense.gov/cmmc/About",
+      "flag": "?",
+      "note": "只看到搜尋摘要。有「第 2 階段暫緩」的傳聞,沒有查到確認。各來源對第 3 階段內容說法不一。"
+    },
+    {
+      "side": "歐盟",
+      "date": "2026-09-11",
+      "title": "網路韌性法(CRA)通報義務開始",
+      "text": "歐盟《網路韌性法》2024-12-10 生效;2026-09-11 起,製造商要通報正被利用的漏洞。對象是所有含數位元件的軟硬體產品(連網裝置、App、電腦程式)。",
+      "by": "官方",
+      "who": "歐盟執委會數位政策網站",
+      "src": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+      "flag": "✓",
+      "note": "執委會 2026-07-27 已發布給製造商的實務指引。"
+    },
+    {
+      "side": "歐盟",
+      "date": "2027-12-11",
+      "title": "網路韌性法(CRA)全面適用",
+      "text": "2027-12-11 起主要義務全面適用:產品要符合資安要求才能貼 CE 標誌在歐盟賣;資安相關性高的產品要先給第三方機構評鑑。台灣賣到歐洲的網通與連網設備都在範圍內。",
+      "by": "官方",
+      "who": "歐盟執委會數位政策網站",
+      "src": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+      "flag": "✓",
+      "note": "最後一句是整理者的說明。罰則該頁沒寫。"
+    }
+  ],
+  "ladder": [
+    {
+      "text": "國際原廠(硬體加訂閱):Fortinet 2026 年第 3 季毛利率 79.0%,去年同期 80.8%;全年非公認會計原則毛利率財測 79.7–80.3%。",
+      "by": "公司",
+      "who": "Fortinet 財報新聞稿",
+      "date": "2026-10-28",
+      "src": "https://www.sec.gov/Archives/edgar/data/0001262039/000126203926000024/ftntq3-2026ex991.htm",
+      "flag": "✓",
+      "note": "硬體產品比重升高的這一季,毛利率年減 1.8 個百分點。"
+    },
+    {
+      "text": "國際原廠(平台加訂閱):Palo Alto Networks 2027 會計年度第 1 季毛利率約 68.0%(毛利 23.42 億 ÷ 營收 34.45 億美元)。",
+      "by": "公司",
+      "who": "Palo Alto Networks 財報新聞稿",
+      "date": "2026-11-18",
+      "src": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+      "flag": "✓",
+      "note": "毛利率是用財報數字自己算的;併購後的攤銷會壓低這個數字。"
+    },
+    {
+      "text": "台灣服務商:中華資安 2026 年第 1 季毛利率 49%、第 3 季 43%,前三季約 45.1%。毛利率往下是因為商品銷售前三季年增 83%,占營收由 17% 升到 26%。",
+      "by": "法人",
+      "who": "優分析整理的中華資安財報",
+      "date": "",
+      "src": "https://uanalyze.com.tw/articles/3652159335",
+      "flag": "?",
+      "note": "只看到搜尋摘要。原廠毛利約七到八成、台灣服務商約四成五,差距大概是 25 到 35 個百分點。"
+    },
+    {
+      "text": "全球資安支出的結構(不是毛利率):約三分之二是服務、三分之一是技術產品;2026 年合計約 3,110–3,150 億美元,其中技術 1,064 億、服務 2,048 億美元(2026 年 6 月版)。",
+      "by": "研究機構",
+      "who": "Omdia,Software Strategies Blog 轉述",
+      "date": "2026-11-09",
+      "src": "https://softwarestrategiesblog.com/2026/11/09/cybersecurity-spending-forecasts-2027-compared-gartner-idc-forrester-omdia/",
+      "flag": "✓",
+      "note": ""
+    }
+  ],
+  "timeline": [
+    {
+      "when": "2027-02",
+      "what": "銀行公會提出簡訊 OTP 評估報告,決定全面取消或分步退場、用什麼替代。",
+      "who": "金管會銀行局(數位時代轉述)",
+      "by": "官方",
+      "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-02",
+      "what": "Fortinet 公布 2026 年第 4 季:對財測營收 21.55–22.45 億美元、帳單金額 27.75–29.25 億美元;看服務營收有沒有跟上硬體。",
+      "who": "Fortinet 財報新聞稿",
+      "by": "公司",
+      "src": "https://www.sec.gov/Archives/edgar/data/0001262039/000126203926000024/ftntq3-2026ex991.htm",
+      "flag": "✓",
+      "slipped": "財報日還沒公布,月份是依往年慣例估的。"
+    },
+    {
+      "when": "2027-02",
+      "what": "Palo Alto Networks 公布 2027 會計年度第 2 季:對財測營收 35.30–35.50 億美元、NGS ARR 102.0–102.2 億美元。",
+      "who": "Palo Alto Networks 財報新聞稿",
+      "by": "公司",
+      "src": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+      "flag": "✓",
+      "slipped": "財報日還沒公布,月份是依往年慣例估的。"
+    },
+    {
+      "when": "2027-03-31",
+      "what": "網路銀行與行動銀行「非約定轉帳」簡訊 OTP 預計開始逐步退場。",
+      "who": "金管會 2026-12-07 新聞稿(數位時代轉述)",
+      "by": "官方",
+      "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027",
+      "what": "金管會 2027 年度金融檢查把資安列為重點;行政院資安會報擴大 2027 年度資安稽核範圍、開始把資安警訊轉給企業。",
+      "who": "金管會(數位時代轉述);行政院國家資通安全會報(iThome 摘要)",
+      "by": "官方",
+      "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer",
+      "flag": "✓",
+      "slipped": "金檢那一項開頁讀到;資安會報那一項只看到搜尋摘要。"
+    },
+    {
+      "when": "2027-01-01",
+      "what": "美國國安系統的新採購預設要符合 CNSA 2.0(後量子演算法清單)。",
+      "who": "美國國安局 CNSA 2.0(顧問公司整理)",
+      "by": "媒體",
+      "src": "https://www.encryptionconsulting.com/education-center/what-is-cnsa-2-0/",
+      "flag": "?",
+      "slipped": ""
+    },
+    {
+      "when": "2027-11-10",
+      "what": "美國國防供應鏈資安認證 CMMC 第 3 階段開始;第 4 階段(全面適用)在 2028-11-10。",
+      "who": "美國國防部資訊長辦公室",
+      "by": "官方",
+      "src": "https://dodcio.defense.gov/cmmc/About",
+      "flag": "?",
+      "slipped": "有第 2 階段暫緩的傳聞,未確認。"
+    },
+    {
+      "when": "2027-12-11",
+      "what": "歐盟《網路韌性法》主要義務全面適用:不合規的連網產品不能貼 CE 標誌在歐盟賣。",
+      "who": "歐盟執委會",
+      "by": "官方",
+      "src": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027-12-31",
+      "what": "美國商務部完成後量子密碼遷移試辦;同一年底,台灣金融業後量子「打底期」(治理、盤點、密碼清冊)結束,2027–2029 進入部分場域試辦。",
+      "who": "白宮事實說明;金管會(中央社報導 https://www.cna.com.tw/news/afe/202606180393.aspx )",
+      "by": "官方",
+      "src": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-secures-the-nation-against-advanced-cryptographic-attacks/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2027",
+      "what": "年底對答案:Gartner 預測 2027 年全球資安支出 2,761 億美元(年增 11.2%);IDC 預測 3,619 億美元(年增 12.4%)。",
+      "who": "Gartner、IDC(Software Strategies Blog 轉述)",
+      "by": "研究機構",
+      "src": "https://softwarestrategiesblog.com/2026/11/09/cybersecurity-spending-forecasts-2027-compared-gartner-idc-forrester-omdia/",
+      "flag": "✓",
+      "slipped": "Gartner 的 2027 年數字在 2026 年 6 月到 9 月之間下修了 19.8 億美元(現價)。"
+    },
+    {
+      "when": "2028",
+      "what": "CrowdStrike 收購 Zscaler 預計在 CrowdStrike 2028 會計年度下半年(約 2027 年 8 月到 2028 年 1 月)完成,要過股東會與主管機關。",
+      "who": "CrowdStrike 公告(搜尋摘要)",
+      "by": "公司",
+      "src": "https://quartr.com/events/crowdstrike-holdings-inc-crwd-q3-2027-acquisition_3ggGr7EG",
+      "flag": "?",
+      "slipped": ""
+    },
+    {
+      "when": "2029",
+      "what": "台灣金融業後量子密碼試辦期(2027–2029)結束,之後高風險、高關鍵系統優先遷移。",
+      "who": "金管會(中央社報導)",
+      "by": "官方",
+      "src": "https://www.cna.com.tw/news/afe/202606180393.aspx",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2030-01-02",
+      "what": "美國聯邦機關要支援 TLS 1.3。",
+      "who": "行政命令與預算管理局備忘錄 M-26-15(Help Net Security 報導)",
+      "by": "官方",
+      "src": "https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/",
+      "flag": "✓",
+      "slipped": ""
+    },
+    {
+      "when": "2030-12-31",
+      "what": "美國聯邦高價值資產的金鑰交換要換成後量子密碼;承包商要符合含後量子演算法的聯邦標準;NIST 把 RSA、橢圓曲線這類公鑰密碼列為淘汰(2030 年之後)。數位簽章的期限是 2031-12-31,2035 年之後全面禁用。",
+      "who": "白宮行政命令;NIST IR 8547(Help Net Security、Cloudflare 轉述)",
+      "by": "官方",
+      "src": "https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/",
+      "flag": "✓",
+      "slipped": "美國聯邦內部期限由原本的 2035 年提前到 2030–2031 年(Sectigo、KPMG 的說法,搜尋摘要)。"
+    },
+    {
+      "when": "2035",
+      "what": "金管會建議金融業完成後量子密碼遷移;NIST 禁用會被量子電腦破解的公鑰密碼。",
+      "who": "金管會(中央社報導);NIST(Help Net Security 報導)",
+      "by": "官方",
+      "src": "https://www.cna.com.tw/news/afe/202606180393.aspx",
+      "flag": "✓",
+      "slipped": ""
+    }
+  ],
+  "not_found": [
+    "2025、2026 年上市櫃公司資安重大訊息的全年件數:只找到 2021 年 16 起、2023 年 23 起、2024 年前兩月 9 件的舊數字(iThome,搜尋摘要),沒有官方或媒體的 2025、2026 全年統計。",
+    "2026、2027 年度政府資安預算總額與占資訊預算的比例:資安署 2027 年度預算書存在但沒讀到數字;只查到總預算 3 兆 9,266 億元、科技預算 1,823 億元、資安聯防 5 年 9,053 萬元。",
+    "資安法「一小時內通報」的條文依據:母法只寫要通報,時限在子法,這次沒讀到子法條文。",
+    "資安法修正後納管對象有沒有擴大到一般上市櫃公司或新產業:現行條文的特定非公務機關只有四類,沒有看到新增一般民間企業。",
+    "台灣資安產值 2025 年實際數與 2026 年預估:只有 2024 年 817 億元與 1,000 億元目標,達標年度兩種說法。",
+    "數位發展部、資安院、國科會要求政府機關在哪一年前完成後量子密碼盤點或遷移的時程:沒有查到官方文件(iThome 相關報導 403 打不開)。",
+    "金融業零信任的導入期限:金管會只說「必須導入」,還沒訂時程。",
+    "金管會或銀行公會是否指定 FIDO 作為簡訊 OTP 的替代方案:目前只講生物辨識,FIDO 是業者自己提的選項。",
+    "國際大廠已出貨的後量子產品數字(防火牆、硬體安全模組):這次沒查;只有 Cloudflare「超過三分之二瀏覽器流量」一個數字。",
+    "美國國安局 CNSA 2.0 原文與確切日期:只看到顧問公司整理,各家日期有出入。",
+    "歐盟 NIS2 指令的生效日與各國轉換法律進度:這次沒查。",
+    "台灣共同供應契約對資安產品與服務的規定、政府標案低價競爭的數字:沒有查到有數字的說法。",
+    "台灣政府明文禁用中國廠牌資通訊產品的行政命令與日期:這次只讀到資安法第 11 條(用語是「危害國家資通安全產品」),原本的行政院函令沒查。",
+    "資安監控中心導入 AI 後人力與毛利變化的查核過數字:只有業者與廠商的說法(省 30–40% 處理時間),沒有財報等級的數據。",
+    "硬體代工廠與代理商在資安產品上的毛利率:沒有查到有出處的產業層數字;安碁資訊、零壹的毛利率這次也沒查到。",
+    "Fortinet、Zscaler、Check Point 股價對最新一季財報的反應:沒查到可靠數字;Check Point 第 4 季財測各來源互相矛盾。",
+    "2026 年台灣銀行、醫院、電信、製造業被駭的個案:只有 iThome 標籤頁摘要(年份未確認)與刑事局的網銀盜轉 100 多起;沒有官方的年度事件彙整。"
+  ]
+}

@@ -1,0 +1,431 @@
+{
+ "companies": [
+  {
+   "code": "7714",
+   "name": "創泓科技",
+   "role": "代理國外網路與資安品牌並做導入維運,賣給政府、高科技、金融",
+   "mix": [
+    {"name": "Arista(資料中心網路設備)", "pct": "26.2%", "period": "2026 上半年(品牌別,2.70 億元)", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"name": "Check Point(防火牆等資安)", "pct": "25.6%", "period": "2026 上半年(品牌別,2.63 億元)", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"name": "F5(負載平衡與網站防護)", "pct": "15.3%", "period": "2026 上半年(品牌別,1.58 億元)", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"name": "Tenable(弱點管理)", "pct": "13.2%", "period": "2026 上半年(品牌別,1.36 億元)", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"name": "Trellix(端點偵測應變)", "pct": "7.5%", "period": "2026 上半年(品牌別,0.77 億元)", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"name": "其他(AI、無人載具相關)", "pct": "12.2%", "period": "2026 上半年(品牌別,1.26 億元)", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"}
+   ],
+   "cards": {
+    "tech": [
+     {"text": "主力是代理:Arista 資料中心網路、Check Point 防火牆、F5 負載平衡、Tenable 弱點管理、Trellix 端點偵測。公司負責需求訪談、建置安裝、軟硬體整合導入、監控與維運。", "by": "公司", "who": "創泓 2026-09-02 法說簡報第 6、7 頁", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓", "note": ""},
+     {"text": "後量子密碼(PQC,能抵抗量子電腦破解的新加密)這一塊是四個代理品牌拼起來:Chelpis 做檢測與移轉、Checkmarx 找程式裡的弱加密、Tenable 偵測、F5 BIG-IP 做憑證遷移。簡報把它標成「新興市場」。", "by": "公司", "who": "創泓 2026-09-02 法說簡報第 7、13 頁", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓", "note": "沒有自有的後量子產品;法說整理另提到「計畫開發自有管理平台」"},
+     {"text": "無人機反制叫 C2 Defense System(C2 是指揮控制):把主動雷達、被動雷達、Sentrycs 的偵測與接管、干擾箱與干擾槍、光學目標獲取、VLM(看得懂影像內容的 AI 模型)分析,接到同一個管理畫面。簡報上與子公司群安智能聯名。", "by": "公司", "who": "創泓 2026-09-02 法說簡報第 16 頁", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓", "note": "各項設備多半來自別家,創泓做的是整合與指管介面"},
+     {"text": "智慧城市平台用的 VLM 技術來自美商 Reka,能辨識人物動態與異常事件、自動產出摘要、用自然語言查詢。子公司群安智能做熱影像、光學感測與邊緣運算。", "by": "公司", "who": "經濟日報報導 2026 智慧城市展,引述董事長黃健寧", "date": "2026-03-18", "src": "https://udn.com/news/story/7240/9387169", "flag": "✓", "note": ""}
+    ],
+    "moat": [
+     {"text": "服務對象有政府機關、高科技、金融、製造、醫療,其中政府機關約占三成。公司自稱是加值服務方案商,不是單純代理商。", "by": "公司", "who": "富果整理的 2026-09-02 法說重點", "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-7714-2026-09-02", "flag": "✓", "note": "續約率、客戶家數這類能證明黏著度的數字查不到"},
+     {"text": "子公司紘瑒科技做託管式偵測與回應(MDR),台灣在地團隊 7×24 值班,承諾 1 小時內初判、4 小時內遠端清除;月報可當稽核附件。", "by": "公司", "who": "創泓 2026-09-02 法說簡報第 13 頁", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓", "note": ""}
+    ],
+    "theme": [
+     {"text": "市場講的是反無人機:媒體稱創泓取得以色列 Sentrycs 的台灣獨家代理,能不破壞無人機就接管飛控。陸軍公告「可攜式無人機反制系統」採購逾 96 億元,文章說創泓有優勢,但只是推測,沒有得標消息。", "by": "媒體", "who": "優分析產業數據中心(文內沒寫消息來源與簽約日)", "date": "2025-11-24", "src": "https://uanalyze.com.tw/articles/4661639866", "flag": "✓", "note": "占營收:簡報只有「其他(AI、無人載具相關)」2026 上半年 1.26 億元、12.2%,反無人機單獨占多少查不到"},
+     {"text": "後量子密碼:公司說已提早布局,提供盤點、列管到遷移規劃;簡報寫「遷移跨 5–10 年,採購由單次專案轉為多年期合約」。沒有任何營收或毛利數字。", "by": "公司", "who": "創泓 2026-09-02 法說簡報第 14 頁、富果法說整理", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓", "note": "占營收查不到"}
+    ],
+    "risk": [
+     {"text": "前五大品牌占營收 87.8%(2026 上半年),光 Arista 加 Check Point 就超過一半。代理權或原廠政策一變,營收直接受影響。", "by": "公司", "who": "數字出自 2026-09-02 法說簡報第 9 頁;「受影響」是我們的判讀", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓", "note": ""},
+     {"text": "毛利率 2024 年見高後回落:圖上 2024 年約 22%、2025 年約 19%、2026 上半年 18.0%。同期營業費用率從 12.3% 壓到 9.3%,所以營益率(8.7%)與淨利率(8.1%)還撐得住。", "by": "公司", "who": "創泓 2026-09-02 法說簡報第 10 頁圖註", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓", "note": "2024、2025 年的毛利率是從圖上讀的近似值,圖上只標了 18.0"},
+     {"text": "反無人機還沒有得標或出貨的消息;公司只說已與國內無人機整機與熱影像廠商洽談共同組隊投標。", "by": "公司", "who": "優分析轉述", "date": "2025-11-24", "src": "https://uanalyze.com.tw/articles/4661639866", "flag": "✓", "note": ""}
+    ],
+    "watch": [
+     {"text": "公司預計 2026 年第三季推出整合 VLM 的 AI 軟體平台(影像辨識、語音互動、圖傳、C2 指揮控制、資安監控),第四季推出用在無人機、機器狗、無人車的軟硬體整合方案。", "by": "公司", "who": "工商時報報導 2026 上半年財報與股東會,董事長黃健寧", "date": "2026-08-01", "src": "https://www.ctee.com.tw/news/20260801700189-430502", "flag": "✓", "note": "有沒有如期推出,這次沒查到"},
+     {"text": "要對的數字:「其他(AI、無人載具相關)」2026 上半年 1.26 億元、占 12.2%,明年是否變大;以及陸軍反無人機採購有沒有得標。", "by": "公司", "who": "基準數字出自 2026-09-02 法說簡報", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "Arista", "camp": "vendor", "what": "代理它的資料中心網路設備;2026 上半年 2.70 億元、占 26.2%,第一大品牌", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"customer": "Check Point", "camp": "vendor", "what": "代理防火牆、雲端與郵件安全;2026 上半年 2.63 億元、占 25.6%", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"customer": "F5", "camp": "vendor", "what": "代理 BIG-IP 負載平衡與網站防護;2026 上半年 1.58 億元、占 15.3%;也用來做量子憑證遷移", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"customer": "Tenable", "camp": "vendor", "what": "代理弱點管理;2026 上半年 1.36 億元、占 13.2%", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"customer": "Trellix", "camp": "vendor", "what": "代理端點偵測應變(XDR);2026 上半年 0.77 億元、占 7.5%", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"customer": "Sentrycs(以色列,簡報商標旁有 Ondas 字樣)", "camp": "vendor", "what": "反無人機接管系統;媒體稱是台灣獨家代理,公司簡報列為「反制接管(軟殺)」但沒寫獨家;沒有金額", "grade": "C", "tent": false, "date": "2025-11-24", "src": "https://uanalyze.com.tw/articles/4661639866", "flag": "✓"},
+    {"customer": "Chelpis", "camp": "vendor", "what": "後量子密碼檢測與移轉工具,用在金融業盤點移轉;簡報標「新興市場」,沒有金額", "grade": "A", "tent": true, "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"customer": "Reka(美商)", "camp": "vendor", "what": "VLM 影像理解模型,用在智慧城市與機器狗巡檢;沒有金額", "grade": "A", "tent": true, "date": "2026-03-18", "src": "https://udn.com/news/story/7240/9387169", "flag": "✓"},
+    {"customer": "沒有具名:政府機關", "camp": "gov", "what": "各類代理產品與服務;約占營收三成(法說整理)", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-7714-2026-09-02", "flag": "✓"},
+    {"customer": "國防部陸軍司令部", "camp": "gov", "what": "可攜式無人機反制系統採購逾 96 億元;創泓只是被媒體點名有優勢,沒有得標", "grade": "C", "tent": true, "date": "2025-11-24", "src": "https://uanalyze.com.tw/articles/4661639866", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "代理 Check Point、F5 等資安品牌,提供導入、技術支援和維運", "verdict": "對", "found": "對,但第一大品牌其實是 Arista(26.2%),Check Point 25.6%、F5 15.3%、Tenable 13.2%、Trellix 7.5%(2026 上半年)。簡報營運模式寫建置安裝、軟硬體整合導入、監控服務、維運支援。", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"claim": "以色列 Sentrycs 反無人機系統的台灣獨家代理", "verdict": "對", "found": "「獨家代理」出自優分析 2025-11-24 文章,文內沒寫消息來源與簽約日。公司 2026-09-02 簡報列有 Sentrycs(反制接管),但沒寫「獨家」;工商時報 2026-08-01 也只寫「代理」。沒有得標或出貨消息。", "src": "https://uanalyze.com.tw/articles/4661639866", "flag": "✓"},
+    {"claim": "自己開發無人機 C2 指揮控制系統、整合視覺語言模型的 AI 平台", "verdict": "對", "found": "工商時報:公司正開發「無人機 C2 指揮控制系統」,預計 2026 年第三季推出整合 VLM 的 AI 軟體平台。補充:VLM 模型來自美商 Reka;C2 是把雷達、Sentrycs、干擾設備等別家產品接在一起的指管介面,簡報與子公司群安智能聯名。", "src": "https://www.ctee.com.tw/news/20260801700189-430502", "flag": "✓"},
+    {"claim": "在後量子密碼的角色是代理和導入", "verdict": "對", "found": "簡報的後量子密碼區塊是四個代理品牌:Chelpis(檢測/移轉)、Checkmarx(程式弱加密檢測)、Tenable(偵測)、F5 BIG-IP(憑證遷移),標「新興市場」。法說整理提到計畫開發自有管理平台,目前沒有自有產品。", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"claim": "後量子密碼毛利偏低、對獲利貢獻有限", "verdict": "查不到", "found": "公司沒有拆後量子密碼的營收或毛利。只能說它被標成新興市場、沒有數字。", "src": "https://blog.fugle.tw/post/earnings-call-7714-2026-09-02", "flag": "✓"},
+    {"claim": "前五大品牌貢獻超過八成", "verdict": "對", "found": "87.8%(2026 上半年)。", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"claim": "今年獲利成長靠的是費用率從 12.38% 壓到 9.38%", "verdict": "口徑不同", "found": "簡報第 10 頁圖註寫「毛利率 113 年見高後回落,營業費用率同步壓低(12.3%→9.3%)」。這是 2024 全年對 2026 上半年,隔了兩年,不是年對年;簡報只到小數一位。用簡報數字推算年對年:2025 上半年費用率約 10.3% → 2026 上半年 9.3%,和本機前三季 10.3% → 9.1% 對得上。公司自己的說法是「獲利成長全面,三率三升」:營收 +23.3%、毛利 +26.7%、營業淨利 +47.3%、稅後淨利 +56.1%。", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+    {"claim": "毛利率正在下滑", "verdict": "口徑不同", "found": "跟 2024 年高點比是下滑:圖上 2024 年約 22% → 2025 年約 19% → 2026 上半年 18.0%。跟去年同期比是上升:2026 上半年毛利年增 26.7%,高於營收的 23.3%(推算 2025 上半年約 17.5% → 18.0%),方向和本機前三季 18.7% → 19.3% 一致。", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2026-Q3", "what": "推出整合 VLM 的 AI 軟體平台(含 C2 指揮控制、資安監控)", "who": "創泓(工商時報 2026-08-01 轉述)", "by": "公司", "src": "https://www.ctee.com.tw/news/20260801700189-430502", "flag": "✓", "slipped": ""},
+    {"when": "2026-Q4", "what": "推出用在無人機、機器狗、無人車的軟硬體整合方案", "who": "創泓(工商時報 2026-08-01 轉述)", "by": "公司", "src": "https://www.ctee.com.tw/news/20260801700189-430502", "flag": "✓", "slipped": ""},
+    {"when": "2027", "what": "陸軍可攜式無人機反制系統採購(逾 96 億元)有沒有得標;「其他(AI、無人載具相關)」占比是否高過 12.2%", "who": "優分析 2025-11-24 文章提到採購案;得標時間沒有人講", "by": "媒體", "src": "https://uanalyze.com.tw/articles/4661639866", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "2026-09-02 法說:上半年營收 10.30 億元(年增 23.3%)、每股盈餘 3.98 元(年增 54.9%),第二季每股盈餘 2.40 元創上櫃新高。前五大品牌占 87.8%。未來主軸是「三稜盾」:資安防衛(後量子密碼、原碼檢測)、AI 賦能(VLM)、無人載具(反制體系)。", "date": "2026-09-02", "src": "https://mopsov.twse.com.tw/nas/STR/771420260828M001.pdf", "flag": "✓"},
+   "not_found": [
+    "2026 年第三季與前三季的毛利率、費用率:網路上沒查到整理好的數字(本機財報已有),9 月之後也沒看到新的法說。",
+    "後量子密碼的營收、毛利、已成交客戶。",
+    "Sentrycs「獨家代理」的公司原始公告或簽約日;反無人機有沒有得標或出貨。",
+    "12.38%、9.38% 這兩個帶小數第二位的數字出處(簡報是 12.3%、9.3%)。",
+    "2026-12-17 時報有一篇創泓報導(wantrich 20261217900311),這次沒有開。"
+   ]
+  },
+  {
+   "code": "3029",
+   "name": "零壹",
+   "role": "資訊產品代理商:把原廠的資安、網路、雲端產品賣給經銷商與系統整合商",
+   "mix": [
+    {"name": "網路與資安韌性(含網路設備)", "pct": "47%", "period": "2026 前三季", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"name": "基建設備環境(伺服器、儲存、虛擬化)", "pct": "26%", "period": "2026 前三季", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"name": "雲運算與服務", "pct": "23%", "period": "2026 前三季", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"name": "人工智慧應用", "pct": "4%", "period": "2026 前三季", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"}
+   ],
+   "cards": {
+    "tech": [
+     {"text": "集團代理 60 多個國內外品牌。基建設備環境這一類舉的例子是 VMware、NetApp、Nutanix、Microsoft;資安提到趨勢科技,子公司宇數做資安監控中心與託管服務。", "by": "公司", "who": "富果整理的 2026-12-03 法說重點", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "note": "這份整理沒有列出完整資安品牌名單"},
+     {"text": "8 月法說整理的品牌分類:網路與資安韌性有 Cisco、Palo Alto、趨勢科技;人工智慧與數據有 NVIDIA、Splunk、Tableau。", "by": "公司", "who": "富果整理的 2026-08-24 法說重點", "date": "2026-08-24", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-08-24", "flag": "?", "note": "只看到搜尋摘要,沒有開頁"}
+    ],
+    "moat": [
+     {"text": "下游有超過 2,500 家經銷夥伴,其中 800 多家是經常交易的活躍系統整合商。原廠要鋪貨到這麼多家,得靠這種平台。", "by": "公司", "who": "富果整理的 2026-12-03 法說重點", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "note": ""},
+     {"text": "子公司聯達資訊取得 HPE 全產品線代理,涵蓋 Aruba、Juniper 網路與伺服器、儲存。", "by": "公司", "who": "富果整理的 2026-12-03 法說重點", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "note": "搜尋摘要另寫 2026 年 11 月開賣(沒開頁)"}
+    ],
+    "theme": [
+     {"text": "市場把它當資安股:網路與資安韌性占前三季營收 47%,但這一類含網路設備,不是純資安。第三季營收 95.02 億元(年增 47%),摘要寫主因是大型資安韌性產品專案認列;總經理在問答說是高科技製造業建廠與擴充的大型專案,硬體占比高。", "by": "公司", "who": "富果整理的 2026-12-03 法說重點(執行長沈柏延主講)", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "note": "純資安占多少查不到"},
+     {"text": "人工智慧應用只占前三季營收 4%(換算約 9 億元,推算值),公司說這塊是高毛利的顧問服務。後量子密碼整場法說整理沒有提到。", "by": "公司", "who": "富果整理的 2026-12-03 法說重點", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "note": ""}
+    ],
+    "risk": [
+     {"text": "第三季毛利率 10.56%,低於前三季的 11.62%,原因是硬體占比高的大型專案。", "by": "公司", "who": "富果整理的 2026-12-03 法說重點", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "note": ""},
+     {"text": "接大型專案要先備貨:負債比率 64.6%,平均收現日數 87 天,前三季營業活動現金流出 8.94 億元,主因是第三季應收帳款增加。", "by": "公司", "who": "富果整理的 2026-12-03 法說重點", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "note": ""}
+    ],
+    "watch": [
+     {"text": "管理層對 2027 年的說法是「審慎樂觀」,沒有給營收數字。2026 年 1–10 月累計營收 275.39 億元,已超過 2025 全年的 248.92 億元。", "by": "公司", "who": "富果整理的 2026-12-03 法說重點", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "note": ""},
+     {"text": "9 月時公司內部目標是全年營收 280 億元以上、力拚 300 億元。", "by": "公司", "who": "優分析即時新聞(8 月營收)", "date": "2026-09", "src": "https://uanalyze.com.tw/articles/9965455230", "flag": "?", "note": "只看到搜尋摘要"}
+    ]
+   },
+   "links": [
+    {"customer": "沒有具名:經銷商與系統整合商(超過 2,500 家,活躍約 800 多家)", "camp": "channel", "what": "全部產品線都經過它們賣出去;主要出貨對象", "grade": "A", "tent": false, "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"customer": "沒有具名:高科技半導體業(終端)", "camp": "mfg", "what": "終端應用占比第一;第三季大型專案來自高科技製造業建廠與擴充,硬體占比高;沒有占比數字", "grade": "A", "tent": false, "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"customer": "沒有具名:金融金控(終端)", "camp": "fin", "what": "終端應用占比第二;沒有占比數字", "grade": "A", "tent": false, "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"customer": "沒有具名:政府單位(終端)", "camp": "gov", "what": "終端應用占比第三,經由經銷商間接進來;沒有占比數字", "grade": "A", "tent": false, "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"customer": "VMware", "camp": "vendor", "what": "代理虛擬化軟體,列在基建設備環境;搜尋摘要稱是獨家代理(沒開頁)", "grade": "A", "tent": false, "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"customer": "HPE(經子公司聯達資訊)", "camp": "vendor", "what": "取得全產品線代理:Aruba、Juniper 網路與伺服器、儲存", "grade": "A", "tent": false, "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"customer": "NVIDIA", "camp": "vendor", "what": "列在人工智慧與數據類的代理品牌;沒有金額", "grade": "A", "tent": false, "date": "2026-08-24", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-08-24", "flag": "?"},
+    {"customer": "Cisco、Palo Alto、趨勢科技", "camp": "vendor", "what": "網路與資安韌性類的代理品牌;沒有各品牌占比", "grade": "A", "tent": false, "date": "2026-08-24", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-08-24", "flag": "?"}
+   ],
+   "checked": [
+    {"claim": "上游原廠、下游 2,500 家以上經銷夥伴的平台型代理", "verdict": "對", "found": "法說原文「結合超過 2,500 家經銷夥伴」,其中 800 多家是經常交易的活躍系統整合商;集團代理 60 多個品牌。", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"claim": "代理線:資安品牌、VMware、NVIDIA", "verdict": "對", "found": "VMware 在 12 月法說整理有列(開過頁)。NVIDIA 與 Cisco、Palo Alto、趨勢科技出現在 8 月法說整理的品牌分類,這部分只看到搜尋摘要;12 月那場的整理全文沒提 NVIDIA。", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"claim": "業務占比:網路與資安韌性 47%、基建設備環境 26%、雲運算與服務 23%、AI 應用 4%", "verdict": "對", "found": "這是 2026 前三季的數字。上半年是 48%、27%、21%、4%(搜尋摘要)。", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+    {"claim": "股價漲的是資安,讓營收成長的是 AI 硬體", "verdict": "口徑不同", "found": "第三季營收年增 47%,法說整理寫主因是「大型資安韌性產品專案認列」;總經理在問答說是高科技製造業建廠與擴充的大型專案,硬體占比高。所以拉營收的是硬體比重高的大型專案,帳上歸在網路與資安韌性;「人工智慧應用」這一類只占 4%。公司沒有另外揭露 AI 硬體金額。", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2026", "what": "全年營收 280 億元以上、力拚 300 億元(1–10 月已 275.39 億元)", "who": "零壹(優分析 2026-09 轉述內部目標)", "by": "公司", "src": "https://uanalyze.com.tw/articles/9965455230", "flag": "?", "slipped": ""},
+    {"when": "2027", "what": "管理層展望「審慎樂觀」;對 HPE 全產品線代理的貢獻與毛利率能否回到 11% 以上", "who": "零壹 2026-12-03 法說(富果整理)", "by": "公司", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "2026-12-03 法說:前三季營收 236.21 億元(年增 22%)、毛利率 11.62%、每股盈餘 5.83 元(去年同期 4.91 元)。第三季營收 95.02 億元(年增 47%),靠硬體比重高的大型專案,毛利率降到 10.56%。對 2027 年審慎樂觀。", "date": "2026-12-03", "src": "https://blog.fugle.tw/post/earnings-call-3029-2026-12-03", "flag": "✓"},
+   "not_found": [
+    "純資安(不含網路設備)占營收多少。",
+    "AI 硬體(伺服器、NVIDIA)的金額或占比;公司只給「人工智慧應用 4%」。",
+    "後量子密碼:12 月法說整理全文沒提到。",
+    "終端產業(半導體、金融、政府)各占多少;公司說統計還在優化。",
+    "2027 年營收目標數字。"
+   ]
+  },
+  {
+   "code": "6590",
+   "name": "普鴻",
+   "role": "做銀行支付系統與保管金鑰的加密設備(HSM),客戶以金融業為主",
+   "mix": [],
+   "cards": {
+    "tech": [
+     {"text": "金融支付產品有 ProFEP 共享平台、跨行通匯、ATM、行動支付、票交所 eDDA、央行 RTGS。安控產品有 ProHSM 系列硬體安全模組(HSM,專門保管與運算金鑰的設備)、ProTrust 資料保護產品線、Harden OS 強化作業系統。", "by": "媒體", "who": "理財周刊分析師袁中麟整理", "date": "2026-11-25", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓", "note": ""},
+     {"text": "自研 13 項演算法程式通過美國 NIST 的 CAVP 演算法驗證,編號 A9146,涵蓋 ML-KEM、ML-DSA、SLH-DSA 三個後量子標準,以及 AES 的三種模式。會用來把既有的 HSM 與 ProTrust 升級成支援後量子密碼。", "by": "公司", "who": "鉅亨網報導(優分析轉載)", "date": "2026-10-14", "src": "https://uanalyze.com.tw/articles/2948657034", "flag": "✓", "note": "13 項裡含 AES,不全是後量子演算法;CAVP 驗的是演算法實作,不是整台設備的 FIPS 140-3 模組認證"},
+     {"text": "後量子產品線:PQC-6000 硬體安全模組、ProCLM 憑證生命週期管理、ProEKM 金鑰生命週期管理、ProPQD 後量子遷移盤點工具與顧問服務。10 月另發表金融級資安融合機。", "by": "公司", "who": "鉅亨網報導(優分析轉載);融合機見理財周刊", "date": "2026-10-14", "src": "https://uanalyze.com.tw/articles/2948657034", "flag": "✓", "note": ""}
+    ],
+    "moat": [
+     {"text": "「國內多家主要信用卡發卡銀行均使用其加解密設備」。銀行家數沒有寫。", "by": "媒體", "who": "理財周刊分析師袁中麟", "date": "2026-11-25", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓", "note": "「換廠商要重做審查」這種說法沒查到出處"}
+    ],
+    "theme": [
+     {"text": "市場講的是國造後量子密碼:10 月 13 日前後公布通過 CAVP 驗證,10 月 14 日股價開盤漲停。公司說要以國造產品替代進口,並把產品推進政府與醫療。", "by": "公司", "who": "鉅亨網報導(優分析轉載)", "date": "2026-10-14", "src": "https://uanalyze.com.tw/articles/2948657034", "flag": "✓", "note": "後量子相關營收沒有任何數字"},
+     {"text": "公司說已有 4 至 5 家非金融客戶下單,另有 10 多家評估中;規劃 2028 年讓資安融合機與後量子相關產品貢獻一半獲利。", "by": "公司", "who": "理財周刊分析師袁中麟轉述", "date": "2026-11-25", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓", "note": "下單金額沒有揭露"}
+    ],
+    "risk": [
+     {"text": "獲利率在往下:2025 全年毛利率約 48%、營益率約 24%;2026 前三季毛利率 43.5%、營益率 17.6%。前三季每股盈餘 3.39 元(同文表格寫 3.37 元),2025 全年是 5.12 元。", "by": "媒體", "who": "理財周刊分析師袁中麟整理財報", "date": "2026-11-25", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓", "note": ""},
+     {"text": "公司自己說 CAVP「不是終點」,還在跟一家通過 NIST 認證的國產後量子晶片廠談合作,補上「完全國造」的最後一塊。也就是整機產品還沒到位。", "by": "公司", "who": "鉅亨網報導(優分析轉載)", "date": "2026-10-14", "src": "https://uanalyze.com.tw/articles/2948657034", "flag": "✓", "note": ""}
+    ],
+    "watch": [
+     {"text": "要對的三件事:4–5 家非金融客戶的訂單何時認列、10 多家評估中的客戶明年有沒有編預算、國產後量子晶片廠的合作有沒有簽成。", "by": "公司", "who": "理財周刊轉述公司說法;「明年編預算」見時報 2026-10 報導的搜尋摘要", "date": "2026-11-25", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓", "note": ""},
+     {"text": "與資策會、政大資安研究中心發表《2027 臺灣金融及關鍵產業 PQC 遷移實務白皮書》。", "by": "公司", "who": "理財周刊分析師袁中麟整理", "date": "2026-11-25", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "沒有具名:國內多家主要信用卡發卡銀行", "camp": "fin", "what": "加解密設備(HSM);家數與金額沒有揭露", "grade": "C", "tent": false, "date": "2026-11-25", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓"},
+    {"customer": "沒有具名:4 至 5 家非金融客戶", "camp": "other", "what": "PQC6000 安控卡與資安融合機,公司說已測試並下單;金額沒有揭露,另有 10 多家評估中", "grade": "A", "tent": false, "date": "2026-11-25", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓"},
+    {"customer": "沒有具名:經銷夥伴(通往政府與醫療)", "camp": "channel", "what": "授權 ProTrust 全產品線拓展非金融通路;還在推廣階段", "grade": "A", "tent": true, "date": "2026-10-14", "src": "https://uanalyze.com.tw/articles/2948657034", "flag": "✓"},
+    {"customer": "沒有具名:一家通過 NIST 認證的國產後量子晶片廠", "camp": "chip", "what": "洽談合作中,要做完全國造的後量子產品", "grade": "A", "tent": true, "date": "2026-10-14", "src": "https://uanalyze.com.tw/articles/2948657034", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "本業是金融支付和金鑰管理", "verdict": "對", "found": "金融支付有 ProFEP 共享平台、跨行通匯、ATM、行動支付、票交所 eDDA、央行 RTGS;另有金融 HSM 與安控產品。各業務占營收多少沒查到。", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓"},
+    {"claim": "產品 ProHSM 硬體安全模組、ProTrust 資料保護、Harden OS", "verdict": "對", "found": "三個名稱都有。後量子產品另有 PQC-6000、ProCLM、ProEKM、ProPQD 與資安融合機。", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓"},
+    {"claim": "營收跟著金融業專案驗收時點走,單季波動大", "verdict": "查不到", "found": "開過的兩篇都沒有這個說法。查到的數字:2026 前三季營收約 5.62 億元、第三季約 1.91 億元,換算上半年兩季平均約 1.86 億元,從這組數字看不出大波動(推算)。沒開年報。", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓"},
+    {"claim": "HSM 嵌在銀行支付核心系統,換廠商要重做審查", "verdict": "查不到", "found": "只查到「國內多家主要信用卡發卡銀行均使用其加解密設備」。重做審查的說法沒有出處。", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓"},
+    {"claim": "自研 13 項演算法通過 NIST CAVP 演算法驗證", "verdict": "對", "found": "編號 A9146,2026 年 10 月。涵蓋 FIPS 203(ML-KEM)、FIPS 204(ML-DSA)、FIPS 205(SLH-DSA)與 AES 的 CBC、ECB、GCM 三種模式。提醒:13 項含 AES;有報導寫成「FIPS 140-3 CAVP」,但 CAVP 只驗演算法,不是設備模組認證。", "src": "https://uanalyze.com.tw/articles/2948657034", "flag": "✓"},
+    {"claim": "目前後量子密碼沒有相關營收數字", "verdict": "對", "found": "沒有營收數字。只有公司說的「4 至 5 家非金融客戶下單、10 多家評估中」與「2028 年貢獻一半獲利」的目標。", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2027", "what": "10 多家評估中的客戶是否編列預算;4–5 家已下單客戶的營收認列", "who": "普鴻(理財周刊、時報轉述)", "by": "公司", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓", "slipped": ""},
+    {"when": "2028", "what": "資安融合機與後量子相關產品貢獻一半獲利", "who": "普鴻(理財周刊 2026-11-25 轉述)", "by": "公司", "src": "https://www.moneyweekly.com.tw/_Article?AID=264751", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "2026 年 10 月:自研 13 項演算法通過 NIST CAVP 驗證(編號 A9146),同月發表 PQC6000 安控卡與金融級資安融合機。公司說這不是終點,還在談國產後量子晶片合作。1–10 月營收約 6.27 億元(年增 14.6%)。", "date": "2026-10-14", "src": "https://uanalyze.com.tw/articles/2948657034", "flag": "✓"},
+   "not_found": [
+    "各業務(金融支付、HSM、維護)占營收多少;這次沒開年報,所以 mix 留空。",
+    "後量子密碼的營收、訂單金額。",
+    "「營收跟著專案驗收走、單季波動大」與「HSM 換廠商要重做審查」的出處。",
+    "使用它 HSM 的銀行家數與名稱。",
+    "時報 2026-10-13、10-29 兩篇與 iThome 原文都回 403,打不開;相關內容改用鉅亨(優分析轉載)與理財周刊。"
+   ]
+  },
+  {
+   "code": "3529",
+   "name": "力旺",
+   "role": "賣安全記憶體與晶片指紋(PUF)矽智財,向晶圓廠與晶片公司收授權金和權利金",
+   "mix": [
+    {"name": "權利金", "pct": "63.6%", "period": "2026 第三季(7.70 億元 ÷ 12.1 億元,推算)", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+    {"name": "授權金", "pct": "36.4%", "period": "2026 第三季(4.41 億元 ÷ 12.1 億元,推算)", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+    {"name": "(與上兩項重疊)PUF 硬體安全矽智財", "pct": "14.5%", "period": "2026 第三季單季(約 1.75 億元:授權金約 1.61 億+權利金約 1,400 萬)", "src": "https://uanalyze.com.tw/articles/7483562849", "flag": "✓"}
+   ],
+   "cards": {
+    "tech": [
+     {"text": "三樣硬體:NeoFuse(一次寫入的安全記憶體,OTP)、NeoPUF(利用製程微小差異產生的晶片指紋,PUF)、亂數來源。子公司熵碼科技把它們包成 PUFrt 硬體信任根(晶片開機時第一個可信的起點)與 PUFpqc 後量子密碼方案。", "by": "公司", "who": "力旺 2026-11-13 法說(財報狗、優分析整理)", "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓", "note": ""},
+     {"text": "後量子密碼:2025 年 3 月推出以 PUF 為基礎的方案;2025 年 7 月通過 NIST 驗證(ML-KEM、ML-DSA);2026 年 1 月再完成 SLH-DSA 與 LMS、XMSS。公司說 NIST 已發布的後量子標準都已涵蓋。", "by": "公司", "who": "力旺 2026-11-13 法說(優分析整理)", "date": "2026-11-14", "src": "https://uanalyze.com.tw/articles/4839559550", "flag": "✓", "note": ""},
+     {"text": "先進製程:3 奈米已在主要代工廠量產;2 奈米有 4 個開發中項目、1.4 奈米有 1 個。第三季設計定案 162 個(去年同期 173 個)。", "by": "公司", "who": "力旺 2026-11-13 法說,夏喬威(財報狗整理)", "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓", "note": ""}
+    ],
+    "moat": [
+     {"text": "專利超過 1,000 件,累計晶片客戶超過 2,000 家,全球前 10 大矽智財公司有 5 家是客戶。", "by": "公司", "who": "力旺 2026-11-13 法說(優分析整理)", "date": "2026-11-14", "src": "https://uanalyze.com.tw/articles/3616459551", "flag": "✓", "note": ""},
+     {"text": "公司說演算法可以開源,但專屬身分、OTP、亂數來源這三樣跟製程綁在一起的硬體沒辦法開源。已與英特爾晶圓代工在 18A、14A 製程合作 OTP 與 PUF;Arm 的 Neoverse CSS V3 已納入 PUFrt。", "by": "公司", "who": "力旺 2026-11-13 法說(優分析整理)", "date": "2026-11-14", "src": "https://uanalyze.com.tw/articles/3616459551", "flag": "✓", "note": "Arm 那一句出自另一篇優分析 7936159548"}
+    ],
+    "theme": [
+     {"text": "題材是晶片硬體安全與後量子密碼。第三季 PUF 硬體安全矽智財營收約 1.75 億元,占總營收 14.5%;其中授權金約 1.61 億元、權利金只有約 1,400 萬元。PUF 授權金年增 198.1%、權利金年增 656.5%,但 PUF 權利金只占全部權利金 1.8%。", "by": "公司", "who": "力旺第三季數字(優分析 2026-12-08、財報狗 2026-11-13 整理)", "date": "2026-12-08", "src": "https://uanalyze.com.tw/articles/7483562849", "flag": "✓", "note": "後量子密碼沒有單獨拆營收"},
+     {"text": "公司說領先的伺服器管理晶片(BMC)供應商與部分高效能運算廠商,已把後量子密碼導入晶片設計;沒有公布客戶名稱與量產時程。董事長說第三季資安相關營收年增超過 200%,已是主要成長引擎。", "by": "公司", "who": "力旺 2026-11-13 法說,董事長徐清祥", "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓", "note": ""}
+    ],
+    "risk": [
+     {"text": "外界擔心兩件事:科技大廠推的開源硬體信任根 Caliptra 把設計免費開放,以及晶圓廠內建的免費 eFuse。公司回應:Caliptra 愈普及,客戶愈需要 NeoPUF 與 NeoFuse;eFuse 只適合低密度的基本儲存。", "by": "公司", "who": "力旺 2026-11-13 法說,夏喬威", "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓", "note": "疑慮是法人提問與媒體標題;回應是公司的"},
+     {"text": "老產品在縮:NeoBit 授權金第三季年減 68.1%,8 吋權利金前三季年減 2.6%。第二季權利金曾季減 6.4%,原因是成熟製程產能利用率低。", "by": "公司", "who": "財報狗 2026-11-13 整理;第二季見優分析 2026-09-24", "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓", "note": ""},
+     {"text": "時間差:現在定案的後量子晶片要到 2028–2030 年才量產,權利金在那之前不會放量;目前 PUF 收入九成以上是授權金。", "by": "公司", "who": "量產時程是公司法說;「九成以上是授權金」由 1.61 億 ÷ 1.75 億推算", "date": "2026-11-14", "src": "https://uanalyze.com.tw/articles/4839559550", "flag": "✓", "note": ""}
+    ],
+    "watch": [
+     {"text": "2 奈米預計 2027 年完成驗證、開始進入客戶導入。", "by": "公司", "who": "力旺 2026-11-13 法說,夏喬威", "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓", "note": ""},
+     {"text": "盯 PUF 權利金占全部權利金的比重(第三季 1.8%)與 PUF 權利金金額(第三季約 1,400 萬元)。公司說「PUF 才要進入量產階段,基期還是相對比較低」。", "by": "公司", "who": "力旺 2026-11-13 法說(優分析整理)", "date": "2026-11-14", "src": "https://uanalyze.com.tw/articles/7936159548", "flag": "✓", "note": ""},
+     {"text": "8 月法說提過:3 奈米客戶已有數百片晶圓進入量產,權利金貢獻預期 2027 年更明顯;1T Flash 可能在 2027 年看到客戶開始量產。", "by": "公司", "who": "力旺 2026 第二季法說(財報狗逐字稿整理)", "date": "2026-08-14", "src": "https://statementdog.com/analysis/3529/earnings-calls/310", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "沒有具名:領先的伺服器管理晶片(BMC)供應商、部分高效能運算廠商", "camp": "chip", "what": "把 PUF 加後量子密碼方案導入晶片設計;還在設計階段,公司未公布客戶名稱與量產時程", "grade": "A", "tent": true, "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+    {"customer": "沒有具名:多家 BMC、SSD、網通晶片客戶", "camp": "chip", "what": "採用整合 Caliptra 子系統的 PUFrt 硬體信任根;沒有金額", "grade": "A", "tent": false, "date": "2026-11-14", "src": "https://uanalyze.com.tw/articles/3616459551", "flag": "✓"},
+    {"customer": "英特爾晶圓代工(Intel Foundry)", "camp": "chip", "what": "在 18A、14A 製程合作 OTP 與 PUF;沒說量產或金額", "grade": "A", "tent": true, "date": "2026-11-14", "src": "https://uanalyze.com.tw/articles/3616459551", "flag": "✓"},
+    {"customer": "Arm", "camp": "chip", "what": "Neoverse CSS V3 運算子系統已納入 PUFrt;沒有金額", "grade": "A", "tent": false, "date": "2026-11-14", "src": "https://uanalyze.com.tw/articles/7936159548", "flag": "✓"},
+    {"customer": "沒有具名:主要晶圓代工廠(3 奈米)", "camp": "chip", "what": "3 奈米製程的矽智財已量產;OTP 權利金向晶圓代工廠收,依出貨量計算", "grade": "A", "tent": false, "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "賣矽智財,先收授權金、晶片量產後收權利金", "verdict": "對", "found": "2026 第三季營收 12.1 億元:授權金 4.41 億元(年增 27%)、權利金 7.70 億元(年增 27.1%)。", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+    {"claim": "毛利率 100%", "verdict": "對", "found": "只在搜尋摘要看到(時報 2026-04-27 一篇分析稱毛利達 100%)。這次開過的法說整理都沒有列毛利率。", "src": "https://wantrich.chinatimes.com/news/20260427900276-420101", "flag": "?"},
+    {"claim": "營益率 63%", "verdict": "對", "found": "2026 第三季營業利益率 63.2%,比去年同期高 5.6 個百分點;第二季是 60.7%。", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+    {"claim": "矽智財做進晶圓廠製程平台,權利金由代工廠代收", "verdict": "口徑不同", "found": "公司的說法分兩種:OTP 權利金向晶圓代工廠收;PUF 權利金向終端客戶(晶片公司)收。兩者都依代工廠出貨量計算。所以「代工廠代收」只對 OTP 那一半。", "src": "https://uanalyze.com.tw/articles/3616459551", "flag": "✓"},
+    {"claim": "1,000 件以上專利,全球前十大矽智財公司有五家是客戶", "verdict": "對", "found": "專利超過 1,000 件;全球前 10 大 IP 公司有 5 家是客戶;累計晶片客戶超過 2,000 家。", "src": "https://uanalyze.com.tw/articles/3616459551", "flag": "✓"},
+    {"claim": "後量子密碼讓每顆晶片要放的資安矽智財更多、更貴;伺服器 BMC 供應商和 HPC 廠商已經導入", "verdict": "對", "found": "公司說客戶原本只買一顆 OTP,現在擴到整組安全子系統再加後量子密碼,單顆晶片的授權金與權利金都會提高(沒有量化)。領先的 BMC 供應商與部分高效能運算廠商已導入晶片設計;客戶名稱沒公布。", "src": "https://uanalyze.com.tw/articles/7936159548", "flag": "✓"},
+    {"claim": "PUF 權利金第三季年增 656%,但只占權利金的 1.8%", "verdict": "對", "found": "年增 656.5%,占全部權利金 1.8%。對得上金額:PUF 權利金約 1,400 萬元 ÷ 權利金 7.70 億元 ≈ 1.8%。前九個月 PUF 權利金年增 927.5%、授權金年增 234.2%。", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+    {"claim": "後量子密碼的權利金還沒放量,現在反映在授權金;預期 2028–2029 年才開始貢獻量產權利金", "verdict": "口徑不同", "found": "前半句對:第三季 PUF 收入約 1.75 億元裡,授權金約 1.61 億元。後半句的年份不同:公司說的是「2026、2027 年定案的晶片會在 2028 至 2030 年間量產」;12 月 8 日的報導還寫力旺「尚未公布量產時程」。「2028–2029 年逐漸貢獻量產權利金」只在搜尋摘要看到,沒開到原文。", "src": "https://uanalyze.com.tw/articles/4839559550", "flag": "✓"},
+    {"claim": "矽智財預計明年完成晶圓廠 2 奈米驗證", "verdict": "對", "found": "夏喬威:2 奈米「預計明年完成驗證、開始進入客戶導入」(明年指 2027)。2 奈米有 4 個開發中項目、1.4 奈米有 1 個。", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+    {"claim": "開源 Caliptra、晶圓廠免費 eFuse 可能壓低矽智財價值", "verdict": "口徑不同", "found": "這是外界的疑慮,公司的說法相反:演算法可以開源,但身分、OTP、亂數來源三樣硬體無法開源,「Caliptra 愈普及,客戶愈需要力旺的 NeoPUF 與 NeoFuse」;免費 eFuse 只適合低密度基本儲存,高密度、高可靠度與金鑰生成要用專門矽智財。目前沒有價格被壓低的數字。", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+    {"claim": "本益比約 89 倍", "verdict": "查不到", "found": "沒查到 89 倍的出處與計算基準。搜尋摘要只有:2026 年 4 月一家投顧把目標本益比上修到 100 倍;Yahoo 股市頁面的 60.92 倍是 1 月的舊數字。", "src": "https://tw.stock.yahoo.com/quote/3529/revenue", "flag": "?"},
+    {"claim": "客戶包含大量亞洲與中國的晶片設計公司,有地緣政治與禁令風險", "verdict": "查不到", "found": "開過的第二、三季法說整理都沒提中國客戶或禁令。第二季逐字稿只在小晶片安全段落提到一句地緣政治環境,是產業背景。客戶地區分布沒查到(沒開年報)。", "src": "https://statementdog.com/analysis/3529/earnings-calls/310", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2027", "what": "2 奈米完成驗證、開始進入客戶導入", "who": "力旺 2026-11-13 法說,夏喬威", "by": "公司", "src": "https://statementdog.com/news/18063", "flag": "✓", "slipped": ""},
+    {"when": "2027", "what": "3 奈米權利金貢獻更明顯;1T Flash 客戶可能開始量產", "who": "力旺 2026 第二季法說", "by": "公司", "src": "https://statementdog.com/analysis/3529/earnings-calls/310", "flag": "✓", "slipped": ""},
+    {"when": "2028", "what": "2026、2027 年定案的後量子晶片開始量產(公司說 2028 至 2030 年間),PUF 加後量子的權利金才會出現", "who": "力旺 2026-11-13 法說(優分析整理)", "by": "公司", "src": "https://uanalyze.com.tw/articles/4839559550", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "2026-11-13 法說:第三季營收 12.1 億元(年增 27.1%)創單季新高,營益率 63.2%,每股盈餘 8.56 元。資安相關營收年增超過 200%;PUF 硬體安全矽智財占營收 14.5%,但 PUF 權利金只占全部權利金 1.8%。2 奈米預計 2027 年完成驗證。", "date": "2026-11-13", "src": "https://statementdog.com/news/18063", "flag": "✓"},
+   "not_found": [
+    "本益比 89 倍的出處。",
+    "客戶地區分布、中國客戶占比與禁令影響。",
+    "毛利率的正式數字(只在搜尋摘要看到 100%)。",
+    "後量子密碼單獨的授權金、權利金金額;導入的 BMC 與高效能運算客戶名稱。",
+    "「2028–2029 年貢獻量產權利金」的原文出處(只看到搜尋摘要;公司口徑是 2028–2030 年量產)。",
+    "補充更正:known_purity.json 寫 14.5%「沒明講是單季或累計」,這次確認是 2026 第三季單季(約 1.75 億 ÷ 12.1 億)。"
+   ]
+  },
+  {
+   "code": "6245",
+   "name": "立端",
+   "role": "幫國外資安與網通品牌代工設計網路安全硬體平台,九成外銷",
+   "mix": [],
+   "cards": {
+    "tech": [],
+    "moat": [],
+    "theme": [
+     {"text": "12 月法說的重點整理把「PQC 邊緣 AI 伺服器」列為利多,AstraEdge 是「全新邊緣 AI 產品線」,其中 EAI-I351、EAI-I132、ECA-6050 拿到 2027 台灣精品獎。沒有任何後量子產品的營收數字。", "by": "公司", "who": "poorstock 網站用 AI 整理的 2026-12-04 宏遠證券法說重點(不是逐字稿)", "date": "2026-12-04", "src": "https://poorstock.com/earningcall/6245", "flag": "✓", "note": "題材占營收查不到"},
+     {"text": "上半年缺料影響逐步降低後,2026 年第三季營收創近兩年單季新高、獲利同步改善。標題寫立端攻「GPU 資安平台與關鍵基礎設施」。", "by": "公司", "who": "DIGITIMES 記者杜念魯報導,引述立端", "date": "2026-12-07", "src": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=777211", "flag": "✓", "note": "只看得到摘要段,全文要付費"}
+    ],
+    "risk": [],
+    "watch": [
+     {"text": "立端說看好 AI 帶動網路安全設備升級,以及企業、電信與關鍵基礎設施的邊緣運算需求,2027 年營收可望雙位數成長、力拚高雙位數。", "by": "公司", "who": "DIGITIMES 報導引述立端", "date": "2026-12-07", "src": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=777211", "flag": "?", "note": "這一句在頁面摘要被截斷,完整內容來自搜尋摘要"},
+     {"text": "盯毛利率與庫存:前三季毛利率 29.4%,低於去年同期 31.6%;存貨 38.06 億元,比去年同期多 117%,週轉天數 180 天。", "by": "公司", "who": "poorstock 網站用 AI 整理的 2026-12-04 法說重點", "date": "2026-12-04", "src": "https://poorstock.com/earningcall/6245", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "沒有具名:美洲客戶", "camp": "vendor", "what": "美洲占營收 63%;是不是雲端大廠,來源沒有說", "grade": "A", "tent": false, "date": "2026-12-04", "src": "https://poorstock.com/earningcall/6245", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "後量子版 SD-WAN 設備", "verdict": "查不到", "found": "沒查到 SD-WAN 的後量子版本。查到的寫法是「PQC 邊緣 AI 伺服器」與「PQC 資安法規」(法說的 AI 整理)。", "src": "https://poorstock.com/earningcall/6245", "flag": "✓"},
+    {"claim": "子品牌 AstraEdge 打油、電、水、氣等關鍵基礎設施", "verdict": "口徑不同", "found": "查到的定位是「全新邊緣 AI 產品線」,三款產品獲 2027 台灣精品獎。「關鍵基礎設施」出現在 DIGITIMES 12 月 7 日的標題,但沒看到它跟 AstraEdge、油電水氣連在一起的句子。", "src": "https://poorstock.com/earningcall/6245", "flag": "✓"},
+    {"claim": "AstraEdge 近期拿到美國雲端大廠訂單", "verdict": "查不到", "found": "沒查到。只有美洲占營收 63% 這個數字。", "src": "https://poorstock.com/earningcall/6245", "flag": "✓"},
+    {"claim": "今年上半年缺記憶體和固態硬碟、下半年缺電路板", "verdict": "查不到", "found": "只查到「上半年缺料影響逐步降低」,沒寫缺的是哪種料;下半年缺電路板沒查到。", "src": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=777211", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2027", "what": "營收雙位數成長、力拚高雙位數", "who": "立端(DIGITIMES 2026-12-07 引述)", "by": "公司", "src": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=777211", "flag": "?", "slipped": ""}
+   ],
+   "say": {"text": "2026-12-04 法說(宏遠證券場):第三季營收 26.56 億元(季增 38%)、每股盈餘 1.80 元;前三季營收 61.24 億元(年增 18%)、每股盈餘 3.60 元(去年同期 2.89 元)。前三季毛利率 29.4%,低於去年同期 31.6%。", "date": "2026-12-04", "src": "https://poorstock.com/earningcall/6245", "flag": "✓"},
+   "not_found": [
+    "後量子版 SD-WAN 設備、AstraEdge 的美國雲端大廠訂單、下半年缺電路板:三條線索都沒查到出處。",
+    "法說簡報原檔與逐字稿沒開到(富果沒有這場的整理頁);看到的是第三方網站的 AI 摘要。",
+    "後量子相關產品的出貨或營收。"
+   ]
+  },
+  {
+   "code": "6416",
+   "name": "瑞祺電通",
+   "role": "幫國外資安品牌做網路安全硬體平台,2026 年併購後加賣代管資安服務",
+   "mix": [],
+   "cards": {
+    "tech": [],
+    "moat": [],
+    "theme": [
+     {"text": "併購香港 Network Box 後切入託管式資安服務(MSSP,幫客戶代管資安設備與監控),公司模式從純硬體代工轉成「硬體平台加服務」。Network Box 目前約占合併營收 6%,未來有望逐步升到 10%、12%、15%。", "by": "公司", "who": "優分析產業數據中心報導", "date": "2026-11-17", "src": "https://uanalyze.com.tw/articles/4442159877", "flag": "✓", "note": "理財周刊同一週的寫法是「服務型營收約 6%、目標 10% 至 15%」;達標年份都沒寫"},
+     {"text": "美系雲端服務商的長約:理財周刊寫「10 至 15 年的長約」,涵蓋硬體供應、全球配銷、物流與維修,已進入量產出貨;時報 11 月 30 日寫「五年獨家新合約」。兩個年限對不上。", "by": "媒體", "who": "理財周刊分析師袁中麟(10–15 年);時報(五年獨家,只看到搜尋摘要)", "date": "2026-11-18", "src": "https://www.moneyweekly.com.tw/_Article?AID=263042", "flag": "✓", "note": "這個專案占營收多少查不到"}
+    ],
+    "risk": [],
+    "watch": [
+     {"text": "公司說高毛利產品的營收比重在 2027 至 2028 年會逐年提高,成長來自這一塊與 Network Box 擴大。法人預估 2026 年每股盈餘有機會到 7 元、2027 年 8 元以上。", "by": "公司", "who": "優分析報導;每股盈餘是未具名法人的預估", "date": "2026-11-17", "src": "https://uanalyze.com.tw/articles/4442159877", "flag": "✓", "note": ""},
+     {"text": "盯 Network Box 占比從 6% 往 10% 走的速度,以及美系雲端服務商合約的正式年限與獨家範圍。", "by": "公司", "who": "基準數字出自優分析 2026-11-17 報導", "date": "2026-11-17", "src": "https://uanalyze.com.tw/articles/4442159877", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "沒有具名:美系雲端服務商", "camp": "csp", "what": "長約,涵蓋硬體供應、全球配銷、物流與維修,已量產出貨;年限有「10 至 15 年」與「五年獨家」兩種說法;專案歸在美洲營收、服務範圍全球", "grade": "C", "tent": false, "date": "2026-11-18", "src": "https://www.moneyweekly.com.tw/_Article?AID=263042", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "今年併購 Network Box,切入託管式資安服務(MSSP),全球多處有資安監控中心", "verdict": "對", "found": "理財周刊:2026 年併購、切入 MSSP、「擁有全球多處 SOC」(沒寫幾個、在哪)。搜尋摘要另有:董事會決議以現金取得 Network Box Holdings 70% 股權、不超過港幣 0.7 億元,4 月完成,Network Box 今年營收不到 1.8 億元(這三項沒開頁)。", "src": "https://www.moneyweekly.com.tw/_Article?AID=263042", "flag": "✓"},
+    {"claim": "Network Box 目前占合併營收約 6%,未來升到 10–15%", "verdict": "對", "found": "優分析 11 月 17 日:「目前 Network Box 約占合併營收 6%,未來占比有望逐步提升至 10%、12% 及 15%」,沒寫年份。理財周刊的寫法是「服務型營收」約 6%。", "src": "https://uanalyze.com.tw/articles/4442159877", "flag": "✓"},
+    {"claim": "CSP 五年獨家驗證", "verdict": "口徑不同", "found": "查到的是合約,不是驗證:時報 11 月 30 日寫拿下美系雲端服務供應商「五年獨家新合約」(只看到搜尋摘要);理財周刊 11 月 18 日寫的是「10 至 15 年的長約」,涵蓋硬體供應、全球配銷、物流與維修,已量產出貨,沒有「獨家」和「驗證」兩個詞。獨家的是哪個產品或哪項服務,查不到。", "src": "https://www.moneyweekly.com.tw/_Article?AID=263042", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2027", "what": "營收維持雙位數高成長;高毛利產品與 Network Box 占比提高", "who": "瑞祺電通管理層(時報 2026-11-30 轉述)", "by": "公司", "src": "https://wantrich.chinatimes.com/news/20261130900192-420101", "flag": "?", "slipped": ""}
+   ],
+   "say": {"text": "2026 年 11 月底法說後的報導:拿下美系雲端服務商五年獨家新合約,加上 Network Box 的資安託管服務,管理層對 2027 年樂觀,預期營收維持雙位數高成長。前三季營收 40.97 億元(年增約 31%)、毛利率 24.67%、每股盈餘 5.40 元;11 月營收 5.02 億元(年增 61.77%)。", "date": "2026-11-30", "src": "https://wantrich.chinatimes.com/news/20261130900192-420101", "flag": "?"},
+   "not_found": [
+    "美系雲端服務商合約的正式年限(五年或 10–15 年)、獨家的範圍、有沒有「驗證」條款;沒看到公司公告或法說簡報原文。",
+    "Network Box 的資安監控中心數量與地點。",
+    "Network Box 占比升到 10–15% 的時間表。",
+    "跟後量子密碼有關的產品或說法。"
+   ]
+  },
+  {
+   "code": "5274",
+   "name": "信驊",
+   "role": "伺服器遠端管理晶片(BMC)龍頭,賣給伺服器代工廠與雲端業者",
+   "mix": [],
+   "cards": {
+    "tech": [],
+    "moat": [],
+    "theme": [
+     {"text": "信驊推出支援後量子密碼的 AST1080 安全晶片,用來保護伺服器開機程式與韌體;官網列的樣品時程是 2026 年第三季。沒有講出貨或營收。", "by": "媒體", "who": "優分析產業數據中心報導(力旺、信驊布局後量子密碼)", "date": "2026-12-08", "src": "https://uanalyze.com.tw/articles/7483562849", "flag": "✓", "note": "題材占營收查不到"},
+     {"text": "新一代管理晶片 AST2700 整合原生 Caliptra(科技大廠共推的開源硬體信任根)。Caliptra 1.x 只支援 LMS 簽章,2.x 才支援 ML-KEM、ML-DSA;AST2700 用哪一版,兩篇報導說法不同。", "by": "媒體", "who": "iThome 報導", "date": "2026", "src": "https://www.ithome.com.tw/news/176369", "flag": "?", "note": "只看到搜尋摘要"}
+    ],
+    "risk": [],
+    "watch": [
+     {"text": "AST2700 在 2026 年下半年放量;新一代 AST1040、AST1840、AST1080(安全晶片)預計 2027 年第一季進入量產準備。公司說未來所有新一代晶片都會整合 Caliptra。", "by": "公司", "who": "富果整理的信驊法說重點(簡報檔名 20260529)", "date": "2026-06-01", "src": "https://blog.fugle.tw/post/earnings-call-5274-2026-06-01", "flag": "✓", "note": "2025 年 11 月的法說整理曾寫 AST2700 在 2026 年第一季末或第二季開始出貨(搜尋摘要),時程有往後"},
+     {"text": "現有安全晶片 AST1060 已在出貨;下一代管理晶片 AST2800 預計 2028 年推出樣品。", "by": "公司", "who": "富果整理的信驊法說重點", "date": "2026-06-01", "src": "https://blog.fugle.tw/post/earnings-call-5274-2026-06-01", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "Thales(法國資安廠)", "camp": "vendor", "what": "合作打造後量子時代的矽信任根;沒有金額", "grade": "C", "tent": true, "date": "2025-12-23", "src": "https://n.yam.com/Article/20251223712734", "flag": "?"}
+   ],
+   "checked": [
+    {"claim": "(力旺線索延伸)導入力旺後量子方案的「伺服器 BMC 供應商」是不是信驊", "verdict": "查不到", "found": "力旺沒有公布採用後量子方案的客戶名稱;信驊的法說整理也沒提力旺。不能把兩家連起來。", "src": "https://uanalyze.com.tw/articles/7483562849", "flag": "✓"},
+    {"claim": "信驊有後量子密碼或硬體信任根的產品,並講到出貨或營收", "verdict": "口徑不同", "found": "產品有:AST1080 安全晶片支援後量子密碼(樣品 2026 年第三季)、AST2700 整合 Caliptra、AST1060 安全晶片已出貨。但公司沒有揭露任何一項的出貨量或營收占比。", "src": "https://blog.fugle.tw/post/earnings-call-5274-2026-06-01", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2027-Q1", "what": "AST1040、AST1840、AST1080 進入量產準備", "who": "信驊法說(富果 2026-06-01 整理)", "by": "公司", "src": "https://blog.fugle.tw/post/earnings-call-5274-2026-06-01", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "2026 年 5 月底法說(這次開到的最新一場):第三季營收指引 41 億至 43 億元、毛利率 67% 至 68%;供應鏈吃緊所以指引偏保守,第四季營收會明顯成長;手上已有大量 2027 年訂單。AST2700 下半年放量。", "date": "2026-06-01", "src": "https://blog.fugle.tw/post/earnings-call-5274-2026-06-01", "flag": "✓"},
+   "not_found": [
+    "後量子密碼或硬體信任根產品的出貨量、營收占比:公司沒講。",
+    "AST2700 用的 Caliptra 版本與支援的後量子演算法(報導說法不一)。",
+    "2026 年下半年(8 月、11 月)的法說沒有查。"
+   ]
+  },
+  {
+   "code": "4919",
+   "name": "新唐",
+   "role": "賣微控制器與電腦用安全晶片(TPM),客戶是電腦、工控與車用廠商",
+   "mix": [],
+   "cards": {
+    "tech": [],
+    "moat": [],
+    "theme": [
+     {"text": "新唐宣布 NuMicro M2354 安全微控制器用 MicroPQC 框架實作後量子密碼,支援 ML-KEM、ML-DSA,把 ML-KEM-768 的記憶體用量壓到 12 KB 以下。", "by": "公司", "who": "EE World Online 轉述新唐發布", "date": "2026", "src": "https://www.eeworldonline.com/secure-mcu-supports-post-quantum-cryptography-in-under-12-kb-ram/", "flag": "?", "note": "原站回 403,只看到搜尋摘要;沒有出貨或營收;題材占營收查不到"},
+     {"text": "NIST 的 CAVP 資料庫有一筆新唐的 ML-DSA 硬體實作驗證(2026 年)。它用在哪個產品,摘要看不出來。", "by": "官方", "who": "美國 NIST CAVP 網站", "date": "2026", "src": "https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=22058", "flag": "?", "note": "只看到搜尋摘要"}
+    ],
+    "risk": [],
+    "watch": [
+     {"text": "TPM 這條線還沒看到後量子版本:NPCT7xx TPM 2.0 的 FIPS 140-3 安全政策文件(2026-02-13 更新)沒有列後量子演算法。要盯新唐何時發表支援後量子的 TPM。", "by": "官方", "who": "NIST 模組驗證文件(搜尋摘要);「要盯」是我們的判讀", "date": "2026-02-13", "src": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5171.pdf", "flag": "?", "note": ""}
+    ]
+   },
+   "links": [],
+   "checked": [
+    {"claim": "新唐有後量子密碼或硬體信任根的產品,並講到出貨或營收", "verdict": "查不到", "found": "產品面只查到 M2354 安全微控制器的後量子實作與一筆 ML-DSA 硬體驗證(都是搜尋摘要)。出貨、量產、營收完全沒查到;後量子版 TPM 沒有發表消息。概念股文章把它列為「直接布局」,但沒有細節。", "src": "https://www.eeworldonline.com/secure-mcu-supports-post-quantum-cryptography-in-under-12-kb-ram/", "flag": "?"}
+   ],
+   "timeline": [],
+   "say": {"text": "這次只查後量子產品,沒有查新唐的法說。查到的最新動作是 M2354 安全微控制器實作後量子密碼,以及一筆 ML-DSA 硬體實作通過 NIST 演算法驗證。", "date": "2026", "src": "https://www.eeworldonline.com/secure-mcu-supports-post-quantum-cryptography-in-under-12-kb-ram/", "flag": "?"},
+   "not_found": [
+    "後量子相關產品的出貨、量產時間、營收。",
+    "支援後量子密碼的 TPM 產品。",
+    "新唐自己的新聞稿原文與法說內容(都沒開到)。"
+   ]
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "role": "賣記憶體(編碼型快閃記憶體與利基型 DRAM),另有內建安全功能的快閃記憶體",
+   "mix": [],
+   "cards": {
+    "tech": [],
+    "moat": [],
+    "theme": [
+     {"text": "W77Q 安全快閃記憶體採用符合 NIST SP 800-208 的 LMS 簽章(一種後量子簽章演算法),走標準 SPI 介面,客戶不用改硬體就能導入。報導稱華邦是全球首家在編碼型快閃記憶體整合後量子機制的供應商,單價是傳統產品的三至四倍。", "by": "媒體", "who": "經濟日報記者李孟珊;「全球首家」「三至四倍」都沒有具名來源", "date": "2026-03-30", "src": "https://udn.com/news/story/7240/9410559", "flag": "✓", "note": "沒有出貨量、客戶、營收占比;題材占營收查不到"},
+     {"text": "華邦強調旗下 W75F 系列已達 Common Criteria EAL 5+ 的高安全等級。", "by": "公司", "who": "經濟日報轉述華邦", "date": "2026-03-30", "src": "https://udn.com/news/story/7240/9410559", "flag": "✓", "note": ""}
+    ],
+    "risk": [],
+    "watch": [
+     {"text": "W77Q 容量 256Mb 至 1Gb,定位是平台韌體保護與硬體信任根,官網說符合美國 CNSA 2.0 的韌體簽章指引。CNSA 2.0 要求 2027 年起新採購的國安系統設備符合,是要盯的時間點。", "by": "公司", "who": "華邦官網產品頁(搜尋摘要);2027 年的規定見優分析引用美國國安局", "date": "2026", "src": "https://www.winbond.com/hq/product/code-storage-flash/trustme-secure/w77q-nw", "flag": "?", "note": ""}
+    ]
+   },
+   "links": [],
+   "checked": [
+    {"claim": "華邦電有後量子密碼或硬體信任根的產品,並講到出貨或營收", "verdict": "口徑不同", "found": "產品有:W77Q 安全快閃記憶體支援 LMS 後量子簽章。但出貨量、客戶、營收占比都沒有;「單價三至四倍、有望挹注營運」是媒體與業界的預期,不是公司數字。", "src": "https://udn.com/news/story/7240/9410559", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2027", "what": "美國 CNSA 2.0:新採購的國安系統設備須符合後量子要求,看 W77Q 有沒有跟著放量", "who": "優分析引用美國國安局規定", "by": "媒體", "src": "https://uanalyze.com.tw/articles/4839559550", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "這次沒有查華邦電的法說。查到的是 2026-03-30 經濟日報報導:W77Q 支援 LMS 後量子簽章、可直接替換標準快閃記憶體,單價是傳統產品三至四倍;沒有出貨或營收數字。", "date": "2026-03-30", "src": "https://udn.com/news/story/7240/9410559", "flag": "✓"},
+   "not_found": [
+    "W77Q 等安全快閃記憶體的出貨量、客戶、營收占比。",
+    "「全球首家」「單價三至四倍」的具名來源。",
+    "2026 年下半年法說有沒有提到後量子產品。"
+   ]
+  }
+ ]
+}

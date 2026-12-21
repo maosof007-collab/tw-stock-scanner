@@ -1,0 +1,1541 @@
+{
+ "updated": "2026-12-19",
+ "stages": [
+  "客戶群",
+  "對手",
+  "上游"
+ ],
+ "players_title": "全球對手與客戶群",
+ "players_note": "「客戶群」是台廠賣東西的對象(看它們的硬體需求);「對手」是同一站的國外同業(看它們的訂單是不是也在回落);「上游」是台廠買料的地方。",
+ "demand": {
+  "title": "營收多三成,是真的有人要用,還是怕缺料先下單?",
+  "big": {
+   "num": "+99%",
+   "label": "18 家存貨年增的中位數(2026 年第三季)。同一時間營收年增中位數是 +30%"
+  },
+  "items": [
+   {
+    "group": "① 這個產業平常長多快",
+    "text": "Global Market Insights 估全球工業電腦市場 2025 年 53 億美元、2026 年 55 億美元、2035 年 71 億美元,年複合成長只有 3%。前五大合計市占 25.9%:研華 8.6%、Beckhoff 6.1%、Siemens 5.6%。",
+    "by": "研究機構",
+    "who": "Global Market Insights",
+    "date": "2026-09-01",
+    "src": "https://www.gminsights.com/industry-analysis/industrial-pc-market",
+    "flag": "✓",
+    "note": "研究機構估全球一年長 3–8%;台廠今年前三季中位數約 30%。差距就是要解釋的東西"
+   },
+   {
+    "group": "① 這個產業平常長多快",
+    "text": "DIGITIMES 統計台灣工業電腦廠 2025 年合計營收新台幣 3,273 億元,年增約 6%;預估 2026 年成長約 12%。動能是邊緣運算升級、邊緣 AI 專案、軍用與強固產品;風險是記憶體等材料漲價、能源價格、各應用復甦不均、大小廠差距拉大。",
+    "by": "研究機構",
+    "who": "DIGITIMES",
+    "date": "2026-04-27",
+    "src": "https://apps.digitimes.com/news/a20260410RS401.html?chid=2",
+    "flag": "✓",
+    "note": "4 月時估全年成長約 12%,實際前三季中位數約 30%"
+   },
+   {
+    "group": "② 提前下單、囤料的證據",
+    "text": "2026 前三季 18 家營收年增中位數 +30%;同一時間存貨年增中位數 +99%,11 家多了九成以上。存貨長得比營收快三倍,代表大家在囤料。",
+    "by": "本機",
+    "who": "18 家財報",
+    "date": "2026-11-14",
+    "src": "",
+    "flag": "",
+    "note": "本機財報現算;細節在 12/18 工業電腦專刊"
+   },
+   {
+    "group": "② 提前下單、囤料的證據",
+    "text": "研華:超過四成客戶擔心下半年更貴,把下半年訂單現在一次下完。記憶體是配額供應,研華大概只拿得到訂單的四到六成。DDR4 價格已高於 DDR5,新品加快改用 DDR5。神基 2026 年 1 月全面改 DDR5,記憶體備貨估超過新台幣 9 億元。",
+    "by": "公司",
+    "who": "研華、神基(經濟日報報導,商周轉載)",
+    "date": "2026-03-05",
+    "src": "https://www.businessweekly.com.tw/business/blog/3020828",
+    "flag": "✓",
+    "note": "這是目前找到最直接的「提前下單比例」說法。神基的 9 億是文章敘述的預估值,不是高層原話。"
+   },
+   {
+    "group": "② 提前下單、囤料的證據",
+    "text": "研華 11 月法說:在手訂單約 25 億(涵蓋 11、12 月與 2027 年)。管理層說客戶提前下單是為了搶配貨順位,但提前拉貨出貨很少見。每兩週檢視延單與取消率,目前正常。",
+    "by": "公司",
+    "who": "研華(2026Q3 法說,財報狗逐字稿整理)",
+    "date": "2026-11-04",
+    "src": "https://statementdog.com/analysis/2395/earnings-calls/279",
+    "flag": "✓",
+    "note": "25 億未明示幣別,依上下文應為美元。在手訂單 3 月 11.3 億 → 11 月約 25 億,八個月翻倍多。會中沒有直接回答「重複下單」。來源是第三方逐字稿整理,中文為 AI 翻譯。"
+   },
+   {
+    "group": "② 提前下單、囤料的證據",
+    "text": "接單出貨比多數很高:研華第三季 1.64(美國 2.12)、友通 1.6、研揚約 1.5、凌華上半年 1.5、立端超過 1.5、瑞祺電通 1.36、融程電 1.1 以上。",
+    "by": "公司",
+    "who": "各家法說",
+    "date": "2026-11-04",
+    "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf",
+    "flag": "✓",
+    "note": "接單出貨比是公司自己說的;缺料時客戶會重複下單,數字會虛胖"
+   },
+   {
+    "group": "② 提前下單、囤料的證據",
+    "text": "被漲價逼出來的訂單,公司自己講過:融程電的美系客戶為了躲漲價一次下單到 2027 年底;振樺電的 POS 上半年被提前拉貨、第三季就季減 16%;研揚簡報寫漲價缺貨「推升長單效應」。",
+    "by": "公司",
+    "who": "融程電、振樺電、研揚",
+    "date": "2026-04-13",
+    "src": "https://udn.com/news/story/7240/9439411",
+    "flag": "✓",
+    "note": ""
+   },
+   {
+    "group": "② 提前下單、囤料的證據",
+    "text": "POS 商 Toast 存貨從 2025 年底 1.14 億美元增到 2026Q3 的 2.44 億美元。財務長說這是「策略性決定,短期多買多放硬體庫存」,並改用較便宜的記憶體、舊世代硬體、現貨市場採購來壓成本。",
+    "by": "公司",
+    "who": "Toast 財務長 Elena Gomez(2026Q3 法說)",
+    "date": "2026-11-03",
+    "src": "https://www.webull.com/news/15866284458679296",
+    "flag": "✓",
+    "note": "買方自己說在囤硬體:上游看到的訂單有一部分是備貨"
+   },
+   {
+    "group": "② 提前下單、囤料的證據",
+    "text": "宜鼎:投顧報告:國外大型工業電腦客戶 2026 年部分專案,因為儲存價格大漲而延後,估 2027 年可能重新接受高價下單。第三季主流記憶體約漲 15%,宜鼎銷量大致持平。(搜尋摘要,原頁打不開)",
+    "by": "法人",
+    "who": "宜鼎",
+    "date": "2026-11-09",
+    "src": "https://wantrich.chinatimes.com/news/20261109900102-420101",
+    "flag": "?",
+    "note": "上游記憶體模組廠看到的工業電腦客戶"
+   },
+   {
+    "group": "③ 真的有人要用的證據",
+    "text": "研華前九個月營收年增 49.1%,其中出貨量貢獻 28.6 個百分點、漲價貢獻 20.5 個百分點。也就是成長約四成來自漲價。",
+    "by": "公司",
+    "who": "研華(2026Q3 法說)",
+    "date": "2026-11-04",
+    "src": "https://statementdog.com/analysis/2395/earnings-calls/279",
+    "flag": "✓",
+    "note": "研華自己拆的:成長 49 個百分點裡,約 29 個是出貨量、約 20 個是漲價。量是真的有長"
+   },
+   {
+    "group": "③ 真的有人要用的證據",
+    "text": "研華高階邊緣 AI 占 24.5%、年增 109%,半導體今年以來接單出貨比 2.62;凌華「半導體設備與工廠自動化」前 11 月年增 74%;融程電說軍工至少成長五成。",
+    "by": "公司",
+    "who": "研華、凌華、融程電",
+    "date": "2026-11-04",
+    "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf",
+    "flag": "✓",
+    "note": "這些是成長率,不是占比;新需求占整體多少,多數公司沒給數字"
+   },
+   {
+    "group": "③ 真的有人要用的證據",
+    "text": "Fortinet 2026Q3 產品營收 7.65 億美元,年增 37%;總營收年增 20%。法說摘要:上半年漲價貢獻約 10 個百分點成長,Q3 起價格趨穩;部分零件交期拉長,庫存優勢開始減弱。",
+    "by": "公司",
+    "who": "Fortinet(新聞稿;漲價貢獻出自財報狗 AI 摘要)",
+    "date": "2026-11-10",
+    "src": "https://www.itweb.co.za/article/fortinet-reports-strong-third-quarter-2026-financial-results/PmxVE7KE5ylqQY85",
+    "flag": "✓",
+    "note": "37% 在新聞稿轉載頁看到。漲價貢獻與交期出自 https://statementdog.com/analysis/FTNT/earnings_calls/320349 的 AI 摘要,不是逐字稿原句。法說日 2026-10-29,轉載頁日期 11-10。"
+   },
+   {
+    "group": "③ 真的有人要用的證據",
+    "text": "Zebra 2026Q3 營收 16.14 億美元,年增 22.3%,扣除併購後有機成長 11.3%;含行動電腦的部門有機成長 15.0%。管理層說需求是全面性的。",
+    "by": "公司",
+    "who": "Zebra Technologies(新聞稿)",
+    "date": "2026-11-03",
+    "src": "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2026/zebra-technologies-announces-third-quarter-2026-results.html",
+    "flag": "✓",
+    "note": "同樣在漲價的美國同業,扣掉併購只長 11–15%,比台廠的 30% 低很多"
+   },
+   {
+    "group": "③ 真的有人要用的證據",
+    "text": "Kontron:記憶體晶片供應吃緊,尚未交貨的產品增加到 6,860 萬歐元,大部分要到 2026Q4 才出。上半年因晶片危機多備了超過 4,700 萬歐元存貨。",
+    "by": "公司",
+    "who": "Kontron AG(九個月財報、半年報)",
+    "date": "2026-11-05",
+    "src": "https://www.finanzwire.com/press-release/kontron-publishes-figures-for-the-first-nine-months-of-2026-forecast-confirmed-gwt7CcEdq8D",
+    "flag": "✓",
+    "note": "這是「貨出不去」,不是需求提前"
+   },
+   {
+    "group": "④ 反例,和上一次的結果",
+    "text": "Check Point 2026Q3 產品與授權營收 1.055 億美元,去年同期 1.304 億美元,年減約 19%;總營收年減 1%。執行長說營收在 Q3 觸底,Q4 起逐步改善,但復甦比預期慢。",
+    "by": "公司",
+    "who": "Check Point(新聞稿)",
+    "date": "2026-11-02",
+    "src": "https://finviz.com/news/412929/check-point-software-reports-2026-third-quarter-financial-results",
+    "flag": "✓",
+    "note": "網安硬體不是每一家都好"
+   },
+   {
+    "group": "④ 反例,和上一次的結果",
+    "text": "台廠上一次:2021–2022 缺料時也是接單出貨比很高,2023 年有資料的 16 家裡 12 家營收衰退、營業利益中位數少 14%。",
+    "by": "本機",
+    "who": "18 家財報",
+    "date": "2026-12-18",
+    "src": "",
+    "flag": "",
+    "note": "友通 2023 年報重編,不列入比較"
+   },
+   {
+    "group": "④ 反例,和上一次的結果",
+    "text": "Beckhoff 2024 年營收 11.7 億歐元,比 2023 年的 17.5 億歐元少 33%。公司說 2021–2023 三年累計成長超過 80% 是「過度的榮景」,2024 年市場修正;客戶還在消化多備的庫存,預計最晚 2025Q1 用完。",
+    "by": "公司",
+    "who": "Beckhoff Automation(年度新聞稿)",
+    "date": "2025-03-31",
+    "src": "https://www.beckhoff.com/en-en/company/press/2024-financial-year-2025-03.html",
+    "flag": "✓",
+    "note": "國外同業上一輪的量尺:三年漲八成,接著一年掉三分之一"
+   },
+   {
+    "group": "④ 反例,和上一次的結果",
+    "text": "Beckhoff 創辦人 2026 年 4 月回顧:「我們已經把 2023 年的衝擊與隨後 2024 年的下滑拋在後面。」2025 年營收 12.4 億歐元,年增 6%;接單自 2025 年 10 月起轉強。",
+    "by": "公司",
+    "who": "Beckhoff Automation 創辦人 Hans Beckhoff",
+    "date": "2026-04-19",
+    "src": "https://www.beckhoff.com/en-en/company/news/beckhoff-automation-increases-global-sales-to-1-24-billion-euros.html",
+    "flag": "✓",
+    "note": "從高點(2023)到回穩(2025 年底)約兩年"
+   },
+   {
+    "group": "④ 反例,和上一次的結果",
+    "text": "Rockwell 執行長 2024 年 3 月:設備製造商客戶還在消化前幾年缺料時「多訂」的庫存,訂單成長沒有如預期加速。同場 Parker Hannifin 執行長說,工業下行循環通常訂單連續年減 4 到 6 季。",
+    "by": "公司",
+    "who": "Rockwell Automation 執行長 Blake Moret;Parker Hannifin 執行長 Jenny Parmentier",
+    "date": "2024-03-21",
+    "src": "https://smartindustry.com/tools-of-transformation/automation/article/33039002/rockwell-ceo-says-order-growth-hasnt-accelerated-as-expected",
+    "flag": "✓",
+    "note": "缺料高峰在 2022 年,到 2024 年 3 月還在去庫存,拖了一年半以上。"
+   }
+  ],
+  "note": "兩種訂單現在混在一起,財報分不開。能分開的時間點是記憶體合約價轉跌之後的那一兩季:提前下的單會消失,真需求會留下來。"
+ },
+ "players": [
+  {
+   "name": "Kontron",
+   "camp": "奧地利(總部林茲,法蘭克福上市;任務單寫德國)",
+   "stage": "對手",
+   "headline": "營收下滑、在手訂單創高,記憶體缺貨卡住出貨,成長靠國防。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2026 前九個月營收 11.03 億歐元(去年同期 11.82 億,扣掉已出售事業後 11.24 億)。調整後 EBITDA 1.51 億歐元(去年 1.40 億)。",
+     "by": "公司",
+     "who": "Kontron AG",
+     "date": "2026-11-05",
+     "src": "https://www.finanzwire.com/press-release/kontron-publishes-figures-for-the-first-nine-months-of-2026-forecast-confirmed-gwt7CcEdq8D",
+     "flag": "✓",
+     "note": "新聞稿只給九個月累計,沒有單季數字。"
+    },
+    {
+     "text": "9 月底在手訂單 27.52 億歐元,創新高(2025 年底 24.95 億)。前九個月接單出貨比 1.23;第二季單季 1.55。",
+     "by": "公司",
+     "who": "Kontron AG",
+     "date": "2026-11-05",
+     "src": "https://www.finanzwire.com/press-release/kontron-publishes-figures-for-the-first-nine-months-of-2026-forecast-confirmed-gwt7CcEdq8D",
+     "flag": "✓",
+     "note": "第二季 1.55 出自 8/6 半年報。第三季單季接單金額公司沒有揭露。"
+    },
+    {
+     "text": "第三季營收 3.658 億歐元,去年同期 4.008 億,年減約 9%;調整後 EBITDA 約 5,000 萬歐元。國防營收 2026 年估成長約 30% 到 2 億歐元,2027 年續增。",
+     "by": "媒體",
+     "who": "Quartr 財報摘要(第三方)",
+     "date": "2026-11-05",
+     "src": "https://quartr.com/events/kontron-ag-sant-q3-2026_F3ME3MuD",
+     "flag": "✓",
+     "note": "第三方 AI 摘要頁上看到,不是公司新聞稿原文,數字請再對公司季報。"
+    },
+    {
+     "text": "2026 全年財測維持:營收約 16 億歐元(與去年持平),EBITDA 約 2 億歐元(重組費用前 2.25 億)。綠能事業重組在第三季完成,每年省超過 3,000 萬歐元,2027 年度起完整反映。沒有給 2027 年營收數字。",
+     "by": "公司",
+     "who": "Kontron AG",
+     "date": "2026-11-05",
+     "src": "https://www.finanzwire.com/press-release/kontron-publishes-figures-for-the-first-nine-months-of-2026-forecast-confirmed-gwt7CcEdq8D",
+     "flag": "✓",
+     "note": "另有風險:福斯集團沒有照有約束力的訂單提貨,無形資產可能減損最多 2,500 萬歐元。"
+    }
+   ]
+  },
+  {
+   "name": "Beckhoff Automation",
+   "camp": "德國",
+   "stage": "對手",
+   "headline": "2024 年掉 33% 之後,2025 年回升 6%,2026 年看持穩。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2025 年全球營收 12.4 億歐元,年增 6%。公司說接單在 2025 年逐步增加,10 月起趨勢轉正,2026 年第一季表現強;預期 2026 年度「穩定發展」,但地緣政治讓預測有不確定性。",
+     "by": "公司",
+     "who": "Beckhoff Automation",
+     "date": "2026-04-19",
+     "src": "https://www.beckhoff.com/en-en/company/news/beckhoff-automation-increases-global-sales-to-1-24-billion-euros.html",
+     "flag": "✓",
+     "note": "未上市公司,一年只公布一次。12.4 億仍遠低於 2023 年高點 17.5 億。"
+    },
+    {
+     "text": "2024 年營收 11.7 億歐元,年減 33%(2023 年 17.5 億)。",
+     "by": "公司",
+     "who": "Beckhoff Automation",
+     "date": "2025-03-31",
+     "src": "https://www.beckhoff.com/en-en/company/press/2024-financial-year-2025-03.html",
+     "flag": "✓",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Siemens(Digital Industries)",
+   "camp": "德國",
+   "stage": "對手",
+   "headline": "自動化與軟體接單都回升,2027 年度看成長 8–12%。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2027 會計年度數位工業部門展望:可比營收成長 8–12%,利潤率 20–22%。2026 年度該部門軟體營收可比成長 13% 到 72 億歐元。",
+     "by": "公司",
+     "who": "Siemens AG",
+     "date": "2026-11-12",
+     "src": "https://press.siemens.com/global/en/node/7496",
+     "flag": "✓",
+     "note": "新聞稿頁面沒有列出數位工業單季的接單與營收。"
+    },
+    {
+     "text": "2026 會計年度第四季(7–9 月)數位工業接單 64 億歐元,年增 16%(去年 55 億),可比成長 15%;自動化與軟體都成長。部門利潤率(不含人事重組)21.9%,去年同期 19.9%。",
+     "by": "媒體",
+     "who": "Computer&Automation(德國產業媒體)",
+     "date": "2026-11-12",
+     "src": "https://www.computer-automation.de/industrial-software/q4-2026--automation-boosts-siemens--earnings.htm",
+     "flag": "?",
+     "note": "只看到搜尋摘要;開頁被擋(403)。"
+    }
+   ]
+  },
+  {
+   "name": "Zebra Technologies",
+   "camp": "美國",
+   "stage": "對手",
+   "headline": "營收創高,但記憶體成本吃掉毛利率,10 月再漲價。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2026Q3 營收 16.14 億美元,年增 22.3%,有機成長 11.3%。含行動電腦的「連網第一線」部門營收 9.49 億美元(去年 7.05 億),有機成長 15.0%。毛利率 45.7%,去年 48.0%,公司說主因是記憶體零件成本與產品組合。Q4 營收預估年增 10–14%。",
+     "by": "公司",
+     "who": "Zebra Technologies",
+     "date": "2026-11-03",
+     "src": "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2026/zebra-technologies-announces-third-quarter-2026-results.html",
+     "flag": "✓",
+     "note": "部門營收含併購的 Elo Touch,所以報表成長率(約 35%)比有機成長高很多。"
+    },
+    {
+     "text": "財務長:記憶體零件價格會一路漲到 2027 上半年,下半年才緩和。2026 年記憶體成本估計上修 2,500 萬到約 1.45 億美元。10 月初又加了一輪漲價。",
+     "by": "公司",
+     "who": "Zebra 財務長 Nathan Winters(法說,媒體轉述)",
+     "date": "2026-11-03",
+     "src": "https://www.webull.com/news/15861329493531648",
+     "flag": "✓",
+     "note": "搜尋摘要另稱行動電腦漲約 15%,開頁的文章沒寫百分比,所以不採用。財報當天股價跌 7–10%。"
+    }
+   ]
+  },
+  {
+   "name": "Fortinet",
+   "camp": "美國",
+   "stage": "客戶群",
+   "headline": "產品營收年增 37%,全年營收財測上修到年增約 20%。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2026Q3 總營收 20.8 億美元,年增 20%;產品營收 7.65 億美元,年增 37%;帳單金額 23.4 億美元,年增 29%。Q4 營收財測 21.55–22.45 億美元;全年 81.25–82.15 億美元。",
+     "by": "公司",
+     "who": "Fortinet(新聞稿轉載)",
+     "date": "2026-11-10",
+     "src": "https://www.itweb.co.za/article/fortinet-reports-strong-third-quarter-2026-financial-results/PmxVE7KE5ylqQY85",
+     "flag": "✓",
+     "note": "財報實際公布日是 2026-10-28/29,這裡的日期是轉載頁日期。"
+    },
+    {
+     "text": "法說摘要:上半年價格貢獻約 10 個百分點成長,第三季起價格趨穩;部分零件交期拉長,庫存優勢減弱、成本壓力浮現。管理層預期 2027 年產品營收仍會比市場成長快。",
+     "by": "公司",
+     "who": "Fortinet(財報狗法說整理)",
+     "date": "2026-10-29",
+     "src": "https://statementdog.com/analysis/FTNT/earnings_calls/320349",
+     "flag": "✓",
+     "note": "頁面上是網站 AI 摘要,完整逐字稿要登入,沒有看到原句。沒有看到「換機週期」「終止支援」的說法。"
+    },
+    {
+     "text": "媒體整理:產品營收靠客戶改買高階機種、平均售價上升;企業為 AI 資料中心與工控(OT)環境買防火牆;非 GAAP 毛利率 79.6%,年減 2 個百分點,因產品比重高、零件變貴。",
+     "by": "媒體",
+     "who": "MarketBeat、Zacks",
+     "date": "2026-10-28",
+     "src": "https://www.marketbeat.com/instant-alerts/transcript-fortinet-q3-earnings-call-highlights-2026-10-28/",
+     "flag": "?",
+     "note": "只看到搜尋摘要;開頁被擋(403)。"
+    }
+   ]
+  },
+  {
+   "name": "Palo Alto Networks",
+   "camp": "美國",
+   "stage": "客戶群",
+   "headline": "產品營收一年多了約 37%,全年財測上修。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2027 會計年度第一季(到 2026-10-31)總營收 34.4 億美元,年增 39%;產品營收 5.95 億美元,去年同期 4.34 億,年增約 37%。產品成本從 0.89 億升到 2.06 億美元。全年營收財測上修到 145.2–145.7 億美元(年增 26–27%)。",
+     "by": "公司",
+     "who": "Palo Alto Networks(新聞稿)",
+     "date": "2026-11-18",
+     "src": "https://finviz.com/news/424847/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results",
+     "flag": "✓",
+     "note": "37% 是用兩個數字算的,新聞稿沒寫百分比。成長含併購(總營收年增 39% 明顯含併購貢獻)。產品成本增幅(2.3 倍)遠大於產品營收增幅,新聞稿沒有解釋。沒有提到換機週期。"
+    }
+   ]
+  },
+  {
+   "name": "Check Point",
+   "camp": "以色列",
+   "stage": "客戶群",
+   "headline": "產品營收年減約 19%,公司說第三季是谷底。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2026Q3 總營收 6.70 億美元,年減 1%;產品與授權營收 1.055 億美元(去年 1.304 億),年減約 19%;資安訂閱 3.39 億美元,年增 11%。",
+     "by": "公司",
+     "who": "Check Point(新聞稿財報表)",
+     "date": "2026-11-02",
+     "src": "https://finviz.com/news/412929/check-point-software-reports-2026-third-quarter-financial-results",
+     "flag": "✓",
+     "note": "年減 19% 是用財報表兩個數字算的。"
+    },
+    {
+     "text": "執行長 Nadav Zafrir:「我們認為營收在第三季觸底,第四季起逐步改善」,但「復甦比預期久」。",
+     "by": "公司",
+     "who": "Check Point 執行長 Nadav Zafrir",
+     "date": "2026-11-02",
+     "src": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+     "flag": "✓",
+     "note": "新聞稿沒有提記憶體、供應或換機。"
+    }
+   ]
+  },
+  {
+   "name": "NCR Voyix",
+   "camp": "美國",
+   "stage": "客戶群",
+   "headline": "硬體已全部外包代工,帳上不再認列硬體營收,只收佣金。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "硬體事業改成外包設計製造(ODM)模式,2026Q1 底完成;之後只認列銷售佣金淨額。2026Q3 營收 5.39 億美元(去年 6.77 億),差額主要來自這個轉換;去年同期硬體營收 1.77 億美元,今年為零。全年營收財測 21.88–23.03 億美元,公司說會落在低端。",
+     "by": "公司",
+     "who": "NCR Voyix(新聞稿)",
+     "date": "2026-11-05",
+     "src": "https://finviz.com/news/416611/ncr-voyix-reports-third-quarter-2026-results",
+     "flag": "✓",
+     "note": "2026Q3 新聞稿沒有寫代工夥伴名稱;搜尋摘要顯示 2025Q3 新聞稿的風險因素有點名 Ennoconn(樺漢),那一頁沒開。"
+    }
+   ]
+  },
+  {
+   "name": "Toast",
+   "camp": "美國",
+   "stage": "客戶群",
+   "headline": "硬體賠錢賣,為了記憶體漲價多囤一倍庫存。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "存貨 2.44 億美元,2025 年底 1.14 億。財務長說是策略性多買多放硬體;用較便宜的記憶體、舊世代硬體、現貨採購壓成本,2026 與 2027 年的成本衝擊都比原先預期小。硬體與專業服務毛利是經常性毛利的負 12%。",
+     "by": "公司",
+     "who": "Toast 財務長 Elena Gomez(2026Q3 法說)",
+     "date": "2026-11-03",
+     "src": "https://www.webull.com/news/15866284458679296",
+     "flag": "✓",
+     "note": "法說沒有談關稅與代工廠。"
+    },
+    {
+     "text": "硬體與安裝服務的虧損擴大到 8,500 萬美元(去年同期 5,700 萬);上一季有一筆 1,000 萬美元關稅退款,本季沒有。",
+     "by": "媒體",
+     "who": "財經媒體整理",
+     "date": "2026-11-03",
+     "src": "https://pos.toasttab.com/news/toast-announces-third-quarter-2026-financial-results",
+     "flag": "?",
+     "note": "只看到搜尋摘要;公司新聞稿頁被擋(403)。"
+    }
+   ]
+  },
+  {
+   "name": "NVIDIA Jetson",
+   "camp": "美國",
+   "stage": "上游",
+   "headline": "7 月悄悄漲價 33–101%,同時推出省記憶體的 T3000、T2000,2027Q1 出貨。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "2026-07-15 發表 Jetson T3000(32GB)與 T2000(16GB),預定 2027 年第一季供貨,未公布價格。官方說「改用 T3000 有助在記憶體高價下降低成本」。硬體夥伴名單有凌華、研華、研揚、安提、圓剛、新漢等。",
+     "by": "公司",
+     "who": "NVIDIA 官方部落格",
+     "date": "2026-07-15",
+     "src": "https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai/",
+     "flag": "✓",
+     "note": "夥伴名單原文為 ADLINK、Advantech、AAEON、Aetina、AVerMedia、NEXCOM Robotic Solutions 等,頁面沒有標註國別。"
+    },
+    {
+     "text": "Jetson 模組與開發套件 2026 年 7 月漲價:Orin Nano 8GB 299→399 美元(+33%)、Orin NX 16GB 599→999(+67%)、AGX Orin 64GB 1,599→2,999(+88%)、T5000 2,999→4,999(+67%)、T4000 1,999→2,999(+50%)、Jetson Nano 99→199(+101%)。沒有發公告,只改了常見問答頁。",
+     "by": "媒體",
+     "who": "CNX Software",
+     "date": "2026-07-22",
+     "src": "https://www.cnx-software.com/2026/07/22/nvidia-increases-the-price-of-jetson-modules-and-devkits-by-up-to-101/",
+     "flag": "✓",
+     "note": "模組價為千顆以上報價。NVIDIA 沒有說明原因;同站 4/30 報導 NVIDIA 因 LPDDR4 太貴又缺,停產數款舊模組。"
+    }
+   ]
+  },
+  {
+   "name": "Intel(嵌入式與 PC 處理器)",
+   "camp": "美國",
+   "stage": "上游",
+   "headline": "執行長說 CPU 只能滿足約五成需求,2026 年已漲兩到三輪。",
+   "slip": "",
+   "tw": "",
+   "facts": [
+    {
+     "text": "Intel 執行長陳立武:目前 CPU 只能滿足約 50% 的客戶需求,AI 轉向推論後缺貨會持續;記憶體價格已漲 5 到 7 倍。",
+     "by": "公司",
+     "who": "Intel 執行長陳立武(TrendForce 新聞轉述韓媒 SeDaily)",
+     "date": "2026-09-16",
+     "src": "https://www.trendforce.com/news/2026/09/16/news-intel-ceo-flags-ai-supply-squeeze-memory-prices-up-5-7x-its-cpus-meet-just-50-of-demand/",
+     "flag": "✓",
+     "note": "轉述報導,不是 Intel 新聞稿。文章沒有提嵌入式或工業產品線。"
+    },
+    {
+     "text": "報導:Intel 2026Q1 把 PC 處理器漲約 10%,7 月再調一輪,計畫 10 月 5 日再漲約 10%。另在檢討低毛利的小核心產品,這些主要用在工業電腦、嵌入式與物聯網硬體。",
+     "by": "媒體",
+     "who": "Notebookcheck(引 DigiTimes 供應鏈消息)",
+     "date": "2026-09-08",
+     "src": "https://www.notebookcheck.net/Intel-plans-another-10-PC-CPU-price-hike-in-October-per-report.1393708.0.html",
+     "flag": "✓",
+     "note": "Intel 沒有證實;10 月是否真的調漲沒查到。"
+    },
+    {
+     "text": "研華 11 月法說:部分舊世代與嵌入式平台 CPU 配貨受限,影響嵌入式物聯網營收;AMD 與 Intel 處理器約漲 10–20%。",
+     "by": "公司",
+     "who": "研華(2026Q3 法說)",
+     "date": "2026-11-04",
+     "src": "https://statementdog.com/analysis/2395/earnings-calls/279",
+     "flag": "✓",
+     "note": "這是買方(台廠)的說法,可與上兩筆互相印證。DIGITIMES 4/17 標題稱「CPU 缺貨比記憶體更嚴重」,只看到付費牆前的導言。"
+    }
+   ]
+  }
+ ],
+ "prices": [
+  {
+   "item": "DRAM 2025Q3",
+   "from": "2025Q2",
+   "to": "季增 10–15%(預估)",
+   "text": "這一波從 2025 年第三季起漲。TrendForce 7 月估一般型 DRAM 季增 10–15%,PC 用 8–13%,伺服器用 3–8%。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2025-07-07",
+   "src": "https://www.trendforce.com/presscenter/news/20250707-12633.html",
+   "flag": "✓",
+   "note": "是季初預估,不是實際值。TrendForce 公開新聞稿不分 DDR4 與 DDR5。"
+  },
+  {
+   "item": "DDR4 (消費型)2025Q3",
+   "from": "2025Q2",
+   "to": "季增 85–90%(上修後)",
+   "text": "DDR4 因三大廠宣布停產先暴漲。消費型 DDR4 原估季增 40–45%,7 月單月就漲 60–85%,全季上修到 85–90%。南亞科第三季約漲 70%、第四季再約 50%;華邦第三季約 60%、第四季約 20%。",
+   "by": "研究機構",
+   "who": "TrendForce(台廠漲幅引工商時報)",
+   "date": "2025-09-11",
+   "src": "https://www.trendforce.com/news/2025/09/11/news-taiwan-dram-makers-reportedly-eye-20-50-q4-contract-price-hikes-amid-ddr4-supply-squeeze/",
+   "flag": "✓",
+   "note": "消費型 DDR4 最接近工業電腦用的規格,但不完全等於工規。原始 40–45% 預估見 2025-07-07 新聞稿。"
+  },
+  {
+   "item": "DRAM 2025Q4",
+   "from": "2025Q3",
+   "to": "季增 45–50%(實際)",
+   "text": "預估一路上修:原估 8–13%,10 月底改 18–23%,最後實際季增 45–50%。含 HBM 的整體均價季增 50–55%。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-02-26",
+   "src": "https://www.trendforce.com/presscenter/news/20260226-12937.html",
+   "flag": "✓",
+   "note": "上修過程見 https://www.trendforce.com/presscenter/news/20251029-12758.html(2025-10-29)。"
+  },
+  {
+   "item": "DRAM 2026Q1",
+   "from": "2025Q4",
+   "to": "季增 90–95%(上修後預估)",
+   "text": "史上最大單季漲幅。1 月初估 55–60%,2 月初上修到 90–95%。PC 用超過 100%,伺服器用約 90%。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-02-02",
+   "src": "https://www.trendforce.com/presscenter/news/20260202-12911.html",
+   "flag": "✓",
+   "note": "原估見 https://www.trendforce.com/presscenter/news/20260105-12860.html。實際值沒有開到頁面,搜尋摘要稱實際落在 90–95%。"
+  },
+  {
+   "item": "DRAM 2026Q2",
+   "from": "2026Q1",
+   "to": "季增 58–63%(預估)",
+   "text": "雲端大廠簽長約鎖量,其他客戶更難拿貨。消費型 DRAM 另估季增 45–50%;3 月 DDR4 4Gb 單月漲超過 20%,DDR3、DDR2 漲 20–40%。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-03-31",
+   "src": "https://www.trendforce.com/presscenter/news/20260331-12995.html",
+   "flag": "✓",
+   "note": "消費型數字見 https://www.trendforce.com/presscenter/news/20260407-13001.html(2026-04-07)。實際值沒查到。"
+  },
+  {
+   "item": "DRAM 2026Q3",
+   "from": "2026Q2",
+   "to": "季增 13–18%(預估)",
+   "text": "漲幅明顯收斂,原因是消費端買不動、基期已高。伺服器 DRAM 同樣估 13–18%,美系雲端大廠的長約限制了漲幅。TrendForce 說 DDR4 仍會續漲。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-07-03",
+   "src": "https://www.trendforce.com/presscenter/news/20260703-13134.html",
+   "flag": "✓",
+   "note": "伺服器數字見 https://www.trendforce.com/presscenter/news/20260709-13140.html(2026-07-09)。實際值沒查到。"
+  },
+  {
+   "item": "DRAM 2026Q4",
+   "from": "2026Q3",
+   "to": "季增 10–15%(預估)",
+   "text": "AI 伺服器撐住漲勢,消費端壓力持續。中國雲端業者從第四季初開始砍伺服器 DRAM 需求。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-09-30",
+   "src": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "flag": "✓",
+   "note": "把各季區間中點連乘(2025Q3 到 2026Q4,預估與實際混用),累計約 6 到 7 倍,與 Intel 執行長說的「5–7 倍」、Teguar 說的「3–5 倍(到 2026 年 3 月)」對得上。這個連乘是我自己算的,不是 TrendForce 的數字。"
+  },
+  {
+   "item": "DRAM 2027Q1 與之後",
+   "from": "2026Q4 季增 10–15%",
+   "to": "漲幅再縮小(沒有公開數字)",
+   "text": "TrendForce 最新看法:2027 年漲幅逐季縮小,下半年可能持平,2028Q1 起全面下跌。悲觀情境是伺服器需求轉弱,2027Q4 就開始跌。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-11-27",
+   "src": "https://trendforce.com/presscenter/news/20261127-13327.html",
+   "flag": "✓",
+   "note": "新聞稿內文沒有 2027Q1 的百分比(圖表讀不到)。有媒體引 TechPowerUp 稱 2027Q1 季增 3–8%,另一家媒體明寫「新聞稿沒有百分比」,所以 3–8% 不採用。截至 12/18,TrendForce 新聞中心首頁還沒有 2027Q1 合約價預估。"
+  },
+  {
+   "item": "DDR5 ",
+   "from": "2025Q4",
+   "to": "2026 全年看漲(沒有分季數字)",
+   "text": "TrendForce 2025 年 10 月說 DRAM 供給吃緊會推升 DDR5 合約價,2026 年 DDR5 獲利會超過 HBM3e。研華 2026 年 3 月說 DDR4 已經比 DDR5 貴,所以新品改用 DDR5。",
+   "by": "研究機構",
+   "who": "TrendForce;研華(商周轉載經濟日報)",
+   "date": "2025-10-29",
+   "src": "https://www.trendforce.com/presscenter/news/20251029-12758.html",
+   "flag": "✓",
+   "note": "DDR5 分季合約價只在 TrendForce 付費報告裡,公開頁沒有。研華說法見 https://www.businessweekly.com.tw/business/blog/3020828。"
+  },
+  {
+   "item": "NAND Flash  2025Q4",
+   "from": "2025Q3",
+   "to": "季增 5–10%(預估)",
+   "text": "NAND 比 DRAM 晚起漲。2025 年 9 月 TrendForce 估第四季全品項平均漲 5–10%。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2025-09-25",
+   "src": "https://www.trendforce.com/presscenter/news/20250925-12736.html",
+   "flag": "✓",
+   "note": "搜尋摘要稱企業級 SSD 第四季實際平均漲約 25%,沒開頁確認。"
+  },
+  {
+   "item": "NAND Flash  2026Q1",
+   "from": "2025Q4",
+   "to": "季增 55–60%(上修後預估)",
+   "text": "1 月初估 33–38%,2 月初上修到 55–60%。企業級 SSD 估季增 53–58%,用戶端 SSD 至少 40%。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-02-02",
+   "src": "https://www.trendforce.com/presscenter/news/20260202-12911.html",
+   "flag": "✓",
+   "note": "搜尋摘要另出現「NAND 85–90%」的說法,與開頁看到的 55–60% 不符,不採用。"
+  },
+  {
+   "item": "NAND Flash  2026Q2",
+   "from": "2026Q1",
+   "to": "季增 70–75%(預估)",
+   "text": "這一季 NAND 漲幅第一次超過 DRAM。企業級 SSD 明顯缺貨,eMMC/UFS 缺口最大。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-03-31",
+   "src": "https://www.trendforce.com/presscenter/news/20260331-12995.html",
+   "flag": "✓",
+   "note": "工業電腦常用的 eMMC 與工規 SSD 正好是缺口最大的品項。"
+  },
+  {
+   "item": "NAND Flash  2026Q3",
+   "from": "2026Q2",
+   "to": "季增 10–15%(預估)",
+   "text": "漲幅大幅收斂。消費端已到價格上限,原廠把產能轉給企業級 SSD;eMMC/UFS 供給轉鬆、漲幅較小。",
+   "by": "研究機構",
+   "who": "TrendForce",
+   "date": "2026-07-03",
+   "src": "https://www.trendforce.com/presscenter/news/20260703-13134.html",
+   "flag": "✓",
+   "note": ""
+  },
+  {
+   "item": "NAND Flash  2026Q4",
+   "from": "2026Q3",
+   "to": "季增 8–13%(下修後;原估 15–20%)",
+   "text": "9 月底原估季增 15–20%,11 月因需求轉弱下修到 8–13%。通路清庫存,現貨價近期已回跌超過 20%。",
+   "by": "研究機構",
+   "who": "TrendForce(下修數字由 KitGuru 轉述)",
+   "date": "2026-11-19",
+   "src": "https://www.kitguru.net/components/memory/joao-silva/trendforce-forecasts-nand-flash-price-fall-starting-in-q1-2027/",
+   "flag": "✓",
+   "note": "原估 15–20% 在 TrendForce 2026-09-30 新聞稿上看到。下修數字只在媒體轉述頁看到,TrendForce 11/19 原稿沒開到。文章未標日期,以引用的 TrendForce 來源日 11/19 代填。"
+  },
+  {
+   "item": "NAND Flash  2027Q1",
+   "from": "2026Q4 季增 8–13%",
+   "to": "季減 0–5%(預估),2027Q2 全品項下跌",
+   "text": "NAND 會比 DRAM 先轉跌。原因:2027 年位元供給年增 25–30%、資本支出增 26.7% 到 299 億美元;中國雲端業者大砍企業級 SSD 訂單;消費電子需求變弱。",
+   "by": "研究機構",
+   "who": "TrendForce(KitGuru 轉述)",
+   "date": "2026-11-19",
+   "src": "https://www.kitguru.net/components/memory/joao-silva/trendforce-forecasts-nand-flash-price-fall-starting-in-q1-2027/",
+   "flag": "✓",
+   "note": "媒體轉述頁上看到。這是最關鍵的對答案點:SSD 先跌,代表台廠「漲價帶來的營收」會先從儲存這一塊消失。"
+  },
+  {
+   "item": "CPU(Intel、AMD)",
+   "from": "2025 年底",
+   "to": "2026 年累計約漲 10–20%,且缺貨",
+   "text": "研華說 AMD 與 Intel 處理器約漲 10–20%,部分舊世代與嵌入式平台配貨受限。Intel 執行長說供給只夠約五成需求。",
+   "by": "公司",
+   "who": "研華(2026Q3 法說);Intel 執行長",
+   "date": "2026-11-04",
+   "src": "https://statementdog.com/analysis/2395/earnings-calls/279",
+   "flag": "✓",
+   "note": "Intel 說法見 https://www.trendforce.com/news/2026/09/16/news-intel-ceo-flags-ai-supply-squeeze-memory-prices-up-5-7x-its-cpus-meet-just-50-of-demand/。"
+  },
+  {
+   "item": "PCB 與銅箔基板(CCL)",
+   "from": "2025 年",
+   "to": "2026 年 PCB 約漲 15–20%",
+   "text": "研華說 PCB 約漲 15–20%,瓶頸在上游的銅箔基板。",
+   "by": "公司",
+   "who": "研華(2026Q3 法說)",
+   "date": "2026-11-04",
+   "src": "https://statementdog.com/analysis/2395/earnings-calls/279",
+   "flag": "✓",
+   "note": "只有買方說法;銅箔基板廠自己的漲幅沒查。"
+  },
+  {
+   "item": "MLCC(積層陶瓷電容)",
+   "from": "2026 年 4 月",
+   "to": "2026 年 8 月:三星電機全品項漲 30%",
+   "text": "三星電機 8/1 起全產品線漲 30%。國巨 7/1 起調漲,業界說約 50%;華新科消費型同步漲 5–15%。太陽誘電 4 月車用高容漲 10–30%、消費型 6–13%,9/1 再漲。部分缺貨料號現貨價漲 2–3 倍,通用料通路庫存低於 30 天。",
+   "by": "媒體",
+   "who": "TrendForce 新聞(引業界消息)",
+   "date": "2026-08-04",
+   "src": "https://www.trendforce.com/news/2026/08/04/news-across-the-board-30-price-hike-mlcc-price-surge-intensifies/",
+   "flag": "✓",
+   "note": "主因是 AI 伺服器搶產能,工控與消費型被排擠。搜尋摘要稱村田 4/1 漲 15–35%,開頁的文章沒寫,不採用。"
+  },
+  {
+   "item": "NVIDIA Jetson 模組",
+   "from": "2026 年 7 月前:Orin NX 16GB 599 美元、T5000 2,999 美元",
+   "to": "2026 年 7 月後:Orin NX 16GB 999 美元、T5000 4,999 美元",
+   "text": "邊緣 AI 模組一次漲 33–101%。對做 Jetson 系統的台廠,這是僅次於記憶體的第二大成本變動。",
+   "by": "媒體",
+   "who": "CNX Software",
+   "date": "2026-07-22",
+   "src": "https://www.cnx-software.com/2026/07/22/nvidia-increases-the-price-of-jetson-modules-and-devkits-by-up-to-101/",
+   "flag": "✓",
+   "note": "NVIDIA 沒有發公告,也沒說原因。"
+  },
+  {
+   "item": "研華的售價",
+   "from": "2025 年 10 月宣布",
+   "to": "板類約 +4%、系統約 +8%",
+   "text": "2026 年第一季起反映;另外跟大客戶談好隨記憶體報價調整的價格機制。公司 11 月法說自己拆:前九個月營收年增 49.1%,出貨量貢獻 28.6 個百分點、漲價貢獻 20.5 個百分點。",
+   "by": "公司",
+   "who": "研華法說(媒體轉述)",
+   "date": "2025-11-05",
+   "src": "https://uanalyze.com.tw/articles/3532937731",
+   "flag": "?",
+   "note": "板類 4%、系統 8% 只看到搜尋摘要;漲價貢獻 20.5 個百分點是 11 月法說的數字(出處見「需求是真是假」那一頁)"
+  },
+  {
+   "item": "神基強固電腦",
+   "from": "2026 年 2 月啟動協商",
+   "to": "上半年已漲 20–30%",
+   "text": "公司說不排除今年季季漲價;但前三季強固電腦營收只年增 16%。漲價 20–30%、營收只多 16%,出貨台數大概沒有增加(這句是我的推算,公司沒公布台數)。",
+   "by": "公司",
+   "who": "神基",
+   "date": "2026-04-08",
+   "src": "https://udn.com/news/story/6851/9428618",
+   "flag": "✓",
+   "note": ""
+  },
+  {
+   "item": "融程電強固平板",
+   "from": "2025 年 9 月起談",
+   "to": "2026 年 3 月底幾乎所有客戶談完",
+   "text": "不接受漲價的客戶暫停出貨;董事長說記憶體占硬體成本從一兩成變成八成。",
+   "by": "公司",
+   "who": "融程電董事長",
+   "date": "2026-04-13",
+   "src": "https://udn.com/news/story/7240/9439411",
+   "flag": "✓",
+   "note": ""
+  },
+  {
+   "item": "18 家毛利率",
+   "from": "2025 前三季",
+   "to": "14 家下降",
+   "text": "毛利多的 180 億元裡,營收變大 +234 億、毛利率變動 −55 億。漲價是成本轉嫁,沒有留下價差。",
+   "by": "本機",
+   "who": "18 家財報",
+   "date": "2026-11-14",
+   "src": "",
+   "flag": "",
+   "note": ""
+  },
+  {
+   "item": "宜鼎(上游)",
+   "from": "",
+   "to": "公司說法",
+   "text": "董事長簡川勝 3/30:問題不是缺不缺訂單,是供給遠遠追不上需求,關鍵變成怎麼分配有限料源;先穩住既有工業用客戶;DRAM 漲勢還沒停。",
+   "by": "公司",
+   "who": "宜鼎法說",
+   "date": "2026-03-30",
+   "src": "https://udn.com/news/story/7240/9412077",
+   "flag": "✓",
+   "note": ""
+  },
+  {
+   "item": "宇瞻(上游)",
+   "from": "",
+   "to": "公司說法",
+   "text": "7/24 法說:配貨制度下,客戶為了優先拿貨先付訂金;公司優先供貨給能承受漲價的工控客戶;DDR5 一直漲、工控客戶仍買單。上半年毛利率約 50%。執行長說缺貨至少到 2027 上半年。",
+   "by": "公司",
+   "who": "宇瞻法說",
+   "date": "2026-07-24",
+   "src": "https://blog.fugle.tw/post/earnings-call-8271-2026-07-24",
+   "flag": "✓",
+   "note": ""
+  },
+  {
+   "item": "創見(上游)",
+   "from": "",
+   "to": "公司說法",
+   "text": "原廠合約只拿得到三到五成的量,公司把「有貨可賣」當競爭力;第三季合約價漲幅估高於第二季;2026 第二季毛利率 77.03%。工控出貨仍以 DDR4 為主。11 月另一篇:第三季營收季減 14.6%、10 月營收月減 16.7%,動能降溫。",
+   "by": "公司",
+   "who": "創見法說",
+   "date": "2026-09-24",
+   "src": "https://uanalyze.com.tw/articles/4621155921",
+   "flag": "✓",
+   "note": ""
+  },
+  {
+   "item": "威剛(對照組)",
+   "from": "",
+   "to": "公司說法",
+   "text": "11/6 法說:2026 第三季毛利率 35.88%,前三季累計 42.32%(第三季比前三季平均低);第三季底存貨 549.5 億元。公司說毛利率不會回到 2024 年底那種低水準,看 2027 年 DRAM 缺口比 2026 年更大。券商估 2027 年毛利率回落到 28.64%(搜尋摘要)。",
+   "by": "公司",
+   "who": "威剛法說",
+   "date": "2026-11-06",
+   "src": "https://blog.fugle.tw/post/earnings-call-3260-2026-11-06",
+   "flag": "✓",
+   "note": "記憶體模組廠是賺價差的一方,放在這裡對照"
+  },
+  {
+   "item": "十銓(對照組)",
+   "from": "",
+   "to": "公司說法",
+   "text": "11/2 法說:2026 第三季毛利率 49.27%,比上一季多 6.5 個百分點;存貨 172.4 億元、約占總資產六成;「買得到多少就賣多少」。執行長說缺貨高峰在 2026 第四季到 2027 第二季,原廠 2027 年停產 DDR4,工控、網通客戶會缺料又漲價。",
+   "by": "公司",
+   "who": "十銓法說",
+   "date": "2026-11-02",
+   "src": "https://blog.fugle.tw/post/earnings-call-4967-2026-11-02",
+   "flag": "✓",
+   "note": "記憶體模組廠是賺價差的一方,放在這裡對照"
+  }
+ ],
+ "walls": [
+  {
+   "side": "美國",
+   "date": "2026-01-14",
+   "title": "232 半導體關稅第一階段",
+   "text": "美國對「特定先進運算晶片」及含這種晶片的產品課 25%,1/15 生效。稅號雖然列了 8471.50、8471.80、8473.30,但只有裝了符合特定效能門檻晶片的才算。民用工業用途、美國資料中心、公部門用途都豁免。",
+   "by": "官方",
+   "who": "美國白宮公告(EY 稅務快訊整理)",
+   "src": "https://taxnews.ey.com/news/2026-0209-us-section-232-proclamation-imposes-25-percent-tariff-on-certain-semiconductors",
+   "flag": "✓",
+   "note": "照這個範圍,一般工業電腦不在 25% 之內。公告說總統可視談判結果考慮「更廣的」半導體關稅;商務部 2026-07-01 前要提交的資料中心晶片檢討,結果沒查到。"
+  },
+  {
+   "side": "美國",
+   "date": "2026-02-01",
+   "title": "台美對等貿易協定",
+   "text": "美國對台灣貨品課「最惠國稅率或 15%,取高者」,15% 已含最惠國稅率、不疊加。1/15 的備忘錄另給台灣在 232 半導體調查上的優惠待遇。協定要等雙方完成國內程序(台灣要送立法院審議)才生效。",
+   "by": "官方",
+   "who": "美國貿易代表署(USTR)",
+   "src": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/february/fact-sheet-us-taiwan-agreement-reciprocal-trade",
+   "flag": "✓",
+   "note": "頁面只寫 2026 年 2 月,日以 01 代填。頁面沒有單獨談電腦或電子產品。鄭麗君 11/26 說要等美方稅率定案才送立法院。"
+  },
+  {
+   "side": "美國",
+   "date": "2026-07-24",
+   "title": "目前實際稅率與未定事項",
+   "text": "約占台灣輸美 24% 的一般工農產品,7/24 起合計稅率 10%(含最惠國稅率)。其餘大多落在 232 調查範圍。到 11/26 為止,美國還沒公布 232 半導體關稅稅率;台灣談到的是配額內免稅、配額外不超過 15%。",
+   "by": "媒體",
+   "who": "中央社 Focus Taiwan(引行政院副院長鄭麗君)",
+   "src": "https://focustaiwan.tw/business/202611260019",
+   "flag": "✓",
+   "note": "文章沒有點名電腦、伺服器、工業電腦適用哪一個稅率。工業電腦(稅號 8471)現在進美國到底繳多少,沒有在任何開過的頁面上看到明確答案。"
+  },
+  {
+   "side": "美國",
+   "date": "2026-11-25",
+   "title": "301 產能過剩關稅提案",
+   "text": "USTR 對 14 個經濟體提案加徵 301 關稅。台灣:含最惠國稅率最高 15%;若磋商不滿意可升到 25%。豁免清單有 128 個稅號,包含電腦及處理單元(8471,20 個稅號)、電腦零組件(8473,4 個)、積體電路(8542)、8517(6 個)。還不是最終稅率。",
+   "by": "官方",
+   "who": "USTR(Troutman Pepper 律師事務所、三立新聞整理)",
+   "src": "https://www.troutman.com/insights/section-301-overcapacity-tariffs-ustr-puts-numbers-on-proposed-duties-for-14-economies/",
+   "flag": "✓",
+   "note": "豁免清單細項出自 https://www.setn.com/ampnews/1945205(2026-11-26)。書面意見 2027-01-05 截止、公聽會 2027-01-25;律師估最快 2027Q1 定案(是律師的估計)。8471 只列了 20 個稅號,工業電腦用的稅號是否全在內,沒有核對。"
+  },
+  {
+   "side": "美國",
+   "date": "2026-01-09",
+   "title": "國防採購禁中資電腦",
+   "text": "2026 年度國防授權法第 850 條:國防部不得採購「製造商或投標商由中國擁有或控制」的電腦與印表機。看的是誰擁有公司,就算在美國或盟國生產也一樣。第 834、835 條要求 2030-01-01 前擺脫對特定國家的電腦顯示器與光學玻璃依賴。",
+   "by": "官方",
+   "who": "美國國會 FY2026 NDAA(King & Spalding 律師事務所整理)",
+   "src": "https://www.kslaw.com/insights/articles/fy-2026-ndaa-domestic-sourcing-artificial-intelligence-cybersecurity-and-acquisition-reforms",
+   "flag": "✓",
+   "note": "日期是律師事務所文章發布日,不是法案簽署日。第 850 條分階段實施,文章沒給日期。沒有找到任何台灣工業電腦公司或法人把訂單歸因於這一條。"
+  },
+  {
+   "side": "美國",
+   "date": "2027-06-30",
+   "title": "武器系統禁中國軍企零件",
+   "text": "2024 年度國防授權法第 805 條:2027 年中起,五角大廈不得採購含「中國軍事企業」零件的武器系統,展延合約也不行。官員建議廠商追到二級、三級供應商。",
+   "by": "媒體",
+   "who": "科技新報",
+   "src": "https://technews.tw/?p=1485885",
+   "flag": "✓",
+   "note": "文章發布日 2025-12-18;只寫「2027 年中」,日期以 06-30 代填。文章沒有點名台灣廠商或工業電腦。另一篇(2026-06-22)說歐美客戶開始要求「NDAA 合規聲明與產地追溯證明」,但沒有引任何具名來源。"
+  },
+  {
+   "side": "歐盟",
+   "date": "2026-09-11",
+   "title": "網路韌性法:通報義務",
+   "text": "網路韌性法 2024-12-10 生效。2026-09-11 起,製造商必須通報「已被實際利用的漏洞」。這一天已經過了,賣進歐洲的工業電腦與網安設備現在就要有通報流程。",
+   "by": "官方",
+   "who": "歐盟執委會",
+   "src": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+   "flag": "✓",
+   "note": "頁面摘要沒有寫通報時限與罰則。"
+  },
+  {
+   "side": "歐盟",
+   "date": "2027-12-11",
+   "title": "網路韌性法:全面適用",
+   "text": "2027-12-11 起主要義務全面適用:含數位元件的軟硬體要有 CE 標誌才能在歐盟賣。資安相關性高的產品,上市前可能要第三方驗證機構評鑑。",
+   "by": "官方",
+   "who": "歐盟執委會",
+   "src": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+   "flag": "✓",
+   "note": "防火牆、路由器、工控系統是否列在「重要/關鍵產品」類別,這一頁沒有寫,沒有核對法條附件。對台廠的意義:2027 年底前產品要完成合規,做不到的小廠會被擋在門外;這句是推論,不是來源說的。"
+  }
+ ],
+ "positions": {
+  "title": "18 家照「今年多賺的錢從哪來」分五類",
+  "axis": "用 2026 前三季對去年同期:營業利益的增幅是營收增幅的幾倍(本機財報現算)。這個分法回答的是「營收掉的時候誰最痛」。",
+  "groups": [
+   {
+    "name": "利益放大",
+    "text": "營業利益的增幅是營收增幅的 1.5 倍以上。靠的是費用率下降,不是毛利率。營收一掉,這一段會還回去。",
+    "codes": [
+     "2395",
+     "6414",
+     "6166",
+     "6579",
+     "3088",
+     "6245",
+     "6206",
+     "6416"
+    ]
+   },
+   {
+    "name": "跟營收差不多",
+    "text": "營業利益跟營收差不多一起長(0.8 到 1.5 倍)。",
+    "codes": [
+     "2397",
+     "3022",
+     "6922"
+    ]
+   },
+   {
+    "name": "營收變大沒多賺",
+    "text": "營收變大,營業利益幾乎沒動。漲價或代採購把營收撐大,但沒有留下利潤。",
+    "codes": [
+     "3005",
+     "3479",
+     "3416"
+    ]
+   },
+   {
+    "name": "去年基期高",
+    "text": "營收比去年少。去年有大專案墊高基期。",
+    "codes": [
+     "8114"
+    ]
+   },
+   {
+    "name": "獲利太小",
+    "text": "去年前三季營業利益不到 1 億元,倍數沒有意義。存貨一跌價就可能吃掉一整年獲利。",
+    "codes": [
+     "8050",
+     "8234",
+     "3564"
+    ]
+   }
+  ],
+  "note": "利益放大那一類看起來最好,但它是靠營收規模把費用攤薄的;營收一回落,放大的那一段會照同樣的倍數縮回去。分類的門檻(0.8 倍、1.5 倍)是我訂的,剛好在線上的公司換個門檻就換一類。"
+ },
+ "follow": {
+  "title": "營收都在長,撐起來的東西不一樣",
+  "rows": [
+   {
+    "code": "2395",
+    "share": "高階邊緣 AI 24.5%、半導體相關約 15%(2026 前三季)",
+    "driver": "第三季接單出貨比 1.64、在手訂單約 25 億美元;11 月成長主要來自半導體設備用電腦",
+    "prog": "機器人營收還小,公司說今年成長兩到三倍;看第四季毛利率有沒有守住 36%",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-11-04",
+    "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf",
+    "flag": "✓"
+   },
+   {
+    "code": "6414",
+    "share": "工業電腦硬體 45.7%、廠務 42.6%(2026 前三季)",
+    "driver": "廠務(帆宣)成長最快,第三季占 45%;在手訂單超過 2,550 億元",
+    "prog": "NCR Voyix 訂單第二季起放量;機器人還在概念驗證,公司說獲利貢獻要到 2030 年前後",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-10-16",
+    "src": "https://blog.fugle.tw/post/earnings-call-6414-2026-10-16",
+    "flag": "✓"
+   },
+   {
+    "code": "6166",
+    "share": "機器人約 6–7%(2026 年中)",
+    "driver": "上半年接單出貨比 1.5;各產品線年增 36–71%,只有客製強固電腦年減 9%",
+    "prog": "約 10 個新型態機器人專案進行中,公司說 2028 年起才有較明顯貢獻",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-08-04",
+    "src": "https://blog.fugle.tw/post/earnings-call-6166-2026-08-04",
+    "flag": "✓"
+   },
+   {
+    "code": "8234",
+    "share": "網通 33%、物聯網自動化 31%(機器人控制器沒有單獨占比)",
+    "driver": "上半年營收年減 10%(記憶體缺料加搬廠),第三季才回來;在手訂單約 40 億元",
+    "prog": "機器人控制器:Intel 平台樣品預計 2027 年 1 月、Qualcomm 產品最快 2027 年第二季",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-11-17",
+    "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17",
+    "flag": "✓"
+   },
+   {
+    "code": "3022",
+    "share": "邊緣運算 31%、醫療 30%、網通 25%(2026 前三季)",
+    "driver": "第三季營收年增 78%,有德國鐵路等大型專案出貨;營收靠專案,一季一季差很多",
+    "prog": "400G 資料中心防火牆預計 2027 年至 2028 年第一季量產;楊梅新廠 2028 年試量產",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-12-02",
+    "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02",
+    "flag": "✓"
+   },
+   {
+    "code": "3088",
+    "share": "自動化與交通 50%;AI 運算相關 2026 年預期近 15%(是預期不是實績)",
+    "driver": "前三季營收已超過去年全年;10 月單月新高 10.12 億、11 月回落到 8.09 億",
+    "prog": "2027 年起改四大事業群;看 11 月的回落是不是開始",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-11-17",
+    "src": "https://blog.fugle.tw/post/earnings-call-3088-2026-11-17",
+    "flag": "✓"
+   },
+   {
+    "code": "6579",
+    "share": "AI 營收 23%(2026 前 10 個月)",
+    "driver": "接單出貨比約 1.5、能見度到 2027 年第一季;5 月起併入日本子公司,成長裡有併購",
+    "prog": "公司目標 2027 年第一或第二季單季營收破 40 億",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-11-17",
+    "src": "https://blog.fugle.tw/post/earnings-call-6579-2026-11-17",
+    "flag": "✓"
+   },
+   {
+    "code": "2397",
+    "share": "板卡與系統 59%(2025);網安產品線 22%",
+    "driver": "第三季接單出貨比 1.6;三個 NVIDIA 相關專案,第一個已量產",
+    "prog": "第二個專案 2027 年第二季、第三個第三季量產;存貨 47.6 億元、占總資產三成",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-11-11",
+    "src": "https://www.dfi.com/Uploads/InvestorRelation/5608d580-dedf-4a91-a48e-bc63689bc481/567460_114Q4_合併_完稿財報.pdf",
+    "flag": "✓"
+   },
+   {
+    "code": "8050",
+    "share": "網通 51.6%(2026 上半年);邊緣 AI 物聯網只有 0.02%",
+    "driver": "網通占一半以上;6 月營收含客戶補貼的零件價差(這種營收沒有毛利)",
+    "prog": "與 AMD 合作的機器人專案 2026 年第四季概念驗證、2027 年量產;第三季毛利率掉到 15.0%",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-07-28",
+    "src": "https://money.udn.com/money/story/5612/9656248",
+    "flag": "✓"
+   },
+   {
+    "code": "3479",
+    "share": "醫療 27%、博弈 19%、零售 18%(2025)",
+    "driver": "11 月成長主要來自出貨量;醫療伺服器在手約 5 千多台;多了低毛利的代採購",
+    "prog": "2027 年目標營收年增至少一成;日本連鎖超商平板 3 萬台以上,2027 年 9 月起出貨",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-03-19",
+    "src": "https://udn.com/news/story/7254/9390842",
+    "flag": "✓"
+   },
+   {
+    "code": "6922",
+    "share": "AI 邊緣電腦約 42%;軍工約一到兩成(6 月說一成、8 月說兩成)",
+    "driver": "前三季營收年增約五成(本機財報);2026 年第一季亞洲年增 74%、歐洲 40%、美洲 17%",
+    "prog": "公司說軍工占比 2026 年會再提高(沒給數字);存貨天數比去年低",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-06-17",
+    "src": "https://news.cnyes.com/news/id/6503473",
+    "flag": "✓"
+   },
+   {
+    "code": "6245",
+    "share": "網安 70%、AI 相關 15%、SD-WAN 12%(2026 前三季)",
+    "driver": "接單出貨比超過 1.5;三家客戶各超過一成(2025 年合計 37.6%)",
+    "prog": "公司估 2027 年營收高雙位數成長(二手轉述);存貨年增 117%",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-12-04",
+    "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf",
+    "flag": "✓"
+   },
+   {
+    "code": "6416",
+    "share": "網安 66%、SD-WAN 21%(2026 前三季)",
+    "driver": "接單出貨比 1.36;第二季起有高毛利新專案",
+    "prog": "11 月新簽約約 9 億元、五年期;公司說 2027 年供給更緊、要提前備料",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-12-01",
+    "src": "https://www.moneyweekly.com.tw/_Article?AID=266590",
+    "flag": "✓"
+   },
+   {
+    "code": "3564",
+    "share": "網安 72%(2026 前三季,去年同期 86%);中國占三成",
+    "driver": "前三季營收年增三成,但費用長得更快,營業利益只有 0.4 億元",
+    "prog": "12/18 法說:美國關稅明朗後,客戶下單與出貨回到常態,新專案陸續放量;第三季成長來自新專案,不是漲價。DRAM、SSD、硬碟缺料又漲價,公司提前備料,9 月底存貨 15.26 億元(2025 年底 6.63 億元);除硬碟外,年底前備料轉保守。2027 年審慎樂觀。",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-12-18",
+    "src": "https://blog.fugle.tw/post/earnings-call-3564-2026-12-18",
+    "flag": "✓"
+   },
+   {
+    "code": "3005",
+    "share": "強固電腦約一半,其中政府占五成",
+    "driver": "強固電腦上半年漲價 20–30%,前三季強固營收只年增 16%",
+    "prog": "2027 年營收估年增 5–10%、強固電腦雙位數;無人機地面站目標占強固 5–10%(已下修)",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-11-13",
+    "src": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_3005.djhtm",
+    "flag": "✓"
+   },
+   {
+    "code": "3416",
+    "share": "國防等「其他」類 51%(2026 目標口徑,沒有單獨的軍工占比)",
+    "driver": "部分美系客戶一次下單到 2027 年底、簽不可取消合約;在手訂單破 40 億元",
+    "prog": "11/10 法說:接單出貨比 1.1 以上、2027 年營收目標成長兩成以上;現有產能約可做 60 億元營收,已接近飽和",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-04-13",
+    "src": "https://udn.com/news/story/7253/9438852",
+    "flag": "✓"
+   },
+   {
+    "code": "8114",
+    "share": "瑞傳嵌入式代工 79%、POS 與自助機台 21%(2025 前三季)",
+    "driver": "去年同期有 AI 半導體測試平台大量出貨,基期高;POS 上半年被提前拉貨、第三季季減 16%",
+    "prog": "12/18 法說:嵌入式代工訂單能見度約半年、POS 約一季;Kiosk 看到 2027 年第二季。AI 晶片測試設備 2026 年營收衰退,但比原先保守預期好;2027 年能不能大成長要看這塊,下半年才明朗。丹佛新廠 2026/10 啟用。記憶體庫存抓半年用量。毛利率第三季是相對低點。",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-12-18",
+    "src": "https://blog.fugle.tw/post/earnings-call-8114-2026-12-18",
+    "flag": "✓"
+   },
+   {
+    "code": "6206",
+    "share": "幾乎全部是 POS;支付型 POS 全年占比法人估 20%",
+    "driver": "公司說成長來自出貨量、不是漲價;支付型 POS 單一客戶前三季貢獻超過 5 億元",
+    "prog": "軟體營收目標 2027 年占 10%;風險是單一產品、單一客戶",
+    "by": "公司",
+    "who": "法說",
+    "date": "2026-10-14",
+    "src": "https://blog.fugle.tw/post/earnings-call-6206-2026-08-12",
+    "flag": "✓"
+   }
+  ],
+  "note": "「題材占營收」各家口徑不同(有的是產品別、有的是應用別、有的是目標不是實績),不能橫向相加或直接比大小。"
+ },
+ "timeline": [
+  {
+   "when": "2027-01-10",
+   "what": "12 月營收:研華、凌華、友通有沒有維持在 11 月的水準;11 月已經比今年高點回落一成以上的 10 家有沒有回升",
+   "who": "月營收公告",
+   "by": "本機",
+   "src": "",
+   "flag": "",
+   "slipped": ""
+  },
+  {
+   "when": "2027-01",
+   "what": "新漢機器人控制器的 Intel 平台樣品",
+   "who": "新漢 2026-11-17 法說",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-03-31",
+   "what": "各家第四季財報:存貨金額是再增還是開始降、有沒有認列存貨跌價損失;毛利率是持平還是回升",
+   "who": "財報",
+   "by": "本機",
+   "src": "",
+   "flag": "",
+   "slipped": ""
+  },
+  {
+   "when": "2027-03-31",
+   "what": "研華第四季法說:毛利率有沒有落在指引的 36–38%;接單出貨比有沒有從 1.64 往 1 掉",
+   "who": "研華 2026-11-04 法說",
+   "by": "公司",
+   "src": "https://advcloudfiles.advantech.com/investor/Annual/2025_Annual_Consolidated_Chinese.pdf",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-05-15",
+   "what": "2027 年第一季財報:費用率有沒有維持在今年的低水位(研華 17.8%、艾訊 19.7%)",
+   "who": "財報",
+   "by": "本機",
+   "src": "",
+   "flag": "",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q2",
+   "what": "友通第二個 NVIDIA 相關專案量產(第三個是第三季)",
+   "who": "友通 2026-11-11 法說",
+   "by": "公司",
+   "src": "https://www.dfi.com/Uploads/InvestorRelation/5608d580-dedf-4a91-a48e-bc63689bc481/567460_114Q4_合併_完稿財報.pdf",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q2",
+   "what": "研揚單季營收破 40 億元(公司說第一或第二季)",
+   "who": "研揚 2026-11-17 法說",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-6579-2026-11-17",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q2",
+   "what": "新漢機器人控制器的 Qualcomm 產品(公司說最快第二季)",
+   "who": "新漢 2026-11-17 法說",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-09",
+   "what": "安勤日本連鎖超商平板開始出貨(3 萬台以上)",
+   "who": "安勤 2026-11-18 法說",
+   "by": "公司",
+   "src": "https://uanalyze.com.tw/articles/5487160079",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027",
+   "what": "廣積與 AMD 合作的機器人專案量產(2026 年第四季先做概念驗證)",
+   "who": "廣積 2026-07-28 法說",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-8050-2026-07-28",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027",
+   "what": "神基 2027 年營收年增 5–10%、強固電腦雙位數成長;無人機地面站占強固電腦 5–10%",
+   "who": "神基 2026-11-13 法說",
+   "by": "公司",
+   "src": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_3005.djhtm",
+   "flag": "✓",
+   "slipped": "無人機目標從 8–12% 下修過一次"
+  },
+  {
+   "when": "2027",
+   "what": "立端 2027 年營收高雙位數成長",
+   "who": "立端 2026-12-04 法說(二手轉述)",
+   "by": "公司",
+   "src": "https://lannerinc.com/phocadownload/Investor/114Q4_cfs.pdf",
+   "flag": "?",
+   "slipped": ""
+  },
+  {
+   "when": "2028-Q1",
+   "what": "威強電 400G 資料中心防火牆量產(公司說 2027 年至 2028 年第一季)",
+   "who": "威強電 2026-12-02 法說",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2028",
+   "what": "威強電楊梅新廠試量產;凌華說機器人 2028 年起才有較明顯貢獻",
+   "who": "威強電、凌華法說",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-3022-2026-12-02",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2026-12-21",
+   "what": "茂訊法說(2025 年底說 2026 年訂單能見度八到九成,要對)",
+   "who": "茂訊",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-3213-2025-12-16-3",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q1",
+   "what": "神基:零組件還貴的話第一季再漲價;第四季毛利率有沒有回到公司估的 31.1–31.7%",
+   "who": "神基 2026-11-13 法說",
+   "by": "公司",
+   "src": "https://www.taipeitimes.com/News/biz/archives/2026/11/14/2003867698",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q2",
+   "what": "伍豐三大手搖飲品牌約 910 家門店開始出貨",
+   "who": "伍豐 2026-12-18 法說",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-8076-2026-12-18",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-H2",
+   "what": "振樺電次世代 AI 晶片測試平台能不能量產(公司說下半年才看得清楚)",
+   "who": "振樺電 2026-12-18 法說",
+   "by": "公司",
+   "src": "https://blog.fugle.tw/post/earnings-call-8114-2026-12-18",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027",
+   "what": "瑞祺電通 2027 年營收雙位數成長;其陽 AI 伺服器與液冷 2027 年起逐步放量;融程電營收成長兩成以上",
+   "who": "各家法說",
+   "by": "公司",
+   "src": "https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868512",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2026-12",
+   "what": "TrendForce 2027Q1 記憶體合約價預估(往例在季底到下季初公布:9/30、7/3、3/31、1/5)。截至 12/18 新聞中心首頁還沒有。",
+   "who": "TrendForce",
+   "by": "研究機構",
+   "src": "https://www.trendforce.com/presscenter/news",
+   "flag": "?",
+   "slipped": ""
+  },
+  {
+   "when": "2027-01",
+   "what": "研華 2026Q4 營收是否落在財測 9.7–9.9 億美元、毛利率 36–38%;10 月單月出貨約 3.52 億美元是否守得住。",
+   "who": "研華(2026Q3 法說)",
+   "by": "公司",
+   "src": "https://statementdog.com/analysis/2395/earnings-calls/279",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-01-05",
+   "what": "美國 301 產能過剩關稅:書面意見與公聽會申請截止。",
+   "who": "USTR(Troutman Pepper 整理)",
+   "by": "官方",
+   "src": "https://www.troutman.com/insights/section-301-overcapacity-tariffs-ustr-puts-numbers-on-proposed-duties-for-14-economies/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-02",
+   "what": "Check Point 2026Q4 財報:執行長說第三季是谷底、第四季起改善,對答案。Fortinet 2026Q4 營收是否達 21.55–22.45 億美元。",
+   "who": "Check Point、Fortinet",
+   "by": "公司",
+   "src": "https://www.checkpoint.com/press-releases/check-point-software-reports-2026-third-quarter-financial-results/",
+   "flag": "?",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q1",
+   "what": "NAND Flash 合約價是否如預估轉為季減 0–5%。",
+   "who": "TrendForce(KitGuru 轉述)",
+   "by": "研究機構",
+   "src": "https://www.kitguru.net/components/memory/joao-silva/trendforce-forecasts-nand-flash-price-fall-starting-in-q1-2027/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q1",
+   "what": "NVIDIA Jetson T3000(32GB)、T2000(16GB)開始供貨;看定價,以及台廠新機何時跟上。",
+   "who": "NVIDIA",
+   "by": "公司",
+   "src": "https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q1",
+   "what": "美國 301 關稅可能定案(律師事務所的估計,不是 USTR 承諾)。",
+   "who": "Troutman Pepper 律師事務所",
+   "by": "法人",
+   "src": "https://www.troutman.com/insights/section-301-overcapacity-tariffs-ustr-puts-numbers-on-proposed-duties-for-14-economies/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-03",
+   "what": "研華 2026Q4 法說(去年在 3/4):公司說 2027 年預算定案後會更新;對「2027 年營收獲利有機會高雙位數成長」、在手訂單約 25 億、昆山擴產方案。",
+   "who": "研華",
+   "by": "公司",
+   "src": "https://statementdog.com/analysis/2395/earnings-calls/279",
+   "flag": "?",
+   "slipped": ""
+  },
+  {
+   "when": "2027-03",
+   "what": "Kontron 2026 年報:6,860 萬歐元未交貨產品是否在第四季出完;全年營收約 16 億歐元、EBITDA 約 2 億歐元;是否給 2027 年財測。",
+   "who": "Kontron AG",
+   "by": "公司",
+   "src": "https://www.finanzwire.com/press-release/kontron-publishes-figures-for-the-first-nine-months-of-2026-forecast-confirmed-gwt7CcEdq8D",
+   "flag": "?",
+   "slipped": ""
+  },
+  {
+   "when": "2027-Q2",
+   "what": "NAND Flash 合約價是否全品項進入下跌。",
+   "who": "TrendForce(KitGuru 轉述)",
+   "by": "研究機構",
+   "src": "https://www.kitguru.net/components/memory/joao-silva/trendforce-forecasts-nand-flash-price-fall-starting-in-q1-2027/",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-06",
+   "what": "美國國防部開始執行 2024 年度國防授權法第 805 條:不得採購含中國軍企零件的武器系統。",
+   "who": "科技新報",
+   "by": "媒體",
+   "src": "https://technews.tw/?p=1485885",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-H1",
+   "what": "Zebra 財務長說記憶體零件價格會漲到 2027 上半年、下半年才緩和;對答案。",
+   "who": "Zebra 財務長 Nathan Winters",
+   "by": "公司",
+   "src": "https://www.webull.com/news/15861329493531648",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-H2",
+   "what": "DRAM 合約價是否如基本情境在下半年持平;悲觀情境是 2027Q4 就開始跌。",
+   "who": "TrendForce",
+   "by": "研究機構",
+   "src": "https://trendforce.com/presscenter/news/20261127-13327.html",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2027-12-11",
+   "what": "歐盟網路韌性法全面適用:沒有 CE 合規的含數位元件產品不能在歐盟賣。",
+   "who": "歐盟執委會",
+   "by": "官方",
+   "src": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+   "flag": "✓",
+   "slipped": ""
+  },
+  {
+   "when": "2028-Q1",
+   "what": "TrendForce 基本情境:DRAM 合約價全品項開始下跌。",
+   "who": "TrendForce",
+   "by": "研究機構",
+   "src": "https://trendforce.com/presscenter/news/20261127-13327.html",
+   "flag": "✓",
+   "slipped": ""
+  }
+ ],
+ "view": [
+  "這一波不是賺價差。漲價把記憶體成本轉給客戶,毛利率反而被稀釋;多賺的是營收變大、費用沒有跟著長。所以該問的不是「記憶體跌了毛利率哪裡來」,而是「營收撐不撐得住」。",
+  "營收裡有多少是漲價?只有研華給了數字:前九個月成長 49 個百分點,約 20 個是漲價、約 29 個是出貨量。量是真的有長,但漲價那一塊在零件轉跌後會先消失。其他 17 家沒有公布這個拆法,我不能替它們估。",
+  "零件轉跌的順序,TrendForce 估儲存先跌(2027 年第一季)、DRAM 晚一年(2028 年第一季)。我的判斷是營收先動、毛利率後動:客戶先停止提前下單,高價庫存要賣一到兩季。中間那一兩季最難看,2023 年上半年就是這個樣子;德國 Beckhoff 那一次是三年漲八成、隔年掉三分之一。",
+  "這次跟 2022 年不一樣的地方是半導體設備、邊緣 AI、國防這些新需求。但只有研華(高階邊緣 AI 24.5%)、宸曜(AI 邊緣電腦約 42%)給得出占比,其他公司的「新需求」還分不出來是題材還是營收。",
+  "存貨承受力差很多。研華、飛捷、宸曜這種獲利厚、存貨相對小的,跌價一成傷不到筋骨;新漢、其陽、廣積獲利薄、存貨大,同樣的跌價可以吃掉一整年。同一個族群,跌價時會走成兩種樣子。",
+  "機器人對工業電腦還是題材:七家都發表了 Jetson Thor 主機,沒有一家說已經出貨給機器人客戶;公司自己講的時間是 2028 到 2030 年。"
+ ]
+}

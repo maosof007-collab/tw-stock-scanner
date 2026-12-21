@@ -1,0 +1,289 @@
+{
+ "companies": [
+  {
+   "code": "7765",
+   "name": "中華資安",
+   "role": "資安檢測、監控與顧問,加上經中華電信賣給寬頻用戶的月租防護",
+   "mix": [
+    {"name": "資安專業服務(檢測、監控、顧問)", "pct": "47.4%", "period": "2026 前三季(8.27 億 ÷ 17.44 億,自行換算)", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓"},
+    {"name": "上網資安服務(經中華電信賣的月租)", "pct": "26.3%", "period": "2026 前三季(4.58 億 ÷ 17.44 億,自行換算)", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓"},
+    {"name": "資安商品銷售(軟硬體設備)", "pct": "26.3%", "period": "2026 前三季(4.59 億;去年同期占 17%)", "src": "https://uanalyze.com.tw/articles/3652159335", "flag": "✓"}
+   ],
+   "cards": {
+    "tech": [
+     {"text": "三塊生意:資安專業服務(檢測、顧問、資安監控中心 SOC 與代管式偵測應變 MDR)、上網資安服務(月租)、資安商品銷售。2026 前三季分別是 8.27 億、4.58 億、4.59 億元。", "by": "公司", "who": "中華資安 2026-11-12 法說(富果 AI 摘要)", "date": "2026-11-12", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓", "note": ""},
+     {"text": "自有產品:AI Archway(已推雲端訂閱版,拿到 2026 臺灣 AI 卓越獎)、資安眼 HorusEyes(將推專業版與供應鏈版)、SecuTex(將加入工控流量分析與半導體設備資安標準 SEMI E187 檢測)。自主研發產品前三季營收 3,020 萬元,年增 21%。", "by": "公司", "who": "中華資安 2026-11-12 法說(富果 AI 摘要)", "date": "2026-11-12", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓", "note": "3,020 萬 ÷ 17.44 億 ≈ 1.7%,占比是自行換算。"},
+     {"text": "上網資安的新產品:把 CrowdStrike、SentinelOne 的端點偵測與回應軟體(EDR)放進中小企業月租方案;另有「DNS 防駭悍將」,用網域名稱查詢攔惡意連線。", "by": "公司", "who": "優分析轉述 2026-11-12 法說", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/7593359338", "flag": "✓", "note": "公司說這三項新動能還沒反映在前三季數字。"}
+    ],
+    "moat": [
+     {"text": "SOC/MDR 續約率超過九成。最近兩個月又簽下數個上億元合約,期別兩年到五年。", "by": "公司", "who": "優分析轉述 2026-11-12 法說", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/7349859336", "flag": "✓", "note": ""},
+     {"text": "持續性收入(月租加長約)前三季 8.38 億元,年增 7.6%,占營收 48%。", "by": "公司", "who": "中華資安 2026-11-12 法說(富果 AI 摘要、優分析)", "date": "2026-11-12", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓", "note": "組成:上網資安 4.58 億 + 專業服務裡的持續性部分 3.80 億。"},
+     {"text": "上網資安客戶從 114 萬戶增到 126 萬戶,靠的是母公司中華電信的寬頻通路;中華電信持股 56.68%(2026-09-30)。", "by": "公司", "who": "優分析轉述法說;持股見 nStock 公司小百科", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/7593359338", "flag": "✓", "note": "持股來源:https://www.nstock.tw/中華資安做什麼.html(✓)。"}
+    ],
+    "theme": [
+     {"text": "後量子密碼(PQC,防量子電腦破解的新加密):2026 年 12 月啟動概念驗證,2027 年第一季推出支援後量子加密的網站防火牆(WAF)服務。目前營收貢獻是零。", "by": "公司", "who": "優分析轉述 2026-11-12 法說", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/5544559340", "flag": "✓", "note": "公司自己說目前沒有法遵驅動力。"},
+     {"text": "海外:前三季海外營收 4,800 萬元,年增 261%,動能來自半導體與金融業客戶,已在 15 個國家有銷售實績。占前三季營收約 2.8%。", "by": "公司", "who": "中華資安 2026-11-12 法說(富果 AI 摘要)", "date": "2026-11-12", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓", "note": "2.8% 是自行換算(4,800 萬 ÷ 17.44 億)。"},
+     {"text": "2026 年 11 月營收 2.32 億元,年增 30%;前 11 月累計 21.67 億元,年增 20.9%。", "by": "公司", "who": "月營收公告(nStock 公司小百科彙整)", "date": "2026-12-10", "src": "https://www.nstock.tw/中華資安做什麼.html", "flag": "✓", "note": "公告日是推估(每月 10 日前),頁面沒有寫。"}
+    ],
+    "risk": [
+     {"text": "商品銷售前三季年增 83%,占比從 17% 升到 26%;毛利率從第一季 49% 掉到第三季 43%。營收年增 19%,營業淨利只年增 7%。", "by": "公司", "who": "優分析整理法說數字;公司解釋是產品組合變化", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/3652159335", "flag": "✓", "note": "第三季單季毛利率 43.18%、營益率 21.7%(nStock 頁)。"},
+     {"text": "上網資安戶數增加,但新用戶多選低價方案,前三季營收只增 7%。公司強調沒有降價。", "by": "公司", "who": "優分析轉述 2026-11-12 法說", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/7593359338", "flag": "✓", "note": "戶數增幅兩份摘要對不上:114→126 萬是 +10.5%,富果摘要寫用戶數年增 17%。"},
+     {"text": "後量子遷移沒有罰則、沒有強制期限。金管會 2026 年 6 月的參考指引只給 2026–2035 的分階段建議。", "by": "公司", "who": "優分析轉述法說(法規內容是文章陳述)", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/5544559340", "flag": "✓", "note": ""},
+     {"text": "一次性專案占另一半營收,每年要重新爭取;SOC 與 MDR 本身的成長公司說「應該是持平而已」。", "by": "公司", "who": "優分析轉述法說,前半句是作者推論", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/7349859336", "flag": "✓", "note": ""}
+    ],
+    "watch": [
+     {"text": "第四季在手的一次性專案訂單約 4–5 億元,公司預期 2026 全年營收與獲利雙位數成長。", "by": "公司", "who": "中華資安 2026-11-12 法說(富果 AI 摘要)", "date": "2026-11-12", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓", "note": ""},
+     {"text": "超過五成的在手訂單會延續到 2027 年認列;公司對 2027 年「審慎樂觀」,沒有給金額。", "by": "公司", "who": "中華資安 2026-11-12 法說(富果 AI 摘要)", "date": "2026-11-12", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓", "note": ""},
+     {"text": "2027 年第一季:後量子 WAF 服務上線;概念驗證 2026 年 12 月開始。", "by": "公司", "who": "優分析轉述 2026-11-12 法說", "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/5544559340", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "中華電信(母公司,持股 56.68%)", "camp": "telco", "what": "上網資安服務透過中華電信通路以月租賣給寬頻用戶,2026 前三季 4.58 億元、占營收約 26%。12 月初查的 2025 年報另寫母公司占營收 17%。", "grade": "A", "tent": false, "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/7593359338", "flag": "✓"},
+    {"customer": "沒有具名:寬頻上網用戶與中小企業(126 萬戶)", "camp": "telco", "what": "月租型上網防護;戶數 114 萬→126 萬。新產品是中小企業方案加購端點防護。", "grade": "A", "tent": false, "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/7593359338", "flag": "✓"},
+    {"customer": "沒有具名:政府機關", "camp": "gov", "what": "檢測、監控、顧問;公部門約占兩成(2025-04 媒體數字,沿用 12 月初查證,這次沒重開)。", "grade": "C", "tent": false, "date": "2025-04-16", "src": "https://www.ctee.com.tw/news/20250416700241-430502", "flag": "?"},
+    {"customer": "沒有具名:海外半導體與金融業客戶(15 國)", "camp": "mfg", "what": "海外營收前三季 4,800 萬元,年增 261%,以亞洲、東南亞、日本為主。", "grade": "A", "tent": false, "date": "2026-11-12", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓"},
+    {"customer": "CrowdStrike、SentinelOne、Cloudflare", "camp": "vendor", "what": "合作夥伴:前兩家的端點防護放進中小企業月租方案;與 Cloudflare 簽代管資安服務(MSSP)合約,服務非 HiNet 與跨國客戶。", "grade": "A", "tent": false, "date": "2026-11-12", "src": "https://uanalyze.com.tw/articles/7593359338", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "直接在中華電信的網路層做 DDoS 防護、防駭守門員,透過中華電信通路收月租費", "verdict": "對", "found": "月租、經中華電信通路這兩點有讀到:上網資安收月租、屬持續性收入,2026 前三季 4.58 億元。防駭守門員、色情守門員是掛中華電信品牌賣給 HiNet 用戶、防護設在機房端(只看到搜尋摘要)。DDoS 算不算在這一塊,這次開的頁面都沒寫。", "src": "https://uanalyze.com.tw/articles/7593359338", "flag": "✓"},
+    {"claim": "SOC/MDR 全天候監控,年約制", "verdict": "對", "found": "大約多半是多年約:最近兩個月簽下數個上億元合約,期別兩年到五年。專業服務裡的持續性收入前三季 3.80 億元。", "src": "https://uanalyze.com.tw/articles/7349859336", "flag": "✓"},
+    {"claim": "自有產品 SecuTex、HorusEyes、AI Archway,營收占比小", "verdict": "對", "found": "自主研發產品 2026 前三季 3,020 萬元,年增 21%,約占營收 1.7%(自行換算)。", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓"},
+    {"claim": "SOC 續約率超過九成", "verdict": "對", "found": "2026-11-12 法說:SOC/MDR 續約率超過九成。沒有更細的數字。", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓"},
+    {"claim": "已經有 126 萬戶客戶", "verdict": "對", "found": "是上網資安服務的戶數,從 114 萬增到 126 萬(文章只寫「同期」,沒寫確切時點)。不是全公司客戶數。另一份摘要寫用戶數年增 17%,兩者對不上。", "src": "https://uanalyze.com.tw/articles/7593359338", "flag": "✓"},
+    {"claim": "2027 年第一季推出後量子 WAF", "verdict": "對", "found": "公司說 2027 年第一季推出具後量子加密功能的 WAF 服務,2026 年 12 月先做概念驗證。還沒有客戶正式上線。", "src": "https://uanalyze.com.tw/articles/5544559340", "flag": "✓"},
+    {"claim": "商品(硬體)銷售擴大,毛利率和營益率被稀釋", "verdict": "對", "found": "商品銷售前三季 4.59 億元、年增 83%,占比 17%→26%;毛利率第一季 49%→第三季 43%;前三季營益率 24%,營業淨利只年增 7%。商品是資安軟硬體設備,不只硬體。", "src": "https://uanalyze.com.tw/articles/3652159335", "flag": "✓"},
+    {"claim": "營收 99% 在台灣", "verdict": "口徑不同", "found": "2026 前三季海外營收 4,800 萬元、年增 261%,約占 2.8%,台灣約 97%。反推 2025 前三季海外約 1,330 萬元、占 0.9%,所以 99% 是 2025 年的數字。兩個占比都是自行換算。", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2026-12", "what": "後量子密碼概念驗證啟動", "who": "中華資安 2026-11-12 法說(優分析轉述)", "by": "公司", "src": "https://uanalyze.com.tw/articles/5544559340", "flag": "✓", "slipped": ""},
+    {"when": "2026-Q4", "what": "在手一次性專案訂單約 4–5 億元認列;全年營收與獲利雙位數成長", "who": "中華資安 2026-11-12 法說(富果 AI 摘要)", "by": "公司", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓", "slipped": ""},
+    {"when": "2027-Q1", "what": "推出支援後量子加密的 WAF 服務", "who": "中華資安 2026-11-12 法說", "by": "公司", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓", "slipped": ""},
+    {"when": "2027", "what": "超過五成在手訂單延續到 2027 年認列", "who": "中華資安 2026-11-12 法說", "by": "公司", "src": "https://uanalyze.com.tw/articles/7349859336", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "2026-11-12 法說:前三季營收 17.44 億元、年增 19%,EPS 8.75 元;毛利率 45%、營益率 24%。SOC/MDR 續約率超過九成,近兩個月簽下數個上億元的 2–5 年長約。第四季還有 4–5 億元一次性專案;2027 年第一季推後量子 WAF,對 2027 年審慎樂觀。", "date": "2026-11-12", "src": "https://blog.fugle.tw/post/earnings-call-7765-2026-11-12", "flag": "✓"},
+   "not_found": [
+    "DDoS 防護算在哪一塊業務、收多少:這次開的頁面都沒寫",
+    "防駭守門員、色情守門員由中華資安供應給中華電信的拆帳方式",
+    "中華電信占 2026 年營收多少(只有 12 月初查的 2025 年報 17%)",
+    "具名的政府或金融客戶、具體標案",
+    "幾筆上億元長約的客戶是誰、2027 年各認列多少",
+    "地區別營收的正式占比(97%、99% 都是用海外金額反推)",
+    "公司法說簡報原檔沒有開,數字都來自富果與優分析的整理"
+   ]
+  },
+  {
+   "code": "6690",
+   "name": "安碁資訊",
+   "role": "替政府與金融業代管資安監控中心,兼做檢測與顧問;宏碁集團",
+   "mix": [
+    {"name": "固定月費(資安監控、機房維運)", "pct": "約 60%", "period": "2026-09-02 法說摘要", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓"},
+    {"name": "專案型(檢測、建置等)", "pct": "約 40%", "period": "2026-09-02 法說摘要", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓"}
+   ],
+   "cards": {
+    "tech": [
+     {"text": "核心是資安監控中心(SOC)7×24 監控與通報,聯防體系超過 350 個客戶,每月處理 2,000 億筆日誌。另做弱點掃描、滲透測試、紅隊演練、數位鑑識。", "by": "公司", "who": "安碁 2026-09-02 法說(富果 AI 摘要)", "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓", "note": ""},
+     {"text": "AI SOC:自研 CyberSage 模型用多個 AI 代理做事件調查,簡報稱調查時間從約 70 分鐘降到 5 分鐘內。另有 AI 紅隊產品(AI Red Teaming、AI 特攻隊)。", "by": "公司", "who": "安碁 2026-11-24 法說(Wistock 整理)", "date": "2026-11-24", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓", "note": "7 月推出 AI SOC 加值服務(理財周刊)。"},
+     {"text": "子公司宏碁雲架構(eDC)提供機房與雲端基礎設施;與微軟 Azure 合作,連續四年是唯一的國安級資安代管服務供應商。", "by": "公司", "who": "安碁 2026-09-02 法說(富果 AI 摘要)", "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓", "note": "併入年份兩個來源不同:富果寫 2022 年合併,工商時報 2025-03 寫 2024 年完成投資。"}
+    ],
+    "moat": [
+     {"text": "公司自述:企業委外 SOC 市場,政府單位市占超過六成、金融單位超過五成。", "by": "公司", "who": "安碁 2026-09-02 法說(富果 AI 摘要)", "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓", "note": "沒有第三方數字。2025-03 工商時報另寫關鍵基礎設施市占約五成。"},
+     {"text": "客戶接近 300 家、金融近 100 家;政府客戶續約率約 95%–98%。", "by": "公司", "who": "理財周刊轉述 2026 年 10 月報導", "date": "2026-11-13", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓", "note": "2025-03 法說報導的整體續約率是「近 95%」。"},
+     {"text": "資安院評鑑中,SOC、健診、滲透測試等五大項目拿到 A 級。", "by": "公司", "who": "安碁 2026-09-02 法說(富果 AI 摘要)", "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓", "note": ""}
+    ],
+    "theme": [
+     {"text": "市場在講 AI SOC 與 AI 治理(替企業的大型語言模型做安全檢測)。這兩項占營收多少,公司沒有揭露。", "by": "媒體", "who": "理財周刊 分析師袁中麟", "date": "2026-11-13", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓", "note": ""},
+     {"text": "2026 第三季 EPS 3.04 元,同期新高;前三季營收 19.64 億元、年增 13%,EPS 8.14 元。", "by": "公司", "who": "財報(理財周刊整理)", "date": "2026-11-13", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓", "note": ""}
+    ],
+    "risk": [
+     {"text": "前三季毛利率 40.09%,去年同期 42.45%;2025 全年 42.44%。營益率約 14.9%,跟 2025 年 14.96% 差不多。", "by": "公司", "who": "財報(Wistock、理財周刊整理)", "date": "2026-11-24", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓", "note": "第三季單季毛利率 42.24%、營益率 16.25%。"},
+     {"text": "資安人才成本上升可能壓縮毛利率;政府專案受預算、採購與驗收時程影響。", "by": "媒體", "who": "理財周刊 分析師袁中麟", "date": "2026-11-13", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓", "note": "公司 9 月法說的說法是:立法院預算卡關不影響,因為多屬經常性預算。"}
+    ],
+    "watch": [
+     {"text": "管理層 2027 年目標維持雙位數成長,沒有給金額。", "by": "公司", "who": "安碁 2026-11-24 法說(Wistock 整理)", "date": "2026-11-24", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓", "note": ""},
+     {"text": "2026 年 10 月完成併購台中的雲智維,用來拓展中南部客戶;另規劃在東南亞併購,泰國已設業務辦公室。", "by": "公司", "who": "安碁 2026-11-24 法說(Wistock 整理)", "date": "2026-11-24", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓", "note": "東南亞併購沒有時間表。"},
+     {"text": "毛利率能不能從約 40% 回到 42% 以上、AI SOC 有沒有變成實際訂單。", "by": "媒體", "who": "理財周刊 分析師袁中麟", "date": "2026-11-13", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "台電", "camp": "gov", "what": "變電站控制系統(OT)的安全系統建置與監控。12 月初查的 2025 年報另列智慧電網入侵偵測擴大部署案。金額沒有揭露。", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓"},
+    {"customer": "沒有具名:政府機關", "camp": "gov", "what": "委外資安監控與檢測;公司自述政府 SOC 市占超過六成,政府客戶續約率約 95%–98%。占營收多少沒有揭露。", "grade": "A", "tent": false, "date": "2026-11-13", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓"},
+    {"customer": "沒有具名:金融機構(近 100 家)", "camp": "fin", "what": "委外資安監控與檢測;公司自述金融 SOC 市占超過五成。", "grade": "A", "tent": false, "date": "2026-11-13", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓"},
+    {"customer": "台北市政府(媒體說法)", "camp": "gov", "what": "年報稱 2025 年取得「國內最大金額零信任架構建置專案」,媒體稱是北市府(沿用 12 月初查證,這次沒重開)。", "grade": "C", "tent": false, "date": "2026-02-26", "src": "https://www.ctee.com.tw/news/20260226700601-430201", "flag": "?"},
+    {"customer": "沒有具名:泰國的台商製造業", "camp": "mfg", "what": "以端點偵測與一次性檢測切入;計畫複製到馬來西亞、印尼。金額沒有揭露。", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓"},
+    {"customer": "微軟 Azure", "camp": "csp", "what": "合作夥伴,不是客戶:連續四年是唯一的國安級資安代管服務供應商。", "grade": "A", "tent": false, "date": "2026-09-02", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "政府市占 6 成、金融 5 成", "verdict": "對", "found": "是公司自己說的,口徑是企業委外 SOC 市場:政府超過六成、金融超過五成(2026-09 法說摘要);2025-03 報導寫政府約 6 成、金融約 5 成、關鍵基礎設施約 5 成。沒有第三方數字。", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓"},
+    {"claim": "續約率 95–98%", "verdict": "口徑不同", "found": "95%–98% 是政府客戶的續約率(理財周刊轉述 2026 年 10 月報導)。整體約 300 家客戶的續約率是「近 95%」(2025-03 法說報導)。", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓"},
+    {"claim": "營益率只有 15%", "verdict": "對", "found": "2026 前三季約 14.9%、2025 全年 14.96%;2026 第二季 15.23%、第三季 16.25%。", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓"},
+    {"claim": "漲不了價", "verdict": "查不到", "found": "開過的法說摘要與報導都沒有提到價格或漲價能力。只有分析師提到人才成本上升可能壓縮毛利率。", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓"},
+    {"claim": "隸屬宏碁集團,子公司宏碁雲架構提供雲端能力", "verdict": "對", "found": "宏碁雲架構(eDC)併入後強化雲端基礎設施與雲端資安;2026-11-24 法說是宏碁集團聯合法說。併入年份兩個來源不同(2022 或 2024)。宏碁集團占安碁營收多少查不到。", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓"},
+    {"claim": "檢測服務(弱點掃描、滲透測試、紅隊演練)是近年成長最大的業務", "verdict": "對", "found": "2026-11-24 法說整理寫檢測是近年成長最快的領域,但沒有給成長率或占比。9 月法說另說第二季毛利率回升是因為高毛利的檢測量增加。", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓"},
+    {"claim": "AI SOC 能不能讓毛利率回到前高", "verdict": "查不到", "found": "公司沒有給毛利率目標。事實面:前三季毛利率 40.09%(去年同期 42.45%),第三季單季 42.24%;AI SOC 調查時間 70 分鐘降到 5 分鐘內,但沒有營收或成本節省數字。這句是分析師列的觀察點。", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓"},
+    {"claim": "政府預算和標案驗收時點讓季度營收波動大", "verdict": "口徑不同", "found": "有驗收季節性(下半年是驗收高峰,約四成營收是專案),但 2026 年前三季單季營收約 6.24、6.60、6.80 億元,起伏不大。公司說約六成是固定月費,立法院預算卡關不影響。第一季 6.24 億是用上半年 12.84 億減第二季 6.60 億算的。", "src": "https://blog.fugle.tw/post/earnings-call-6690-2026-09-02", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2026-10", "what": "完成併購台中的雲智維(已發生)", "who": "安碁 2026-11-24 法說(Wistock 整理)", "by": "公司", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓", "slipped": ""},
+    {"when": "2027", "what": "營收維持雙位數成長", "who": "安碁管理層 2026-11-24 法說(Wistock 整理)", "by": "公司", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓", "slipped": ""},
+    {"when": "2027", "what": "毛利率能否回到 42% 以上(2025 全年 42.44%)", "who": "理財周刊 分析師袁中麟列的觀察點", "by": "媒體", "src": "https://www.moneyweekly.com.tw/_Article?AID=261989", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "2026-11-24 宏碁集團聯合法說:前三季營收 19.64 億元、EPS 8.14 元,毛利率 40.09%(去年同期 42.45%)。檢測是近年成長最快的業務;10 月併入台中的雲智維拓展中南部;2027 年目標維持雙位數成長。", "date": "2026-11-24", "src": "https://blog.wistock.ai/investor-conference/acer-cyber-q3-2026-earnings-call-ai-outlook/", "flag": "✓"},
+   "not_found": [
+    "宏碁集團(母公司與關係人)占安碁營收多少",
+    "SOC、檢測、顧問、機房各占營收多少",
+    "檢測服務的成長率",
+    "政府占營收多少(公司只說政府與金融是主要來源)",
+    "漲價能力或價格競爭的公司說法",
+    "在手訂單金額",
+    "AI SOC 的營收貢獻或省下多少人力成本",
+    "政府客戶續約率 95%–98% 的原始報導(只讀到理財周刊轉述)",
+    "2026-11-24 法說簡報原檔沒有開,內容來自 Wistock 的整理"
+   ]
+  },
+  {
+   "code": "7823",
+   "name": "奧義賽博-KY",
+   "role": "自研 AI 資安軟體 XCockpit 訂閱,經代理商賣給政府、金融、半導體",
+   "mix": [
+    {"name": "訂閱收入(主力是 XCockpit)", "pct": "90% 以上", "period": "2025 年(2026-01-12 上市前業績發表會)", "src": "https://vocus.cc/article/6969c557fd897800010f5de8", "flag": "✓"}
+   ],
+   "cards": {
+    "tech": [
+     {"text": "XCockpit:用 AI 自動做資安維運,包含端點偵測與回應(EDR)、網路偵測、身分保護。公司宣稱調查速度快 30 倍、成本是國際大廠的三分之一。", "by": "公司", "who": "2026-01-12 上市前業績發表會(方格子筆記)", "date": "2026-01-12", "src": "https://vocus.cc/article/6969c557fd897800010f5de8", "flag": "✓", "note": "30 倍與三分之一是公司宣稱,沒有第三方驗證。"},
+     {"text": "新產品兩條線:XecGuard(替生成式 AI 把關的防火牆,搭配群聯的 aiDAPTIV+)、XecDefend(反無人機系統)。", "by": "公司", "who": "窮查理網站的法說 AI 整理(內容是 2026 上半年)", "date": "2026-12-20", "src": "https://poorstock.com/earningcall/7823", "flag": "✓", "note": "AI 生成的整理,沒有對過公司簡報。日期是開頁日。"},
+     {"text": "無人機偵測與反制:可同時偵測超過 10 架無人機、可離線運作、能辨識無人機序號。主權 AI 方案 2026 年已有試行訂單。", "by": "公司", "who": "奧義 2026-07-08 法說(富果 AI 摘要)", "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓", "note": "無人機反制與創未來科技合作(1 月業績發表會)。"}
+    ],
+    "moat": [
+     {"text": "超過九成營收是訂閱,續約率超過 90%。", "by": "公司", "who": "2026-01-12 上市前業績發表會(方格子筆記)", "date": "2026-01-12", "src": "https://vocus.cc/article/6969c557fd897800010f5de8", "flag": "✓", "note": ""},
+     {"text": "台灣銀行客戶超過 20 家、半導體供應鏈廠商 100 多家、公部門覆蓋率超過八成。", "by": "公司", "who": "奧義 2026-07-08 法說(富果 AI 摘要)", "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓", "note": "「覆蓋率」的算法沒有說明。"},
+     {"text": "技術完全自研,不用付國外授權金。", "by": "公司", "who": "奧義 2026-07-08 法說(富果 AI 摘要)", "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓", "note": "當時說毛利率穩定在 85% 以上;2026 第三季實際是 78.86%。"}
+    ],
+    "theme": [
+     {"text": "題材是「AI 資安加國防」:生成式 AI 防火牆、反無人機。這兩條新產品線占營收多少,公司沒有揭露。", "by": "公司", "who": "奧義 2026-07-08 法說(富果 AI 摘要)", "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓", "note": ""},
+     {"text": "日本:2026 年 6 月與 NTT Security 簽合作協議;日本已有 8 家代理商。海外占比很低(12 月初查的 2025 年報:台灣占 94%)。", "by": "公司", "who": "奧義 2026-07-08 法說(富果 AI 摘要)", "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓", "note": "8 家代理商出自 1 月業績發表會筆記。"}
+    ],
+    "risk": [
+     {"text": "還在虧損:2026 第三季營益率 -29.25%、EPS -0.55 元,前三季 EPS -1.35 元。毛利率 78.86%,比第一季 86.3% 低。", "by": "公司", "who": "財報(nStock 公司小百科彙整)", "date": "2026-11-11", "src": "https://www.nstock.tw/奧義賽博-KY創做什麼.html", "flag": "✓", "note": "第一季 86.3% 只看到搜尋摘要。"},
+     {"text": "營收成長變慢:2026 前 11 月營收 3.31 億元、年增 5.52%;2025 全年是年增約 23%。", "by": "公司", "who": "月營收公告(nStock 公司小百科彙整)", "date": "2026-12-10", "src": "https://www.nstock.tw/奧義賽博-KY創做什麼.html", "flag": "✓", "note": "2025 年增幅出自 1 月業績發表會筆記。"},
+     {"text": "遞延收入加多年期訂單:2026 上半年底 3.40 億元、年增 2.8%;第一季底是 3.64 億元、年增 22%。", "by": "公司", "who": "窮查理網站的法說 AI 整理", "date": "2026-12-20", "src": "https://poorstock.com/earningcall/7823", "flag": "✓", "note": "上半年數字是 AI 整理、沒對過簡報;第一季數字只看到搜尋摘要。"},
+     {"text": "銷售靠經銷代理商,最大一家占營收 52%(12 月初查的 2025 年報,名稱是代號)。", "by": "公司", "who": "2025 年報(沿用 12 月初查證,這次沒重開)", "date": "2026-06-30", "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7823&year=115&mtype=F&", "flag": "?", "note": ""}
+    ],
+    "watch": [
+     {"text": "2026-12-21 有證交所創新板法說,截至 12-20 還沒有簡報。要對第三季的遞延收入與訂單、新產品出貨。", "by": "公司", "who": "法說行事曆(窮查理網站)", "date": "2026-12-20", "src": "https://poorstock.com/earningcall/7823", "flag": "✓", "note": ""},
+     {"text": "主權 AI 方案:公司 7 月說 2026 下半年正式大量出貨並開始貢獻營收。前 11 月營收只年增 5.5%,要看第四季有沒有反映。", "by": "公司", "who": "奧義 2026-07-08 法說(富果 AI 摘要)", "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓", "note": "後半句是對照月營收的觀察,不是公司說法。"},
+     {"text": "公司說專案驗收與授權收入會逐步挹注第四季與 2027 年營收。", "by": "公司", "who": "旺得富理財網轉述公司(11 月營收新聞)", "date": "2026-12-10", "src": "https://wantrich.chinatimes.com/news/20261210900062-420101", "flag": "?", "note": "原站回 403,只看到搜尋摘要。"}
+    ]
+   },
+   "links": [
+    {"customer": "沒有具名:經銷代理商(最大一家占 52%)", "camp": "channel", "what": "產品主要經代理商賣給終端客戶;最大一家占營收 52%,年報用代號、查不到名字(2025 年報,沿用 12 月初查證)。", "grade": "A", "tent": false, "date": "2026-06-30", "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7823&year=115&mtype=F&", "flag": "?"},
+    {"customer": "沒有具名:台灣的銀行(超過 20 家)", "camp": "fin", "what": "XCockpit 訂閱。AI 整理另點名富邦,沒對過原始文件。占營收多少沒有揭露。", "grade": "A", "tent": false, "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓"},
+    {"customer": "沒有具名:半導體供應鏈廠商(100 多家)", "camp": "mfg", "what": "公司提到台積電、聯發科、聯電的供應鏈廠商是客戶群;不等於這三家本身是客戶。", "grade": "A", "tent": false, "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓"},
+    {"customer": "沒有具名:政府機關與國防", "camp": "gov", "what": "公司稱公部門覆蓋率超過八成;年報大事記有 2019 年國防部採用。占營收多少查不到。", "grade": "A", "tent": false, "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓"},
+    {"customer": "NTT Security(日本)", "camp": "channel", "what": "2026 年 6 月簽合作協議,是日本通路夥伴;還沒看到營收數字。", "grade": "A", "tent": true, "date": "2026-07-08", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓"},
+    {"customer": "群聯", "camp": "other", "what": "合作夥伴:XecGuard 搭配群聯 aiDAPTIV+ 方案。出貨量與金額查不到。", "grade": "C", "tent": true, "date": "2026-12-20", "src": "https://poorstock.com/earningcall/7823", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "XCockpit 用 AI 自動化取代人工調查", "verdict": "對", "found": "XCockpit 是 AI 自動化資安維運平台,含端點偵測、網路偵測、身分保護;公司宣稱快 30 倍、成本三分之一(公司宣稱)。", "src": "https://vocus.cc/article/6969c557fd897800010f5de8", "flag": "✓"},
+    {"claim": "60 萬端點情資網路,台灣超過 50 萬個", "verdict": "查不到", "found": "開過的法說摘要、業績發表會筆記都沒有端點數。", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓"},
+    {"claim": "新產品 XecGuard(生成式 AI 防火牆)、XecDefend(無人機偵蒐與反制)", "verdict": "對", "found": "XecGuard 搭配群聯 aiDAPTIV+、XecDefend 是反無人機系統(AI 整理)。7 月法說:可同時偵測超過 10 架無人機,但沒有給量產或營收時程。兩項占營收多少沒有揭露。", "src": "https://poorstock.com/earningcall/7823", "flag": "✓"},
+    {"claim": "營益率是負的", "verdict": "對", "found": "2026 第三季營益率 -29.25%、淨利率 -20.35%、EPS -0.55 元;前三季 EPS -1.35 元。", "src": "https://www.nstock.tw/奧義賽博-KY創做什麼.html", "flag": "✓"},
+    {"claim": "2026 第三季毛利率 78.86%", "verdict": "對", "found": "2026 第三季毛利率 78.86%。比第一季 86.3%、上半年 84.8% 低,也低於公司 7 月說的「穩定 85% 以上」。", "src": "https://www.nstock.tw/奧義賽博-KY創做什麼.html", "flag": "✓"},
+    {"claim": "現金占總資產 88%,沒有金融負債", "verdict": "對", "found": "是 2026 上半年底的數字:現金 6.684 億元、占總資產 88%、金融負債零。來源是 AI 生成的整理,沒對過簡報。第三季底的數字查不到。", "src": "https://poorstock.com/earningcall/7823", "flag": "✓"},
+    {"claim": "遞延收入+在手訂單 3.4 億元,年增 2.8%", "verdict": "對", "found": "是 2026 上半年底的數字:遞延收入加多年期訂單 3.40 億元、年增 2.8%(AI 整理)。第一季底是 3.64 億元、年增 22.36%,一季之內年增率掉很多。第三季底查不到。", "src": "https://poorstock.com/earningcall/7823", "flag": "✓"},
+    {"claim": "核心產品 XCockpit 成長明顯放緩,新事業還在燒錢", "verdict": "口徑不同", "found": "公司沒有揭露 XCockpit 單獨的營收。看得到的是整體:2026 前 11 月營收 3.31 億元、年增 5.52%(2025 全年年增約 23%),第三季營益率 -29.25%。公司把 XCockpit 稱為現金流引擎。", "src": "https://www.nstock.tw/奧義賽博-KY創做什麼.html", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2026-12-21", "what": "證交所創新板法說(截至 12-20 沒有簡報)", "who": "法說行事曆(窮查理網站)", "by": "公司", "src": "https://poorstock.com/earningcall/7823", "flag": "✓", "slipped": ""},
+    {"when": "2026-Q4", "what": "主權 AI 方案大量出貨並貢獻營收(公司 7 月說是 2026 下半年)", "who": "奧義 2026-07-08 法說(富果 AI 摘要)", "by": "公司", "src": "https://blog.fugle.tw/post/earnings-call-7823-2026-07-08", "flag": "✓", "slipped": ""},
+    {"when": "2026-Q3", "what": "XecDefend 反無人機開始貢獻營收(公司年中前說最快第二季底或第三季)", "who": "經濟日報轉述公司(第一季財報新聞)", "by": "公司", "src": "https://udn.com/news/story/7253/9521279", "flag": "?", "slipped": "7 月法說沒有再給時程,有沒有如期查不到"},
+    {"when": "2027", "what": "專案驗收與授權收入挹注營收", "who": "旺得富理財網轉述公司(11 月營收新聞)", "by": "公司", "src": "https://wantrich.chinatimes.com/news/20261210900062-420101", "flag": "?", "slipped": ""}
+   ],
+   "say": {"text": "最新公告是月營收:2026 年 11 月營收 0.35 億元、年增 6.82%,前 11 月 3.31 億元、年增 5.52%。11-11 公告第三季 EPS -0.55 元,毛利率 78.86%、營益率 -29.25%。下一場法說是 12-21。", "date": "2026-12-10", "src": "https://www.nstock.tw/奧義賽博-KY創做什麼.html", "flag": "✓"},
+   "not_found": [
+    "最大經銷商是誰(年報用代號,只知道占 52%)",
+    "60 萬端點、台灣 50 萬端點的出處",
+    "2026 第三季底的遞延收入、在手訂單、現金占比",
+    "XCockpit、XecGuard、XecDefend 各自的營收",
+    "XecDefend 有沒有如期在第三季開始貢獻營收",
+    "政府或國防占營收多少",
+    "2026 第三季法說:公司 9-03 之後沒有新的法說內容,12-21 那場還沒開",
+    "第三季營收金額(只讀到毛利率、營益率、EPS)",
+    "上半年現金與訂單數字沒對過公司簡報原檔(來源是 AI 整理)"
+   ]
+  },
+  {
+   "code": "8272",
+   "name": "全景軟體",
+   "role": "身分認證與加密軟體,賣給銀行、政府與科技製造業;緯創是大股東",
+   "mix": [
+    {"name": "安全認證", "pct": "39%", "period": "2026 前三季(去年同期 42%)", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"name": "科技金融", "pct": "39%", "period": "2026 前三季(去年同期 43%)", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"name": "IoT 物聯網安全", "pct": "11%", "period": "2026 前三季(去年同期 1%)", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"name": "數位轉型", "pct": "10%", "period": "2026 前三季(去年同期 11%)", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"name": "其他", "pct": "1%", "period": "2026 前三季(去年同期 3%)", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"}
+   ],
+   "cards": {
+    "tech": [
+     {"text": "零信任(每次存取都重新驗證身分與設備)方案通過資安院三階段驗證:身分鑑別、設備鑑別、信任推斷。2026 年初通過第三階段。", "by": "公司", "who": "全景 2026-08-13 法說(富果 AI 摘要)、2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""},
+     {"text": "後量子密碼(PQC):方案符合美國標準 ML-KEM、ML-DSA;2026 年取得兩項相關專利。已有三家半導體與科技製造業客戶的後量子安控系統上線。", "by": "公司", "who": "全景 2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": "軟體要不要另外送認證,公司還在評估。"},
+     {"text": "物聯網安全:替設備發身分憑證、管憑證生命週期、做安全燒錄;另有符合智慧家庭標準 Matter 的四合一安全模組。", "by": "公司", "who": "全景 2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""}
+    ],
+    "moat": [
+     {"text": "零信任已導入 30 餘家政府機關與金融機構;公司自稱是少數能提供完整三階段方案的廠商。", "by": "公司", "who": "全景 2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""},
+     {"text": "金融客戶占 2025 年營收 49%;免密碼登入標準 FIDO 的認證齊全(2021 FIDO UAF、2022 FIDO2)。", "by": "公司", "who": "全景 2026-08-13 法說(富果 AI 摘要)", "date": "2026-08-13", "src": "https://blog.fugle.tw/post/earnings-call-8272-2026-08-13", "flag": "✓", "note": "FIDO 認證年份出自 12-15 法說整理。續約率與換廠商成本沒有數字。"}
+    ],
+    "theme": [
+     {"text": "簡訊一次性密碼(OTP)退場:金管會 2026-12-07 宣布,網銀與行動銀行的非約定轉帳,預計 2027 年第一季底逐步退場。全景說既有客戶可望擴大授權、新客戶有建置機會,但訂單要等銀行公會規範與客戶決策。", "by": "官方", "who": "金管會新聞稿(數位時代報導);全景說法出自 12-15 法說整理", "date": "2026-12-08", "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer", "flag": "✓", "note": "這個題材占營收多少查不到;相關的安全認證產品線占 39%。"},
+     {"text": "後量子遷移:金融業 2026–2027 年是準備與規劃期,部分大型金融機構規劃 2027 年示範。目前上線的只有三家科技製造業客戶,占營收多少沒有揭露。", "by": "公司", "who": "全景 2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""},
+     {"text": "物聯網安全占比從 1% 升到 11%(2026 前三季),是今年唯一明顯長大的產品線。", "by": "公司", "who": "全景 2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""}
+    ],
+    "risk": [
+     {"text": "營收幾乎沒長:2026 前三季 3.22 億元、年增 1.7%;淨利 2,756 萬元、年減 4.8%;EPS 2.36 元(去年同期 2.50 元)。毛利率 71.96%(去年同期 72.9%)。", "by": "公司", "who": "全景 2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""},
+     {"text": "勞務(專案)收入占 79.1%,要靠人力交付;銷貨(授權)收入 0.67 億元,年減 23.2%。", "by": "公司", "who": "全景 2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""},
+     {"text": "OTP 退場的配套還沒定:銀行公會預計 2027 年 2 月提評估報告,之後才決定全面取消或循序退場;範圍目前只有非約定轉帳。", "by": "官方", "who": "銀行局局長童政彰 11-30 立法院備詢(數位時代報導)", "date": "2026-12-08", "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer", "flag": "✓", "note": "金管會提的替代方向是人臉、指紋等生物辨識,報導沒有提到 FIDO 或任何廠商。"},
+     {"text": "政府預算延後通過,讓 2026 上半年專案遞延;智慧電表也從 2026 年延到 2027 年量產。", "by": "公司", "who": "全景 2026-08-13 法說(富果 AI 摘要)", "date": "2026-08-13", "src": "https://blog.fugle.tw/post/earnings-call-8272-2026-08-13", "flag": "✓", "note": "電表延後出自 12-15 法說整理。"}
+    ],
+    "watch": [
+     {"text": "2027 年 2 月銀行公會評估報告、2027 年第一季底 OTP 開始退場:看有沒有變成銀行的認證系統訂單。", "by": "官方", "who": "金管會、銀行局(數位時代報導)", "date": "2026-12-08", "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer", "flag": "✓", "note": ""},
+     {"text": "智慧電表 2027 年量產;設備憑證改用後量子的詢問今年很多,公司預期 2027 年起帶動收入。Matter 安全模組正與日本家電廠商驗證。", "by": "公司", "who": "全景 2026-12-15 法說(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""},
+     {"text": "歐盟網路韌性法(CRA)2027-12-11 全面適用,賣到歐洲的連網產品都要符合。", "by": "公司", "who": "全景 2026-12-15 法說簡報(股感整理)", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "note": ""}
+    ]
+   },
+   "links": [
+    {"customer": "沒有具名:金融業(銀行為主)", "camp": "fin", "what": "身分認證、交易安控系統;金融客戶占 2025 年營收 49%。開過的頁面都沒有點名銀行。", "grade": "A", "tent": false, "date": "2026-08-13", "src": "https://blog.fugle.tw/post/earnings-call-8272-2026-08-13", "flag": "✓"},
+    {"customer": "沒有具名:政府機關(零信任以 A 級機關為主)", "camp": "gov", "what": "零信任身分鑑別方案;零信任合計導入 30 餘家政府機關與金融機構。政府占營收 14%(2025 年報,沿用 12 月初查證)。", "grade": "A", "tent": false, "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"customer": "沒有具名:三家半導體與科技製造業客戶", "camp": "mfg", "what": "後量子安控系統已上線。金額與客戶名稱沒有揭露。", "grade": "A", "tent": false, "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"customer": "沒有具名:電表廠(台電第二代智慧電表標案)", "camp": "mfg", "what": "與電表廠合作,提供電表的安全與憑證;原說 2026 下半年小量出貨,12 月法說改成 2027 年量產。", "grade": "A", "tent": true, "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"customer": "沒有具名:日本家電與通訊設備廠商", "camp": "mfg", "what": "Matter 安全模組驗證中;提供憑證發行、安全燒錄、出廠配置。還沒量產。", "grade": "A", "tent": true, "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"customer": "緯創集團(緯創數技投資控股,大股東)", "camp": "other", "what": "持有 3,278,729 股並占一席法人董事(比例 17.26% 只看到搜尋摘要)。緯創占全景營收多少查不到。", "grade": "C", "tent": false, "date": "2026-12-20", "src": "https://poorstock.com/holders/8272", "flag": "✓"}
+   ],
+   "checked": [
+    {"claim": "通過資安院零信任架構三階段驗證", "verdict": "對", "found": "身分鑑別、設備鑑別、信任推斷三階段都通過;第三階段是 2026 年初通過。已導入 30 餘家政府機關與金融機構。", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"claim": "PKI 密碼學與憑證生命週期管理、IoT 物聯網安全", "verdict": "對", "found": "有憑證發行、憑證生命週期管理、安全燒錄、Matter 四合一模組。IoT 占營收 11%(2026 前三季,去年同期 1%)。", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"claim": "業務結構:安全認證 39%、科技金融 39%、數位轉型 10%、IoT 11%", "verdict": "對", "found": "是 2026 前三季的數字,另有其他 1%。去年同期是 42%、43%、11%、1%、3%。", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"claim": "後量子密碼(PQC)已有三家半導體和科技製造業客戶上線", "verdict": "對", "found": "公司說已完成三家半導體及科技製造業客戶的後量子安控系統上線;客戶沒有具名、金額沒有揭露。", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"claim": "認證系統嵌在銀行核心流程,換廠商要重做整合", "verdict": "查不到", "found": "開過的法說摘要沒有這個說法,也沒有續約率或換廠商成本的數字。只知道金融客戶占 2025 年營收 49%。", "src": "https://blog.fugle.tw/post/earnings-call-8272-2026-08-13", "flag": "✓"},
+    {"claim": "專案收入占 79%", "verdict": "對", "found": "財報科目是「勞務收入」:2026 前三季 2.55 億元、占 79.1%、年增 11.2%。銷貨收入 0.67 億元、年減 23.2%。", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+    {"claim": "政策時程和銀行公會配套還沒定,OTP 退場可能延後或範圍縮小", "verdict": "對", "found": "金管會 12-07 新聞稿:2027 年第一季底「逐步」退場,只限網銀與行動銀行的非約定轉帳。銀行公會 2027 年 2 月才提評估報告。另:股感整理寫金管會 11-26 發布、相關機構 200 多家,日期跟數位時代寫的 12-07 不一樣。", "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer", "flag": "✓"}
+   ],
+   "timeline": [
+    {"when": "2027-02", "what": "銀行公會提出 OTP 退場評估報告", "who": "銀行局局長童政彰 2026-11-30 立法院備詢(數位時代報導)", "by": "官方", "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer", "flag": "✓", "slipped": ""},
+    {"when": "2027-03-31", "what": "網銀與行動銀行非約定轉帳的簡訊 OTP 開始逐步退場", "who": "金管會 2026-12-07 新聞稿(數位時代報導)", "by": "官方", "src": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer", "flag": "✓", "slipped": ""},
+    {"when": "2027", "what": "智慧電表量產", "who": "全景 2026-12-15 法說(股感整理)", "by": "公司", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "slipped": "延過 1 次:8 月法說說 2026 下半年小量出貨,12 月改成 2027 年量產"},
+    {"when": "2027", "what": "部分大型金融機構做後量子密碼示範", "who": "全景 2026-12-15 法說(股感整理)", "by": "公司", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "slipped": ""},
+    {"when": "2027-12-11", "what": "歐盟網路韌性法(CRA)全面適用", "who": "全景 2026-12-15 法說簡報(股感整理)", "by": "官方", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓", "slipped": ""}
+   ],
+   "say": {"text": "2026-12-15 線上法說:前三季營收 3.22 億元、年增 1.7%,EPS 2.36 元,毛利率 71.96%。後量子安控系統已有三家科技製造業客戶上線;OTP 退場的訂單要等銀行公會規範;智慧電表延到 2027 年量產。", "date": "2026-12-15", "src": "https://www.stockfeel.com.tw/全景軟體-8272-2026q3-法說會/", "flag": "✓"},
+   "not_found": [
+    "緯創集團占全景營收多少(只查到緯創數技投資控股持股 3,278,729 股)",
+    "具名的銀行或政府機關客戶",
+    "三家後量子客戶是誰、金額多少",
+    "換廠商成本、續約率、維護合約占比",
+    "OTP 退場能帶來多少訂單(公司沒有量化)",
+    "2026 前三季的客戶別占比(金融、政府、企業)",
+    "2027 年營收或獲利目標",
+    "2026-12-15 法說簡報原檔沒有開,內容來自股感的整理"
+   ]
+  }
+ ]
+}
