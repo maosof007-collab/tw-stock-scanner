@@ -1,0 +1,549 @@
+{
+ "summary": {
+  "0050|add": {
+   "events": 47,
+   "reviews": 28,
+   "pre60_20": {
+    "n": 47,
+    "mean": 38.73,
+    "median": 23.45,
+    "win": 91,
+    "t": 5.5,
+    "by_review_mean": 26.82,
+    "by_review_win": 93,
+    "by_review_n": 28
+   },
+   "pre20": {
+    "n": 47,
+    "mean": 6.41,
+    "median": 3.07,
+    "win": 60,
+    "t": 2.0,
+    "by_review_mean": 4.38,
+    "by_review_win": 64,
+    "by_review_n": 28
+   },
+   "pre10": {
+    "n": 47,
+    "mean": 0.73,
+    "median": -0.18,
+    "win": 49,
+    "t": 0.4,
+    "by_review_mean": -0.21,
+    "by_review_win": 46,
+    "by_review_n": 28
+   },
+   "pre5": {
+    "n": 47,
+    "mean": -1.04,
+    "median": -0.99,
+    "win": 45,
+    "t": -0.9,
+    "by_review_mean": -1.23,
+    "by_review_win": 46,
+    "by_review_n": 28
+   },
+   "gap": {
+    "n": 47,
+    "mean": -0.77,
+    "median": 0.87,
+    "win": 68,
+    "t": -1.2,
+    "by_review_mean": 0.46,
+    "by_review_win": 82,
+    "by_review_n": 28
+   },
+   "ann_to_t0": {
+    "n": 47,
+    "mean": 5.22,
+    "median": 3.05,
+    "win": 62,
+    "t": 2.3,
+    "by_review_mean": 2.83,
+    "by_review_win": 61,
+    "by_review_n": 28
+   },
+   "t0_to_t1": {
+    "n": 47,
+    "mean": -0.04,
+    "median": -0.56,
+    "win": 43,
+    "t": -0.1,
+    "by_review_mean": 0.13,
+    "by_review_win": 54,
+    "by_review_n": 28
+   },
+   "ann_to_t1": {
+    "n": 47,
+    "mean": 5.22,
+    "median": 3.05,
+    "win": 62,
+    "t": 2.3,
+    "by_review_mean": 2.83,
+    "by_review_win": 61,
+    "by_review_n": 28
+   },
+   "post5": {
+    "n": 46,
+    "mean": -1.27,
+    "median": -2.14,
+    "win": 35,
+    "t": -1.0,
+    "by_review_mean": -2.29,
+    "by_review_win": 37,
+    "by_review_n": 27
+   },
+   "post20": {
+    "n": 46,
+    "mean": -0.76,
+    "median": -3.72,
+    "win": 37,
+    "t": -0.3,
+    "by_review_mean": -2.19,
+    "by_review_win": 41,
+    "by_review_n": 27
+   },
+   "fi20": {
+    "n": 47,
+    "mean": 2.92,
+    "median": 1.36,
+    "win": 57,
+    "t": 2.4,
+    "by_review_mean": 4.39,
+    "by_review_win": 61,
+    "by_review_n": 28
+   },
+   "it20": {
+    "n": 47,
+    "mean": -0.07,
+    "median": -0.01,
+    "win": 49,
+    "t": -0.1,
+    "by_review_mean": -0.0,
+    "by_review_win": 50,
+    "by_review_n": 28
+   }
+  },
+  "0050|del": {
+   "events": 46,
+   "reviews": 28,
+   "pre60_20": {
+    "n": 46,
+    "mean": -12.73,
+    "median": -12.22,
+    "win": 15,
+    "t": -7.4,
+    "by_review_mean": -10.57,
+    "by_review_win": 14,
+    "by_review_n": 28
+   },
+   "pre20": {
+    "n": 46,
+    "mean": -3.95,
+    "median": -3.41,
+    "win": 26,
+    "t": -3.2,
+    "by_review_mean": -3.76,
+    "by_review_win": 32,
+    "by_review_n": 28
+   },
+   "pre10": {
+    "n": 46,
+    "mean": -0.47,
+    "median": -0.87,
+    "win": 46,
+    "t": -0.5,
+    "by_review_mean": 0.18,
+    "by_review_win": 50,
+    "by_review_n": 28
+   },
+   "pre5": {
+    "n": 46,
+    "mean": 0.26,
+    "median": -0.31,
+    "win": 48,
+    "t": 0.3,
+    "by_review_mean": -0.38,
+    "by_review_win": 43,
+    "by_review_n": 28
+   },
+   "gap": {
+    "n": 46,
+    "mean": -1.22,
+    "median": -0.31,
+    "win": 30,
+    "t": -3.2,
+    "by_review_mean": -0.74,
+    "by_review_win": 36,
+    "by_review_n": 28
+   },
+   "ann_to_t0": {
+    "n": 46,
+    "mean": 1.08,
+    "median": -0.0,
+    "win": 50,
+    "t": 1.1,
+    "by_review_mean": -1.11,
+    "by_review_win": 36,
+    "by_review_n": 28
+   },
+   "t0_to_t1": {
+    "n": 46,
+    "mean": 1.17,
+    "median": 1.02,
+    "win": 57,
+    "t": 2.9,
+    "by_review_mean": 0.53,
+    "by_review_win": 46,
+    "by_review_n": 28
+   },
+   "ann_to_t1": {
+    "n": 46,
+    "mean": 1.08,
+    "median": -0.0,
+    "win": 50,
+    "t": 1.1,
+    "by_review_mean": -1.11,
+    "by_review_win": 36,
+    "by_review_n": 28
+   },
+   "post5": {
+    "n": 45,
+    "mean": 1.55,
+    "median": 2.01,
+    "win": 73,
+    "t": 2.6,
+    "by_review_mean": 1.75,
+    "by_review_win": 70,
+    "by_review_n": 27
+   },
+   "post20": {
+    "n": 45,
+    "mean": 0.72,
+    "median": 1.07,
+    "win": 51,
+    "t": 0.4,
+    "by_review_mean": 2.16,
+    "by_review_win": 56,
+    "by_review_n": 27
+   },
+   "fi20": {
+    "n": 46,
+    "mean": -6.18,
+    "median": -6.25,
+    "win": 28,
+    "t": -4.1,
+    "by_review_mean": -6.9,
+    "by_review_win": 18,
+    "by_review_n": 28
+   },
+   "it20": {
+    "n": 46,
+    "mean": -1.24,
+    "median": -0.13,
+    "win": 43,
+    "t": -2.1,
+    "by_review_mean": -0.83,
+    "by_review_win": 50,
+    "by_review_n": 28
+   }
+  },
+  "00919|add": {
+   "events": 96,
+   "reviews": 9,
+   "pre60_20": {
+    "n": 96,
+    "mean": 0.84,
+    "median": -0.05,
+    "win": 49,
+    "t": 0.4,
+    "by_review_mean": 1.41,
+    "by_review_win": 44,
+    "by_review_n": 9
+   },
+   "pre20": {
+    "n": 96,
+    "mean": 2.73,
+    "median": 1.96,
+    "win": 60,
+    "t": 2.8,
+    "by_review_mean": 3.13,
+    "by_review_win": 89,
+    "by_review_n": 9
+   },
+   "pre10": {
+    "n": 96,
+    "mean": 1.95,
+    "median": 1.43,
+    "win": 62,
+    "t": 2.4,
+    "by_review_mean": 2.59,
+    "by_review_win": 67,
+    "by_review_n": 9
+   },
+   "pre5": {
+    "n": 96,
+    "mean": 3.77,
+    "median": 2.64,
+    "win": 74,
+    "t": 5.9,
+    "by_review_mean": 3.68,
+    "by_review_win": 100,
+    "by_review_n": 9
+   },
+   "gap": {
+    "n": 96,
+    "mean": 0.77,
+    "median": 0.49,
+    "win": 70,
+    "t": 5.2,
+    "by_review_mean": 0.65,
+    "by_review_win": 78,
+    "by_review_n": 9
+   },
+   "ann_to_t0": {
+    "n": 96,
+    "mean": -1.29,
+    "median": -1.38,
+    "win": 33,
+    "t": -4.1,
+    "by_review_mean": -1.23,
+    "by_review_win": 33,
+    "by_review_n": 9
+   },
+   "t0_to_t1": {
+    "n": 88,
+    "mean": -0.28,
+    "median": -0.53,
+    "win": 45,
+    "t": -0.3,
+    "by_review_mean": -0.59,
+    "by_review_win": 50,
+    "by_review_n": 8
+   },
+   "ann_to_t1": {
+    "n": 88,
+    "mean": -0.91,
+    "median": -0.53,
+    "win": 44,
+    "t": -0.9,
+    "by_review_mean": -1.02,
+    "by_review_win": 62,
+    "by_review_n": 8
+   },
+   "post5": {
+    "n": 88,
+    "mean": -3.45,
+    "median": -2.15,
+    "win": 17,
+    "t": -4.5,
+    "by_review_mean": -2.86,
+    "by_review_win": 12,
+    "by_review_n": 8
+   },
+   "post20": {
+    "n": 88,
+    "mean": -3.81,
+    "median": -3.09,
+    "win": 28,
+    "t": -3.8,
+    "by_review_mean": -3.13,
+    "by_review_win": 0,
+    "by_review_n": 8
+   },
+   "fi20": {
+    "n": 96,
+    "mean": -2.61,
+    "median": -3.03,
+    "win": 41,
+    "t": -2.4,
+    "by_review_mean": -1.73,
+    "by_review_win": 33,
+    "by_review_n": 9
+   },
+   "it20": {
+    "n": 96,
+    "mean": 7.04,
+    "median": 6.19,
+    "win": 91,
+    "t": 8.9,
+    "by_review_mean": 6.84,
+    "by_review_win": 100,
+    "by_review_n": 9
+   }
+  },
+  "00919|del": {
+   "events": 86,
+   "reviews": 9,
+   "pre60_20": {
+    "n": 86,
+    "mean": -4.22,
+    "median": -5.13,
+    "win": 37,
+    "t": -2.1,
+    "by_review_mean": -3.42,
+    "by_review_win": 33,
+    "by_review_n": 9
+   },
+   "pre20": {
+    "n": 86,
+    "mean": -0.6,
+    "median": -1.8,
+    "win": 38,
+    "t": -0.4,
+    "by_review_mean": -1.45,
+    "by_review_win": 33,
+    "by_review_n": 9
+   },
+   "pre10": {
+    "n": 86,
+    "mean": -0.06,
+    "median": -0.69,
+    "win": 47,
+    "t": -0.1,
+    "by_review_mean": -0.04,
+    "by_review_win": 44,
+    "by_review_n": 9
+   },
+   "pre5": {
+    "n": 86,
+    "mean": -1.01,
+    "median": -0.79,
+    "win": 41,
+    "t": -1.5,
+    "by_review_mean": -0.75,
+    "by_review_win": 33,
+    "by_review_n": 9
+   },
+   "gap": {
+    "n": 86,
+    "mean": 0.18,
+    "median": 0.0,
+    "win": 53,
+    "t": 1.4,
+    "by_review_mean": 0.03,
+    "by_review_win": 44,
+    "by_review_n": 9
+   },
+   "ann_to_t0": {
+    "n": 86,
+    "mean": -0.66,
+    "median": -0.78,
+    "win": 36,
+    "t": -2.0,
+    "by_review_mean": -0.61,
+    "by_review_win": 33,
+    "by_review_n": 9
+   },
+   "t0_to_t1": {
+    "n": 78,
+    "mean": -1.05,
+    "median": -0.53,
+    "win": 47,
+    "t": -1.6,
+    "by_review_mean": -1.31,
+    "by_review_win": 25,
+    "by_review_n": 8
+   },
+   "ann_to_t1": {
+    "n": 78,
+    "mean": -1.29,
+    "median": -0.76,
+    "win": 40,
+    "t": -1.9,
+    "by_review_mean": -1.4,
+    "by_review_win": 25,
+    "by_review_n": 8
+   },
+   "post5": {
+    "n": 78,
+    "mean": -2.01,
+    "median": -0.93,
+    "win": 42,
+    "t": -2.7,
+    "by_review_mean": -1.65,
+    "by_review_win": 38,
+    "by_review_n": 8
+   },
+   "post20": {
+    "n": 78,
+    "mean": -1.78,
+    "median": -3.86,
+    "win": 29,
+    "t": -1.2,
+    "by_review_mean": -0.69,
+    "by_review_win": 62,
+    "by_review_n": 8
+   },
+   "fi20": {
+    "n": 86,
+    "mean": 4.5,
+    "median": 4.72,
+    "win": 69,
+    "t": 3.7,
+    "by_review_mean": 4.63,
+    "by_review_win": 100,
+    "by_review_n": 9
+   },
+   "it20": {
+    "n": 86,
+    "mean": -6.92,
+    "median": -5.41,
+    "win": 15,
+    "t": -7.8,
+    "by_review_mean": -7.15,
+    "by_review_win": 11,
+    "by_review_n": 9
+   }
+  }
+ },
+ "skipped": [
+  [
+   "0050",
+   "2019Q3",
+   "2888",
+   "新光金",
+   "沒有日線檔"
+  ],
+  [
+   "0050",
+   "2020Q3",
+   "2888",
+   "新光金",
+   "沒有日線檔"
+  ],
+  [
+   "0050",
+   "2020Q3",
+   "2823",
+   "中壽",
+   "沒有日線檔"
+  ],
+  [
+   "00919",
+   "2024-05",
+   "2809",
+   "京城銀",
+   "沒有日線檔"
+  ],
+  [
+   "00919",
+   "2025-05",
+   "2809",
+   "京城銀",
+   "沒有日線檔"
+  ]
+ ],
+ "windows": {
+  "pre60_20": "公告前 60~20 日",
+  "pre20": "公告前 20 日",
+  "pre10": "公告前 10 日(約=資料截止日→公告)",
+  "pre5": "公告前 5 日",
+  "gap": "公告隔天開盤跳空",
+  "ann_to_t0": "公告隔天開盤買→開始調整日收盤",
+  "t0_to_t1": "調整期間(開始日前一天收盤→調整完收盤)",
+  "ann_to_t1": "公告隔天開盤買→調整完收盤",
+  "post5": "調整完之後 5 日",
+  "post20": "調整完之後 20 日"
+ }
+}
