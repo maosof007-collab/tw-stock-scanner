@@ -1,146 +1,122 @@
 [
  {
-  "id": 6706968,
-  "title": "輝達屋漏偏逢連夜雨！三大利空夾擊 年線恐4年來首度收黑",
-  "time": 1798462257,
-  "url": "https://news.cnyes.com/news/id/6706968",
+  "id": 6707036,
+  "title": "美股亮起11年來首見警訊！上次出現後標普500不到一個月慘跌13%",
+  "time": 1798481130,
+  "url": "https://news.cnyes.com/news/id/6707036",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6707164,
+  "title": "蘋果摺疊iPhone二代傳重大升級！相機看齊Pro系列 這款配件恐不能用了",
+  "time": 1798477203,
+  "url": "https://news.cnyes.com/news/id/6707164",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6707163,
+  "title": "盤中速報 - 萊迪思半導體(LSCC-US)大跌5.04%，報176.06美元",
+  "time": 1798476047,
+  "url": "https://news.cnyes.com/news/id/6707163",
   "cat": "wd_stock",
   "risk": true
  },
  {
-  "id": 6706996,
-  "title": "桃園機場一、二航廈優先通道增3類別旅客 12/31起試辦一個月",
-  "time": 1798462140,
-  "url": "https://news.cnyes.com/news/id/6706996",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6706772,
-  "title": "美股基金迎五周最大淨流入 大型股躍居吸金主力",
-  "time": 1798461603,
-  "url": "https://news.cnyes.com/news/id/6706772",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6706958,
-  "title": "〈眾達-KY法說〉搭上AI網通商機 馬來西亞廠力拚2027年放量出貨",
-  "time": 1798461319,
-  "url": "https://news.cnyes.com/news/id/6706958",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6706952,
-  "title": "鉅亨速報 - Factset 最新調查：Skydance Corporation Class B(SKYD-US)EPS預估上修至0.12元，預估目標價為8.00元",
-  "time": 1798460133,
-  "url": "https://news.cnyes.com/news/id/6706952",
-  "cat": "wd_stock",
-  "risk": false
- },
- {
-  "id": 6706721,
-  "title": "紅杉資本前主管：2027年AI融資將迎寒冬 新興實驗室恐首當其衝",
-  "time": 1798459810,
-  "url": "https://news.cnyes.com/news/id/6706721",
+  "id": 6707153,
+  "title": "AI晶片愈做愈複雜！輝達重整關鍵測試部門",
+  "time": 1798476018,
+  "url": "https://news.cnyes.com/news/id/6707153",
   "cat": "headline",
   "risk": true
  },
  {
-  "id": 6706913,
-  "title": "超車科技股稱霸吸金王！衍生性ETF規模衝1680億 00423A強勢點火月配",
-  "time": 1798459687,
-  "url": "https://news.cnyes.com/news/id/6706913",
+  "id": 6706956,
+  "title": "今年最紅、明年退燒？創投揭2027年16大科技預言 三大熱門題材遭點名",
+  "time": 1798474901,
+  "url": "https://news.cnyes.com/news/id/6706956",
   "cat": "headline",
   "risk": false
  },
  {
-  "id": 6706908,
-  "title": "川普下令襲擊古巴 中國回應來了！",
-  "time": 1798458727,
-  "url": "https://news.cnyes.com/news/id/6706908",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6706853,
-  "title": "美國通膨恐卡在3%！Fed傳聲筒揭政策兩難：容忍高通膨或冒險引爆衰退",
-  "time": 1798458604,
-  "url": "https://news.cnyes.com/news/id/6706853",
-  "cat": "headline",
-  "risk": true
- },
- {
-  "id": 6706871,
-  "title": "〈華新科法說〉明年電阻、MLCC擴產1成 資本支出衝百億元",
-  "time": 1798458442,
-  "url": "https://news.cnyes.com/news/id/6706871",
-  "cat": "headline",
-  "risk": true
- },
- {
-  "id": 6706869,
-  "title": "2檔股票明起抓去關到2027年1/5 這檔近90天狂飆185%",
-  "time": 1798458208,
-  "url": "https://news.cnyes.com/news/id/6706869",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6706759,
-  "title": "英特爾搶攻中國AI晶片市場 希望把握輝達的空檔期",
-  "time": 1798458006,
-  "url": "https://news.cnyes.com/news/id/6706759",
-  "cat": "headline",
-  "risk": true
- },
- {
-  "id": 6706868,
-  "title": "央行：國銀Q3對美曝險金額逾77兆元 創新高",
-  "time": 1798457791,
-  "url": "https://news.cnyes.com/news/id/6706868",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6706851,
-  "title": "AI駭客殺進中國金融圈！逾50家支付機構受波及 三大銀行急砸錢防堵",
-  "time": 1798456741,
-  "url": "https://news.cnyes.com/news/id/6706851",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6706587,
-  "title": "不封鎖改「買斷」？美媒：川普翻轉64年禁運政策　美國成古巴最大貿易夥伴",
-  "time": 1798450207,
-  "url": "https://news.cnyes.com/news/id/6706587",
+  "id": 6707152,
+  "title": "鉅亨速報 - Factset 最新調查：Takeda Pharmaceutical Co - ADR(TAK-US)EPS預估上修至0.44元，預估目標價為24.18元",
+  "time": 1798474670,
+  "url": "https://news.cnyes.com/news/id/6707152",
   "cat": "wd_stock",
   "risk": false
  },
  {
-  "id": 6706435,
-  "title": "華爾街樂觀看2027年日股 分享三大投資主軸",
-  "time": 1798449003,
-  "url": "https://news.cnyes.com/news/id/6706435",
-  "cat": "wd_stock",
+  "id": 6707111,
+  "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
+  "time": 1798473603,
+  "url": "https://news.cnyes.com/news/id/6707111",
+  "cat": "headline",
+  "risk": true
+ },
+ {
+  "id": 6707094,
+  "title": "黃仁勳風波延燒！Megaspeed遭新加坡起訴 涉非法轉移576台輝達伺服器",
+  "time": 1798471730,
+  "url": "https://news.cnyes.com/news/id/6707094",
+  "cat": "headline",
+  "risk": true
+ },
+ {
+  "id": 6707113,
+  "title": "長榮總座異動 明年2月生效",
+  "time": 1798471412,
+  "url": "https://news.cnyes.com/news/id/6707113",
+  "cat": "headline",
   "risk": false
  },
  {
-  "id": 6706609,
-  "title": "川普：美國預計不會對古巴發動進一步打擊  盧比歐正與古巴領導階層溝通",
-  "time": 1798447858,
-  "url": "https://news.cnyes.com/news/id/6706609",
-  "cat": "wd_stock",
+  "id": 6707112,
+  "title": "沒有證據也先下手！川普為空襲古巴辯護 再嗆「我們還沒完」",
+  "time": 1798470924,
+  "url": "https://news.cnyes.com/news/id/6707112",
+  "cat": "headline",
   "risk": false
  },
  {
-  "id": 6706050,
-  "title": "黃仁勳稱輝達將進軍AI模型領域！不只賣晶片、更要成為頂尖AI模型公司",
-  "time": 1798447204,
-  "url": "https://news.cnyes.com/news/id/6706050",
+  "id": 6707037,
+  "title": "中國將打稀土牌反制？美股礦商開高震盪 Critical Metals一度飆逾20%",
+  "time": 1798470113,
+  "url": "https://news.cnyes.com/news/id/6707037",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6707079,
+  "title": "巴菲特勸買標普500 自己卻連13季淨賣股！股神忠告還適用嗎？",
+  "time": 1798469722,
+  "url": "https://news.cnyes.com/news/id/6707079",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6707093,
+  "title": "盤中速報 - 莫德納(MRNA-US)大跌5.33%，報237.48美元",
+  "time": 1798469241,
+  "url": "https://news.cnyes.com/news/id/6707093",
   "cat": "wd_stock",
   "risk": true
+ },
+ {
+  "id": 6706850,
+  "title": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲",
+  "time": 1798468847,
+  "url": "https://news.cnyes.com/news/id/6706850",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6707080,
+  "title": "美軍轟炸哈瓦那 古巴怒宣布與美國斷交！將驅逐全數美外交官",
+  "time": 1798468355,
+  "url": "https://news.cnyes.com/news/id/6707080",
+  "cat": "headline",
+  "risk": false
  }
 ]
