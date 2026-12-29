@@ -1,66 +1,138 @@
 [
  {
+  "id": 6708162,
+  "title": "〈外食又掀漲價風〉路易莎明日起漲約3% 多數品項貴5-10元",
+  "time": 1798542794,
+  "url": "https://news.cnyes.com/news/id/6708162",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6708150,
+  "title": "渣打銀擬收「帳管費」掀議 金管會：不違法但須於實際開徵前60日公告",
+  "time": 1798542719,
+  "url": "https://news.cnyes.com/news/id/6708150",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6708154,
+  "title": "〈台幣〉匯市交投趨淡 升值0.6分收在33.025元",
+  "time": 1798542181,
+  "url": "https://news.cnyes.com/news/id/6708154",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6708092,
+  "title": "美軍空襲古巴引發國際強烈反彈 國會民主黨人誓言限制川普戰爭權力",
+  "time": 1798542006,
+  "url": "https://news.cnyes.com/news/id/6708092",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6707889,
+  "title": "輝達正研發2兆參數Nemotron AI模型！預訓練研究員：預計2027年下半年亮相",
+  "time": 1798542004,
+  "url": "https://news.cnyes.com/news/id/6707889",
+  "cat": "headline",
+  "risk": true
+ },
+ {
+  "id": 6708153,
+  "title": "東元攜手氫谷動能及產業夥伴簽署MOU 推動氫能巴士及關鍵零組件國產化",
+  "time": 1798541975,
+  "url": "https://news.cnyes.com/news/id/6708153",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6708094,
+  "title": "鴻華先進估明年營運續向上 看好歐洲及紐澳市場",
+  "time": 1798541846,
+  "url": "https://news.cnyes.com/news/id/6708094",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6708152,
+  "title": "貿協2027海外四大台灣形象展徵展開跑 首展前進倫敦力拼歐洲訂單",
+  "time": 1798541607,
+  "url": "https://news.cnyes.com/news/id/6708152",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6707236,
+  "title": "美晶片新法1月生效！分析師：AI股焦點1月中轉向雲端支出",
+  "time": 1798540214,
+  "url": "https://news.cnyes.com/news/id/6707236",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6708099,
+  "title": "永捷、信立雙雙通過ISO驗證 上曜集團：下階段整合碳管理機制",
+  "time": 1798540155,
+  "url": "https://news.cnyes.com/news/id/6708099",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6708100,
+  "title": "台灣大砸15億元參與富邦智能運算現增 林之晨：以「輕資產」模式續擴大AIDC投資",
+  "time": 1798540146,
+  "url": "https://news.cnyes.com/news/id/6708100",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6708059,
+  "title": "美國升級特斯拉車門把手安全調查 涵蓋規模擴大至370萬輛",
+  "time": 1798539603,
+  "url": "https://news.cnyes.com/news/id/6708059",
+  "cat": "headline",
+  "risk": false
+ },
+ {
+  "id": 6707705,
+  "title": "達里歐示警！人類親手打造「新物種」AI智慧與力量恐超越人類",
+  "time": 1798537210,
+  "url": "https://news.cnyes.com/news/id/6707705",
+  "cat": "wd_stock",
+  "risk": false
+ },
+ {
+  "id": 6707741,
+  "title": "盤點2026年「聰明錢」神級交易！有人靠烏龍翻百倍、有人靠內線賺百萬",
+  "time": 1798536004,
+  "url": "https://news.cnyes.com/news/id/6707741",
+  "cat": "wd_stock",
+  "risk": false
+ },
+ {
+  "id": 6707756,
+  "title": "通膨與升息警訊交織 民生「可負擔性」恐成川普2027年執政致命弱點",
+  "time": 1798535406,
+  "url": "https://news.cnyes.com/news/id/6707756",
+  "cat": "wd_stock",
+  "risk": true
+ },
+ {
+  "id": 6707746,
+  "title": "兩樣情！今年外資精準低買高賣韓股大賺1.1兆、散戶追高殺低虧逾6500億  KOSPI要漲50%才回本",
+  "time": 1798534806,
+  "url": "https://news.cnyes.com/news/id/6707746",
+  "cat": "wd_stock",
+  "risk": true
+ },
+ {
   "id": 6707582,
   "title": "《大西洋月刊》批川普對古巴動武！對比甘迺迪處理飛彈危機  美國外交領導力正崩壞？",
   "time": 1798533605,
   "url": "https://news.cnyes.com/news/id/6707582",
-  "cat": "headline",
-  "risk": true
- },
- {
-  "id": 6707904,
-  "title": "商總：現金改發消費券常態化獲卓揆認可 缺工產業若用罄、研議加開額度",
-  "time": 1798533597,
-  "url": "https://news.cnyes.com/news/id/6707904",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6707886,
-  "title": "集保結算所AI智能客服上線 積極布局智慧金融大後台",
-  "time": 1798533421,
-  "url": "https://news.cnyes.com/news/id/6707886",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6707757,
-  "title": "〈港股盤後〉科技與AI產業鏈領漲 恒指升0.5% 收報22496點",
-  "time": 1798533239,
-  "url": "https://news.cnyes.com/news/id/6707757",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6707896,
-  "title": "富邦人壽提前發6.23億元生存滿期金 近1.9萬件保單受惠",
-  "time": 1798533115,
-  "url": "https://news.cnyes.com/news/id/6707896",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6706912,
-  "title": "〈陸股盤後〉市場不甩美軍空襲古巴 三大指數走高",
-  "time": 1798533006,
-  "url": "https://news.cnyes.com/news/id/6706912",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6707755,
-  "title": "「四年周期」失效？資深交易員警告比特幣價格或下探至3萬美元",
-  "time": 1798531803,
-  "url": "https://news.cnyes.com/news/id/6707755",
-  "cat": "headline",
-  "risk": true
- },
- {
-  "id": 6707792,
-  "title": "90年來最慘已過！渣打揭2027通膨降溫 股6債4可望「重返榮耀」",
-  "time": 1798530137,
-  "url": "https://news.cnyes.com/news/id/6707792",
-  "cat": "headline",
+  "cat": "wd_stock",
   "risk": true
  },
  {
@@ -68,78 +140,6 @@
   "title": "AI熱潮料助推南韓半導體榮景至2027年 但也引來過度依賴單一產業疑慮",
   "time": 1798530002,
   "url": "https://news.cnyes.com/news/id/6707742",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6707754,
-  "title": "數兆美元機遇浮現！黑石發布2027投資展望　看好AI、電力等五大領域",
-  "time": 1798529405,
-  "url": "https://news.cnyes.com/news/id/6707754",
-  "cat": "headline",
-  "risk": true
- },
- {
-  "id": 6707245,
-  "title": "蘋果AI支出策略助攻2026年股價勝出！Siri將成2027年關鍵",
-  "time": 1798529404,
-  "url": "https://news.cnyes.com/news/id/6707245",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6707791,
-  "title": "惠民旗下萬嘉環保11月已跨越損平點 處理量能提升增明年獲利",
-  "time": 1798528401,
-  "url": "https://news.cnyes.com/news/id/6707791",
-  "cat": "headline",
-  "risk": false
- },
- {
-  "id": 6707706,
-  "title": "微策略暫停購買比特幣 轉向回購特別股",
-  "time": 1798527611,
-  "url": "https://news.cnyes.com/news/id/6707706",
-  "cat": "wd_stock",
-  "risk": false
- },
- {
-  "id": 6707217,
-  "title": "「道瓊狗策略」長期輸大盤 專家揭更強選股法",
-  "time": 1798526403,
-  "url": "https://news.cnyes.com/news/id/6707217",
-  "cat": "wd_stock",
-  "risk": false
- },
- {
-  "id": 6707694,
-  "title": "連漲4年！高盛：2027年標普將再漲17%上看8700點　但企業獲利增速恐腰斬",
-  "time": 1798525804,
-  "url": "https://news.cnyes.com/news/id/6707694",
-  "cat": "wd_stock",
-  "risk": false
- },
- {
-  "id": 6707530,
-  "title": "財經名嘴Cramer盛讚IBM 直言投資人應「買、買、買」",
-  "time": 1798525804,
-  "url": "https://news.cnyes.com/news/id/6707530",
-  "cat": "wd_stock",
-  "risk": false
- },
- {
-  "id": 6707517,
-  "title": "日元逼近163！日本何時出手干預？策略師估165才是關鍵",
-  "time": 1798524606,
-  "url": "https://news.cnyes.com/news/id/6707517",
-  "cat": "wd_stock",
-  "risk": false
- },
- {
-  "id": 6707678,
-  "title": "川普宣布空襲古巴前現異常押注！61個新Polymarket開戶就下注、引發國安機密交易質疑",
-  "time": 1798524048,
-  "url": "https://news.cnyes.com/news/id/6707678",
   "cat": "wd_stock",
   "risk": false
  }
