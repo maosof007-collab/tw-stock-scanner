@@ -1,0 +1,208 @@
+<title>10、11 月營收翻倍,但一部分是補出之</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#dfe4ea;font-family:'Microsoft JhengHei','Noto Sans TC',sans-serif;
+  color:#1c2733;line-height:1.5;font-size:14px}
+.wrap{max-width:1640px;margin:0 auto;padding:10px}
+.hd{background:linear-gradient(100deg,#0d2b52 0%,#123c6e 70%,#1b5fa8 100%);color:#fff;
+  border-radius:8px;padding:10px 16px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.hd h1{font-size:25px;font-weight:900;letter-spacing:.5px}
+.hd h1 b{color:#ffd84d}
+.hd .sub{font-size:13px;margin-top:3px;color:#cfe2ff;font-weight:700}
+.hd .brand{text-align:right;font-size:11px;color:#9fc3f0;white-space:nowrap}
+.hd .brand .bx{border:2px solid #ffd84d;color:#ffd84d;font-weight:900;font-size:13.5px;
+  padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:stretch}
+.col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.card{background:#fff;border-radius:8px;box-shadow:0 1px 3px rgba(13,43,82,.2);overflow:hidden;
+  display:flex;flex-direction:column}
+.card.grow{flex:1}
+.card.grow .cb{flex:1;display:flex;flex-direction:column}
+.card.grow .cb .flow{flex:1;justify-content:space-between}
+.card.grow .cb ul.ck{flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.card .ct{background:#0d2b52;color:#fff;font-weight:900;font-size:15.5px;padding:6px 11px;
+  display:flex;justify-content:space-between;align-items:baseline}
+.card .ct small{color:#9fc3f0;font-weight:400;font-size:11px}
+.card .cb{padding:9px 11px}
+ul.ck{list-style:none}
+ul.ck li{padding:4px 0 4px 26px;position:relative;font-size:13.8px;font-weight:700}
+ul.ck li::before{content:"✔";position:absolute;left:2px;color:#15903f;font-weight:900}
+ul.ck li.wn::before{content:"⚠";color:#d98400}
+ul.ck li.xx::before{content:"✘";color:#c0392b}
+ul.ck li b{color:#c0392b}
+.bignums{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.bn{background:#f2f6fb;border:1px solid #d7e3f2;border-radius:8px;padding:8px 4px}
+.bn .k{font-size:12.5px;color:#456;font-weight:800}
+.bn .v{font-size:23px;font-weight:900;color:#c0392b;font-family:Arial,sans-serif;letter-spacing:-.5px}
+.bn .d{font-size:11.5px;color:#567;font-weight:700}
+.up2{color:#c0392b;font-weight:800}.dn2{color:#15903f;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:2px 0}
+th{background:#eaf1f9;color:#0d2b52;font-weight:900;padding:5px 7px;text-align:left;border:1px solid #d7e3f2}
+td{padding:5px 7px;border:1px solid #e4ebf4;font-weight:700}
+td.n{font-family:Arial;font-weight:800}
+.rd{color:#c0392b}.gn{color:#15903f}.yl{background:#fff6d6}
+.flow{display:flex;flex-direction:column;gap:5px}
+.fbox{background:#eaf3ff;border:1.5px solid #8fb7e8;border-radius:8px;padding:6px 10px;
+  font-size:13px;font-weight:700;text-align:center;color:#0d2b52}
+.fbox small{display:block;color:#567;font-weight:600;font-size:11.5px}
+.fbox.hot{background:#fff3f0;border-color:#e8a194;color:#a03022}
+.farr{text-align:center;color:#1b5fa8;font-weight:900;line-height:.9}
+.donutrow{display:flex;gap:12px;align-items:center}
+.donut{width:128px;height:128px;border-radius:50%;flex:none;position:relative}
+.donut::after{content:attr(data-c);position:absolute;inset:32px;background:#fff;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:#0d2b52;text-align:center}
+.lg{font-size:13px;flex:1}
+.lg div{display:flex;align-items:center;gap:6px;padding:2.5px 0;font-weight:700}
+.lg i{width:11px;height:11px;border-radius:3px;flex:none}
+.lg small{color:#567;font-weight:600;margin-left:auto;text-align:right}
+.bars{display:flex;gap:16px;align-items:flex-end;min-height:96px;margin-top:10px;padding:4px 6px 0;justify-content:center}
+.bar{width:64px;text-align:center;font-size:11.5px;font-weight:800;color:#345}
+.bar i{display:block;border-radius:4px 4px 0 0}
+.bar .pv{color:#c0392b;font-size:13px;font-family:Arial}
+.risk{background:#fdf0f2}
+.risk .ct{background:#8e2437}
+.risk ul.ck li::before{content:"⚠";color:#c0392b}
+.note{font-size:11.5px;color:#678;margin-top:4px;line-height:1.45}
+.ft{text-align:center;font-size:11.5px;color:#56687e;margin-top:10px}
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;gap:8px;align-items:stretch}
+.row.r1{grid-template-columns:1fr}.row.r2{grid-template-columns:1fr 1fr}.row.r3{grid-template-columns:repeat(3,1fr)}
+.row.r21{grid-template-columns:2fr 1fr}.row.r12{grid-template-columns:1fr 2fr}
+.card .src{font-size:11.5px;color:#678;font-weight:600;line-height:1.45;margin-top:6px}
+/* 2026-11-19 版面修正(使用者:「字體調整 要不然海報要更大吧?」「有人海報空一堆嗎?」)
+   原本固定 1180px 切三欄:每欄 385px,表格被擠爛;後來改一列一列對齊,短卡片旁邊又留一大塊空白。
+   現在:卡片照順序由上往下流,瀏覽器自動把各欄排到一樣高(不留洞);七欄以上的表格自動佔滿整列。
+   一般寬度兩欄,≥1500px 三欄,手機一欄。舊海報的三個 .col 只是容器,拆掉讓卡片一起流。 */
+.card .ct{flex-wrap:wrap;gap:0 10px}
+.card .ct small{flex:1 1 170px;text-align:right}
+.card .cb{overflow-x:auto}
+td.n{white-space:nowrap}
+.bn .v{white-space:nowrap}
+.bignums{grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}
+.bn{padding:8px 2px}
+.bn .v{font-size:20px;letter-spacing:-.8px}
+.grid,.flowc{display:block;column-count:2;column-gap:8px}
+.grid>.col{display:contents}
+.grid .card,.flowc>.card{break-inside:avoid;margin-bottom:8px}
+.grid .card:has(th:nth-child(7)){column-span:all}
+.flowc>.wide{column-span:all;margin-bottom:8px}
+.flowc>.wide>.card{margin-bottom:0}
+.row>.col>.card:last-child{flex:1}
+svg.ch{width:100%;height:auto;display:block}
+a.sl{color:inherit;text-decoration:underline dotted #7a8aa0;text-underline-offset:3px;cursor:pointer}
+a.sl:hover{color:#1b5fa8;text-decoration:underline}
+.hd a.sl{font-size:13px;font-weight:700;margin-left:10px;color:#cfe2ff}
+.lgd{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;font-weight:700;color:#345;margin-bottom:4px}
+.lgd i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.hb{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;align-items:center;font-size:12.5px;font-weight:700}
+.hb .bar1{height:11px;border-radius:0 4px 4px 0;display:inline-block;vertical-align:middle}
+.hb .val{font-family:Arial;font-weight:800;margin-left:5px;font-size:12px}
+@media (min-width:1500px){.grid,.flowc{column-count:3}}
+@media (max-width:900px){.grid,.flowc{column-count:1}
+  .row.r2,.row.r3,.row.r21,.row.r12{grid-template-columns:1fr}}
+/* 排版程式跑完後的狀態(.pk):卡片已分進各欄,欄底拉齊 */
+.pk{column-count:1 !important;display:flex !important;flex-direction:column;gap:8px}
+.pk .card,.pk>.wide{margin-bottom:0 !important}
+.pkrow{display:flex;gap:8px;align-items:stretch}
+.pkcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.pkcol>.card{flex:1 1 auto}
+.pking .pkrow{align-items:flex-start}
+.pking .pkcol>.card{flex:none}
+/* 題材風格:個股=深藍(預設)、比較型=青綠、事件研究=深灰琥珀 */
+.t-compare .hd{background:linear-gradient(100deg,#0a3338 0%,#0f4c52 70%,#16868c 100%)}
+.t-compare .card .ct{background:#0d4046}
+.t-compare th{background:#e6f3f3;color:#0d4046}
+.t-compare .hd .sub{color:#c9eef0}.t-compare .hd .brand{color:#9fd8dc}
+.t-event .hd{background:linear-gradient(100deg,#1c222b 0%,#2f3945 70%,#6b4a12 100%)}
+.t-event .hd h1 b{color:#ffb74d}.t-event .hd .brand .bx{border-color:#ffb74d;color:#ffb74d}
+.t-event .card .ct{background:#27303b}
+.t-event th{background:#eef0f3;color:#27303b}
+.t-event .hd .sub{color:#e3e8ee}.t-event .hd .brand{color:#b9c2cd}
+.t-scan .hd{background:linear-gradient(100deg,#1d1838 0%,#2e2660 70%,#5a3fa0 100%)}
+.t-scan .hd h1 b{color:#ffd84d}.t-scan .card .ct{background:#2a2350}
+.t-scan th{background:#eeecf7;color:#2a2350}
+.t-scan .hd .sub{color:#e0dcf5}.t-scan .hd .brand{color:#b9b0e0}
+.t-event .risk .ct,.t-compare .risk .ct,.t-scan .risk .ct{background:#8e2437}
+</style>
+<script id="pk">
+(function(){
+  // 排版:先量每張卡片在一欄寬度下的高度;放不下(表格會被切)的卡片改佔整列;
+  // 其餘的在每一段裡「由高到低、放進目前最短的那一欄」,欄內再照原本順序排;最後各欄拉到一樣高。
+  function nth(el){var m=0;el.querySelectorAll('tr').forEach(function(r){var k=r.querySelectorAll('th').length;if(k>m)m=k;});return m;}
+  function pack(){
+    var c=document.querySelector('.grid,.flowc'); if(!c) return;
+    if(!c._items){
+      var it=[];
+      if(c.classList.contains('grid')) c.querySelectorAll('.col > .card').forEach(function(x){it.push(x);});
+      else Array.prototype.forEach.call(c.children,function(x){it.push(x);});
+      // 每日掃描類:主角是排行榜——沒有指定滿寬區塊時,把最大的那張表移到最前面、佔滿整列
+      var w=document.querySelector('.wrap'), kind=w&&w.dataset?w.dataset.kind:'';
+      if(kind==='scan'&&!it.some(function(x){return x.classList.contains('wide');})){
+        var bi=-1,bs=0; it.forEach(function(x,i){var s=x.querySelectorAll('tr').length*nth(x); if(s>bs){bs=s;bi=i;}});
+        if(bi>=0&&bs>=40){var h=it.splice(bi,1)[0]; h.classList.add('wide'); it.unshift(h);}
+      }
+      c._items=it;
+    }
+    var W=c.clientWidth, n=W>=1500?3:(W>=900?2:1);
+    if(c._n===n) return; c._n=n;
+    while(c.firstChild) c.removeChild(c.firstChild);
+    c.classList.add('pk');c.classList.add('pking');
+    if(n===1){c._items.forEach(function(el){c.appendChild(el);});c.classList.remove('pking');return;}
+    var colW=(W-8*(n-1))/n;
+    var probe=document.createElement('div');probe.className='pkcol';probe.style.cssText='flex:none;width:'+colW+'px';
+    c.appendChild(probe);
+    var info=c._items.map(function(el,i){
+      if(el.classList.contains('wide')) return {el:el,wide:true,i:i};
+      probe.appendChild(el);
+      var cb=el.querySelector('.cb'), ov=!!cb&&cb.scrollWidth>cb.clientWidth+2, h=el.offsetHeight;
+      probe.removeChild(el);
+      return {el:el,wide:ov,h:h,i:i};
+    });
+    c.removeChild(probe);
+    var seg=[];
+    function flush(){
+      if(!seg.length) return;
+      // 欄數:先試最多欄;各欄高度差超過 200px(一張大卡片把某一欄撐高)就少一欄再試,至少兩欄
+      function lay(k){var cs=[];for(var j=0;j<k;j++) cs.push({h:0,items:[]});
+        seg.slice().sort(function(x,y){return y.h-x.h;}).forEach(function(it){
+          var best=cs[0]; cs.forEach(function(d){if(d.h<best.h) best=d;});
+          best.items.push(it); best.h+=it.h+8;});
+        var hi=0,lo=1e9; cs.forEach(function(d){if(d.h>hi)hi=d.h;if(d.h<lo)lo=d.h;});
+        return {cs:cs,imb:hi-lo};}
+      var k=Math.min(n,seg.length), pick=lay(k);
+      while(k>2&&pick.imb>200){var alt=lay(k-1); if(alt.imb<pick.imb){pick=alt;k--;} else break;}
+      var cols=pick.cs, r=document.createElement('div'); r.className='pkrow';
+      cols.forEach(function(d){d.items.sort(function(x,y){return x.i-y.i;});});
+      cols.sort(function(x,y){return x.items[0].i-y.items[0].i;});
+      cols.forEach(function(d){var e=document.createElement('div');e.className='pkcol';
+        d.items.forEach(function(it){e.appendChild(it.el);}); r.appendChild(e);});
+      c.appendChild(r); seg=[];
+    }
+    info.forEach(function(it){ if(it.wide){flush();c.appendChild(it.el);} else seg.push(it); });
+    flush();
+    c.classList.remove('pking');
+  }
+  var t; function later(){clearTimeout(t);t=setTimeout(pack,120);}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',pack); else pack();
+  window.addEventListener('load',function(){var c=document.querySelector('.grid,.flowc');if(c){c._n=0;pack();}});
+  window.addEventListener('resize',later);
+})();
+</script>
+
+<div class="wrap">
+<div class="hd"><div><h1>宇智<b>(6470)</b>深度研究總整理<a class="sl" href="/個股?code=6470" target="_blank" rel="noopener">開個股頁 →</a></h1><div class="sub">10、11 月營收翻倍,但一部分是補出之前缺料的貨;中間情況估 2027 年 EPS 約 3.5 元,差的只有 0.9、好的 7.4</div></div>
+<div class="brand"><span class="bx">估明後年:一個客戶+光寶</span><br>TW·BACKTEST 深度研究</div></div>
+<div class="grid"><div class="col"><div class="card grow"><div class="ct">投資結論(重點先看)</div><div class="cb"><ul class='ck'><li class="wn">●<b>估 2027 年 EPS 0.9/3.5/7.4(差/中/好)</b>,現價 56.7 等於中間情況的 16 倍。範圍很寬,因為只靠一家客戶</li><li class="xx">●<b>單一客戶占 99.2%</b>(2025 年報,前一年 97.6%)。這家好它就好,沒有第二家可以擋</li><li class="xx">●<b>今年前三季 EPS 1.90,本業只有 0.40</b>;匯兌和利息等業外 0.88、所得稅倒退回來 0.62。明年不會照樣再來</li><li>●10 月營收 3.03 億(年 <span class="up2">▲111.8%</span>)、11 月 2.72 億(年 <span class="up2">▲94.1%</span>),公司說是缺料延後的貨+光寶代工,兩者各多少沒講</li><li class="wn">●<b>光寶代工到 9 月底幾乎還沒開始</b>:第三季賣給光寶只有 318 萬,不到營收 1%。10 月以後有多少,要等 3 月年報</li><li class="wn">●光寶持股 40.01%,6/26 起是母公司,董事長和總經理都換成光寶的人;收購價每股 54 元</li></ul><div class="src">●宇智 2026 第三季合併財報、114 年報、2026-11-12 法說簡報;愛立信第三季報告。?財訊快報 12/9、富果法說整理、聯合新聞網 1/21、鉅亨網 8/11 與 12/20</div></div></div><div class="card "><div class="ct">營運結構</div><div class="cb"><table><tr><th>前三季 EPS 1.90 從哪來</th><th>億元</th><th>每股</th></tr>
+<tr><td>本業(賣東西賺的)</td><td class="n">0.15</td><td class="n"><b>0.40</b></td></tr>
+<tr><td>匯兌利益</td><td class="n">0.18</td><td class="n">0.48</td></tr>
+<tr><td>利息、股利等</td><td class="n">0.15</td><td class="n">0.40</td></tr>
+<tr><td>所得稅倒退回來</td><td class="n">0.23</td><td class="n">0.62</td></tr></table>
+<div class="note">●還有一塊藏在成本費用裡:保固準備今年前三季只新提 473 萬,去年同期提 7,480 萬。少提會讓今年好看一點(我的判讀),就算這樣本業還是只賺 0.15 億。</div>
+<div class="note">●產品:車載、戶外、企業用的 4G/5G 路由器和 FWA(用行動網路上網的設備),占 98%;100% 台灣生產,美國占 99%。</div></div></div><div class="card "><div class="ct">籌碼體檢(系統自動)</div><div class="cb"><table><tr><th>指標</th><th>數字</th><th>判讀</th></tr><tr><td>外資30日</td><td class="n"><span class="up2">▲30 張</span></td><td>買方</td></tr><tr><td>投信30日</td><td class="n"><span>+0 張</span></td><td>缺席</td></tr><tr><td>融資20日</td><td class="n"><span class="up2">▲293 張(餘 431)</span></td><td>中性</td></tr></table></div></div></div><div class="col"><div class="card "><div class="ct">最新財報(2026-09)</div><div class="cb"><div class="bignums"><div class="bn"><div class="k">營收</div><div class="v">4.2 億</div><div class="d"><span class="dn2">▼年增 -15%</span></div></div><div class="bn"><div class="k">毛利率</div><div class="v">12.9%</div><div class="d"><span class="dn2">▼4.2pp YoY</span></div></div><div class="bn"><div class="k">營益率</div><div class="v">2.72%</div><div class="d"><span class="dn2">▼3.9pp YoY</span></div></div><div class="bn"><div class="k">EPS</div><div class="v">0.84</div><div class="d"><span class="dn2">▼去年同期 2.14</span></div></div></div><div class="bars"><div class="bar"><span class="pv">17.08%</span><i style="height:64.0px;background:#8fb7e8"></i>毛利率 去年</div><div class="bar"><span class="pv">12.9%</span><i style="height:48.33723653395785px;background:#2f6db5"></i>毛利率 09</div><div class="bar"><span class="pv">6.65%</span><i style="height:24.91803278688525px;background:#f3cf8e"></i>營益率 去年</div><div class="bar"><span class="pv">2.72%</span><i style="height:10.192037470725998px;background:#f0a63a"></i>營益率 09</div></div><div class="note">●公司第三季財報:毛利 0.54 億、費用 0.43 億、本業賺 0.11 億;稅前 0.18 億、退稅 0.14 億,所以淨利 0.32 億。</div></div></div><div class="card "><div class="ct">營收動能與預估<small>系統預估模型</small></div><div class="cb"><table><tr><th>月份</th><th>億</th><th>YoY</th></tr><tr><td>2026-09</td><td class="n">1.97 億</td><td class="n"><span class="up2">▲31%</span></td></tr><tr><td>2026-10</td><td class="n">3.03 億</td><td class="n"><span class="up2">▲112%</span></td></tr><tr><td>2026-11</td><td class="n">2.72 億</td><td class="n"><span class="up2">▲94%</span></td></tr></table><table><tr><th>月份</th><th>去年同月</th><th>保守 -39.6%</th><th>中性 +94.1%</th><th>樂觀 +111.8%</th></tr><tr><td><b>2026-12</b></td><td class="n">0.92 億</td><td class="n">0.56</td><td class="n yl"><b>1.78</b></td><td class="n rd">1.95</td></tr><tr><td><b>2027-01</b></td><td class="n">0.95 億</td><td class="n">0.57</td><td class="n yl"><b>1.84</b></td><td class="n rd">2.01</td></tr></table><div class="note">系統三情境(近三月動能外推)。<b>①1/10 前 12 月營收:有沒有守住 2 億。②1/22 愛立信財報:企業無線的硬體下單恢復沒。③3 月年報:第四季毛利率有沒有回 15%、賣給光寶多少。</b></div></div></div><div class="card "><div class="ct">客戶與供應鏈位置</div><div class="cb"><table><tr><th>誰</th><th>他們自己怎麼說</th><th>對宇智</th></tr>
+<tr><td><b>最大客戶</b><br>年報叫「甲公司」</td><td>?出貨紀錄出現 Cradlepoint(愛立信的車載、企業路由器)。●愛立信第三季:這塊訂閱續增,但<b>客戶硬體下單在調節</b>,銷售小減</td><td>需求沒垮,但也沒在加速</td></tr>
+<tr><td><b>光寶</b><br>母公司</td><td>?1 月說 9–12 個月看到綜效(約今年底到明年 3 月);?10/30 法說整理裡<b>沒提到宇智</b></td><td>時間到了,金額沒人講</td></tr>
+<tr><td><b>同業</b><br>中磊、智易、啟碁</td><td>?都說記憶體缺到 2027 年。智易備好明年九成用量、目標營益率 6.5–7%;啟碁第三季毛利率也掉到 12.2%</td><td>毛利被壓是整個行業的事;宇智小,搶料吃虧</td></tr>
+<tr><td><b>市場</b></td><td>?愛立信估 FWA 用戶 2.1 億(現在)→ 3.5 億(2032)</td><td>一年約 9%,2028 年客戶那塊只算 5%</td></tr></table>
+<div class="note">●同業 11 月營收:啟碁年增 98%、中磊 55%、正文 53%。網通很多家都在跳,不是宇智獨有;智易只增 9%。</div></div></div></div><div class="col"><div class="card "><div class="ct">股價檯階</div><div class="cb"><table><tr><th>價位</th><th>相對 56.7</th><th>意義</th></tr><tr><td>38.1644 元</td><td class="n"><span class="dn2">▼33%</span></td><td>年低</td></tr><tr class="yl"><td><b>45.3 元</b></td><td class="n"><span class="dn2">▼20%</span></td><td>MA20:站上,趨勢持有線</td></tr><tr><td>58.4 元</td><td class="n"><span class="up2">▲3%</span></td><td>年高(距高 -3%)</td></tr></table><div class="note">光寶 1–3 月收購價是 54 元,現在 56.7 已經比它高。</div></div></div><div class="card "><div class="ct">估明後年(差/中/好)<small>自己估的,不是公司財測</small></div><div class="cb"><table><tr><th>年度</th><th>情況</th><th>營收</th><th>毛利率</th><th>EPS</th><th>現價等於</th></tr><tr><td>2027</td><td><b>差</b></td><td class="n">15.5 億</td><td class="n">12.9%</td><td class="n"><b>0.91</b></td><td class="n">62 倍</td></tr><tr class=yl><td></td><td><b>中</b></td><td class="n">22 億</td><td class="n">15.1%</td><td class="n"><b>3.51</b></td><td class="n">16 倍</td></tr><tr><td></td><td><b>好</b></td><td class="n">29.5 億</td><td class="n">18%</td><td class="n"><b>7.41</b></td><td class="n">8 倍</td></tr><tr><td>2028</td><td><b>差</b></td><td class="n">16 億</td><td class="n">12.9%</td><td class="n"><b>1.05</b></td><td class="n">54 倍</td></tr><tr class=yl><td></td><td><b>中</b></td><td class="n">25 億</td><td class="n">16.5%</td><td class="n"><b>5.00</b></td><td class="n">11 倍</td></tr><tr><td></td><td><b>好</b></td><td class="n">35.5 億</td><td class="n">18%</td><td class="n"><b>9.06</b></td><td class="n">6 倍</td></tr></table><div class="note">●算式先拿過去三年驗過:2023 算 4.22/實際 4.18、2024 算 3.21/實際 3.60、2025 算 3.96/實際 3.87。匯兌和退稅不估。</div><table><tr><th>假設</th><th>差</th><th>中</th><th>好</th><th>依據</th></tr><tr><td>最大客戶</td><td class="n">15 億</td><td class="n">19 億</td><td class="n">23.5 億</td><td>中=近三年平均;好=回到 2023;差=今年前 8 月年化和全年的中間</td></tr><tr><td>光寶+新客戶</td><td class="n">0.5 億</td><td class="n">3 億</td><td class="n">6 億</td><td><b>公司沒給數字,純假設</b></td></tr><tr><td>毛利率</td><td class="n">12.9%</td><td class="n">15.1%</td><td class="n">18%</td><td>差=第三季;中=今年前三季;好=2025 全年</td></tr></table><div class="note"><b>哪個最重要</b>:毛利率差 1 點,EPS 差約 0.47;營收差 1 億,EPS 差約 0.32;台幣升貶 1 元,匯兌影響 EPS 約 0.64(沒算在上面)。</div><b>以後的營收占比(中間那種情況)</b><table><tr><th>年度</th><th>最大客戶</th><th>光寶+新客戶</th></tr><tr><td>2025</td><td class="n">99.2%</td><td class="n">0.8%</td></tr><tr><td>2026 前三季</td><td class="n">98.9%</td><td class="n">1.1%</td></tr><tr class="yl"><td>2027 估</td><td class="n">86%</td><td class="n">14%</td></tr><tr class="yl"><td>2028 估</td><td class="n">80%</td><td class="n">20%</td></tr></table><div class="note">2025 是年報的客戶占比;2026 前三季公司沒揭露客戶,用美國地區占比代替。</div></div></div><div class="card grow"><div class="ct">題材鏈</div><div class="cb"><div class="flow"><div class="fbox hot">缺料的貨補出來<small>10、11 月已經發生;存貨 2.57 億,比去年多 2 億,第四季還有貨可出</small></div><div class="farr">▼</div><div class="fbox hot">光寶把路由器、交換器、小基站交給它做<small>?公司簡報列了合作產品,沒有時間和金額</small></div><div class="farr">▼</div><div class="fbox">5G 車載、低軌衛星 FWA<small>?公司說客戶有提需求,還在開發</small></div><div class="farr">▼</div><div class="fbox">AI-RAN 小基站<small>?愛立信說明年基地台市場持平,上面的估算沒有單獨算它</small></div></div></div></div><div class="card risk grow"><div class="ct">風險與觀察</div><div class="cb"><ul class='ck'><li class="xx">補貨補完,月營收可能掉回 1.5–2 億。1–2 月是第一個檢查點</li><li class="xx">第三季毛利率 12.9%,近三年最低。營收翻倍但毛利沒回來,賺的錢不會跟著翻倍</li><li class="xx">營業現金流前三季 −0.78 億(去年 +1.25 億),錢壓在備料</li><li class="wn">這 5 個交易日漲 <span class="up2">▲29.6%</span>,12/28 量是平常的 160 倍;平常一天只有 20 幾張,想賣不一定賣得掉</li><li class="wn">光寶已經是母公司,新產品放宇智還是放自己,是光寶決定</li><li>沒有借款,現金 7.61 億(每股約 20 元),去年每股配 2.5 元</li></ul></div></div></div></div>
+<div class="ft">素材:●宇智 2026 第三季合併財報、114 年報、2026-11-12 法說簡報;愛立信第三季報告。?財訊快報 12/9、富果法說整理、聯合新聞網 1/21、鉅亨網 8/11 與 12/20+系統 2026/12/30 數據(財報、月營收、籌碼、情境是這天重算的;結論與結構文字是寫稿時的內容) · 本海報為研究筆記非投資建議</div></div>
