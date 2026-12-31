@@ -1,0 +1,198 @@
+<title>374 檔裡 28 檔符合,再縮成 6 </title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#dfe4ea;font-family:'Microsoft JhengHei','Noto Sans TC',sans-serif;
+  color:#1c2733;line-height:1.5;font-size:14px}
+.wrap{max-width:1640px;margin:0 auto;padding:10px}
+.hd{background:linear-gradient(100deg,#0d2b52 0%,#123c6e 70%,#1b5fa8 100%);color:#fff;
+  border-radius:8px;padding:10px 16px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.hd h1{font-size:25px;font-weight:900;letter-spacing:.5px}
+.hd h1 b{color:#ffd84d}
+.hd .sub{font-size:13px;margin-top:3px;color:#cfe2ff;font-weight:700}
+.hd .brand{text-align:right;font-size:11px;color:#9fc3f0;white-space:nowrap}
+.hd .brand .bx{border:2px solid #ffd84d;color:#ffd84d;font-weight:900;font-size:13.5px;
+  padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:stretch}
+.col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.card{background:#fff;border-radius:8px;box-shadow:0 1px 3px rgba(13,43,82,.2);overflow:hidden;
+  display:flex;flex-direction:column}
+.card.grow{flex:1}
+.card.grow .cb{flex:1;display:flex;flex-direction:column}
+.card.grow .cb .flow{flex:1;justify-content:space-between}
+.card.grow .cb ul.ck{flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.card .ct{background:#0d2b52;color:#fff;font-weight:900;font-size:15.5px;padding:6px 11px;
+  display:flex;justify-content:space-between;align-items:baseline}
+.card .ct small{color:#9fc3f0;font-weight:400;font-size:11px}
+.card .cb{padding:9px 11px}
+ul.ck{list-style:none}
+ul.ck li{padding:4px 0 4px 26px;position:relative;font-size:13.8px;font-weight:700}
+ul.ck li::before{content:"✔";position:absolute;left:2px;color:#15903f;font-weight:900}
+ul.ck li.wn::before{content:"⚠";color:#d98400}
+ul.ck li.xx::before{content:"✘";color:#c0392b}
+ul.ck li b{color:#c0392b}
+.bignums{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.bn{background:#f2f6fb;border:1px solid #d7e3f2;border-radius:8px;padding:8px 4px}
+.bn .k{font-size:12.5px;color:#456;font-weight:800}
+.bn .v{font-size:23px;font-weight:900;color:#c0392b;font-family:Arial,sans-serif;letter-spacing:-.5px}
+.bn .d{font-size:11.5px;color:#567;font-weight:700}
+.up2{color:#c0392b;font-weight:800}.dn2{color:#15903f;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:2px 0}
+th{background:#eaf1f9;color:#0d2b52;font-weight:900;padding:5px 7px;text-align:left;border:1px solid #d7e3f2}
+td{padding:5px 7px;border:1px solid #e4ebf4;font-weight:700}
+td.n{font-family:Arial;font-weight:800}
+.rd{color:#c0392b}.gn{color:#15903f}.yl{background:#fff6d6}
+.flow{display:flex;flex-direction:column;gap:5px}
+.fbox{background:#eaf3ff;border:1.5px solid #8fb7e8;border-radius:8px;padding:6px 10px;
+  font-size:13px;font-weight:700;text-align:center;color:#0d2b52}
+.fbox small{display:block;color:#567;font-weight:600;font-size:11.5px}
+.fbox.hot{background:#fff3f0;border-color:#e8a194;color:#a03022}
+.farr{text-align:center;color:#1b5fa8;font-weight:900;line-height:.9}
+.donutrow{display:flex;gap:12px;align-items:center}
+.donut{width:128px;height:128px;border-radius:50%;flex:none;position:relative}
+.donut::after{content:attr(data-c);position:absolute;inset:32px;background:#fff;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:#0d2b52;text-align:center}
+.lg{font-size:13px;flex:1}
+.lg div{display:flex;align-items:center;gap:6px;padding:2.5px 0;font-weight:700}
+.lg i{width:11px;height:11px;border-radius:3px;flex:none}
+.lg small{color:#567;font-weight:600;margin-left:auto;text-align:right}
+.bars{display:flex;gap:16px;align-items:flex-end;min-height:96px;margin-top:10px;padding:4px 6px 0;justify-content:center}
+.bar{width:64px;text-align:center;font-size:11.5px;font-weight:800;color:#345}
+.bar i{display:block;border-radius:4px 4px 0 0}
+.bar .pv{color:#c0392b;font-size:13px;font-family:Arial}
+.risk{background:#fdf0f2}
+.risk .ct{background:#8e2437}
+.risk ul.ck li::before{content:"⚠";color:#c0392b}
+.note{font-size:11.5px;color:#678;margin-top:4px;line-height:1.45}
+.ft{text-align:center;font-size:11.5px;color:#56687e;margin-top:10px}
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;gap:8px;align-items:stretch}
+.row.r1{grid-template-columns:1fr}.row.r2{grid-template-columns:1fr 1fr}.row.r3{grid-template-columns:repeat(3,1fr)}
+.row.r21{grid-template-columns:2fr 1fr}.row.r12{grid-template-columns:1fr 2fr}
+.card .src{font-size:11.5px;color:#678;font-weight:600;line-height:1.45;margin-top:6px}
+/* 2026-11-19 版面修正(使用者:「字體調整 要不然海報要更大吧?」「有人海報空一堆嗎?」)
+   原本固定 1180px 切三欄:每欄 385px,表格被擠爛;後來改一列一列對齊,短卡片旁邊又留一大塊空白。
+   現在:卡片照順序由上往下流,瀏覽器自動把各欄排到一樣高(不留洞);七欄以上的表格自動佔滿整列。
+   一般寬度兩欄,≥1500px 三欄,手機一欄。舊海報的三個 .col 只是容器,拆掉讓卡片一起流。 */
+.card .ct{flex-wrap:wrap;gap:0 10px}
+.card .ct small{flex:1 1 170px;text-align:right}
+.card .cb{overflow-x:auto}
+td.n{white-space:nowrap}
+.bn .v{white-space:nowrap}
+.bignums{grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}
+.bn{padding:8px 2px}
+.bn .v{font-size:20px;letter-spacing:-.8px}
+.grid,.flowc{display:block;column-count:2;column-gap:8px}
+.grid>.col{display:contents}
+.grid .card,.flowc>.card{break-inside:avoid;margin-bottom:8px}
+.grid .card:has(th:nth-child(7)){column-span:all}
+.flowc>.wide{column-span:all;margin-bottom:8px}
+.flowc>.wide>.card{margin-bottom:0}
+.row>.col>.card:last-child{flex:1}
+svg.ch{width:100%;height:auto;display:block}
+a.sl{color:inherit;text-decoration:underline dotted #7a8aa0;text-underline-offset:3px;cursor:pointer}
+a.sl:hover{color:#1b5fa8;text-decoration:underline}
+.hd a.sl{font-size:13px;font-weight:700;margin-left:10px;color:#cfe2ff}
+.lgd{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;font-weight:700;color:#345;margin-bottom:4px}
+.lgd i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.hb{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;align-items:center;font-size:12.5px;font-weight:700}
+.hb .bar1{height:11px;border-radius:0 4px 4px 0;display:inline-block;vertical-align:middle}
+.hb .val{font-family:Arial;font-weight:800;margin-left:5px;font-size:12px}
+@media (min-width:1500px){.grid,.flowc{column-count:3}}
+@media (max-width:900px){.grid,.flowc{column-count:1}
+  .row.r2,.row.r3,.row.r21,.row.r12{grid-template-columns:1fr}}
+/* 排版程式跑完後的狀態(.pk):卡片已分進各欄,欄底拉齊 */
+.pk{column-count:1 !important;display:flex !important;flex-direction:column;gap:8px}
+.pk .card,.pk>.wide{margin-bottom:0 !important}
+.pkrow{display:flex;gap:8px;align-items:stretch}
+.pkcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.pkcol>.card{flex:1 1 auto}
+.pking .pkrow{align-items:flex-start}
+.pking .pkcol>.card{flex:none}
+/* 題材風格:個股=深藍(預設)、比較型=青綠、事件研究=深灰琥珀 */
+.t-compare .hd{background:linear-gradient(100deg,#0a3338 0%,#0f4c52 70%,#16868c 100%)}
+.t-compare .card .ct{background:#0d4046}
+.t-compare th{background:#e6f3f3;color:#0d4046}
+.t-compare .hd .sub{color:#c9eef0}.t-compare .hd .brand{color:#9fd8dc}
+.t-event .hd{background:linear-gradient(100deg,#1c222b 0%,#2f3945 70%,#6b4a12 100%)}
+.t-event .hd h1 b{color:#ffb74d}.t-event .hd .brand .bx{border-color:#ffb74d;color:#ffb74d}
+.t-event .card .ct{background:#27303b}
+.t-event th{background:#eef0f3;color:#27303b}
+.t-event .hd .sub{color:#e3e8ee}.t-event .hd .brand{color:#b9c2cd}
+.t-scan .hd{background:linear-gradient(100deg,#1d1838 0%,#2e2660 70%,#5a3fa0 100%)}
+.t-scan .hd h1 b{color:#ffd84d}.t-scan .card .ct{background:#2a2350}
+.t-scan th{background:#eeecf7;color:#2a2350}
+.t-scan .hd .sub{color:#e0dcf5}.t-scan .hd .brand{color:#b9b0e0}
+.t-event .risk .ct,.t-compare .risk .ct,.t-scan .risk .ct{background:#8e2437}
+</style>
+<script id="pk">
+(function(){
+  // 排版:先量每張卡片在一欄寬度下的高度;放不下(表格會被切)的卡片改佔整列;
+  // 其餘的在每一段裡「由高到低、放進目前最短的那一欄」,欄內再照原本順序排;最後各欄拉到一樣高。
+  function nth(el){var m=0;el.querySelectorAll('tr').forEach(function(r){var k=r.querySelectorAll('th').length;if(k>m)m=k;});return m;}
+  function pack(){
+    var c=document.querySelector('.grid,.flowc'); if(!c) return;
+    if(!c._items){
+      var it=[];
+      if(c.classList.contains('grid')) c.querySelectorAll('.col > .card').forEach(function(x){it.push(x);});
+      else Array.prototype.forEach.call(c.children,function(x){it.push(x);});
+      // 每日掃描類:主角是排行榜——沒有指定滿寬區塊時,把最大的那張表移到最前面、佔滿整列
+      var w=document.querySelector('.wrap'), kind=w&&w.dataset?w.dataset.kind:'';
+      if(kind==='scan'&&!it.some(function(x){return x.classList.contains('wide');})){
+        var bi=-1,bs=0; it.forEach(function(x,i){var s=x.querySelectorAll('tr').length*nth(x); if(s>bs){bs=s;bi=i;}});
+        if(bi>=0&&bs>=40){var h=it.splice(bi,1)[0]; h.classList.add('wide'); it.unshift(h);}
+      }
+      c._items=it;
+    }
+    var W=c.clientWidth, n=W>=1500?3:(W>=900?2:1);
+    if(c._n===n) return; c._n=n;
+    while(c.firstChild) c.removeChild(c.firstChild);
+    c.classList.add('pk');c.classList.add('pking');
+    if(n===1){c._items.forEach(function(el){c.appendChild(el);});c.classList.remove('pking');return;}
+    var colW=(W-8*(n-1))/n;
+    var probe=document.createElement('div');probe.className='pkcol';probe.style.cssText='flex:none;width:'+colW+'px';
+    c.appendChild(probe);
+    var info=c._items.map(function(el,i){
+      if(el.classList.contains('wide')) return {el:el,wide:true,i:i};
+      probe.appendChild(el);
+      var cb=el.querySelector('.cb'), ov=!!cb&&cb.scrollWidth>cb.clientWidth+2, h=el.offsetHeight;
+      probe.removeChild(el);
+      return {el:el,wide:ov,h:h,i:i};
+    });
+    c.removeChild(probe);
+    var seg=[];
+    function flush(){
+      if(!seg.length) return;
+      // 欄數:先試最多欄;各欄高度差超過 200px(一張大卡片把某一欄撐高)就少一欄再試,至少兩欄
+      function lay(k){var cs=[];for(var j=0;j<k;j++) cs.push({h:0,items:[]});
+        seg.slice().sort(function(x,y){return y.h-x.h;}).forEach(function(it){
+          var best=cs[0]; cs.forEach(function(d){if(d.h<best.h) best=d;});
+          best.items.push(it); best.h+=it.h+8;});
+        var hi=0,lo=1e9; cs.forEach(function(d){if(d.h>hi)hi=d.h;if(d.h<lo)lo=d.h;});
+        return {cs:cs,imb:hi-lo};}
+      var k=Math.min(n,seg.length), pick=lay(k);
+      while(k>2&&pick.imb>200){var alt=lay(k-1); if(alt.imb<pick.imb){pick=alt;k--;} else break;}
+      var cols=pick.cs, r=document.createElement('div'); r.className='pkrow';
+      cols.forEach(function(d){d.items.sort(function(x,y){return x.i-y.i;});});
+      cols.sort(function(x,y){return x.items[0].i-y.items[0].i;});
+      cols.forEach(function(d){var e=document.createElement('div');e.className='pkcol';
+        d.items.forEach(function(it){e.appendChild(it.el);}); r.appendChild(e);});
+      c.appendChild(r); seg=[];
+    }
+    info.forEach(function(it){ if(it.wide){flush();c.appendChild(it.el);} else seg.push(it); });
+    flush();
+    c.classList.remove('pking');
+  }
+  var t; function later(){clearTimeout(t);t=setTimeout(pack,120);}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',pack); else pack();
+  window.addEventListener('load',function(){var c=document.querySelector('.grid,.flowc');if(c){c._n=0;pack();}});
+  window.addEventListener('resize',later);
+})();
+</script>
+
+<div class="wrap t-scan k-scan" data-kind="scan">
+<div class="hd"><div><h1>興櫃<b>選股</b>:照我們的規則,量先不管</h1><div class="sub">374 檔裡 28 檔符合,再縮成 6 檔;但這些規則在興櫃三年回測沒有優勢</div></div>
+<div class="brand"><span class="bx">選股掃描</span><br>TW·BACKTEST 深度研究</div></div>
+<div class="flowc"><div class="wide"><div class="card "><div class="ct">一眼看完</div><div class="cb"><div class="bignums"><div class="bn"><div class="k">看了幾檔</div><div class="v">374</div><div class="d">全部興櫃</div></div><div class="bn"><div class="k">符合規則</div><div class="v">28</div><div class="d">腰斬績優 21、型態 7</div></div><div class="bn"><div class="k">營收獲利都成長、20 倍以下</div><div class="v">6</div><div class="d">先看這幾檔</div></div></div></div></div></div><div class="wide"><div class="card "><div class="ct">結論(重點先看)</div><div class="cb"><ul class='ck'><li><b>374 檔興櫃,照我們的規則(不看量)有 28 檔符合</b>:「腰斬績優」21 檔、型態加營收獲利都過的 7 檔</li><li>再要求「前 11 月營收成長一成以上、上半年獲利比去年好、本益比 20 倍以下」,<b>剩 6 檔</b>:丹立、京站、喬越、宇辰系統、慶康科技、聯剛科技。這三條只用來縮小名單,沒有回測過</li><li class="wn"><b>丹立本益比 4 倍不能直接當便宜</b>:它做記憶體測試、模組和固態硬碟,上半年每股賺 12.3 元(去年同期 0.3 元),查不到公司說明為什麼暴增、能不能持續;股價近 60 天已經跌一半</li><li class="xx"><b>這些型態在興櫃沒有考過關</b>:三年回測,不管用哪一條,抱 60 天的中位數都是賠的,贏過同一天其他興櫃的機會大約一半</li><li class="wn"><b>大盤在季線下</b>(12/31 收 38,835、季線 42,014):第二買點、整理突破原本的規則是大盤站上季線才進場,所以現在只能當觀察名單</li></ul></div></div></div><div class="wide"><div class="card "><div class="ct">先看這幾檔(兩張名單合起來,前 11 月營收成長一成以上、上半年獲利比去年好、本益比 20 倍以下)</div><div class="cb"><table><tr><th>公司</th><th>做什麼</th><th>符合哪條</th><th>收盤</th><th>前 11 月營收</th><th>上半年每股賺(去年)</th><th>本益比</th><th>近 60 天</th><th>一天成交</th></tr><tr><td><b>丹立</b> <small>7866</small></td><td>記憶體測試、模組、固態硬碟</td><td>腰斬績優</td><td class="n">80.2</td><td class="n">+222%</td><td class="n">12.3(0.3)</td><td class="n"><b>4.2</b></td><td class="n">-48%</td><td class="n">945 萬</td></tr><tr><td><b>京站</b> <small>2942</small></td><td>百貨、轉運站</td><td>整理突破 12/30</td><td class="n">36</td><td class="n">+35%</td><td class="n">2.0(1.7)</td><td class="n"><b>9.2</b></td><td class="n">-3%</td><td class="n">11 萬</td></tr><tr><td><b>喬越</b> <small>7896</small></td><td>電子膠材</td><td>腰斬績優</td><td class="n">129.5</td><td class="n">+35%</td><td class="n">6.2(3.0)</td><td class="n"><b>10.4</b></td><td class="n">-41%</td><td class="n">84 萬</td></tr><tr><td><b>宇辰系統</b> <small>7813</small></td><td>廠務系統工程</td><td>整理突破 12/30</td><td class="n">97.7</td><td class="n">+61%</td><td class="n">4.2(0.0)</td><td class="n"><b>11.7</b></td><td class="n">-14%</td><td class="n">211 萬</td></tr><tr><td><b>慶康科技</b> <small>8098</small></td><td>半導體設備零組件</td><td>腰斬績優</td><td class="n">300.5</td><td class="n">+35%</td><td class="n">10.3(7.7)</td><td class="n"><b>15.3</b></td><td class="n">-50%</td><td class="n">574 萬</td></tr><tr><td><b>聯剛科技</b> <small>7870</small></td><td>工業磁碟備援、遠端監控</td><td>腰斬績優</td><td class="n">61</td><td class="n">+50%</td><td class="n">1.7(1.3)</td><td class="n"><b>18.4</b></td><td class="n">-52%</td><td class="n">42 萬</td></tr></table></div></div></div><div class="wide"><div class="row r2"><div class="col"><div class="card "><div class="ct">其他型態符合的 5 檔(營收和獲利也過)</div><div class="cb"><table><tr><th>公司</th><th>型態</th><th>收盤</th><th>11 月營收</th><th>上半年每股賺</th><th>本益比</th><th>近 60 天</th></tr><tr><td><b>旭誼</b> <small>7849</small></td><td>第二買點 12/29</td><td class="n">175.5</td><td class="n">+566%</td><td class="n">3.7</td><td class="n">23.8</td><td class="n">+27%</td></tr><tr><td><b>綠基</b> <small>7771</small></td><td>整理突破 12/29</td><td class="n">41</td><td class="n">+96%</td><td class="n">1.1</td><td class="n">18.0</td><td class="n">-21%</td></tr><tr><td><b>盛大資訊</b> <small>7950</small></td><td>整理突破 12/24</td><td class="n">45.25</td><td class="n">+16%</td><td class="n">1.0</td><td class="n">22.3</td><td class="n">-26%</td></tr><tr><td><b>三大未來</b> <small>7761</small></td><td>整理突破 12/28</td><td class="n">40.1</td><td class="n">+20%</td><td class="n">0.6</td><td class="n">32.0</td><td class="n">+0%</td></tr><tr><td><b>敏成健康</b> <small>4431</small></td><td>洗完站回 12/24</td><td class="n">21</td><td class="n">+14%</td><td class="n">0.1</td><td class="n">146.2</td><td class="n">+14%</td></tr></table><div class="note">型態是最近 5 個交易日內出現的。營收年增 10% 以上、累計也成長、上半年有賺錢。上面列過的不重複列。</div></div></div><div class="card "><div class="ct">這些規則在興櫃有用嗎(近三年)</div><div class="cb"><table><tr><th>規則(抱 60 天)</th><th>次數</th><th>平均</th><th>中位數</th><th>贏同一天其他興櫃</th><th>賠超過 15%</th></tr><tr><td>洗完站回</td><td class="n">184</td><td class="n">+0.2%</td><td class="n">-8.9%</td><td class="n">44%</td><td class="n">40%</td></tr><tr><td>正在回踩</td><td class="n">186</td><td class="n">+1.4%</td><td class="n">-7.8%</td><td class="n">51%</td><td class="n">37%</td></tr><tr><td>第二買點</td><td class="n">707</td><td class="n">+4.9%</td><td class="n">-6.2%</td><td class="n">49%</td><td class="n">28%</td></tr><tr><td>整理突破</td><td class="n">1,478</td><td class="n">+3.4%</td><td class="n">-4.5%</td><td class="n">53%</td><td class="n">24%</td></tr><tr><td>60 天跌三成</td><td class="n">497</td><td class="n">+6.2%</td><td class="n">-2.7%</td><td class="n">50%</td><td class="n">23%</td></tr><tr><td>全部興櫃隨便買</td><td class="n">—</td><td class="n">+1.5%</td><td class="n">-5.1%</td><td class="n">—</td><td class="n">25%</td></tr></table>
+<div class="note">平均是正的,因為少數幾檔大漲;一半以上的時候是賠。還沒扣買賣成本。名單用現在的興櫃回頭測,已經轉上櫃和下櫃的不在裡面。營收和 EPS 沒有放進回測(沒有歷史資料)。</div></div></div><div class="card risk"><div class="ct">興櫃要注意</div><div class="cb"><ul class='ck'><li class="xx"><b>沒有漲跌停</b>:山太士 10/29 一天內從 812 元跌到 398 元,隔天收 704 元</li><li class="wn">買賣價差大:12/31 中位數 3.1%,買進再賣出就先少這麼多</li><li class="wn">腰斬績優 21 檔裡有 16 檔只查得到一兩年的年報,「五年平均每股賺 1 元」其實只看了一兩年</li><li class="wn">興櫃公司多半只公布半年報,最新的獲利是 6 月底的;本益比是上半年獲利乘二、除以現在的股數(丹立 8 月配過股,換算後上半年每股 9.6 元,不是公告的 12.3 元)</li><li class="wn">益材前 11 月營收衰退,來穎上半年已經虧錢,只是 11 月單月有成長才符合規則</li><li class="wn">靠外資、融資、大戶的策略(精選名單、外資回補、大跌後外資買進)在興櫃沒有資料,不能用</li></ul></div></div></div><div class="col"><div class="card "><div class="ct">其他腰斬績優 17 檔</div><div class="cb"><table><tr><th>公司</th><th>產業</th><th>收盤</th><th>前 11 月營收</th><th>上半年每股賺(去年)</th><th>本益比</th><th>近 60 天</th><th>年報</th></tr><tr><td><b>創鉅材料</b> <small>7918</small></td><td>半導體業</td><td class="n">505</td><td class="n">+2,080%</td><td class="n">10.0(—)</td><td class="n">26.0</td><td class="n">-36%</td><td class="n">1 年</td></tr><tr><td><b>碩正科技</b> <small>7669</small></td><td>半導體業</td><td class="n">359</td><td class="n">+111%</td><td class="n">3.3(3.9)</td><td class="n">54.0</td><td class="n">-47%</td><td class="n">2 年</td></tr><tr><td><b>景美</b> <small>7899</small></td><td>半導體業</td><td class="n">251</td><td class="n">+104%</td><td class="n">2.6(1.1)</td><td class="n">49.1</td><td class="n">-40%</td><td class="n">2 年</td></tr><tr><td><b>凌嘉科</b> <small>3644</small></td><td>半導體業</td><td class="n">298.5</td><td class="n">+103%</td><td class="n">1.8(—)</td><td class="n">81.3</td><td class="n">-31%</td><td class="n">2 年</td></tr><tr><td><b>鈺祥</b> <small>7909</small></td><td>半導體業</td><td class="n">325</td><td class="n">+82%</td><td class="n">2.1(—)</td><td class="n">75.8</td><td class="n">-54%</td><td class="n">1 年</td></tr><tr><td><b>山太士</b> <small>3595</small></td><td>光電業</td><td class="n">354</td><td class="n">+74%</td><td class="n">3.0(0.6)</td><td class="n">58.6</td><td class="n">-75%</td><td class="n">5 年</td></tr><tr><td><b>源傑科技</b> <small>7917</small></td><td>通信網路業</td><td class="n">225.5</td><td class="n">+70%</td><td class="n">1.0(—)</td><td class="n">111.4</td><td class="n">-52%</td><td class="n">2 年</td></tr><tr><td><b>鋒霈環境科技</b> <small>7934</small></td><td>綠能環保</td><td class="n">431</td><td class="n">+70%</td><td class="n">4.3(—)</td><td class="n">49.8</td><td class="n">-36%</td><td class="n">2 年</td></tr><tr><td><b>連訊</b> <small>6820</small></td><td>通信網路業</td><td class="n">161</td><td class="n">+52%</td><td class="n">2.4(0.4)</td><td class="n">33.0</td><td class="n">-59%</td><td class="n">5 年</td></tr><tr><td><b>東佑達</b> <small>7942</small></td><td>電機機械</td><td class="n">393.5</td><td class="n">+50%</td><td class="n">7.5(—)</td><td class="n">27.4</td><td class="n">-46%</td><td class="n">1 年</td></tr><tr><td><b>瑞峰</b> <small>7873</small></td><td>半導體業</td><td class="n">75.2</td><td class="n">+46%</td><td class="n">1.3(—)</td><td class="n">32.2</td><td class="n">-53%</td><td class="n">1 年</td></tr><tr><td><b>新聿科</b> <small>7912</small></td><td>電子零組件業</td><td class="n">146.5</td><td class="n">+43%</td><td class="n">4.5(—)</td><td class="n">16.1</td><td class="n">-59%</td><td class="n">2 年</td></tr><tr><td><b>碩通</b> <small>7929</small></td><td>電腦及週邊設備業</td><td class="n">219.5</td><td class="n">+39%</td><td class="n">5.1(—)</td><td class="n">21.3</td><td class="n">-45%</td><td class="n">2 年</td></tr><tr><td><b>技宸</b> <small>7939</small></td><td>電腦及週邊設備業</td><td class="n">114</td><td class="n">+15%</td><td class="n">5.3(—)</td><td class="n">10.6</td><td class="n">-46%</td><td class="n">1 年</td></tr><tr><td><b>震南鐵</b> <small>2071</small></td><td>鋼鐵工業</td><td class="n">20</td><td class="n">+6%</td><td class="n">1.2(0.7)</td><td class="n">8.1</td><td class="n">-33%</td><td class="n">5 年</td></tr><tr><td><b>益材科技</b> <small>7879</small></td><td>電機機械</td><td class="n">39.1</td><td class="n">-10%</td><td class="n">0.5(0.8)</td><td class="n">40.7</td><td class="n">-41%</td><td class="n">2 年</td></tr><tr><td><b>來穎</b> <small>7816</small></td><td>電子零組件業</td><td class="n">25.05</td><td class="n">-31%</td><td class="n">-1.0(2.4)</td><td class="n">—</td><td class="n">-44%</td><td class="n">3 年</td></tr></table><div class="note">近 60 天跌三成以上、11 月營收年增 10% 以上、近五年平均每股賺 1 元以上、市值 500 億以下。照累計營收成長排。去年上半年是「—」的沒辦法比獲利有沒有成長,所以沒放到上面(技宸、新聿科的本益比也在 20 倍以下)。震南鐵便宜、獲利也成長,但前 11 月營收只多 6%。</div></div></div></div></div></div></div>
+<div class="ft">素材:櫃買中心、公開資訊觀測站、Yahoo 日線(12/31 收盤) · 本海報為研究筆記非投資建議</div></div>
