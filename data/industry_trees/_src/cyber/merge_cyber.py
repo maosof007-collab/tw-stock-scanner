@@ -9,6 +9,8 @@
     research_A.json   2026-12-20 查的服務與軟體四家(中華資安、安碁資訊、奧義賽博、全景軟體):公司卡五格、賣給誰、線索對答案
     research_B.json   2026-12-20 查的代理、晶片、硬體平台(創泓、零壹、普鴻、力旺;立端、瑞祺電通、信驊、新唐、華邦電精簡版)
     research_C.json   2026-12-20 查的產業層:需求(法規、事件、預算)、後量子密碼時間表、AI、國際原廠、政策牆、利潤階梯、時間表
+    research_D.json   2026-12-31 補查:走著瞧、騰雲、耕興、東擎(使用者:「資安產業研究沒走著瞧公司?」「會不會少太多」)
+    research_E.json   2026-12-31 全面盤點還有誰真的有資安業務(收、不收、沒掛牌)
     格式見同資料夾的 SCHEMA.md。缺檔時照樣能跑,只是少那幾塊。
 另外讀(都不改它們):
     data/theme_purity.json["資安"]            12 月初查的「資安占營收、主業、政府標案依賴」
@@ -33,7 +35,7 @@ sys.path.insert(0, HERE)
 import fin_local as FL                                     # noqa: E402
 
 SL = pd.read_csv("data/stock_list.csv", dtype=str).set_index("code")["name"]
-TODAY = "2026-12-20"
+TODAY = "2026-12-31"
 
 
 def _load(path, default):
@@ -45,7 +47,13 @@ def _load(path, default):
 
 
 RA, RB, RC = _load("research_A.json", {}), _load("research_B.json", {}), _load("research_C.json", {})
-CO = {str(c.get("code")): c for c in RA.get("companies", []) + RB.get("companies", [])}
+RD, RE = _load("research_D.json", {}), _load("research_E.json", {})
+NOT_CYBER = {"6870"}                                        # 查過但主業不是資安,放 excluded
+CO = {str(c.get("code")): c for c in RA.get("companies", []) + RB.get("companies", []) + [x for x in RD.get("companies", []) if x["code"] not in NOT_CYBER]}
+RE2 = _load("research_E2.json", {})                         # 同一天的續查(年報占比表、剩下的線索);同代號以這份為準
+EX_ROW = {str(x.get("code")): dict(x, src=str(x.get("src", "")).split(" ; ")[0]) for x in RE.get("rows", []) + RE2.get("rows", [])}
+for _x in EX_ROW.values():
+    _x["src"] = _x["src"].split(" (")[0].strip()
 PUR = _load("data/theme_purity.json", {}).get("資安", {}).get("stocks", {})
 if isinstance(PUR, list):
     PUR = {str(r.get("code")): r for r in PUR}
@@ -93,6 +101,8 @@ def co_src(code: str) -> str:
         for x in (c.get("cards") or {}).get(k, []):
             if ok(x.get("src")) and x.get("flag") == "✓":
                 return x["src"]
+    if ok(EX_ROW.get(code, {}).get("src")):
+        return EX_ROW[code]["src"]
     for s in IPC.get(code, {}).get("sources", []):
         if s.get("opened") and ok(s.get("url")):
             return s["url"]
@@ -107,16 +117,19 @@ def co_src(code: str) -> str:
 #   lv:A=資安就是主業 B=資安是一部分 C=只是被點名(對照)
 SEG = {
     "chip": ["3529"],
-    "hw": ["6245", "6416", "3564"],
-    "product": ["7823", "8272", "6590"],
+    "hw": ["6245", "6416", "3564", "8050", "8234"],
+    "product": ["7823", "8272", "6590", "3664"],
+    "fraud": ["6902"],
     "service": ["7765", "6690"],
+    "cert": ["6146", "7710"],
     "dist": ["3029", "7714"],
     "si": ["6214", "2480", "6112", "6163"],
+    "part": ["6811", "3704", "8099", "6614", "6183", "5212", "2337"],
     "ref": ["6697", "7767", "6865", "6752", "6148", "2468", "2471", "6751"],
     "pqc_chip": ["5274", "4919", "2344"],
 }
-LV = {"chip": "B", "hw": "A", "product": "A", "service": "A", "dist": "B", "si": "B", "ref": "C", "pqc_chip": "C"}
-CARD_CODES = ["7765", "6690", "7823", "8272", "6590", "3529", "6245", "6416", "3564", "3029", "7714"]   # 做公司卡的十一家(心智圖十家 + 其陽)
+LV = {"chip": "B", "hw": "A", "product": "A", "fraud": "B", "service": "A", "cert": "C", "dist": "B", "si": "B", "part": "C", "ref": "C", "pqc_chip": "C"}
+CARD_CODES = ["7765", "6690", "7823", "8272", "6590", "3529", "6245", "6416", "3564", "3029", "7714", "6902", "6146", "7710"]   # 做公司卡的(心智圖十家 + 其陽 + 2026-12-31 補的三家)
 ALL = [c for cs in SEG.values() for c in cs]
 SEG_OF = {c: s for s, cs in SEG.items() for c in cs}
 FIN = {c: FL.one(c) for c in ALL}
@@ -135,13 +148,16 @@ SHARE_HAND = {     # 題材占營收(期間寫清楚);沒有的用純度表
     "7714": "Check Point 25.6%、F5 15.3%、Tenable 13.2%、Trellix 7.5%;另有 Arista 網路設備 26.2%(2026 上半年,品牌別)",
     "3029": "網路與資安韌性 47%(2026 前三季,含網路設備,不是純資安)", "3529": "晶片指紋(PUF)安全矽智財 14.5%(2026 第三季單季)",
     "7765": "專業服務 47.4%、上網資安月租 26.3%、商品銷售 26.3%(2026 前三季)", "6690": "資安 88%(2025 年報);固定月費約六成、專案約四成",
+    "8050": "網路通訊 52.4%(2025),網安沒有單獨拆", "8234": "網路通訊 33%(2026 前三季;2025 年 41.6%),網安沒有單獨拆",
+    "6902": "防詐約 73%:個人用戶廣告 35%、訂閱 29%、企業與政府 9%;另有小額放款等 27%(2026 前三季)",
+    "6146": "未揭露;公司 2025 年 9 月說約 6,000 萬元資安案件待做,約營收 1.3%", "7710": "未揭露;有資安認證的控制器最多落在系統產品 5.2% 之內(2026 上半年)",
     "7823": "訂閱收入九成以上(2025 年)", "8272": "安全認證 39%、科技金融 39%、物聯網安全 11%、數位轉型 10%(2026 前三季)",
     "5274": "後量子密碼是晶片的規格升級,不是獨立營收", "4919": "未揭露", "2344": "未揭露(公司說安全快閃仍小)",
 }
 
 
 def role(code: str) -> str:
-    return (CO.get(code, {}).get("role") or ROLE_HAND.get(code) or PUR.get(code, {}).get("main_biz") or PQC_CO.get(code, {}).get("main_business", "")).strip()
+    return (CO.get(code, {}).get("role") or ROLE_HAND.get(code) or EX_ROW.get(code, {}).get("sell") or PUR.get(code, {}).get("main_biz") or PQC_CO.get(code, {}).get("main_business", "")).strip()
 
 
 def share(code: str) -> str:
@@ -151,6 +167,9 @@ def share(code: str) -> str:
     if mix:
         per = mix[0].get("period", "")
         return "、".join(f"{m.get('name')} {m.get('pct')}" for m in mix[:4] if m.get("name")) + (f"({per})" if per else "")
+    e = EX_ROW.get(code)
+    if e:
+        return str(e.get("pct", "")) + (f'({e["period"]})' if e.get("period") else "")
     return str(PUR.get(code, {}).get("share", ""))
 
 
@@ -159,6 +178,8 @@ def flag(code: str) -> str:
         return "✓" if any(x.get("flag") == "✓" for k in ("tech", "moat", "theme", "risk", "watch") for x in (CO[code].get("cards") or {}).get(k, [])) else "?"
     if code in ("6245", "6416", "3564"):
         return "✓"
+    if code in EX_ROW:
+        return "✓" if EX_ROW[code].get("flag") == "✓" and ok(EX_ROW[code].get("src")) else "?"
     if code in PUR:
         return "✓" if PUR[code].get("flag") in ("●", "✓") else "?"
     return "✓" if PQC_CO.get(code, {}).get("mark") == "✓" else "?"
@@ -204,17 +225,27 @@ TRUNK = [
          what="原廠寫軟體,盒子交給台廠設計製造,貼原廠的牌子出貨。賺的是設計製造的錢,客戶少而大、名字幾乎不公開,九成外銷,跟台灣的資安法沒有關係。",
          glob="客戶類型:Fortinet、Palo Alto Networks、Check Point 這一類資安設備商,以及雲端服務商(哪一家對哪一家,公司不公開)",
          note=(f"2026 前三季營收年增:瑞祺電通 {s1(G('6416', 'g'))}%、其陽 {s1(G('3564', 'g'))}%、立端 {s1(G('6245', 'g'))}%;毛利率 {n1(G('6416', 'gm'))}%、{n1(G('3564', 'gm'))}%、{n1(G('6245', 'gm'))}%(本機財報)。"
-               "這三家同時掛在工業電腦樹上;記憶體缺料、存貨翻倍這些事看那一棵。")),
+               "這三家同時掛在工業電腦樹上;記憶體缺料、存貨翻倍這些事看那一棵。"
+               f"12/31 補廣積({s1(G('8050', 'g'))}%)、新漢({s1(G('8234', 'g'))}%):兩家只公布「網路通訊」一大項,裡面多少是網安沒有拆。")),
     dict(stage="台灣自有資安產品(軟體與密碼設備)", seg="product",
          what="自己寫軟體、自己掛牌子賣:端點防護、身分認證、硬體安全模組(銀行用來保管金鑰的機器)。毛利率最高,但市場主要在台灣,營收規模小。",
          glob="CrowdStrike、SentinelOne(端點防護);Thales、Entrust(硬體安全模組與憑證);Okta、Microsoft(身分認證)",
          note=(f"2026 前三季營收只有 {n1(G('7823', 'rev'))}、{n1(G('8272', 'rev'))}、{n1(G('6590', 'rev'))} 億元(奧義、全景、普鴻),年增 {s1(G('7823', 'g'))}%、{s1(G('8272', 'g'))}%、{s1(G('6590', 'g'))}%;"
-               f"毛利率 {n1(G('7823', 'gm'))}%、{n1(G('8272', 'gm'))}%、{n1(G('6590', 'gm'))}%。奧義還在虧(營益率 {n1(G('7823', 'opm'))}%)(本機財報)。")),
+               f"毛利率 {n1(G('7823', 'gm'))}%、{n1(G('8272', 'gm'))}%、{n1(G('6590', 'gm'))}%。奧義還在虧(營益率 {n1(G('7823', 'opm'))}%)(本機財報)。"
+               "12/31 補安瑞-KY:遠端安全連線占 2025 年營收 36.7%(2024 年 8.8%)、網頁防火牆 2.8%,分流設備不算純資安;全年營收年減 24%、虧損。"
+               "興櫃的鴻璟科技(7943,2026-08 登錄)也在這一站:封包檢測技術授權與訂閱 87%、防火牆設備 13%,2025 年營收 1.39 億元;系統只收上市櫃行情,所以寫在這裡、不進名單。"
+               "同樣在興櫃的威睿(8298)做阻斷服務攻擊防護與流量分析,兩者沒有拆開;2025 年營收有 69% 是大數據分析設備、一家客戶就占 68.8%,那年的成長不是資安帶來的。")),
+    dict(stage="防詐(跟個人收廣告和訂閱)", seg="fraud",
+         what="手機上的來電辨識、簡訊與連結檢查。付錢的主要是一般人(訂閱)和廣告主,賣給銀行、政府的是另一塊小生意。跟企業買防火牆不是同一筆預算,資安法和它沒有直接關係。",
+         glob="Truecaller(瑞典)、Hiya(美國)",
+         note=(f"走著瞧(GOGOLOOK)2026 前三季營收 {n1(G('6902', 'rev'))} 億元、年增 {s1(G('6902', 'g'))}%,毛利率 {n1(G('6902', 'gm'))}%(本機財報)。防詐三項合計約占 73%,其中賣給企業和政府的只有 9.3%;另外 27% 是小額放款等金融業務,不是資安。"
+               "2026-12-31 補上:12/20 種樹時漏掉。")),
     dict(stage="資安服務(全天候監控、檢測、顧問)", seg="service",
          what="替客戶 24 小時看警示(資安監控中心,SOC)、做弱點掃描與滲透測試、當顧問。收月費和專案費,靠人做;客戶續約率很高,但要多做營收就要多請人。",
          glob="Accenture、IBM、NTT 這類代管資安服務商;全球資安支出約三分之二是服務(Omdia)",
          note=(f"2026 前三季:中華資安營收 {n1(G('7765', 'rev'))} 億元({s1(G('7765', 'g'))}%)、毛利率 {n1(G('7765', 'gm'))}%(去年同期 {n1(G('7765', 'gm0'))}%);"
-               f"安碁資訊 {n1(G('6690', 'rev'))} 億元({s1(G('6690', 'g'))}%)、毛利率 {n1(G('6690', 'gm'))}%(去年同期 {n1(G('6690', 'gm0'))}%)。兩家毛利率都比去年低(本機財報)。")),
+               f"安碁資訊 {n1(G('6690', 'rev'))} 億元({s1(G('6690', 'g'))}%)、毛利率 {n1(G('6690', 'gm'))}%(去年同期 {n1(G('6690', 'gm0'))}%)。兩家毛利率都比去年低(本機財報)。"
+               "興櫃的數聯資安(7974,2026-12-01 登錄)也在這一站:遠傳的子公司,資安占營收 100%,2025 年營收 9.48 億元,遠傳自己占它銷貨 21.6%;系統只收上市櫃行情,所以寫在這裡、不進名單。")),
     dict(stage="代理加值(把國外原廠的產品引進台灣)", seg="dist",
          what="拿國外原廠的代理權,賣給台灣的經銷商和系統整合商,附帶導入、教育訓練和維護。營收大、毛利率一到兩成;原廠換代理或自己直銷,生意就沒了。",
          glob="原廠端:Check Point、F5、Fortinet、Palo Alto Networks 等(各家代理線見公司卡)",
@@ -242,6 +273,14 @@ BRANCH = [
          what="現在通用的公鑰加密(RSA、橢圓曲線)會被夠大的量子電腦破解。美國 2024 年 8 月定了三項新標準,要求聯邦系統 2030–2031 年前換完。換的不只是軟體:金鑰保管的機器、晶片裡的信任根、憑證都要跟著換。",
          glob="Cloudflare、Google(連線加密已預設啟用);Thales、Entrust(硬體安全模組);Rambus、Synopsys(矽智財)",
          push="硬期限在美國:聯邦高價值資產的金鑰交換 2030 年底、數位簽章 2031 年底(2026-06-22 行政命令)。台灣金管會 2026-06-18 的文件是參考指引,建議 2035 年前完成,沒有罰則。七家裡說「已上線」的只有全景軟體(三家客戶,金額沒揭露)。"),
+    dict(stage="產品要過的資安檢測與認證(門票,不是營收)", seg="cert",
+         what="歐盟從 2025 年起要求連網的無線產品通過資安檢測,2027-12-11 起《網路韌性法》管到所有聯網產品。做檢測的收測試費,做設備的要拿到認證才賣得進去。",
+         glob="DEKRA、SGS、TÜV(檢測認證);Moxa、Siemens(拿到工控資安認證的設備商)",
+         push="耕興收檢測費:公司說網路韌性法上路後,每個機種會多 50–100 萬元,目前資安約占營收 1.3%。東擎是要去拿認證的那一方:認證是真的,但今年營收大增來自一個客製主機板專案,不是資安。"),
+    dict(stage="真的有賣資安,但只是公司的一小塊", seg="part",
+         what="年報或法說寫得出資安產品或服務,但占比不到一成半,或公司沒有拆出數字。資安題材熱的時候會被點名,營收主要看本業。",
+         glob="—",
+         push="2026-12-31 全面盤點加進來的:宏碁資訊「資安加備份備援」14.5%(2025 年);大世科說 2026 年資安低於 5%;合勤控有兆勤防火牆與黑貓檢測、資拓宏宇代理工控資安品牌、關貿做監控與紅隊演練、凌網有零信任身分鑑別系統、旺宏有加密防護的快閃記憶體,五家都沒有揭露占比。"),
     dict(stage="媒體點名的資服股(對照組)", seg="ref",
          what="報導常把這八家寫成資安股,但它們的主業是系統整合、企業軟體或流程委外,資安占營收都沒有揭露。放在這裡是為了對照:題材來的時候它們會一起動,營收不會。",
          glob="—",
@@ -381,8 +420,8 @@ for c, co in CO.items():
                           date=str(x.get("date", "")), src=str(x.get("src", "")), flag="✓" if x.get("flag") == "✓" and ok(x.get("src")) else "?", node=SEG_OF[c], tent=bool(x.get("tent"))))
 NODES = [("晶片", [("chip", "安全矽智財", "晶片裡的信任根"), ("pqc_chip", "安全晶片(後量子密碼)", "信任根晶片、安全微控制器、安全快閃")]),
          ("硬體", [("hw", "網安硬體平台", "替原廠做盒子,九成外銷")]),
-         ("軟體與服務", [("product", "自有資安產品", "端點防護、身分認證、金鑰保管"), ("service", "資安服務", "監控、檢測、顧問")]),
-         ("通路與整合", [("dist", "代理加值", "把原廠產品引進台灣"), ("si", "系統整合商", "資安只是標案的一部分"), ("ref", "媒體點名的資服股", "對照組,資安占比沒揭露")])]
+         ("軟體與服務", [("product", "自有資安產品", "端點防護、身分認證、金鑰保管"), ("service", "資安服務", "監控、檢測、顧問"), ("fraud", "防詐", "跟個人收廣告和訂閱"), ("cert", "產品資安檢測與認證", "門票,不是主要營收")]),
+         ("通路與整合", [("dist", "代理加值", "把原廠產品引進台灣"), ("si", "系統整合商", "資安只是標案的一部分"), ("part", "資安只是一小塊", "有產品或服務,占比小或沒拆"), ("ref", "媒體點名的資服股", "對照組,資安占比沒揭露")])]
 ROWS = [dict(name=rn, nodes=[dict(id=i, name=n, sub=sb, members=SEG[i]) for i, n, sb in ns]) for rn, ns in NODES]
 
 # ── 關卡、瓶頸、利潤階梯、重點 ───────────────────────────────────────
@@ -424,8 +463,8 @@ SPECS = {
 SPECS = {c: v for c, v in SPECS.items() if v["text"] and v["flag"] in ("✓", "?")}
 GROW = sorted([c for c in CARD_CODES if FIN.get(c)], key=lambda c: -FIN[c]["g"])
 TAKE = [
-    f"{len(MEMBERS)} 檔、{len(LINKS)} 條連結。這不是一種生意,是五種:賣矽智財、賣自己的軟體、賣人力與月租、替原廠做盒子、代理別人的產品。毛利率從 {n1(FIN[ORDER[0]]['gm'])}% 到 {n1(FIN[ORDER[-1]]['gm'])}%。",
-    "2026 前三季營收長最快的是做盒子和代理的(" + "、".join(f"{SL[c]} {s1(FIN[c]['g'])}%" for c in GROW[:4]) + "),最慢的是毛利率最高的自有軟體(" + "、".join(f"{SL[c].replace('-KY創', '')} {s1(FIN[c]['g'])}%" for c in GROW[-2:]) + ")。題材最純的,營收長最慢。",
+    f"{len(MEMBERS)} 檔、{len(LINKS)} 條連結。這不是一種生意,是六種:賣矽智財、賣自己的軟體、跟個人收防詐訂閱、賣人力與月租、替原廠做盒子、代理別人的產品。毛利率從 {n1(FIN[ORDER[0]]['gm'])}% 到 {n1(FIN[ORDER[-1]]['gm'])}%。",
+    "2026 前三季營收長最快的是做盒子、代理和防詐(" + "、".join(f"{SL[c]} {s1(FIN[c]['g'])}%" for c in GROW[:4]) + "),最慢的是賣給企業的自有軟體(" + "、".join(f"{SL[c].replace('-KY創', '')} {s1(FIN[c]['g'])}%" for c in GROW[-2:]) + ")。防詐的走著瞧也是自有軟體、毛利率近九成,但錢來自個人訂閱與廣告,另有近三成是小額放款。",
     "台灣的資安法管得到的民間對象只有四類,一般上市櫃公司不在罰則裡;金融業的後量子密碼文件是參考指引、建議 2035 年前完成。有日期的只有簡訊一次性密碼退場(2027 年第一季底開始)。",
     "後量子密碼的硬期限在美國(聯邦 2030–2031 年)。台廠說已上線的只有全景軟體(三家,沒金額);力旺有金額,但第三季 1.75 億元裡權利金只有約 1,400 萬元;中華資安自己說營收是零。",
     "兩家服務商的毛利率都比去年低(中華資安 46.4% → 45.1%、安碁資訊 42.4% → 40.1%)。需求在,問題是多做的營收不是自己的服務,或是人變貴。",
@@ -442,7 +481,7 @@ QUIZ = [
     dict(q="2026 前三季,下面哪一家的毛利率最高?", options=["中華資安", "奧義賽博", "立端", "零壹"], answer=1,
          why=f"奧義賽博 {n1(G('7823', 'gm'))}%(自有軟體訂閱),但營益率是 {n1(G('7823', 'opm'))}%、還在虧。中華資安 {n1(G('7765', 'gm'))}%、立端 {n1(G('6245', 'gm'))}%、零壹 {n1(G('3029', 'gm'))}%。", src=""),
     dict(q="2026 前三季營收年增最高的是哪一種生意?", options=["自有資安軟體(奧義、全景)", "替原廠做盒子、代理(瑞祺電通、創泓)", "資安服務(安碁)", "三種差不多"], answer=1,
-         why=f"瑞祺電通 {s1(G('6416', 'g'))}%、其陽 {s1(G('3564', 'g'))}%、創泓科技 {s1(G('7714', 'g'))}%;奧義賽博 {s1(G('7823', 'g'))}%、全景軟體 {s1(G('8272', 'g'))}%。題材最純的長最慢。", src=""),
+         why=f"瑞祺電通 {s1(G('6416', 'g'))}%、其陽 {s1(G('3564', 'g'))}%、創泓科技 {s1(G('7714', 'g'))}%;奧義賽博 {s1(G('7823', 'g'))}%、全景軟體 {s1(G('8272', 'g'))}%。賣給企業的自有軟體長最慢。", src=""),
     dict(q="台灣《資通安全管理法》管得到的民間對象是?", options=["所有上市櫃公司", "員工 200 人以上的公司", "關鍵基礎設施提供者、公營事業等四類", "只有銀行"], answer=2,
          why="特定非公務機關只有四類:關鍵基礎設施提供者、公營事業、特定財團法人、受政府控制的事業。一般上市櫃公司不在罰則裡。", src=U_LAW),
     dict(q="金管會 2026 年 6 月的「金融業後量子密碼遷移參考指引」,性質是?", options=["強制、2027 年前換完", "強制、2030 年前換完", "參考指引、建議 2035 年前完成", "只適用外商銀行"], answer=2,
@@ -476,11 +515,14 @@ for u, d in [(l["src"], l["date"]) for l in LINKS] + [(v["src"], v["date"]) for 
         _seen.add(u)
         SOURCES.append(dict(title=urlparse(u).netloc.replace("www.", ""), url=u, date=d))
 EXCLUDED = [[str(x.get("code")), SL[str(x["code"])], "後量子密碼的媒體名單上有它,但查不到產品:" + str(x.get("why", "")).replace("代號依一般認知。", "").replace("代號依一般認知", "").strip()] for x in PQC.get("excluded", []) if str(x.get("code", "")) in SL.index and str(x.get("code")) not in MEMBERS][:12]
+EXCLUDED = [e for e in EXCLUDED if e[0] not in EX_ROW or e[0] in MEMBERS]
+EXCLUDED.append(["6870", SL["6870"], "主業是百貨、商場、連鎖品牌的收銀與會員系統(建置 63%、雲端維運 35%,2025 年報),沒有資安這個營收項目;年報寫資料安全是跟外部資安公司合作。"])
+EXCLUDED += [[c, SL[c], f"{x.get('sell', '')}。{x.get('why', '')}"] for c, x in EX_ROW.items() if c not in MEMBERS and c in SL.index]
 TREE = dict(
-    title="資安(晶片信任根・網安硬體・自有產品・服務・代理)", updated=TODAY,
-    question="「資安」這個名字底下是五種不同的生意。法規和後量子密碼逼出來的錢,會先落在哪一種?哪些公司的營收已經看得到?",
+    title="資安(晶片信任根・網安硬體・自有產品・防詐・服務・代理)", updated=TODAY,
+    question="「資安」這個名字底下是六種不同的生意。法規和後量子密碼逼出來的錢,會先落在哪一種?哪些公司的營收已經看得到?",
     thesis=(f"資安族群不是一種生意:賣矽智財的力旺毛利率 {n1(G('3529', 'gm'))}%、賣自有軟體的奧義賽博 {n1(G('7823', 'gm'))}%、賣人力與月租的中華資安 {n1(G('7765', 'gm'))}%、替原廠做盒子的立端 {n1(G('6245', 'gm'))}%、做代理的零壹 {n1(G('3029', 'gm'))}%。"
-            f"2026 前三季營收長最快的是做盒子和代理的(瑞祺電通 {s1(G('6416', 'g'))}%、創泓科技 {s1(G('7714', 'g'))}%),長最慢的反而是毛利率最高的自有軟體(奧義賽博 {s1(G('7823', 'g'))}%、全景軟體 {s1(G('8272', 'g'))}%)。"
+            f"2026 前三季營收長最快的是做盒子和代理的(瑞祺電通 {s1(G('6416', 'g'))}%、創泓科技 {s1(G('7714', 'g'))}%),長最慢的反而是賣給企業的自有軟體(奧義賽博 {s1(G('7823', 'g'))}%、全景軟體 {s1(G('8272', 'g'))}%)。"
             "原因是這一年的錢主要來自國際原廠的硬體換機和企業的大型建置專案,不是台灣的法規:資安法管得到的民間對象只有四類,金融業的後量子密碼文件是參考指引。"
             "後量子密碼的硬期限在美國(2030–2031 年),台廠目前講得出金額的只有力旺,而且九成以上是授權金。最近一個有日期、可以對答案的需求,是簡訊一次性密碼 2027 年第一季底開始退場。"),
     trunk=trunk_out(), branches=branch_out(), inertia=INERTIA, pains=PAINS, limits=LIMITS, claims=CLAIMS, excluded=EXCLUDED, quiz=QUIZ, sources=SOURCES, map=MAP)
@@ -488,7 +530,7 @@ TREE = dict(
 # ── 故事檔 ───────────────────────────────────────────────────
 import tree_story             # noqa: E402
 
-SEG_LABEL = {"service": "資安服務(賣人力與月租)", "product": "自有資安產品(賣自己的軟體與設備)", "chip": "安全矽智財", "hw": "網安硬體平台(替原廠做盒子)", "dist": "代理加值"}
+SEG_LABEL = {"service": "資安服務(賣人力與月租)", "product": "自有資安產品(賣自己的軟體與設備)", "fraud": "防詐(跟個人收廣告和訂閱)", "chip": "安全矽智財", "hw": "網安硬體平台(替原廠做盒子)", "dist": "代理加值", "cert": "產品資安檢測與認證(門票)"}
 FIN_DATE = "2026-11-14"
 
 
@@ -535,6 +577,26 @@ for c in MIND:
 CHECK.sort(key=lambda x: x["group"])
 N_CHECK = len(CHECK)
 
+ADD_G = {"6902": "① 真的漏掉,補上", "6146": "② 有關係,但不是主要營收", "7710": "② 有關係,但不是主要營收", "6870": "③ 查過,不是資安"}
+
+
+def add_group(c: str, x: dict) -> str:
+    if c in MEMBERS:
+        return "④ 全面盤點:這次新收"
+    return "⑤ 是資安公司,但在興櫃(系統沒有行情,只寫進說明)" if x.get("verdict") in ("收", "待查") and c not in SL.index else "⑥ 看過,沒收"
+
+
+ADD_ITEMS = [dict(group=ADD_G[c["code"]], text=f"{SL[c['code']]}:{x['found']}", by="公司", who="2026-12-31 查證", date="", src=str(x.get("src", "")), flag="✓" if x.get("flag") == "✓" and ok(x.get("src")) else "?", note="")
+             for c in RD.get("companies", []) if c["code"] in ADD_G for x in c.get("checked", [])[:1]]
+ADD_ITEMS += [dict(group=add_group(c, x), text=f"{x.get('name')}({c}):{x.get('sell', '')};資安占比:{x.get('pct', '')}。{x.get('why', '')}", by="公司" if x.get("grade") == "A" else "媒體", who="2026-12-31 查證",
+                   date="", src=str(x.get("src", "")), flag="✓" if x.get("flag") == "✓" and ok(x.get("src")) else "?", note="") for c, x in EX_ROW.items()]
+ADD_ITEMS.append(dict(group="⑦ 常被提到、但沒有掛牌", text="、".join(str(s).split(":")[0] for s in RE.get("not_listed", [])) + "。用公司名稱比對 2026-12-30 官方的上市、上櫃、興櫃名冊都沒有。", by="官方", who="2026-12-30 官方名冊比對", date="", src="", flag="?", note=""))
+for _i in ADD_ITEMS:                                          # 查證檔裡寫給整理者看的話,不放到畫面上
+    for _a, _b in (("GOGOLOOK:", "走著瞧(GOGOLOOK):"), ("要不要放進樹看門檻,因為占比查不到。", ""), ("線索說果核數位屬智冠是錯的:它是遊戲橘子集團公司", "果核數位是遊戲橘子集團公司、不是智冠的"),
+                   ("(線索寫緯軟)", "(以前叫緯軟)"), ("建議改收 7974。", "7974 寫在資安服務那一站。"), ("(我用兩個不同期間的數字粗算)", "(兩個不同期間的數字粗算)"), ("若信任根那一站要放韌體廠,可再考慮。", "")):
+        _i["text"] = _i["text"].replace(_a, _b)
+ADD_ITEMS.sort(key=lambda x: x["group"])
+
 TW_OF = {"Palo Alto Networks": "立端(媒體寫它是合作夥伴,公司沒證實);零壹代理它的產品(只看到摘要)", "Check Point": "創泓科技代理,占創泓 2026 上半年營收 25.6%",
          "CrowdStrike": "中華資安把它的端點防護放進中小企業月租方案", "Fortinet": "沒有查到具名的台灣代工廠", "Zscaler": ""}
 PLAYERS = [dict(name=p_.get("name", ""), camp=p_.get("country", ""), stage="原廠", headline=p_.get("headline", ""), slip="", tw=TW_OF.get(p_.get("name", ""), ""), facts=[item(x) for x in p_.get("facts", [])]) for p_ in RC.get("peers", [])]
@@ -549,13 +611,14 @@ WALLS = [dict(side=x.get("side", ""), date=x.get("date", ""), title=x.get("title
 
 
 def gm_rng(cs) -> str:
-    v = sorted(FIN[c]["gm"] for c in cs if FIN.get(c))
+    v = sorted(FIN[c]["gm"] for c in cs if FIN.get(c) and c in CARD_CODES)      # 12/31 補的幾家沒做公司卡,不混進區間
     return f"{v[0]:.0f}%" if len(v) == 1 or round(v[0]) == round(v[-1]) else f"{v[0]:.0f}–{v[-1]:.0f}%"
 
 
 GROUPS = [
     dict(name=f"賣矽智財(毛利率 {gm_rng(SEG['chip'])})", text="簽約收授權金、量產後收權利金。後量子相關的收入目前九成以上是授權金,權利金要等客戶晶片 2028–2030 年量產。", codes=SEG["chip"]),
     dict(name=f"賣自己的軟體與密碼設備({gm_rng(SEG['product'])})", text="毛利率高,但營收都在 3–6 億元上下、長得慢。奧義賽博還在虧;全景軟體和普鴻有八成左右是專案收入或跟著銀行專案走。", codes=SEG["product"]),
+    dict(name=f"跟個人收防詐訂閱與廣告({gm_rng(SEG['fraud'])})", text="走著瞧。毛利率高、營收年增兩成多,但付錢的是一般人和廣告主,賣給企業和政府的只占一成左右;另有近三成是小額放款。", codes=SEG["fraud"]),
     dict(name=f"賣人力與月租({gm_rng(SEG['service'])})", text="續約率九成以上、營收年增一到兩成。兩家毛利率都比去年低。", codes=SEG["service"]),
     dict(name=f"替原廠做盒子({gm_rng(SEG['hw'])})", text="九成外銷,客戶是國外資安軟體商與雲端服務商。2026 年長最快,跟的是原廠的硬體換機;也同時扛記憶體缺料與存貨。", codes=SEG["hw"]),
     dict(name=f"代理別人的產品({gm_rng(SEG['dist'])})", text="營收大、毛利率低。零壹的「資安」那一類含網路設備;創泓科技最大的品牌其實是資料中心網路設備。", codes=SEG["dist"]),
@@ -573,6 +636,11 @@ FOLLOW = {
     "3564": ("網安 72%(2026 前三季,去年同期 86%)", "公司說第三季成長來自新專案、不是漲價;營業利益只有 0.44 億元", "AI 伺服器與液冷 2027 年起逐步放量;存貨 15.26 億元"),
     "3029": ("網路與資安韌性 47%(含網路設備);AI 應用 4%", "第三季年增 47%,靠高科技製造業建廠的大型專案,硬體占比高、毛利率降到 10.56%", "2027 年審慎樂觀;拿到 HPE 全產品線代理"),
     "7714": ("資安品牌合計約六成(Check Point、F5、Tenable、Trellix);反無人機沒有單獨占比", "上半年營收年增 23.3%;第一大品牌是 Arista 網路設備(26.2%)", "陸軍反無人機採購有沒有得標;「AI、無人載具相關」占比(上半年 12.2%)"),
+}
+FOLLOW |= {
+    "6902": ("企業與政府防詐 9.3%(2026 前三季,第三季單季 11%);個人用戶的廣告與訂閱 63%", "訂閱、廣告與小額放款三塊都在長;海外占 45.6%", "企業端單季站穩 0.37 億元以上;2027 年獲利優於 2026 年(公司目標)"),
+    "6146": ("資安檢測沒有單獨揭露,約 1.3%", "美國限制部分國家的實驗室帶來轉單、AI 筆電與高階無線設備", "2027-12-11 歐盟網路韌性法全面適用;年報有沒有第一次單獨列出資安檢測"),
+    "7710": ("沒有揭露,最多在系統產品 5.2% 之內", "一個客製主機板專案占上半年營收 42%", "資安軟體 AiSafeguard 有沒有具名客戶;系統產品占比有沒有回升"),
 }
 FOLLOW_ROWS = [dict(code=c, share=a, driver=b, prog=d, by="公司", who="法說與公告", date=CLAIMS.get(c, {}).get("date", ""), src=co_src(c), flag="✓" if ok(co_src(c)) and CLAIMS.get(c, {}).get("flag", "✓") == "✓" else "?")
                for c, (a, b, d) in FOLLOW.items()]
@@ -639,7 +707,7 @@ for t in RC.get("timeline", []):
                    flag="✓" if t.get("flag") == "✓" and ok(t.get("src")) else "?", slipped=""))
 VIEW = [
     "先分生意,再看題材。同一個「資安」底下,毛利率從 12% 到 100%,2026 前三季營收年增從 +2% 到 +31%。把它們當成一群來看,會把代理商的營收成長算到資安軟體頭上。",
-    "2026 年營收長最快的是做盒子和代理的。我的判斷是這一年的錢主要來自國際原廠的硬體換機(Fortinet 硬體年增 37%)和企業建廠帶出來的大型專案,不是台灣的資安法。這兩個來源都跟景氣和缺料有關,要拿原廠下一季的硬體營收和接單出貨比來對。",
+    "2026 年營收長最快的是做盒子和代理的,接著是跟個人收錢的防詐。我的判斷是這一年的錢主要來自國際原廠的硬體換機(Fortinet 硬體年增 37%)和企業建廠帶出來的大型專案,不是台灣的資安法。這兩個來源都跟景氣和缺料有關,要拿原廠下一季的硬體營收和接單出貨比來對。",
     "台灣的法規推力比想像的小:資安法管得到的民間對象只有四類,金融業的後量子密碼是參考指引。有日期的是簡訊一次性密碼退場(2027-02 報告、3 月底開始)。金管會講的替代方式是人臉、指紋,沒有指定標準;這件事會不會變成全景軟體、普鴻的訂單,現在沒有證據。",
     "後量子密碼要分兩段看。連線加密靠瀏覽器和雲端更新就換了,不太需要另外買東西;要花錢的是簽章、憑證、金鑰保管的機器和晶片裡的信任根。晶片這一段從定案到量產要兩三年,所以力旺的授權金先動、權利金要到 2028–2030 年。台灣金融業 2026–2027 年花的主要是盤點與顧問的錢。",
     "兩家服務商的問題是毛利率,不是需求。中華資安多出來的營收是商品銷售;安碁資訊是人變貴。用 AI 看警示可以省時間,但省下來的錢留在服務商手上,還是被原廠的授權費或客戶的砍價拿走,目前沒有查核過的數字。",
@@ -658,10 +726,12 @@ STORY = dict(
              note="國外的資安股 2026 年被 AI 消息來回打了幾次。對台灣服務商,要看的是 AI 省下的人力會不會留在自己手上。"),
         dict(tab="線索對答案", title=f"12/20 貼進來的那張資安心智圖 {N_CHECK} 條線索,逐條對過", big=dict(num=f"{V_CNT['對']}/{N_CHECK}", label=f"對得上來源的條數。口徑不同 {V_CNT['口徑不同']} 條、查不到出處 {V_CNT['查不到']} 條、判「不對」{V_CNT['不對']} 條"),
              items=CHECK, note="「對得上」是指查到的來源有同樣的說法,多半是公司自己在法說講的,不等於第三方驗證過。口徑不同的幾條,差在期間(例如隔兩年比)或對象(例如只講政府客戶)。"),
+        dict(tab="12/31 補查", title="漏了誰?走著瞧是真的漏掉;名字像的不一定是", items=ADD_ITEMS,
+             note="判斷標準:公司自己揭露有在賣資安產品或服務,才進樹幹;只是產品要過認證的放枝葉;查不到的不收,理由寫在樹最下面的「別掛錯題材」。"),
     ],
     players=PLAYERS, prices=PRICES, walls=WALLS,
-    positions=dict(title="同一個「資安」,六種位置", axis="照「錢是怎麼賺的」分。括號裡是 2026 前三季毛利率(本機財報)。", groups=GROUPS,
-                   note="毛利率高不代表長得快:2026 年長最快的是毛利率最低的兩群。分法是我照主業歸的;中華資安也賣商品、瑞祺電通也開始賣服務,一家公司可能兩邊都沾。"),
+    positions=dict(title="同一個「資安」,七種位置", axis="照「錢是怎麼賺的」分。括號裡是 2026 前三季毛利率(本機財報)。", groups=GROUPS,
+                   note="毛利率高不代表長得快:2026 年長最快的,多半在毛利率最低的兩群(做盒子、代理);例外是走著瞧,毛利率近九成、營收也長兩成多。分法是我照主業歸的;中華資安也賣商品、瑞祺電通也開始賣服務,一家公司可能兩邊都沾。"),
     follow=dict(title="被叫做資安股的公司,營收靠什麼撐", rows=FOLLOW_ROWS, note="「題材占營收」各家口徑不同(產品別、品牌別、單季或全年),不能橫向相加。後量子密碼那一欄,只有力旺給得出金額。"),
     cards=dict(title="公司卡:核心技術、護城河、市場題材、未來風險、明年要盯", rows=CARD_ROWS,
                note="格式參考12/20 貼進來的那張資安心智圖,內容全部重查:每一條都標是誰說的、哪一天、有沒有開過原文。護城河多半是公司自己的說法,要拿續約率、客戶數這類數字去對。"),
@@ -683,7 +753,7 @@ if DROPPED:
 print("故事層:", json.dumps(ss, ensure_ascii=False))
 print(f"線索對答案 {N_CHECK} 條:", json.dumps(V_CNT, ensure_ascii=False))
 print("公司卡:", "、".join(f"{SL[r['code']]}({sum(len(r[k]) for k, _ in tree_story.CARD_KEYS)} 條" + (",缺 " + "/".join(r["missing"]) if r["missing"] else "") + ")" for r in CARD_ROWS))
-print("缺的來源檔:", "、".join(n for n, x in (("research_A", RA), ("research_B", RB), ("research_C", RC)) if not x) or "沒有")
+print("缺的來源檔:", "、".join(n for n, x in (("research_A", RA), ("research_B", RB), ("research_C", RC), ("research_D", RD), ("research_E", RE)) if not x) or "沒有")
 print("查核:", "全過" if not bad else "\n  " + "\n  ".join(bad))
 if "--write" in sys.argv and not bad:
     os.makedirs("data/industry_trees/_story", exist_ok=True)

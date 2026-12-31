@@ -1,0 +1,216 @@
+<title>第三季每股賺 0.92 元,大部分是子公</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#dfe4ea;font-family:'Microsoft JhengHei','Noto Sans TC',sans-serif;
+  color:#1c2733;line-height:1.5;font-size:14px}
+.wrap{max-width:1640px;margin:0 auto;padding:10px}
+.hd{background:linear-gradient(100deg,#0d2b52 0%,#123c6e 70%,#1b5fa8 100%);color:#fff;
+  border-radius:8px;padding:10px 16px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.hd h1{font-size:25px;font-weight:900;letter-spacing:.5px}
+.hd h1 b{color:#ffd84d}
+.hd .sub{font-size:13px;margin-top:3px;color:#cfe2ff;font-weight:700}
+.hd .brand{text-align:right;font-size:11px;color:#9fc3f0;white-space:nowrap}
+.hd .brand .bx{border:2px solid #ffd84d;color:#ffd84d;font-weight:900;font-size:13.5px;
+  padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:stretch}
+.col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.card{background:#fff;border-radius:8px;box-shadow:0 1px 3px rgba(13,43,82,.2);overflow:hidden;
+  display:flex;flex-direction:column}
+.card.grow{flex:1}
+.card.grow .cb{flex:1;display:flex;flex-direction:column}
+.card.grow .cb .flow{flex:1;justify-content:space-between}
+.card.grow .cb ul.ck{flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.card .ct{background:#0d2b52;color:#fff;font-weight:900;font-size:15.5px;padding:6px 11px;
+  display:flex;justify-content:space-between;align-items:baseline}
+.card .ct small{color:#9fc3f0;font-weight:400;font-size:11px}
+.card .cb{padding:9px 11px}
+ul.ck{list-style:none}
+ul.ck li{padding:4px 0 4px 26px;position:relative;font-size:13.8px;font-weight:700}
+ul.ck li::before{content:"✔";position:absolute;left:2px;color:#15903f;font-weight:900}
+ul.ck li.wn::before{content:"⚠";color:#d98400}
+ul.ck li.xx::before{content:"✘";color:#c0392b}
+ul.ck li b{color:#c0392b}
+.bignums{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.bn{background:#f2f6fb;border:1px solid #d7e3f2;border-radius:8px;padding:8px 4px}
+.bn .k{font-size:12.5px;color:#456;font-weight:800}
+.bn .v{font-size:23px;font-weight:900;color:#c0392b;font-family:Arial,sans-serif;letter-spacing:-.5px}
+.bn .d{font-size:11.5px;color:#567;font-weight:700}
+.up2{color:#c0392b;font-weight:800}.dn2{color:#15903f;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:2px 0}
+th{background:#eaf1f9;color:#0d2b52;font-weight:900;padding:5px 7px;text-align:left;border:1px solid #d7e3f2}
+td{padding:5px 7px;border:1px solid #e4ebf4;font-weight:700}
+td.n{font-family:Arial;font-weight:800}
+.rd{color:#c0392b}.gn{color:#15903f}.yl{background:#fff6d6}
+.flow{display:flex;flex-direction:column;gap:5px}
+.fbox{background:#eaf3ff;border:1.5px solid #8fb7e8;border-radius:8px;padding:6px 10px;
+  font-size:13px;font-weight:700;text-align:center;color:#0d2b52}
+.fbox small{display:block;color:#567;font-weight:600;font-size:11.5px}
+.fbox.hot{background:#fff3f0;border-color:#e8a194;color:#a03022}
+.farr{text-align:center;color:#1b5fa8;font-weight:900;line-height:.9}
+.donutrow{display:flex;gap:12px;align-items:center}
+.donut{width:128px;height:128px;border-radius:50%;flex:none;position:relative}
+.donut::after{content:attr(data-c);position:absolute;inset:32px;background:#fff;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:#0d2b52;text-align:center}
+.lg{font-size:13px;flex:1}
+.lg div{display:flex;align-items:center;gap:6px;padding:2.5px 0;font-weight:700}
+.lg i{width:11px;height:11px;border-radius:3px;flex:none}
+.lg small{color:#567;font-weight:600;margin-left:auto;text-align:right}
+.bars{display:flex;gap:16px;align-items:flex-end;min-height:96px;margin-top:10px;padding:4px 6px 0;justify-content:center}
+.bar{width:64px;text-align:center;font-size:11.5px;font-weight:800;color:#345}
+.bar i{display:block;border-radius:4px 4px 0 0}
+.bar .pv{color:#c0392b;font-size:13px;font-family:Arial}
+.risk{background:#fdf0f2}
+.risk .ct{background:#8e2437}
+.risk ul.ck li::before{content:"⚠";color:#c0392b}
+.note{font-size:11.5px;color:#678;margin-top:4px;line-height:1.45}
+.ft{text-align:center;font-size:11.5px;color:#56687e;margin-top:10px}
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;gap:8px;align-items:stretch}
+.row.r1{grid-template-columns:1fr}.row.r2{grid-template-columns:1fr 1fr}.row.r3{grid-template-columns:repeat(3,1fr)}
+.row.r21{grid-template-columns:2fr 1fr}.row.r12{grid-template-columns:1fr 2fr}
+.card .src{font-size:11.5px;color:#678;font-weight:600;line-height:1.45;margin-top:6px}
+/* 2026-11-19 版面修正(使用者:「字體調整 要不然海報要更大吧?」「有人海報空一堆嗎?」)
+   原本固定 1180px 切三欄:每欄 385px,表格被擠爛;後來改一列一列對齊,短卡片旁邊又留一大塊空白。
+   現在:卡片照順序由上往下流,瀏覽器自動把各欄排到一樣高(不留洞);七欄以上的表格自動佔滿整列。
+   一般寬度兩欄,≥1500px 三欄,手機一欄。舊海報的三個 .col 只是容器,拆掉讓卡片一起流。 */
+.card .ct{flex-wrap:wrap;gap:0 10px}
+.card .ct small{flex:1 1 170px;text-align:right}
+.card .cb{overflow-x:auto}
+td.n{white-space:nowrap}
+.bn .v{white-space:nowrap}
+.bignums{grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}
+.bn{padding:8px 2px}
+.bn .v{font-size:20px;letter-spacing:-.8px}
+.grid,.flowc{display:block;column-count:2;column-gap:8px}
+.grid>.col{display:contents}
+.grid .card,.flowc>.card{break-inside:avoid;margin-bottom:8px}
+.grid .card:has(th:nth-child(7)){column-span:all}
+.flowc>.wide{column-span:all;margin-bottom:8px}
+.flowc>.wide>.card{margin-bottom:0}
+.row>.col>.card:last-child{flex:1}
+svg.ch{width:100%;height:auto;display:block}
+a.sl{color:inherit;text-decoration:underline dotted #7a8aa0;text-underline-offset:3px;cursor:pointer}
+a.sl:hover{color:#1b5fa8;text-decoration:underline}
+.hd a.sl{font-size:13px;font-weight:700;margin-left:10px;color:#cfe2ff}
+.lgd{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;font-weight:700;color:#345;margin-bottom:4px}
+.lgd i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.hb{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;align-items:center;font-size:12.5px;font-weight:700}
+.hb .bar1{height:11px;border-radius:0 4px 4px 0;display:inline-block;vertical-align:middle}
+.hb .val{font-family:Arial;font-weight:800;margin-left:5px;font-size:12px}
+@media (min-width:1500px){.grid,.flowc{column-count:3}}
+@media (max-width:900px){.grid,.flowc{column-count:1}
+  .row.r2,.row.r3,.row.r21,.row.r12{grid-template-columns:1fr}}
+/* 排版程式跑完後的狀態(.pk):卡片已分進各欄,欄底拉齊 */
+.pk{column-count:1 !important;display:flex !important;flex-direction:column;gap:8px}
+.pk .card,.pk>.wide{margin-bottom:0 !important}
+.pkrow{display:flex;gap:8px;align-items:stretch}
+.pkcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:8px}
+.pkcol>.card{flex:1 1 auto}
+.pking .pkrow{align-items:flex-start}
+.pking .pkcol>.card{flex:none}
+/* 題材風格:個股=深藍(預設)、比較型=青綠、事件研究=深灰琥珀 */
+.t-compare .hd{background:linear-gradient(100deg,#0a3338 0%,#0f4c52 70%,#16868c 100%)}
+.t-compare .card .ct{background:#0d4046}
+.t-compare th{background:#e6f3f3;color:#0d4046}
+.t-compare .hd .sub{color:#c9eef0}.t-compare .hd .brand{color:#9fd8dc}
+.t-event .hd{background:linear-gradient(100deg,#1c222b 0%,#2f3945 70%,#6b4a12 100%)}
+.t-event .hd h1 b{color:#ffb74d}.t-event .hd .brand .bx{border-color:#ffb74d;color:#ffb74d}
+.t-event .card .ct{background:#27303b}
+.t-event th{background:#eef0f3;color:#27303b}
+.t-event .hd .sub{color:#e3e8ee}.t-event .hd .brand{color:#b9c2cd}
+.t-scan .hd{background:linear-gradient(100deg,#1d1838 0%,#2e2660 70%,#5a3fa0 100%)}
+.t-scan .hd h1 b{color:#ffd84d}.t-scan .card .ct{background:#2a2350}
+.t-scan th{background:#eeecf7;color:#2a2350}
+.t-scan .hd .sub{color:#e0dcf5}.t-scan .hd .brand{color:#b9b0e0}
+.t-event .risk .ct,.t-compare .risk .ct,.t-scan .risk .ct{background:#8e2437}
+</style>
+<script id="pk">
+(function(){
+  // 排版:先量每張卡片在一欄寬度下的高度;放不下(表格會被切)的卡片改佔整列;
+  // 其餘的在每一段裡「由高到低、放進目前最短的那一欄」,欄內再照原本順序排;最後各欄拉到一樣高。
+  function nth(el){var m=0;el.querySelectorAll('tr').forEach(function(r){var k=r.querySelectorAll('th').length;if(k>m)m=k;});return m;}
+  function pack(){
+    var c=document.querySelector('.grid,.flowc'); if(!c) return;
+    if(!c._items){
+      var it=[];
+      if(c.classList.contains('grid')) c.querySelectorAll('.col > .card').forEach(function(x){it.push(x);});
+      else Array.prototype.forEach.call(c.children,function(x){it.push(x);});
+      // 每日掃描類:主角是排行榜——沒有指定滿寬區塊時,把最大的那張表移到最前面、佔滿整列
+      var w=document.querySelector('.wrap'), kind=w&&w.dataset?w.dataset.kind:'';
+      if(kind==='scan'&&!it.some(function(x){return x.classList.contains('wide');})){
+        var bi=-1,bs=0; it.forEach(function(x,i){var s=x.querySelectorAll('tr').length*nth(x); if(s>bs){bs=s;bi=i;}});
+        if(bi>=0&&bs>=40){var h=it.splice(bi,1)[0]; h.classList.add('wide'); it.unshift(h);}
+      }
+      c._items=it;
+    }
+    var W=c.clientWidth, n=W>=1500?3:(W>=900?2:1);
+    if(c._n===n) return; c._n=n;
+    while(c.firstChild) c.removeChild(c.firstChild);
+    c.classList.add('pk');c.classList.add('pking');
+    if(n===1){c._items.forEach(function(el){c.appendChild(el);});c.classList.remove('pking');return;}
+    var colW=(W-8*(n-1))/n;
+    var probe=document.createElement('div');probe.className='pkcol';probe.style.cssText='flex:none;width:'+colW+'px';
+    c.appendChild(probe);
+    var info=c._items.map(function(el,i){
+      if(el.classList.contains('wide')) return {el:el,wide:true,i:i};
+      probe.appendChild(el);
+      var cb=el.querySelector('.cb'), ov=!!cb&&cb.scrollWidth>cb.clientWidth+2, h=el.offsetHeight;
+      probe.removeChild(el);
+      return {el:el,wide:ov,h:h,i:i};
+    });
+    c.removeChild(probe);
+    var seg=[];
+    function flush(){
+      if(!seg.length) return;
+      // 欄數:先試最多欄;各欄高度差超過 200px(一張大卡片把某一欄撐高)就少一欄再試,至少兩欄
+      function lay(k){var cs=[];for(var j=0;j<k;j++) cs.push({h:0,items:[]});
+        seg.slice().sort(function(x,y){return y.h-x.h;}).forEach(function(it){
+          var best=cs[0]; cs.forEach(function(d){if(d.h<best.h) best=d;});
+          best.items.push(it); best.h+=it.h+8;});
+        var hi=0,lo=1e9; cs.forEach(function(d){if(d.h>hi)hi=d.h;if(d.h<lo)lo=d.h;});
+        return {cs:cs,imb:hi-lo};}
+      var k=Math.min(n,seg.length), pick=lay(k);
+      while(k>2&&pick.imb>200){var alt=lay(k-1); if(alt.imb<pick.imb){pick=alt;k--;} else break;}
+      var cols=pick.cs, r=document.createElement('div'); r.className='pkrow';
+      cols.forEach(function(d){d.items.sort(function(x,y){return x.i-y.i;});});
+      cols.sort(function(x,y){return x.items[0].i-y.items[0].i;});
+      cols.forEach(function(d){var e=document.createElement('div');e.className='pkcol';
+        d.items.forEach(function(it){e.appendChild(it.el);}); r.appendChild(e);});
+      c.appendChild(r); seg=[];
+    }
+    info.forEach(function(it){ if(it.wide){flush();c.appendChild(it.el);} else seg.push(it); });
+    flush();
+    c.classList.remove('pking');
+  }
+  var t; function later(){clearTimeout(t);t=setTimeout(pack,120);}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',pack); else pack();
+  window.addEventListener('load',function(){var c=document.querySelector('.grid,.flowc');if(c){c._n=0;pack();}});
+  window.addEventListener('resize',later);
+})();
+</script>
+
+<div class="wrap">
+<div class="hd"><div><h1>為升<b>(2231)</b>深度研究總整理<a class="sl" href="/個股?code=2231" target="_blank" rel="noopener">開個股頁 →</a></h1><div class="sub">第三季每股賺 0.92 元,大部分是子公司賣辦公室。毛利率有變好,但營收還在掉,本業賺的還不夠付利息</div></div>
+<div class="brand"><span class="bx">汽車感測器、胎壓偵測、雷達</span><br>TW·BACKTEST 深度研究</div></div>
+<div class="grid"><div class="col"><div class="card grow"><div class="ct">投資結論(重點先看)</div><div class="cb"><ul class='ck'><li class="wn">●<b>融資是有在買,但剛開始、量很小</b>:12/17 的 2,140 張 → 12/30 的 2,384 張(+244 張)。一年前是 5,917 張,現在只用掉額度 7%</li><li class="xx">●★<b>第三季的漂亮數字是賣房子</b>:子公司至鴻 6/26 公告賣中和兩戶辦公室(賣價 3.31 億),第三季入帳賺 1.52 億。扣掉之後,第三季每股大約只賺 0.06–0.23 元</li><li>●<b>有變好的地方</b>:毛利率 42.1%(去年第三季 31.9%);前三季費用少 9%;本業第三季賺 0.34 億,去年同期虧 0.14 億</li><li class="xx">●<b>還沒變好的地方</b>:營收年年少,11 月 −17%、前 11 月 −16%。汽車零件部門第三季虧 0.48 億,去年同期小賺</li><li class="wn">?<b>反無人機還沒有營收</b>:公司 12/29 說明年第二、三季才開始驗收,第三季之後才認列。320 億是政府預算,不是它的訂單</li><li class="wn">★2027 年每股盈餘我們估 0.82(差 -0.24、好 1.63);收盤 77.9 元等於 95 倍,好的情況也要 48 倍。查不到法人預估</li></ul><div class="src">●2026 第三季合併財報原檔與附註、月營收、6/26 至鴻處分不動產公告;?12/29 與 9/29 法說整理(James 逐字稿、富果);★我們的假設</div></div></div><div class="card "><div class="ct">融資、外資、大戶各在做什麼</div><div class="cb"><table><tr><th></th><th>最近</th><th>拉長看</th></tr>
+<tr class="yl"><td><b>融資</b></td><td>12/17 之後 +244 張</td><td>一年 −3,533 張(少六成)</td></tr>
+<tr><td>外資</td><td>同一段 −58 張</td><td>近 60 天 +308 張;近一年 −2,174 張</td></tr>
+<tr><td>千張大戶</td><td>12/18 占 59.5%</td><td>5 月底 62.7%,22 位變 17 位</td></tr>
+<tr><td>股價</td><td>同一段 −0.8%</td><td>4/22 收 142.5 → 11/20 收 67.7 → 77.9 元</td></tr></table>
+<div class="note">●融資從半年低點回升一成的情況,2024 年以來有 12 次,20 天後上漲的只有 5 次,看不出方向。<br>
+★融資大減多半是股價腰斬時認賠離場;現在這 244 張,約占同一段成交量的 14%。</div></div></div><div class="card "><div class="ct">營運結構</div><div class="cb"><table><tr><th>第三季各部門賺賠(財報附註)</th><th>去年</th><th>今年</th></tr>
+<tr><td><b>汽車零件</b></td><td class="n">+0.02 億</td><td class="n"><b>−0.48 億</b></td></tr>
+<tr class="yl"><td><b>通訊監控、工程</b>(含賣房 1.52 億)</td><td class="n">−0.13 億</td><td class="n"><b>+1.70 億</b></td></tr></table>
+<table><tr><th>子公司前三季賺賠</th><th>持股</th><th>整家公司</th></tr>
+<tr><td>至鴻(通訊、政府工程;賣房的是它)</td><td class="n">76.9%</td><td class="n">+1.95 億</td></tr>
+<tr><td>為昇科(毫米波雷達)</td><td class="n">51.2%</td><td class="n"><b>−1.18 億</b></td></tr>
+<tr><td>立承(影像監控)</td><td class="n">60.5%</td><td class="n"><b>−1.25 億</b></td></tr></table>
+<div class="note">●做雷達的為昇科現在還在虧錢。<br>★兩戶公告預估合計賺 2.08 億,合併報表認 1.52 億;從帳上土地減少的金額看,兩戶應該都已入帳,第四季不會再有這筆。</div><b>營收、毛利率、淨利</b>(深=公布、淺=估;藍色區塊=差到好;2026 含賣房)<svg viewBox="0 0 620 470" width="100%" role="img" aria-label="為升 營收、毛利率、淨利" font-family="Microsoft JhengHei,sans-serif"><text x="10" y="16" font-size="15" font-weight="700" fill="#1c2733">營收(億元)</text><line x1="10" x2="610" y1="134" y2="134" stroke="#b8c2cc"/><rect x="36.0" y="56.8" width="48" height="77.2" rx="4" fill="#5b7f95" opacity="1"><title>為升 2023 營收(億元):44.0</title></rect><text x="60.0" y="50.8" text-anchor="middle" font-size="14" fill="#1c2733">44.0</text><rect x="136.0" y="52.0" width="48" height="82.0" rx="4" fill="#5b7f95" opacity="1"><title>為升 2024 營收(億元):46.7</title></rect><text x="160.0" y="46.0" text-anchor="middle" font-size="14" fill="#1c2733">46.7</text><rect x="236.0" y="69.8" width="48" height="64.2" rx="4" fill="#5b7f95" opacity="1"><title>為升 2025 營收(億元):36.5</title></rect><text x="260.0" y="63.8" text-anchor="middle" font-size="14" fill="#1c2733">36.5</text><rect x="336.0" y="81.2" width="48" height="52.8" rx="4" fill="#5b7f95" opacity="0.45"><title>為升 2026 估 營收(億元):30.1</title></rect><text x="360.0" y="75.2" text-anchor="middle" font-size="14" fill="#1c2733">30.1</text><rect x="436.0" y="76.6" width="48" height="57.4" rx="4" fill="#5b7f95" opacity="0.45"><title>為升 2027 估 營收(億元):32.7</title></rect><text x="460.0" y="70.6" text-anchor="middle" font-size="14" fill="#1c2733">32.7</text><rect x="536.0" y="70.6" width="48" height="63.4" rx="4" fill="#5b7f95" opacity="0.45"><title>為升 2028 估 營收(億元):36.1</title></rect><text x="560.0" y="64.6" text-anchor="middle" font-size="14" fill="#1c2733">36.1</text><text x="10" y="166" font-size="15" font-weight="700" fill="#1c2733">毛利率(%)</text><polygon points="360.0,229.6 460.0,208.1 560.0,203.4 560.0,250.3 460.0,250.3" fill="#2f6db5" opacity=".15"><title>差到好的範圍</title></polygon><line x1="60.0" y1="205.7" x2="160.0" y2="270.2" stroke="#2f6db5" stroke-width="2"/><line x1="160.0" y1="270.2" x2="260.0" y2="272.6" stroke="#2f6db5" stroke-width="2"/><line x1="260.0" y1="272.6" x2="360.0" y2="229.6" stroke="#2f6db5" stroke-width="2" stroke-dasharray="5 4"/><line x1="360.0" y1="229.6" x2="460.0" y2="222.1" stroke="#2f6db5" stroke-width="2" stroke-dasharray="5 4"/><line x1="460.0" y1="222.1" x2="560.0" y2="222.1" stroke="#2f6db5" stroke-width="2" stroke-dasharray="5 4"/><circle cx="60.0" cy="205.7" r="4.5" fill="#2f6db5" stroke="#fff" stroke-width="2"><title>為升 2023 毛利率 39.8%</title></circle><text x="60.0" y="196.7" text-anchor="middle" font-size="14" fill="#1c2733" stroke="#fff" stroke-width="4" paint-order="stroke">39.8</text><circle cx="160.0" cy="270.2" r="4.5" fill="#2f6db5" stroke="#fff" stroke-width="2"><title>為升 2024 毛利率 32.9%</title></circle><text x="160.0" y="261.2" text-anchor="middle" font-size="14" fill="#1c2733" stroke="#fff" stroke-width="4" paint-order="stroke">32.9</text><circle cx="260.0" cy="272.6" r="4.5" fill="#2f6db5" stroke="#fff" stroke-width="2"><title>為升 2025 毛利率 32.6%</title></circle><text x="260.0" y="263.6" text-anchor="middle" font-size="14" fill="#1c2733" stroke="#fff" stroke-width="4" paint-order="stroke">32.6</text><circle cx="360.0" cy="229.6" r="4.5" fill="#2f6db5" stroke="#fff" stroke-width="2"><title>為升 2026 毛利率 37.2%</title></circle><text x="360.0" y="220.6" text-anchor="middle" font-size="14" fill="#1c2733" stroke="#fff" stroke-width="4" paint-order="stroke">37.2</text><circle cx="460.0" cy="222.1" r="4.5" fill="#2f6db5" stroke="#fff" stroke-width="2"><title>為升 2027 毛利率 38.0%</title></circle><text x="460.0" y="213.1" text-anchor="middle" font-size="14" fill="#1c2733" stroke="#fff" stroke-width="4" paint-order="stroke">38.0</text><circle cx="560.0" cy="222.1" r="4.5" fill="#2f6db5" stroke="#fff" stroke-width="2"><title>為升 2028 毛利率 38.0%</title></circle><text x="560.0" y="213.1" text-anchor="middle" font-size="14" fill="#1c2733" stroke="#fff" stroke-width="4" paint-order="stroke">38.0</text><text x="10" y="316" font-size="15" font-weight="700" fill="#1c2733">稅後淨利(億元)</text><line x1="10" x2="610" y1="434" y2="434" stroke="#b8c2cc"/><rect x="36.0" y="356.1" width="48" height="77.9" rx="4" fill="#3f8f6b" opacity="1"><title>為升 2023 稅後淨利(億元):4.3</title></rect><text x="60.0" y="350.1" text-anchor="middle" font-size="14" fill="#1c2733">4.3</text><rect x="136.0" y="352.0" width="48" height="82.0" rx="4" fill="#3f8f6b" opacity="1"><title>為升 2024 稅後淨利(億元):4.6</title></rect><text x="160.0" y="346.0" text-anchor="middle" font-size="14" fill="#1c2733">4.6</text><rect x="236.0" y="433.0" width="48" height="1.0" rx="4" fill="#3f8f6b" opacity="1"><title>為升 2025 稅後淨利(億元):-2.2</title></rect><text x="260.0" y="427.0" text-anchor="middle" font-size="14" fill="#1c2733">-2.2</text><rect x="336.0" y="402.1" width="48" height="31.9" rx="4" fill="#3f8f6b" opacity="0.45"><title>為升 2026 估 稅後淨利(億元):1.8</title></rect><text x="360.0" y="396.1" text-anchor="middle" font-size="14" fill="#1c2733">1.8</text><rect x="436.0" y="414.0" width="48" height="20.0" rx="4" fill="#3f8f6b" opacity="0.45"><title>為升 2027 估 稅後淨利(億元):1.1</title></rect><text x="460.0" y="408.0" text-anchor="middle" font-size="14" fill="#1c2733">1.1</text><rect x="536.0" y="404.1" width="48" height="29.9" rx="4" fill="#3f8f6b" opacity="0.45"><title>為升 2028 估 稅後淨利(億元):1.7</title></rect><text x="560.0" y="398.1" text-anchor="middle" font-size="14" fill="#1c2733">1.7</text><text x="60.0" y="456" text-anchor="middle" font-size="14" fill="#5d6b78">2023</text><text x="160.0" y="456" text-anchor="middle" font-size="14" fill="#5d6b78">2024</text><text x="260.0" y="456" text-anchor="middle" font-size="14" fill="#5d6b78">2025</text><text x="360.0" y="456" text-anchor="middle" font-size="14" fill="#5d6b78">2026 估</text><text x="460.0" y="456" text-anchor="middle" font-size="14" fill="#5d6b78">2027 估</text><text x="560.0" y="456" text-anchor="middle" font-size="14" fill="#5d6b78">2028 估</text></svg></div></div><div class="card "><div class="ct">籌碼體檢(系統自動)</div><div class="cb"><table><tr><th>指標</th><th>數字</th><th>判讀</th></tr><tr><td>外資30日</td><td class="n"><span class="dn2">▼20 張</span></td><td>賣方</td></tr><tr><td>投信30日</td><td class="n"><span>+0 張</span></td><td>缺席</td></tr><tr><td>融資20日</td><td class="n"><span class="up2">▲211 張(餘 2,384)</span></td><td>中性</td></tr></table></div></div></div><div class="col"><div class="card "><div class="ct">最新財報(2026-09)</div><div class="cb"><div class="bignums"><div class="bn"><div class="k">營收</div><div class="v">7.51 億</div><div class="d"><span class="dn2">▼年增 -17%</span></div></div><div class="bn"><div class="k">毛利率</div><div class="v">42.11%</div><div class="d"><span class="up2">▲10.2pp YoY</span></div></div><div class="bn"><div class="k">營益率</div><div class="v">4.47%</div><div class="d"><span class="up2">▲6.0pp YoY</span></div></div><div class="bn"><div class="k">EPS</div><div class="v">0.92</div><div class="d"><span class="up2">▲去年同期 0.28</span></div></div></div><div class="bars"><div class="bar"><span class="pv">31.87%</span><i style="height:48.43695084303016px;background:#8fb7e8"></i>毛利率 去年</div><div class="bar"><span class="pv">42.11%</span><i style="height:64.0px;background:#2f6db5"></i>毛利率 09</div><div class="bar"><span class="pv">-1.57%</span><i style="height:6px;background:#f3cf8e"></i>營益率 去年</div><div class="bar"><span class="pv">4.47%</span><i style="height:6.793635715981952px;background:#f0a63a"></i>營益率 09</div></div><div class="note">●EPS 0.92 裡含賣辦公室;看本業要看營益率 4.5%。</div></div></div><div class="card "><div class="ct">營收動能與預估<small>系統預估模型</small></div><div class="cb"><table><tr><th>月份</th><th>億</th><th>YoY</th></tr><tr><td>2026-09</td><td class="n">2.77 億</td><td class="n"><span class="dn2">▼12%</span></td></tr><tr><td>2026-10</td><td class="n">2.27 億</td><td class="n"><span class="dn2">▼28%</span></td></tr><tr><td>2026-11</td><td class="n">2.42 億</td><td class="n"><span class="dn2">▼17%</span></td></tr></table><table><tr><th>月份</th><th>去年同月</th><th>保守 -27.9%</th><th>中性 -17.1%</th><th>樂觀 -12.2%</th></tr><tr><td><b>2026-12</b></td><td class="n">4.44 億</td><td class="n">3.20</td><td class="n yl"><b>3.68</b></td><td class="n rd">3.90</td></tr><tr><td><b>2027-01</b></td><td class="n">3.18 億</td><td class="n">2.29</td><td class="n yl"><b>2.63</b></td><td class="n rd">2.79</td></tr></table><div class="note">系統三情境(近三月動能外推)。<b>①1/10 前公布 12 月營收:我們用 3.0 億;看年減有沒有縮小。②明年第一季:反無人機標案有沒有真的得標、金額多少。③3 月底年報:第四季本業有沒有虧、上海子公司的損失認列多少。④融資:繼續增加而股價過不了季線 81.8 元,代表買盤只有融資。</b></div></div></div><div class="card "><div class="ct">客戶與供應鏈位置</div><div class="cb"><table><tr><th>賣什麼(前三季營收)</th><th>去年</th><th>今年</th><th></th></tr>
+<tr><td>汽車電機開關</td><td class="n">7.74 億</td><td class="n">5.72 億</td><td class="n">−26%</td></tr>
+<tr><td>汽車安全件及系統</td><td class="n">9.16 億</td><td class="n">8.88 億</td><td class="n">−3%</td></tr>
+<tr><td>通訊設備、工程及其他</td><td class="n">9.11 億</td><td class="n">7.78 億</td><td class="n">−15%</td></tr></table>
+<table><tr><th>賣到哪裡(前三季)</th><th>去年</th><th>今年</th></tr>
+<tr><td>美國</td><td class="n">10.47 億</td><td class="n">8.50 億</td></tr><tr><td>台灣</td><td class="n">8.22 億</td><td class="n">7.64 億</td></tr><tr><td>中國</td><td class="n">2.01 億</td><td class="n">1.77 億</td></tr></table>
+<div class="note">●三家客戶占應收帳款 39%。</div></div></div></div><div class="col"><div class="card "><div class="ct">股價檯階</div><div class="cb"><table><tr><th>價位</th><th>相對 77.9</th><th>意義</th></tr><tr><td>67.7 元</td><td class="n"><span class="dn2">▼13%</span></td><td>年低</td></tr><tr class="yl"><td><b>78.8 元</b></td><td class="n"><span class="up2">▲1%</span></td><td>MA20:<b>站回前只是反彈</b></td></tr><tr><td>142.5 元</td><td class="n"><span class="up2">▲83%</span></td><td>年高(距高 -45%)</td></tr></table><div class="note">77.9 元(12/30 收盤)。月線 78.8、季線 81.8。</div></div></div><div class="card "><div class="ct">估明後年(差/中/好)<small>自己估的,不是公司財測</small></div><div class="cb"><b>2027 年每股盈餘:我們 0.82(查不到法人預估;2024 年 3.37、2025 年 −1.63)</b><div style="font-size:14px;margin:2px 0 8px">2027 年每股盈餘(元)。<b style="color:#2f6db5">● 藍=我們</b>(條=差到好,圓點=中);<b style="color:#e07b00">▮ 橘=投顧</b>(條=最低到最高,直線=平均,◇=單一投顧)。每一列刻度不同,只能同一列上下比。</div><svg viewBox="0 0 580 104" width="100%" role="img" aria-label="2027 預估 EPS 對照" font-family="Microsoft JhengHei,sans-serif"><text x="436" y="20" text-anchor="middle" font-size="13" fill="#5d6b78">我們</text><text x="492" y="20" text-anchor="middle" font-size="13" fill="#5d6b78">投顧平均</text><text x="550" y="20" text-anchor="middle" font-size="13" fill="#5d6b78">差多少</text><line x1="0" x2="580" y1="34" y2="34" stroke="#dfe5ea"/><line x1="127.6" x2="127.6" y1="42" y2="92" stroke="#5d6b78" stroke-width="1"/><text x="4" y="62" font-size="16" font-weight="700" fill="#1c2733">為升</text><text x="4" y="81" font-size="12.5" fill="#5d6b78">2231</text><rect x="88.0" y="54" width="308.6" height="8" rx="4" fill="#2f6db5" opacity=".45"><title>為升 我們:差 -0.24、中 0.82、好 1.63</title></rect><circle cx="262.9" cy="58" r="6.5" fill="#2f6db5" stroke="#ffffff" stroke-width="2"/><text x="88.0" y="49" text-anchor="start" font-size="12" fill="#5d6b78">-0.2</text><text x="396.6" y="49" text-anchor="end" font-size="12" fill="#5d6b78">1.6</text><text x="262.9" y="49" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">0.82</text><text x="92" y="82" font-size="12.5" fill="#5d6b78">沒有投顧在估</text><text x="521.0" y="72" text-anchor="middle" font-size="14" fill="#5d6b78">—</text><text x="436" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">0.82</text></svg><table><tr><th>年度</th><th>情況</th><th>營收</th><th>毛利率</th><th>EPS</th><th>現價等於</th></tr><tr><td>2027</td><td><b>差</b></td><td class="n">28.3 億</td><td class="n">35%</td><td class="n"><b>-0.24</b></td><td class="n">虧損</td></tr><tr class=yl><td></td><td><b>中</b></td><td class="n">32.7 億</td><td class="n">38%</td><td class="n"><b>0.82</b></td><td class="n">95 倍</td></tr><tr><td></td><td><b>好</b></td><td class="n">37.9 億</td><td class="n">39.5%</td><td class="n"><b>1.63</b></td><td class="n">48 倍</td></tr><tr><td>2028</td><td><b>差</b></td><td class="n">28.5 億</td><td class="n">35%</td><td class="n"><b>-0.24</b></td><td class="n">虧損</td></tr><tr class=yl><td></td><td><b>中</b></td><td class="n">36.1 億</td><td class="n">38%</td><td class="n"><b>1.23</b></td><td class="n">63 倍</td></tr><tr><td></td><td><b>好</b></td><td class="n">44.7 億</td><td class="n">40%</td><td class="n"><b>2.51</b></td><td class="n">31 倍</td></tr></table><b>以後靠什麼賺</b>(中間情況的營收占比)<table><tr><th>年度</th><th>開關感測器</th><th>胎壓、雷達</th><th>通訊工程</th><th>反無人機、半導體代工</th></tr><tr><td>2026 估</td><td class="n">25%</td><td class="n">40%</td><td class="n">35%</td><td class="n">0%</td></tr><tr class="yl"><td>2027 估</td><td class="n">25%</td><td class="n">39%</td><td class="n">33%</td><td class="n">3%</td></tr><tr class="yl"><td>2028 估</td><td class="n">23%</td><td class="n">38%</td><td class="n">31%</td><td class="n">8%</td></tr></table><div class="note">●今年第四季:10、11 月合計 4.70 億;★12 月用 3.0 億(去年 12 月 4.44 億,有年底工程入帳),毛利率 35%<br>?公司:維修用感測器今年掉兩成多,明年慢慢回到原來水準;胎壓偵測單價兩三年掉兩成多,靠量補 → 中間情況開關感測 +6%、胎壓雷達 +7%<br>★反無人機和半導體代工公司都沒給金額:明年中間 1 億、好 3 億;後年中間 3 億、好 7 億。?公司說實質營收在明年第三季之後<br>●毛利率前三季 38.0%;費用一年約 10.7 億,營收要到約 28 億以上本業才不虧(★用 38% 毛利率算)<br>★稅和「少數股東分走的虧損」一起估:子公司虧錢不能抵稅,但有一部分虧損算在別人頭上<br>今年我們估 1.31 元,扣掉賣房約 0.45–0.62 元。<b>只用本業回頭算過去三年,2023 年接近,後兩年差很多</b>:2023 年算 3.37、實際 3.20、2024 年算 2.30、實際 3.37、2025 年算 -0.72、實際 -1.63。匯兌和一次性項目太大,所以這份估算只能看方向。</div></div></div><div class="card grow"><div class="ct">題材鏈</div><div class="cb"><div class="flow"><div class="fbox hot">反無人機「雷盾」<small>?明年初開始招標;海巡 1.17 億那案最快;明年第三季後才認列</small></div><div class="farr">▼</div><div class="fbox hot">半導體設備代工<small>?公司說已拿到訂單,沒說金額和客戶;11/1 新設事業處</small></div><div class="farr">▼</div><div class="fbox hot">美國電商車隊<small>?已開始出貨;9 月法說說明年第二季才大量</small></div><div class="farr">▼</div><div class="fbox">胎壓偵測<small>?第三季比第二季多近五成;單價兩三年掉兩成多</small></div><div class="farr">▼</div><div class="fbox">維修用感測器<small>?今年掉兩成多,公司預期明年慢慢回來</small></div></div></div></div><div class="card risk grow"><div class="ct">風險與觀察</div><div class="cb"><ul class='ck'><li class="xx">●<b>本業不夠付利息</b>:前三季營業利益 0.52 億,利息 0.63 億</li><li class="xx">●<b>借款 54.5 億,現金 12.9 億</b>;短期借款從去年底 22.9 億增加到 27.9 億</li><li class="wn">●<b>存貨 19.5 億</b>,比去年底多 2.8 億,同時間營收在掉</li><li class="wn">●前三季本業現金流 1.40 億,蓋廠買設備花 4.22 億,不夠用</li><li class="wn">●去年第四季本業虧 1.66 億,年底工程毛利低;今年第四季會不會再來一次要看</li><li class="wn">●8/6 為昇科公告賣掉上海子公司,預估認列處分損失約 6,526 萬,第三季財報還列在待出售</li><li>●股價站在低點 67.7 元上方,但還在月線 78.8、季線 81.8 元下面</li></ul></div></div></div></div>
+<div class="ft">素材:●2026 第三季合併財報原檔與附註、月營收、6/26 至鴻處分不動產公告;?12/29 與 9/29 法說整理(James 逐字稿、富果);★我們的假設+系統 2026/12/31 數據(財報、月營收、籌碼、情境是這天重算的;結論與結構文字是寫稿時的內容) · 本海報為研究筆記非投資建議</div></div>

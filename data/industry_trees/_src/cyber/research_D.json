@@ -1,0 +1,971 @@
+{
+ "companies": [
+  {
+   "code": "6902",
+   "name": "GOGOLOOK",
+   "role": "來電辨識 App Whoscall 防詐,賣廣告與訂閱;另有企業防詐與小額放款",
+   "mix": [
+    {
+     "name": "消費者防詐:Whoscall 廣告",
+     "pct": "34.6%",
+     "period": "2026 前三季(3.28 億 ÷ 9.48 億,用季度圖加總,自行換算)",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "name": "消費者防詐:Whoscall 訂閱",
+     "pct": "28.8%",
+     "period": "2026 前三季(2.73 億,自行換算)",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "name": "金融科技(JUJI 小額分期、袋鼠金融等,不是資安)",
+     "pct": "27.3%",
+     "period": "2026 前三季(2.59 億,自行換算)",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "name": "企業端防詐(賣給企業與政府)",
+     "pct": "9.3%",
+     "period": "2026 前三季(0.88 億,自行換算);第三季單季約 11%",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    }
+   ],
+   "cards": {
+    "tech": [
+     {
+      "text": "消費者端:Whoscall 辨識陌生來電、簡訊和連結。公司說月活躍用戶 1,800 萬、電話號碼資料庫 26 億筆。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "企業端有三項:防詐情資(ASI,把可疑電話與網址資料賣給企業)、Watchmen(找出冒名的假廣告、假粉專並通報下架)、數位身分驗證。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "2026 年 9 月推出 Agent Looker:替會自己上網辦事的 AI 助理檢查網址和頁面內容,避免它被釣魚或被惡意指令帶走。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": "簡報沒有寫營收。本站 12/28 海報另記公司說 2028 年才開始貢獻,這次沒有重查。"
+     }
+    ],
+    "moat": [
+     {
+      "text": "資料庫和用戶互相餵養:台灣市占 50%、曼谷 35%、香港 20%;另有 2024 年以 450 萬歐元買下的 ScamAdviser 網域資料庫(6,000 萬筆以上)。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": "市占率是公司自己寫的,沒有第三方佐證。"
+     },
+     {
+      "text": "「認證商家號碼」已有近 250 家企業與政府採用,包括多家大型金融機構。",
+      "by": "公司",
+      "who": "鉅亨網報導(優分析轉載)",
+      "date": "2026-08-17",
+      "src": "https://uanalyze.com.tw/articles/6069453552",
+      "flag": "✓",
+      "note": "沒有寫各產業家數,也沒有續約率。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "防詐是主業:2026 前三季三項防詐合計占營收約 73%。但大部分是個人用戶的廣告與訂閱,真正賣給企業和政府的只有 9.3%。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": "占比是自行換算:(3.28+2.73+0.88)÷ 9.48。防詐和一般說的資安(防駭、監控、檢測)是不同生意。"
+     },
+     {
+      "text": "企業端防詐第三季 0.37 億元,年增 85%。公司說原因是跟政府機構、企業客戶新簽多筆長約。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "risk": [
+     {
+      "text": "靠兩個平台:2025 年 Apple 占銷貨 25.47%、Google 亞洲占 19.27%,合計約 45%。",
+      "by": "公司",
+      "who": "Gogolook 2025 年報(2025_6902_20260526F04.pdf) 第 73 頁(檔案頁)",
+      "date": "2026-05-26",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6902&year=115&mtype=F&",
+      "flag": "✓",
+      "note": "應是應用程式商店代收訂閱費與廣告平台,用途是推論,年報只列名稱與金額。"
+     },
+     {
+      "text": "企業端的基數會因分類改變:舊分類 2025 年占 10%、年減 6%;2026 年起的新分類改寫成占 7%、年增 40%。比較時要用同一套分類。",
+      "by": "公司",
+      "who": "經濟日報轉述 2025 年財報;新分類見 2026 年 11 月法說簡報第 25、58 頁",
+      "date": "2026-03-03",
+      "src": "https://udn.com/news/story/7253/9356969",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "金融放款越做越大:JUJI 應收分期款 5.98 億元,年增 70%。這部分的風險是呆帳,和資安無關。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "watch": [
+     {
+      "text": "公司說海內外企業與政府機構的案子正在談,看好今、明年陸續變成訂單;目標 2027 年獲利優於 2026 年。沒有給金額。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "看企業端單季能不能站穩 0.37 億元以上:第一季 0.22 億、第二季 0.29 億、第三季 0.37 億。",
+      "by": "公司",
+      "who": "Gogolook 2026 年 11 月法說簡報(數字);要盯什麼是整理者寫的",
+      "date": "2026-11-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+      "flag": "✓",
+      "note": ""
+     }
+    ]
+   },
+   "links": [
+    {
+     "customer": "臺灣證券交易所",
+     "camp": "fin",
+     "what": "用 Watchmen 找冒名的假投資廣告與粉專。公司說處理時間由兩週縮短為三天。金額沒有揭露。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-11-13",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "customer": "兆豐銀行、彰化銀行",
+     "camp": "fin",
+     "what": "認證商家號碼:用戶接到分行或客服來電時看得到銀行名稱。兆豐見法說簡報,彰銀見 2026-05-29 報導。金額沒有揭露。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-05-29",
+     "src": "https://www.ctee.com.tw/news/20260529700342-439901",
+     "flag": "✓"
+    },
+    {
+     "customer": "StarHub(新加坡電信商)",
+     "camp": "telco",
+     "what": "防詐服務用 Gogolook 的技術與資料庫;年報也列為 2025 年爭取到的客戶。金額沒有揭露。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-05-26",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6902&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "customer": "StoreFront(日本通路商)",
+     "camp": "channel",
+     "what": "協助它開發防詐 App「Darekana Block」。金額沒有揭露。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-11-13",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "customer": "泰國政府退休基金(GPF)",
+     "camp": "gov",
+     "what": "2026 年 9 月簽合作備忘錄,打算導入服務逾 120 萬名會員的體系。還不是訂單。",
+     "grade": "A",
+     "tent": true,
+     "date": "2026-11-13",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "customer": "Apple、Google 亞洲",
+     "camp": "other",
+     "what": "2025 年銷貨第一、二大:25.47%、19.27%。應是 App 商店與廣告平台,不是資安客戶(用途為推論)。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-05-26",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6902&year=115&mtype=F&",
+     "flag": "✓"
+    }
+   ],
+   "checked": [
+    {
+     "claim": "使用者說:走著瞧是資安股,資安產業研究漏掉它",
+     "verdict": "口徑不同",
+     "found": "防詐是主業,前三季占營收約 73%;但主要是個人用戶的廣告和訂閱。企業與政府端只有 9.3%(第三季單季 11%),金融放款等占 27%。算「防詐」合理,不能當成純企業資安公司。",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "claim": "賣給政府、電信、銀行的占比",
+     "verdict": "查不到",
+     "found": "公司只揭露「企業端防詐」一個總數(2026 前三季 0.88 億元),沒有再拆政府、電信、銀行,也沒有揭露簡訊防詐的營收。",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "claim": "本站 12/28 海報寫「2025 年兩個最大客戶占 45%,年報只寫代號」",
+     "verdict": "不對",
+     "found": "占比對(25.47%+19.27%=44.74%),但年報第 73 頁(檔案頁)有寫名字:Apple Inc. 與 Google Asia。",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6902&year=115&mtype=F&",
+     "flag": "✓"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2027-01-10",
+     "what": "12 月營收公告;11 月是 1.17 億元、年增 14.6%",
+     "who": "月營收公告期限",
+     "by": "官方",
+     "src": "https://mopsov.twse.com.tw/mops/web/t05st10_ifrs",
+     "flag": "?",
+     "slipped": ""
+    },
+    {
+     "when": "2027-03",
+     "what": "2026 年度財報附註:看企業端占比有沒有超過 2026 前三季的 9.3%、海外占比有沒有超過 45.6%",
+     "who": "整理者訂的驗證點,期限是年度財報公告",
+     "by": "官方",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6902&year=115&mtype=F&",
+     "flag": "?",
+     "slipped": ""
+    },
+    {
+     "when": "2027",
+     "what": "企業與政府的洽談案陸續變成訂單、獲利優於 2026 年",
+     "who": "Gogolook 2026 年 11 月法說簡報",
+     "by": "公司",
+     "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+     "flag": "✓",
+     "slipped": ""
+    }
+   ],
+   "say": {
+    "text": "2026 第三季營收 3.36 億元、年增 26%,每股盈餘 1.69 元。企業端防詐 0.37 億元、年增 85%,占約 11%。公司目標 2027 年獲利優於 2026 年。",
+    "date": "2026-11-13",
+    "src": "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf",
+    "flag": "✓"
+   },
+   "not_found": [
+    "企業端防詐裡,政府、電信、銀行各占多少",
+    "簡訊防詐的營收或具名電信客戶(台灣三大電信都沒查到)",
+    "StarHub、證交所、銀行各案的合約金額與年限"
+   ]
+  },
+  {
+   "code": "6870",
+   "name": "騰雲",
+   "role": "替百貨、商場、連鎖品牌做收銀、會員與場域管理系統,不賣資安產品",
+   "mix": [
+    {
+     "name": "智慧商務建置與佈署(替商場做系統)",
+     "pct": "63.05%",
+     "period": "2025 年報",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "name": "雲端數據平台與維運",
+     "pct": "35.29%",
+     "period": "2025 年報",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "name": "其他(智慧裝置、販賣機租賃與商品)",
+     "pct": "1.66%",
+     "period": "2025 年報",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "name": "資安",
+     "pct": "沒有這個項目",
+     "period": "2025 年報營業比重表",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+     "flag": "✓"
+    }
+   ],
+   "cards": {
+    "tech": [
+     {
+      "text": "主力是商場營運系統 TCMS、會員系統 TCRM、收銀 TPOS 和 OLink 支付串接;2026 年起包成 TSpace 平台,把人流、交易、金流、能源資料串在一起。",
+      "by": "公司",
+      "who": "騰雲 2025 年報(2025_6870_20260528F04.pdf)、騰雲 2026-11-11 法說簡報",
+      "date": "2026-11-11",
+      "src": "https://mopsov.twse.com.tw/nas/STR/687020261111M001.pdf",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "年報裡「資安規劃及管理」只是雲端基礎架構底下的一個服務小項,沒有自有資安產品名稱,也沒有單獨營收。",
+      "by": "公司",
+      "who": "騰雲 2025 年報(2025_6870_20260528F04.pdf) 第 63 頁",
+      "date": "2026-05-28",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "moat": [
+     {
+      "text": "公司自己通過 ISO 27001(資安管理)、ISO 27701(隱私)和支付卡產業最高級的 PCI DSS Level 1。這是接支付和會員系統的門票,不是拿來賣的產品。",
+      "by": "公司",
+      "who": "騰雲 2025 年報(2025_6870_20260528F04.pdf)",
+      "date": "2026-05-28",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "客戶分散:2025 年最大客戶占 13.27%,沒有第二家超過 10%。海外占營收超過 41%。",
+      "by": "公司",
+      "who": "騰雲 2025 年報(2025_6870_20260528F04.pdf) 第 79 頁;海外占比見 11/11 法說簡報",
+      "date": "2026-05-28",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "theme": [
+     {
+      "text": "市場題材是「實體場域的 AI 系統」和數位產險,不是資安。11/11 法說 29 頁簡報沒有提到資安產品或資安營收。",
+      "by": "公司",
+      "who": "騰雲 2026-11-11 法說簡報",
+      "date": "2026-11-11",
+      "src": "https://mopsov.twse.com.tw/nas/STR/687020261111M001.pdf",
+      "flag": "✓",
+      "note": "簡報裡的「智慧安控」指保全與物業的異常事件管理,不是網路資安。"
+     },
+     {
+      "text": "年報寫:資料安全是「結合專業資安公司合作」來做。也就是資安能力靠外部夥伴。",
+      "by": "公司",
+      "who": "騰雲 2025 年報(2025_6870_20260528F04.pdf) 致股東報告書",
+      "date": "2026-05-28",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+      "flag": "✓",
+      "note": "合作的資安公司沒有具名。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "建置專案占 63%,多屬一次性收入;要變成月費型收入,是公司自己寫的 2031 年目標。",
+      "by": "公司",
+      "who": "騰雲 2025 年報(2025_6870_20260528F04.pdf)、騰雲 2026-11-11 法說簡報",
+      "date": "2026-11-11",
+      "src": "https://mopsov.twse.com.tw/nas/STR/687020261111M001.pdf",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "數位產險是新事業,細節沒有揭露。",
+      "by": "公司",
+      "who": "騰雲 2026-06-30 法說(富果 AI 摘要)",
+      "date": "2026-06-30",
+      "src": "https://blog.fugle.tw/post/earnings-call-6870-2026-06-30",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "watch": [
+     {
+      "text": "2026–2027 年是示範市場驗證期,2028–2029 年才跨業態複製;公司目標 2031 年持續性收入占八成。",
+      "by": "公司",
+      "who": "騰雲 2026-11-11 法說簡報",
+      "date": "2026-11-11",
+      "src": "https://mopsov.twse.com.tw/nas/STR/687020261111M001.pdf",
+      "flag": "✓",
+      "note": ""
+     }
+    ]
+   },
+   "links": [
+    {
+     "customer": "The Mall Group、Siam Piwat、One Bangkok、TCC Technology(泰國商場與地產)",
+     "camp": "other",
+     "what": "商場與場域管理系統,不是資安。金額沒有揭露。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-11-11",
+     "src": "https://mopsov.twse.com.tw/nas/STR/687020261111M001.pdf",
+     "flag": "✓"
+    },
+    {
+     "customer": "沒有具名:百貨、購物中心、連鎖品牌、飯店",
+     "camp": "other",
+     "what": "收銀、會員與商場營運系統。2025 年最大客戶「D」占 13.27%。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-05-28",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+     "flag": "✓"
+    }
+   ],
+   "checked": [
+    {
+     "claim": "使用者說:騰雲是資安公司",
+     "verdict": "不對",
+     "found": "主業是商場與零售的數位系統。2025 年報營業比重只有建置 63.05%、雲端平台與維運 35.29%、其他 1.66%,沒有資安這一項;也沒查到自有資安產品或資安子公司。",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6870&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "claim": "會不會是同名公司搞混",
+     "verdict": "口徑不同",
+     "found": "公司 2026 年 1 月澄清過:媒體提到的「騰雲資訊」是另一家獨立公司,沒有隸屬或投資關係。那家做什麼,這次沒有查到。",
+     "src": "https://uanalyze.com.tw/articles/9294646814",
+     "flag": "✓"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2027",
+     "what": "數位產險相關收入最快開始反映",
+     "who": "優分析 2026 年 9 月法說整理(只看到搜尋摘要)",
+     "by": "公司",
+     "src": "https://uanalyze.com.tw/articles/2418155599",
+     "flag": "?",
+     "slipped": ""
+    },
+    {
+     "when": "2028",
+     "what": "跨到商辦、酒店、住宅與更多東南亞市場(2028–2029 複製期)",
+     "who": "騰雲 2026-11-11 法說簡報",
+     "by": "公司",
+     "src": "https://mopsov.twse.com.tw/nas/STR/687020261111M001.pdf",
+     "flag": "✓",
+     "slipped": ""
+    }
+   ],
+   "say": {
+    "text": "2026 前十月營收 8.61 億元、年增 39.2%,已超過 2025 全年;上半年毛利率 70%。重點放在 TSpace 場域 AI 平台、海外複製和數位產險,沒有談資安業務。",
+    "date": "2026-11-11",
+    "src": "https://mopsov.twse.com.tw/nas/STR/687020261111M001.pdf",
+    "flag": "✓"
+   },
+   "not_found": [
+    "資安營收占比(公司沒有這個分類,不等於查到是 0)",
+    "合作的「專業資安公司」是誰",
+    "騰雲資訊(同名、無關)的業務內容"
+   ]
+  },
+  {
+   "code": "6146",
+   "name": "耕興",
+   "role": "手機、路由器等無線產品的檢測認證實驗室;產品資安檢測是新增的測項",
+   "mix": [
+    {
+     "name": "測試報告(無線、電磁、資安等檢測全部合計)",
+     "pct": "86.48%",
+     "period": "2025 年報(38.87 億元);資安包在裡面,沒有拆出來",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "name": "零件",
+     "pct": "12.14%",
+     "period": "2025 年報(5.46 億元)",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "name": "安規",
+     "pct": "1.38%",
+     "period": "2025 年報(0.62 億元)",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "name": "其中:資安檢測",
+     "pct": "公司沒有揭露實績;用公司 2025 年 9 月的 2026 年預估回推約 2–4%",
+     "period": "預估 1–2 億元 ÷ 2025 年營收 44.95 億元,自行換算,不是實績",
+     "src": "https://money.udn.com/money/story/5612/9010333",
+     "flag": "?"
+    }
+   ],
+   "cards": {
+    "tech": [
+     {
+      "text": "資安檢測是測「聯網產品能不能被駭、會不會外洩個資」。已有歐盟 EN 18031、消費性物聯網 EN 303 645 的檢測資格,也是美國 CTIA 物聯網資安認可實驗室。",
+      "by": "公司",
+      "who": "耕興 2025 年報(2025_6146_20260522F04.pdf)",
+      "date": "2026-05-22",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "一案收費約 50–60 萬元(2025 年 8 月的說法)。",
+      "by": "公司",
+      "who": "耕興 2025-08-15 法說簡報",
+      "date": "2025-08-15",
+      "src": "https://mopsov.twse.com.tw/nas/STR/614620250815M001.pdf",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "CRA(歐盟網路韌性法)方面,公司已跟品牌廠、代工廠做首波軟體設計輔導,打算把前期輔導和後段檢測包成一站式服務。",
+      "by": "公司",
+      "who": "科技新報轉述耕興第三季說明",
+      "date": "2026-11-05",
+      "src": "https://finance.technews.tw/2026/11/05/non-mra-fcc/",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "moat": [
+     {
+      "text": "真正的護城河是無線檢測:2026 上半年 5G 產品 FCC 市占 23.97%、高階網通 47.3%,公司說都是世界第一。資安檢測是賣給同一批客戶的加購項目。",
+      "by": "公司",
+      "who": "耕興 2026-08-13 法說簡報",
+      "date": "2026-08-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/614620260813M001.pdf",
+      "flag": "✓",
+      "note": "後半句是整理者的解讀。"
+     },
+     {
+      "text": "取得數家歐盟公告機構(Notified Body,歐盟授權可發證的單位)認可,作為 EN 18031 檢測實驗室。",
+      "by": "公司",
+      "who": "耕興 2025 年報(2025_6146_20260522F04.pdf) 第 4 頁",
+      "date": "2026-05-22",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+      "flag": "✓",
+      "note": "是被認可做檢測,不是耕興自己是歐盟公告機構。"
+     }
+    ],
+    "theme": [
+     {
+      "text": "公司說 CRA 2027 年強制後,聯網產品每個機種依資安等級會多出約 50–100 萬元檢測費。",
+      "by": "公司",
+      "who": "耕興 2026-08-13 法說簡報第 4 頁",
+      "date": "2026-08-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/614620260813M001.pdf",
+      "flag": "✓",
+      "note": "這是單價,不是營收目標。"
+     },
+     {
+      "text": "2025 年 9 月說到年底約有 6,000 萬元資安案件待做,約是 2025 年營收的 1.3%。",
+      "by": "公司",
+      "who": "耕興 2025-09-18 法說(富果 AI 摘要)",
+      "date": "2025-09-18",
+      "src": "https://blog.fugle.tw/post/earnings-call-6146-2025-09-18",
+      "flag": "✓",
+      "note": "1.3% 是自行換算(0.6 ÷ 44.95 億)。同期報導另說 2026 年可望挹注 1–2 億元,原頁打不開(?)。"
+     },
+     {
+      "text": "這兩年成長主要靠美國 FCC 限制部分國家實驗室後的轉單、AI 筆電和企業級無線設備,不是資安。",
+      "by": "公司",
+      "who": "耕興 2026-08-13 法說簡報",
+      "date": "2026-08-13",
+      "src": "https://mopsov.twse.com.tw/nas/STR/614620260813M001.pdf",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "risk": [
+     {
+      "text": "資安檢測很吃專業人力,2025 年已出現排隊,公司要靠自動化和 AI 補。",
+      "by": "公司",
+      "who": "耕興 2025-09-18 法說(富果 AI 摘要)",
+      "date": "2025-09-18",
+      "src": "https://blog.fugle.tw/post/earnings-call-6146-2025-09-18",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "台灣的強制時間比公司早先說的晚:公司 2025 年 9 月說預計 2027 年初;認證機構 Nemko 說標檢局正式公告後,2028-07-01 起新申請才一律要符合。",
+      "by": "研究機構",
+      "who": "Nemko(挪威認證機構)文章",
+      "date": "2026-12-02",
+      "src": "https://www.nemko.com/blog/taiwan-adds-cybersecurity-requirements-to-certain-products",
+      "flag": "✓",
+      "note": "沒有直接打開標檢局公告原文;公司 2027 年初的說法只看到搜尋摘要。"
+     }
+    ],
+    "watch": [
+     {
+      "text": "CRA 主要規定 2027-12-11 全面適用。公司說品牌大廠提早一年開始導入。",
+      "by": "公司",
+      "who": "科技新報轉述;日期見歐盟執委會網頁",
+      "date": "2026-11-05",
+      "src": "https://finance.technews.tw/2026/11/05/non-mra-fcc/",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "公司未來要投入的還有美國物聯網資安標章(FCC Cyber Trust Mark)與 CRA。年報寫的是「未來持續投入」,還沒拿到資格。",
+      "by": "公司",
+      "who": "耕興 2025 年報(2025_6146_20260522F04.pdf) 第 7 頁",
+      "date": "2026-05-22",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+      "flag": "✓",
+      "note": ""
+     }
+    ]
+   },
+   "links": [
+    {
+     "customer": "沒有具名:手機、網通、穿戴裝置品牌廠與代工廠",
+     "camp": "mfg",
+     "what": "產品賣進歐盟前的資安檢測(EN 18031)。一案約 50–60 萬元;2025 年 9 月說約 6,000 萬元待做。",
+     "grade": "A",
+     "tent": false,
+     "date": "2025-09-18",
+     "src": "https://blog.fugle.tw/post/earnings-call-6146-2025-09-18",
+     "flag": "✓"
+    },
+    {
+     "customer": "沒有具名:品牌大廠與代工廠(CRA 首波輔導)",
+     "camp": "mfg",
+     "what": "CRA 前期軟體設計輔導剛開始對接,還沒有營收數字。",
+     "grade": "A",
+     "tent": true,
+     "date": "2026-11-05",
+     "src": "https://finance.technews.tw/2026/11/05/non-mra-fcc/",
+     "flag": "✓"
+    }
+   ],
+   "checked": [
+    {
+     "claim": "使用者說:耕興在往資安轉型",
+     "verdict": "口徑不同",
+     "found": "有做,而且是真的有案子,但它是檢測本業多一個測項,不是公司轉型。2025 年報檢測占 86.48%,資安沒有單獨列;能找到的數字是 2025 年底前約 6,000 萬元案件,約營收 1.3%。",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "claim": "2026 年資安檢測可挹注 1–2 億元",
+     "verdict": "查不到",
+     "found": "這是公司 2025 年 9 月的預估(報導原頁 404,只看到搜尋摘要)。2026 年 5 月、8 月、11 月法說資料都沒有公布實際金額,所以無法確認有沒有達成。",
+     "src": "https://money.udn.com/money/story/5612/9010333",
+     "flag": "?"
+    },
+    {
+     "claim": "有 FCC Cyber Trust Mark 資格",
+     "verdict": "查不到",
+     "found": "年報把它列在未來要投入的項目。這次沒查到耕興取得實驗室或標章管理者資格。",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+     "flag": "✓"
+    },
+    {
+     "claim": "已有 EN 18031 檢測資格",
+     "verdict": "對",
+     "found": "年報寫已是 ISO 17025 的 EN 18031 檢測實驗室,並取得數家歐盟公告機構認可。",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+     "flag": "✓"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2027-12-11",
+     "what": "歐盟 CRA 主要規定全面適用",
+     "who": "歐盟執委會",
+     "by": "官方",
+     "src": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+     "flag": "✓",
+     "slipped": ""
+    },
+    {
+     "when": "2028-07-01",
+     "what": "台灣標檢局:路由器、網路攝影機等聯網產品的新申請一律要符合資安要求",
+     "who": "Nemko 轉述標檢局公告",
+     "by": "研究機構",
+     "src": "https://www.nemko.com/blog/taiwan-adds-cybersecurity-requirements-to-certain-products",
+     "flag": "✓",
+     "slipped": "公司 2025 年 9 月說的是 2027 年初(草案階段),正式公告較晚"
+    },
+    {
+     "when": "2027-05",
+     "what": "2026 年報:看有沒有首次單獨列出資安檢測營收,或說明 1–2 億元有沒有達成",
+     "who": "整理者訂的驗證點",
+     "by": "公司",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6146&year=115&mtype=F&",
+     "flag": "?",
+     "slipped": ""
+    }
+   ],
+   "say": {
+    "text": "2026 第三季每股盈餘 3.07 元、年增 21.34%,毛利率 47%。重點是 FCC 10 月 29 日通過新制帶來的轉單,台灣新廠第一期年底前逐步投產。簡報沒有給資安檢測金額。",
+    "date": "2026-11-13",
+    "src": "https://mopsov.twse.com.tw/nas/STR/614620261113M001.pdf",
+    "flag": "✓"
+   },
+   "not_found": [
+    "資安檢測實際營收(2025、2026 都沒有公布)",
+    "資安檢測團隊人數",
+    "FCC Cyber Trust Mark 實驗室資格",
+    "標檢局公告原文(只讀到 Nemko 的整理)",
+    "11/13 簡報圖上的 40.94 億標成「2026 Q3」,但本機月營收加總前九月是 36.81 億、前十月是 40.94 億,所以那個數字應是前十月,引用時要小心"
+   ]
+  },
+  {
+   "code": "7710",
+   "name": "東擎科技",
+   "role": "工業電腦主機板與系統(華擎集團);資安是產品的認證門票,不是主要收入",
+   "mix": [
+    {
+     "name": "工業型主機板",
+     "pct": "92.65%",
+     "period": "2026 上半年",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+     "flag": "✓"
+    },
+    {
+     "name": "系統產品(有資安認證的控制器在這一類)",
+     "pct": "5.20%",
+     "period": "2026 上半年(0.91 億元)",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+     "flag": "✓"
+    },
+    {
+     "name": "其他",
+     "pct": "2.15%",
+     "period": "2026 上半年",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+     "flag": "✓"
+    },
+    {
+     "name": "資安",
+     "pct": "沒有揭露;有認證的控制器最多落在系統產品 5.20% 之內",
+     "period": "2026 上半年,推論,公司沒有這樣寫",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+     "flag": "?"
+    }
+   ],
+   "cards": {
+    "tech": [
+     {
+      "text": "產品本身的安全:開發流程拿到 IEC 62443-4-1(工業控制設備的資安標準),iEP-5010G 控制器拿到 62443-4-2 產品認證;同系列 DCN 款 2026 年通過第三級(SL3)。",
+      "by": "公司",
+      "who": "東擎公開說明書(202610_7710_B04.pdf,2026-10-15) 第 13 頁(檔案頁)",
+      "date": "2026-10-15",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "自有資安軟體 AiSafeguard:2026 年 1 月推出,把插上來的可疑裝置先隔離觀察。整合在自家邊緣電腦平台上。",
+      "by": "公司",
+      "who": "東擎新聞稿(EE Journal 刊登)",
+      "date": "2026-01-20",
+      "src": "https://www.eejournal.com/industry_news/asrock-industrial-launches-aisafeguard-to-reinforce-device-security-with-honeypot-sandbox-and-zero-trust/",
+      "flag": "✓",
+      "note": "新聞稿沒有客戶、價格或出貨時間。"
+     },
+     {
+      "text": "FDO(插電連網就自動驗明身分、裝好設定)裝置上線認證,也做成 AiFDO 部署工具。",
+      "by": "公司",
+      "who": "東擎公開說明書(202610_7710_B04.pdf,2026-10-15)",
+      "date": "2026-10-15",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "moat": [
+     {
+      "text": "DEKRA(德國驗證機構)說東擎是第一家由它發給 IEC 62443-4-1 證書的公司。",
+      "by": "研究機構",
+      "who": "DEKRA 安華聯網新聞稿",
+      "date": "2024-06-13",
+      "src": "https://www.dekra.com.tw/en/onward-facilitates-asrock-in-achieving-iec-62443-4-1/",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "認證不是獨家:四零四科技(Moxa)的 UC-8200 工業電腦 2023 年 1 月就公布取得 62443-4-2,東擎是 2025 年。",
+      "by": "公司",
+      "who": "Moxa 2023-01-31 新聞稿(這次連線逾時,只看到搜尋摘要;本站 12/29 海報查過)",
+      "date": "2023-01-31",
+      "src": "https://www.moxa.com/en/about-us/news-events/news/2023/moxa-launches-worlds-first-industrial-computer-with-iec-62443-4-2-host-device-certification",
+      "flag": "?",
+      "note": ""
+     }
+    ],
+    "theme": [
+     {
+      "text": "市場把它講成「工業資安」,但今年營收大增來自一個客製主機板專案:O 公司占上半年營收 42.12%(7.41 億元)。",
+      "by": "公司",
+      "who": "東擎公開說明書(202610_7710_B04.pdf,2026-10-15) 第 55、752、757 頁(檔案頁)",
+      "date": "2026-10-15",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+      "flag": "✓",
+      "note": "O 公司是代工大廠,替終端客戶組裝系統;公開說明書沒有寫這個專案和資安有關。"
+     },
+     {
+      "text": "公開說明書自己寫,未來要從「合規」提升到「安全能力商品化」。照這個說法,現在還在合規階段。",
+      "by": "公司",
+      "who": "東擎公開說明書(202610_7710_B04.pdf,2026-10-15) 第 621 頁(檔案頁)",
+      "date": "2026-10-15",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+      "flag": "✓",
+      "note": "後半句是整理者的解讀。"
+     }
+    ],
+    "risk": [
+     {
+      "text": "專案通常是階段性或一次性,營收會跟出貨進度大起大落。10 月營收掉到 1.76 億元,9 月是 2.96 億元。",
+      "by": "公司",
+      "who": "東擎公開說明書(202610_7710_B04.pdf,2026-10-15) 第 757 頁(檔案頁);月營收是證交所資料",
+      "date": "2026-10-15",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "還不能說已符合歐盟 CRA:2026 年 12 月是用標準草案(prEN 40000)評估開發與漏洞處理流程,不是整條產品線通過認證。",
+      "by": "媒體",
+      "who": "Robotics & Automation News",
+      "date": "2026-12-08",
+      "src": "https://roboticsandautomationnews.com/2026/12/08/asrock-industrial-strengthens-cybersecurity-for-industrial-automation-systems/108279/",
+      "flag": "✓",
+      "note": ""
+     }
+    ],
+    "watch": [
+     {
+      "text": "系統產品占比有沒有從 5.20% 回升:2024 年 16.90%、2025 年 12.06%。資安要變成生意,應該先反映在這裡。",
+      "by": "公司",
+      "who": "東擎公開說明書(202610_7710_B04.pdf,2026-10-15) 第 43 頁(檔案頁);要盯什麼是整理者寫的",
+      "date": "2026-10-15",
+      "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+      "flag": "✓",
+      "note": ""
+     },
+     {
+      "text": "AiSafeguard 有沒有出現具名客戶或金額。目前都沒查到。",
+      "by": "公司",
+      "who": "東擎新聞稿(EE Journal 刊登);要盯什麼是整理者寫的",
+      "date": "2026-01-20",
+      "src": "https://www.eejournal.com/industry_news/asrock-industrial-launches-aisafeguard-to-reinforce-device-security-with-honeypot-sandbox-and-zero-trust/",
+      "flag": "✓",
+      "note": ""
+     }
+    ]
+   },
+   "links": [
+    {
+     "customer": "O 公司(代工大廠,公開說明書用代號)",
+     "camp": "mfg",
+     "what": "客製工業主機板,上半年 7.41 億元、占 42.12%。不是資安產品。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-10-15",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+     "flag": "✓"
+    },
+    {
+     "customer": "華擎美國、華擎歐洲(集團子公司)",
+     "camp": "channel",
+     "what": "透過集團在當地銷售,上半年分別占 7.36%、6.47%。不是資安產品。",
+     "grade": "A",
+     "tent": false,
+     "date": "2026-10-15",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+     "flag": "✓"
+    },
+    {
+     "customer": "沒有具名:製造、能源、交通客戶(資安軟體 AiSafeguard)",
+     "camp": "mfg",
+     "what": "2026 年 1 月推出,沒查到客戶或出貨。",
+     "grade": "A",
+     "tent": true,
+     "date": "2026-01-20",
+     "src": "https://www.eejournal.com/industry_news/asrock-industrial-launches-aisafeguard-to-reinforce-device-security-with-honeypot-sandbox-and-zero-trust/",
+     "flag": "✓"
+    }
+   ],
+   "checked": [
+    {
+     "claim": "使用者說:東擎是資安公司",
+     "verdict": "不對",
+     "found": "主業是工業電腦主機板(上半年 92.65%)。資安以產品要過的認證為主,另有 2026 年才推出的 AiSafeguard;公司沒有揭露資安營收。",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+     "flag": "✓"
+    },
+    {
+     "claim": "公司說「領先同業」取得 IEC 62443",
+     "verdict": "口徑不同",
+     "found": "開發流程那張(4-1)DEKRA 說是它發的第一家。產品那張(4-2)Moxa 2023 年就有,東擎是 2025 年。",
+     "src": "https://www.moxa.com/en/about-us/news-events/news/2023/moxa-launches-worlds-first-industrial-computer-with-iec-62443-4-2-host-device-certification",
+     "flag": "?"
+    },
+    {
+     "claim": "已經符合歐盟 CRA",
+     "verdict": "不對",
+     "found": "目前是用標準草案評估流程,由台灣 SGS 出具符合性聲明,不是產品線認證。",
+     "src": "https://roboticsandautomationnews.com/2026/12/08/asrock-industrial-strengthens-cybersecurity-for-industrial-automation-systems/108279/",
+     "flag": "✓"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "2027-01-10",
+     "what": "12 月營收:專案空窗期,看能不能守在 2 億元附近(10 月 1.76、11 月 2.06 億元)",
+     "who": "月營收公告期限",
+     "by": "官方",
+     "src": "https://mopsov.twse.com.tw/mops/web/t05st10_ifrs",
+     "flag": "?",
+     "slipped": ""
+    },
+    {
+     "when": "2027-05",
+     "what": "2026 年報:系統產品占比有沒有從 5.20% 回升、有沒有首次寫出資安營收",
+     "who": "整理者訂的驗證點",
+     "by": "公司",
+     "src": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7710&year=115&mtype=B&",
+     "flag": "?",
+     "slipped": ""
+    },
+    {
+     "when": "2027-12-11",
+     "what": "歐盟 CRA 主要規定全面適用,連網工業電腦要合規才能賣進歐洲",
+     "who": "歐盟執委會",
+     "by": "官方",
+     "src": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+     "flag": "✓",
+     "slipped": ""
+    }
+   ],
+   "say": {
+    "text": "2026 年 12 月公布:和工研院合作完成 CRA 準備工作,建立軟體清單與漏洞通報流程。這是合規進度,沒有提到客戶或營收。",
+    "date": "2026-12-08",
+    "src": "https://roboticsandautomationnews.com/2026/12/08/asrock-industrial-strengthens-cybersecurity-for-industrial-automation-systems/108279/",
+    "flag": "✓"
+   },
+   "not_found": [
+    "資安營收金額或占比",
+    "AiSafeguard、AiFDO 的客戶、價格、出貨量",
+    "有資安認證的 iEP-5010G 系列單獨營收"
+   ]
+  }
+ ]
+}

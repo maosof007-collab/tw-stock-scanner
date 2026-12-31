@@ -183,7 +183,7 @@
  },
  "資安": {
   "label": "資安占營收",
-  "updated": "2026-12-11",
+  "updated": "2026-12-31",
   "source": "資安海報 2026-11-16 + 2026-12-03 年報與法說查證",
   "stocks": {
    "7765": {
@@ -522,6 +522,83 @@
      "https://www.ctee.com.tw/news/20261208700225-430204",
      "https://udn.com/news/story/7252/9924322",
      "https://uanalyze.com.tw/articles/3616459551"
+    ]
+   },
+   "6902": {
+    "name": "GOGOLOOK",
+    "seg": "防詐",
+    "role": "來電辨識 App Whoscall 的廣告與訂閱,另有企業防詐與小額放款",
+    "share": "防詐約 73%(2026 前三季;其中賣給企業與政府 9.3%)",
+    "flag": "●",
+    "gov_level": "低",
+    "gov": "賣給企業與政府合計 9.3%,沒有再拆",
+    "gov_flag": "●",
+    "main_biz": "防詐 App 廣告 34.6%、訂閱 28.8%、企業與政府防詐 9.3%、金融科技(小額放款等)27.3%(2026 前三季)",
+    "note": "占比由 2026-11-13 法說簡報的季度金額加總換算",
+    "sources": [
+     "https://mopsov.twse.com.tw/nas/STR/690220261113M001.pdf"
+    ]
+   },
+   "7714": {
+    "name": "創泓科技",
+    "seg": "代理/系統整合",
+    "role": "代理 Check Point、F5、Tenable、Trellix 等資安品牌",
+    "share": "資安品牌約六成(1H26,品牌別合計 61.6%)",
+    "flag": "●",
+    "gov_level": "不明",
+    "gov": "查不到占比",
+    "gov_flag": "?",
+    "main_biz": "Arista 網路設備 26.2%、Check Point 25.6%、F5 15.3%、Tenable 13.2%、Trellix 7.5%(2026 上半年)",
+    "note": "詳見資安產業樹公司卡",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-7714-2026-09-02"
+    ]
+   },
+   "8050": {
+    "name": "廣積",
+    "seg": "資安硬體代工",
+    "role": "工業用主機板與系統廠,實際營收以替網通客戶做的高階系統(ODM 專案)為主,網通占一半以上。",
+    "share": "網路通訊 52.4%(2025),網安沒單獨拆",
+    "flag": "●",
+    "gov_level": "不明",
+    "gov": "沒有查政府占比",
+    "gov_flag": "?",
+    "main_biz": "工業用主機板與系統廠,實際營收以替網通客戶做的高階系統(ODM 專案)為主,網通占一半以上。",
+    "note": "2026-12-31 全面盤點補上;詳見工業電腦樹",
+    "sources": [
+     "https://money.udn.com/money/story/5612/9656248",
+     "https://blog.fugle.tw/post/earnings-call-8050-2026-07-28"
+    ]
+   },
+   "8234": {
+    "name": "新漢",
+    "seg": "資安硬體代工",
+    "role": "工業電腦廠,以網通/網安硬體平台與 IoT 智動化(含機器人控制器)為兩大主力,另有車載電腦、智能監控、智慧城市。",
+    "share": "網路通訊 33%(2026 前三季),網安沒單獨拆",
+    "flag": "●",
+    "gov_level": "不明",
+    "gov": "沒有查政府占比",
+    "gov_flag": "?",
+    "main_biz": "工業電腦廠,以網通/網安硬體平台與 IoT 智動化(含機器人控制器)為兩大主力,另有車載電腦、智能監控、智慧城市。",
+    "note": "2026-12-31 全面盤點補上;詳見工業電腦樹",
+    "sources": [
+     "https://blog.fugle.tw/post/earnings-call-8234-2026-11-17",
+     "https://blog.fugle.tw/post/earnings-call-8234-2026-08-18"
+    ]
+   },
+   "3664": {
+    "name": "安瑞-KY",
+    "seg": "自有資安產品",
+    "role": "自有品牌 Array Networks:遠端安全連線、網頁防火牆、應用分流設備",
+    "share": "遠端安全連線 36.7%+網頁防火牆 2.8%(2025 年報)",
+    "flag": "●",
+    "gov_level": "不明",
+    "gov": "沒有查政府占比",
+    "gov_flag": "?",
+    "main_biz": "遠端安全連線 36.71%、服務收入 28.31%、網路功能平台 17.99%、應用分流 11.70%、網頁防火牆 2.75%(2025 年報)",
+    "note": "遠端安全連線從 2024 年 8.77% 升到 36.71%;全年營收年減 24.19%、虧損",
+    "sources": [
+     "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=3664&year=115&mtype=F&"
     ]
    }
   },
